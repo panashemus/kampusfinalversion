@@ -5,8 +5,12 @@ export async function fixtureDatabase(){
  const db=new PGlite();await db.exec(`
  CREATE ROLE anon;CREATE ROLE authenticated;CREATE ROLE service_role BYPASSRLS;
  CREATE SCHEMA auth;CREATE SCHEMA storage;
+ -- Scheduler stub: records no jobs and makes no outbound calls in local PGlite.
+ CREATE SCHEMA cron;CREATE FUNCTION cron.schedule(text,text,text) RETURNS bigint LANGUAGE sql AS $$SELECT 1::bigint$$;
  CREATE FUNCTION auth.uid() RETURNS uuid LANGUAGE sql STABLE AS $$ SELECT nullif(current_setting('request.jwt.claim.sub',true),'')::uuid $$;
  CREATE TABLE auth.users(id uuid PRIMARY KEY,email text,email_confirmed_at timestamptz,raw_user_meta_data jsonb DEFAULT '{}');
+ -- Legacy production table predates the checked-in migration history (schema verified 2026-11-29).
+ CREATE TABLE public.notifications(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),user_id uuid NOT NULL,type text NOT NULL,title text NOT NULL,body text NOT NULL,reference_id text,read boolean NOT NULL DEFAULT false,created_at timestamptz NOT NULL DEFAULT now());
  CREATE TABLE storage.buckets(id text PRIMARY KEY,name text,public boolean,file_size_limit bigint,allowed_mime_types text[]);
  CREATE TABLE storage.objects(id uuid PRIMARY KEY DEFAULT gen_random_uuid(),bucket_id text,name text,owner uuid);
  ALTER TABLE storage.objects ENABLE ROW LEVEL SECURITY;
@@ -22,7 +26,7 @@ export async function fixtureDatabase(){
  await db.query("UPDATE public.profiles SET username=split_part(email,'@',1),university='University of Botswana',is_admin=(id=$1)",[ids.admin]);
  await db.query("INSERT INTO public.feed_posts(id,user_id,text,category,visibility,is_anonymous,author_name) VALUES($1,$2,'How can I improve a research argument?','Academic','public',true,'PRIVATE AUTHOR'),($3,$2,'Private draft','Academic','private',false,'PRIVATE AUTHOR'),($4,$2,'Campus discussion','Textbooks','campus',false,'Student')",[ids.post,ids.a,ids.private,ids.campus]);
  await db.query('UPDATE public.feed_posts SET public_approved=true WHERE id=$1',[ids.post]);
- await db.query("INSERT INTO public.feed_comments(post_id,user_id,text,is_public) VALUES($1,$2,'Public response',true),($1,$2,'Campus-only response',false)",[ids.post,ids.b]);
+ await db.query("INSERT INTO public.feed_comments(post_id,user_id,text,is_public) VALUES($1,$2,'Public response',true),($3,$2,'Campus-only response',false)",[ids.post,ids.b,ids.private]);
  await db.query("INSERT INTO public.hustles(id,seller_id,title,price,category,description,visibility,reference_code,payment_ref_id) VALUES($1,$2,'Research methods textbook',120,'Textbooks','Synthetic test listing','public','PRIVATE REFERENCE','PRIVATE PAYMENT')",[ids.listing,ids.b]);
  await db.query('UPDATE public.hustles SET public_approved=true WHERE id=$1',[ids.listing]);
  return {db,ids};
@@ -44,7 +48,7 @@ if(process.argv[1]?.replaceAll('\\','/').endsWith('/tests/database.mjs')){
  await check('member cannot read another private post or raw confession',async()=>{assert.equal((await c('SELECT * FROM feed_preview WHERE id=$1',[ids.private])).length,0);assert.equal((await c('SELECT * FROM feed_posts WHERE id=$1',[ids.post])).length,0);});
  await check('owner cannot self-approve public content',async()=>{await db.query('UPDATE feed_posts SET public_approved=false WHERE id=$1',[ids.post]);await assert.rejects(a('UPDATE feed_posts SET public_approved=true WHERE id=$1',[ids.post]));});
  await db.query('UPDATE feed_posts SET public_approved=true WHERE id=$1',[ids.post]);
- await check('editing public content withdraws approval',async()=>{await a("UPDATE feed_posts SET text='Changed content' WHERE id=$1",[ids.post]);assert.equal((await guest('SELECT * FROM feed_preview')).length,0);});
+ await check('direct content edits cannot bypass the moderation server',async()=>{await assert.rejects(a("UPDATE feed_posts SET text='Changed content' WHERE id=$1",[ids.post]));assert.equal((await guest('SELECT * FROM feed_preview')).length,1);});
  await db.query('UPDATE feed_posts SET public_approved=true WHERE id=$1',[ids.post]);
  let conversation;
  await check('listing conversation is authorized and reused in either direction',async()=>{conversation=(await a('SELECT * FROM open_conversation($1,$2)',[ids.b,ids.listing]))[0];const same=(await asRole(db,'authenticated',ids.b,'SELECT * FROM open_conversation($1,NULL)',[ids.a]))[0];assert.equal(conversation.id,same.id);assert.equal((await a('SELECT * FROM conversation_sources')).length,1);});
@@ -54,7 +58,7 @@ if(process.argv[1]?.replaceAll('\\','/').endsWith('/tests/database.mjs')){
  await check('message preferences deny conversation creation',async()=>{await asRole(db,'authenticated',ids.b,'UPDATE profiles SET allow_messages=false WHERE id=$1',[ids.b]);await assert.rejects(a('SELECT * FROM open_conversation($1,NULL)',[ids.b]));await asRole(db,'authenticated',ids.b,'UPDATE profiles SET allow_messages=true WHERE id=$1',[ids.b]);});
  await check('deleted and suspended listings cannot open a contextual conversation',async()=>{await db.query("UPDATE hustles SET status='unpaid_suspended' WHERE id=$1",[ids.listing]);await assert.rejects(a('SELECT * FROM open_conversation($1,$2)',[ids.b,ids.listing]));await db.query("UPDATE hustles SET status='active' WHERE id=$1",[ids.listing]);});
  await check('saved references retain ownership and permission checks',async()=>{await a("INSERT INTO saved_items(content_type,content_id) VALUES('post',$1)",[ids.private]);assert.equal((await c('SELECT * FROM saved_items')).length,0);await assert.rejects(c("INSERT INTO saved_items(content_type,content_id) VALUES('post',$1)",[ids.private]));});
- await check('atomic quota stops sixth request and cannot be reset by caller',async()=>{for(let i=0;i<5;i++)assert.equal((await a('SELECT reserve_kritic_request() AS allowed'))[0].allowed,true);assert.equal((await a('SELECT reserve_kritic_request() AS allowed'))[0].allowed,false);await assert.rejects(a('UPDATE request_budgets SET used=0'));await assert.rejects(guest('SELECT reserve_kritic_request()'));});
+ await check('atomic quota stops twenty-first request and cannot be reset by caller',async()=>{for(let i=0;i<20;i++)assert.equal((await a('SELECT reserve_kritic_request() AS allowed'))[0].allowed,true);assert.equal((await a('SELECT reserve_kritic_request() AS allowed'))[0].allowed,false);await assert.rejects(a('UPDATE request_budgets SET used=0'));await assert.rejects(guest('SELECT reserve_kritic_request()'));});
  await check('private media denies guest and unrelated peer; signed URL policy allows owner',async()=>{await db.query("INSERT INTO storage.objects(bucket_id,name,owner) VALUES('post_media',$1,$2)",[ids.a+'/private.png',ids.a]);assert.equal((await guest('SELECT * FROM storage.objects')).length,0);assert.equal((await c('SELECT * FROM storage.objects')).length,0);assert.equal((await a('SELECT * FROM storage.objects')).length,1);assert.equal((await db.query("SELECT public FROM storage.buckets WHERE id='post_media'")).rows[0].public,false);});
  await check('uploads cannot spoof another user folder',async()=>await assert.rejects(a("INSERT INTO storage.objects(bucket_id,name,owner) VALUES('post_media',$1,$2)",[ids.b+'/spoof.png',ids.a])));
  await check('SOS owner cannot deactivate another account alert',async()=>{await a('INSERT INTO sos_alerts(user_id,lat,lng) VALUES($1,1,1)',[ids.a]);assert.equal((await c('UPDATE sos_alerts SET active=false RETURNING id')).length,0);});

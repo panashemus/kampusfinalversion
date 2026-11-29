@@ -44,6 +44,7 @@ export default function AuthScreen({
 
   const submit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
+    if (busy) return;
     setBusy(true);
     setError('');
     setNotice('');
@@ -53,6 +54,7 @@ export default function AuthScreen({
       if (signup && !domains.includes(clean.split('@')[1])) {
         throw new Error('Use your university email to register as a student. Everyone can explore the public preview.');
       }
+      if (signup && !password.trim()) throw new Error('Your password cannot consist only of spaces.');
       if (signup) {
         const next = sessionStorage.getItem('kampus:return') || '#community';
         const redirect = new URL('/', location.origin);
@@ -230,6 +232,7 @@ export default function AuthScreen({
               </label>
               {error && <p role="alert" className="text-red-300 text-sm">{error}</p>}
               {notice && <p role="status" className="text-pine text-sm">{notice}</p>}
+              {signup && <p className="text-xs text-sage">By creating an account, you agree to the <a className="underline" href="/policies" target="_blank" rel="noopener">Terms of Service</a> and have read the privacy information. Marketing alerts are separate and optional.</p>}
               <button disabled={busy} className="foundation-primary w-full">{busy ? 'Please wait…' : signup ? 'Create student account' : 'Sign in'}</button>
             </form>
             <button type="button" className="min-h-11 text-sage text-sm underline" onClick={() => { setSignup(!signup); setError(''); setNotice(''); }}>

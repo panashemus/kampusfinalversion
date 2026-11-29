@@ -129,9 +129,7 @@ export default function LegalModal({
                 3. Data Sharing &amp; Anonymity
               </h3>
               <p>
-                We do not sell your personal data. Donated academic benchmark
-                papers are stripped of personal student identifiers prior to
-                indexing.
+                We do not sell your personal data. Kritic sends submitted text and documents to its AI processing provider to generate feedback. Do not upload sensitive personal information or material you are not permitted to share. Anonymous Cirkles posts hide your identity from other students; moderation and account systems still associate submissions with accounts.
               </p>
             </section>
             <section>
@@ -139,8 +137,7 @@ export default function LegalModal({
                 4. Data Security
               </h3>
               <p>
-                All data is stored securely using Supabase infrastructure with
-                row-level security policies.
+                We use Supabase authentication and database access policies to restrict access. No service can guarantee absolute security. Expansion-interest consent and deletion controls are available at /expansion/privacy. Location sharing and notifications are optional. Expansion interest uses volunteered locations, not GPS.
               </p>
             </section>
           </div>

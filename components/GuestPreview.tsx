@@ -4,6 +4,7 @@ import RockNRollsHubCard from './RockNRollsHubCard';
 import {useEffect,useState} from 'react';
 import KampusLogo from '@/components/KampusLogo';
 import CirklesLogo from './CirklesLogo';
+import ExpansionCard from './ExpansionCard';
 import {ArrowUpRight,BookOpen,MessageCircle,ShieldCheck,Sparkles,Store,Users,ArrowLeft,Search} from 'lucide-react';
 import type {ContentRef,Destination,Module} from '@/lib/interconnect';
 import ContextActions from './ContextActions';
@@ -44,6 +45,7 @@ export default function GuestPreview({destination,onNavigate,onSignIn,sessionErr
  <main id="preview-content" className="max-w-6xl mx-auto px-5 sm:px-8 py-7 sm:py-12">
  {sessionError&&<p role="alert" className="foundation-card mb-6 text-pine">{sessionError} You can continue exploring public content.</p>}
  {view==='discover'?<>
+ <ExpansionCard/>
  <div className="grid lg:grid-cols-[1.25fr_1fr] gap-9 items-center py-4 sm:py-12">
  <section><p className="text-pine font-semibold text-xs tracking-[.18em] uppercase mb-5">Made for student life in Botswana</p><h1 className="text-5xl sm:text-6xl font-black leading-[1.06] tracking-tight max-w-xl">Your campus.<br/><span className="text-pine">Connected.</span></h1><p className="text-sage text-lg max-w-lg mt-6 leading-relaxed">Find your people, your next opportunity, and a clearer way through coursework. All in one campus community.</p><p className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-pine"><Users size={17}/> 400+ registered accounts. Built in Botswana. Still growing.</p><div className="flex flex-wrap gap-3 mt-7"><button className="foundation-primary" onClick={()=>go('community')}>Explore the feed <ArrowUpRight size={18}/></button><button className="foundation-action" onClick={()=>go('hustle')}>Browse student listings</button></div><p className="text-xs text-sage mt-4">Look around first. Join when you are ready to participate.</p></section>
  <section aria-label="How Kampus connects student life" className="relative rounded-[2rem] border border-white/10 p-5 sm:p-7 bg-gradient-to-br from-surface via-surface to-midnight space-y-4">

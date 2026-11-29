@@ -168,3 +168,7 @@
 .radar-welcome {border-color:#ffde4d}
 .leaflet-control-attribution {font-size:9px!important}
 @media(prefers-reduced-motion:reduce){.radar-friend-pin,.kampus-user-pin span {animation:none!important}}
+
+.expansion-map .leaflet-control-attribution {display:block!important}
+
+.expansion-map.leaflet-container {background:#08100D!important}

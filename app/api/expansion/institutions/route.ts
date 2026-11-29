@@ -1,0 +1,2 @@
+import institutions from '@/data/expansion/institutions.json';
+export async function GET(req:Request){const u=new URL(req.url);const country=u.searchParams.get('country');const q=(u.searchParams.get('q')||'').slice(0,120).toLowerCase();const names=Array.from(new Set(institutions.filter(i=>i.alpha_two_code===country&&i.name.toLowerCase().includes(q)).map(i=>i.name))).sort();return Response.json({institutions:names.slice(0,80),total:names.length},{headers:{'Cache-Control':'public, max-age=86400'}});}

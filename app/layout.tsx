@@ -3,7 +3,7 @@ import type { Metadata, Viewport } from 'next';
 import { Inter } from 'next/font/google';
 import { Toaster } from '@/components/ui/toaster';
 
-import Script from 'next/script';
+import AnalyticsConsent from '@/components/AnalyticsConsent';
 
 const inter = Inter({ subsets: ['latin'] });
 export const viewport: Viewport = {width:'device-width',initialScale:1,viewportFit:'cover',themeColor:'#0B1611'};
@@ -52,7 +52,7 @@ export default function RootLayout({
         {children}
         <Toaster />
 
-        {process.env.NEXT_PUBLIC_ANALYTICS_ENABLED==='true'&&<Script src="https://gc.zgo.at/count.js" data-goatcounter="https://kampus.goatcounter.com/count" strategy="afterInteractive"/>}
+        <AnalyticsConsent/>
       </body>
     </html>
   );
