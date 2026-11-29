@@ -2,7 +2,7 @@
 import Link from 'next/link';
 import RockNRollsHubCard from './RockNRollsHubCard';
 import {useEffect,useState} from 'react';
-import KampusLogo from '@/components/KampusLogo';
+import BrandMark from '@/components/BrandMark';
 import CirklesLogo from './CirklesLogo';
 import ExpansionCard from './ExpansionCard';
 import {ArrowUpRight,BookOpen,MessageCircle,ShieldCheck,Sparkles,Store,Users,ArrowLeft,Search} from 'lucide-react';
@@ -35,7 +35,7 @@ export default function GuestPreview({destination,onNavigate,onSignIn,sessionErr
  <a href="#preview-content" className="sr-only focus:not-sr-only focus:block p-3 bg-pine text-black">Skip to content</a>
  <header className="border-b border-white/10 bg-midnight/95 sticky top-0 z-30 backdrop-blur-xl">
  <div className="max-w-6xl mx-auto px-5 sm:px-8 py-3 flex flex-wrap items-center justify-between gap-3">
- <button onClick={()=>go('discover')} className="flex items-center gap-2 min-h-11" aria-label="Kampus home"><KampusLogo/><span className="font-black text-xl tracking-tight">KAMPUS<span className="text-pine">.</span></span></button>
+ <button onClick={()=>go('discover')} className="flex items-center gap-2 min-h-11" aria-label="Kampus home"><BrandMark/></button>
  <span className="rounded-full border border-pine/25 bg-pine/5 text-pine text-xs font-semibold px-3 py-1.5">Guest Preview</span>
  <div className="flex items-center gap-2"><button className="foundation-action" onClick={()=>onSignIn(destination)}>Sign in</button><button className="foundation-primary hidden sm:block" onClick={()=>onSignIn(destination)}>Join your campus <ArrowUpRight size={16}/></button></div>
  </div>

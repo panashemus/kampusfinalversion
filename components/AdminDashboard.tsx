@@ -1,11 +1,12 @@
 'use client';
 import { useEffect, useState } from 'react';
-import { X, ShieldAlert } from 'lucide-react';
+import { X } from 'lucide-react';
 import { supabase } from '@/lib/supabase';
 import type { Profile } from '@/lib/types';
 import PublicReviewQueue from './PublicReviewQueue';
 import CirklesAdminPanel from './CirklesAdminPanel';
 import ExpansionAdmin from './ExpansionAdmin';
+import BrandMark from './BrandMark';
 
 export default function AdminDashboard({ onClose, adminProfile }: { onClose: () => void; adminProfile: Profile | null }) {
   const [pending, setPending] = useState<{ id: string; status: string; created_at: string }[]>([]);
@@ -24,7 +25,7 @@ export default function AdminDashboard({ onClose, adminProfile }: { onClose: () 
   return (
     <div className="fixed inset-0 z-[8000] bg-black/80 grid place-items-center p-4">
       <section className="w-full max-w-5xl bg-surface border border-gray-800 rounded-2xl p-6 max-h-[85vh] overflow-y-auto text-white">
-        <div className="flex items-center justify-between gap-4"><h2 className="font-bold flex items-center gap-2"><ShieldAlert size={20}/>Kampus administration</h2><button aria-label="Close" onClick={onClose}><X/></button></div>
+        <div className="flex items-center justify-between gap-4"><h2 className="font-bold flex flex-wrap items-center gap-2"><BrandMark size="sm"/> <span className="text-sage text-sm">Administration</span></h2><button aria-label="Close" onClick={onClose}><X/></button></div>
         {!adminProfile?.is_admin ? <p className="text-pine mt-5">Access denied.</p> : <>
           <CirklesAdminPanel/>
           <ExpansionAdmin/>

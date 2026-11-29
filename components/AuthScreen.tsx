@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from 'react';
 import { ArrowLeft, MailCheck } from 'lucide-react';
-import KampusLogo from '@/components/KampusLogo';
+import BrandMark from '@/components/BrandMark';
 import LegalModal from '@/components/LegalModal';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import { loadMyProfile } from '@/lib/profile';
@@ -173,7 +173,7 @@ export default function AuthScreen({
         <button type="button" onClick={step === 'verify' ? returnToForm : onExplore} className="min-h-11 flex items-center gap-2 text-sage text-sm">
           <ArrowLeft size={18} />{step === 'verify' ? 'Back to account details' : 'Back to exploring'}
         </button>
-        <KampusLogo className="h-16 w-auto" />
+        <BrandMark size="lg" />
         {step === 'verify' ? (
           <>
             <div className="space-y-2">

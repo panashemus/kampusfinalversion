@@ -19,6 +19,7 @@ import {
 } from 'lucide-react';
 import dynamic from 'next/dynamic';
 import KampusLogo from '@/components/KampusLogo';
+import BrandMark from '@/components/BrandMark';
 import { supabase } from '@/lib/supabase';
 import { toast } from '@/hooks/use-toast';
 import type {
@@ -526,8 +527,8 @@ export default function MemberApp({initialProfile, destination, onNavigate, onDi
         {/* Original Forest Green & Yellow Top Banner */}
         <header className="sticky top-0 z-[1000] bg-midnight border-b border-gray-800 px-4 py-3.5 flex items-center justify-between shrink-0">
           <span className="text-white font-black text-lg tracking-tight flex items-center gap-2">
-            {activeView==='community'?<CirklesLogo variant="nav" size={26} className="text-pine"/>:<KampusLogo/>}
-            {activeView==='auth'?'Kampus':HEADER_TITLES[activeView]}
+            {activeView==='community'?<CirklesLogo variant="nav" size={26} className="text-pine"/>:<><span className="hidden min-[420px]:inline-flex"><BrandMark size="sm"/></span><span className="min-[420px]:hidden"><KampusLogo className="h-7 w-auto"/></span></>}
+            {activeView==='auth'?'':HEADER_TITLES[activeView]}
           </span>
           <div className="flex items-center gap-2.5">
             <a href="/expansion" className="text-pine text-xs border border-pine/30 rounded-full px-2 py-2" aria-label="Where should Kampus go next?">Go next?</a>
