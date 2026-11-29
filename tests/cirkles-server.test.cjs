@@ -96,3 +96,13 @@ test('card artwork retains website footer and uses distinct visual accents for e
  assert.match(a,/radialGradient/);assert.match(a,/JOIN THE CONVERSATION/);assert.match(a,/kampusbw\.site/);
  assert.notEqual(a,b);assert.match(b,/Confessions/);assert.ok(!a.includes(user));
 });
+test('semantic name flags cannot block ordinary photo words or generic references',async()=>{
+ resetCirklesModelCache();
+ for(const flagged_phrase of ['some guy','my friend','photo','Katlego']){
+  const fetcher=async url=>Response.json(url.includes('generateContent')?{candidates:[{content:{parts:[{text:JSON.stringify({allowed:false,category:'name_drop',flagged_phrase,suggestion:''})}]}}]}:{models:[{name:'models/gemini-2.5-flash-lite',supportedGenerationMethods:['generateContent']}]});
+  const text=flagged_phrase==='Katlego'?'My friend brought Katlego':'some guy did it and my friend took this photo';
+  const result=await classifyCirkles(text,{apiKey:'synthetic-test-key',fetcher});
+  if(flagged_phrase==='Katlego')assert.equal(result.verdict?.category,'name_drop');
+  else assert.equal(result.verdict,null);
+ }
+});

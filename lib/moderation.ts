@@ -21,6 +21,7 @@ export function normalizeModeration(text:string):Normalized {
 const collapse=(s:string)=>s.replace(/(.)\1+/g,'$1');
 const decode=(s:string,one='i')=>s.replace(/[034@$5789!1]/g,c=>c==='1'||c==='!'?one:leet[c]);
 const collapsedNames=new Set(NAME_CORPUS.filter(n=>!CONTEXT_NAMES.has(n)).map(collapse));
+const fuzzyNames=Array.from(new Set(HIGH_CONFIDENCE_NAMES.map(collapse)));
 function maskedNameMatches(candidate:string,name:string){
  let positions=[0];
  for(const part of candidate.match(/[*#?_]+|[^*#?_]+/g)||[]){
@@ -36,6 +37,19 @@ export function distanceAtMostOne(a:string,b:string){
   if(a.length>b.length)[a,b]=[b,a];let i=0,j=0,skips=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;}else{if(++skips>1)return false;j++;}}return true;
 }
 const ordinary=new Set(('about above after again almost along already also another anyone around asked asking available before being below between biology block book books borrow break campus chapter classic class coffee coming comment company computer course deadline december degree discussion doing during early essay everyone exams exam exercise family festive finding first friday friend friends general going great group happy holiday holidays homes hoping housing human inside instead internet lecture library lights linkup looking lovely making maybe meeting module modules monday months morning myself nobody normal notes opinion people person please posting programme question reading really related rental research revision semester session sharing should silver someone something staying story student students studying study summer sunday table taking textbook textbooks thanks their there these thing think third those through thursday together tomorrow tonight trying tuesday under unpopular university until useful using waiting wanting wednesday weekend welcome where which while without woman working would writing young yourself').split(' '));
+const ordinaryPhotoWords=new Set(['photo','photos','picture','pictures','image','images','camera','video','videos','screenshot','screenshots']);
+const genericReferences=/^(?:(?:this|that|some) (?:guy|girl|person|student)|my (?:ex|friend|friends|classmate|roommate)|someone|somebody)$/;
+
+export function isNonIdentifyingNameFlag(phrase:string) {
+ const value=normalizeModeration(phrase).text.trim().replace(/^[\s(["'“‘]+|[\s)\]"'”’.,!?]+$/g,'').replace(/\s+/g,' ');
+ return ordinaryPhotoWords.has(value)||genericReferences.test(value);
+}
+
+function adjacentNameTypo(word:string,name:string) {
+ if(word.length!==name.length)return false;
+ const first=Array.from(word).findIndex((letter,index)=>letter!==name[index]);
+ return first>=0&&first+1<word.length&&word[first]===name[first+1]&&word[first+1]===name[first]&&word.slice(first+2)===name.slice(first+2);
+}
 
 export function moderateText(input:string):ModerationResult {
  const source=input.slice(0,12000);const normalized=normalizeModeration(source);const {text,map}=normalized;const found:ModerationMatch[]=[];
@@ -78,14 +92,20 @@ export function moderateText(input:string):ModerationResult {
   const safeContextWord=contextName&&!paired&&!targeting.test(context)&&!( /^[A-Z]/.test(original)&&!sentenceStart );
   if(safeContextWord)continue;
   if(variants.some(v=>names.has(v))){add(start,end,contextName?'context':'name',contextName?'targeted_name_word':'exact_name');continue;}
-  if(variants.some(v=>ordinary.has(v)))continue;
+  if(variants.some(v=>ordinary.has(v)||ordinaryPhotoWords.has(v)))continue;
   if(variants.some(v=>collapsedNames.has(collapse(v)))){add(start,end,'normalization','stretched_or_leet_name');continue;}
   // Masks are anchored and bounded: do not turn arbitrary punctuation into an unbounded regex.
   if(/[*#?_]/.test(token)&&token.length>=4&&(token.match(/[a-z]/g)||[]).length>=3){
     const letters=(token.match(/[a-z]/g)||[]).length;
     if(letters/token.length>=0.45&&variants.some(v=>HIGH_CONFIDENCE_NAMES.some(n=>maskedNameMatches(v,n))))add(start,end,'mask','censored_name');
   }
-  if(plain.length>=5&&plain.length<=24&&HIGH_CONFIDENCE_NAMES.some(n=>distanceAtMostOne(collapse(plain),collapse(n))))add(start,end,'fuzzy','one_edit_name');
+  // An ordinary word one edit away from a name is weak evidence on its own.
+  // Keep unmistakable transpositions and use other fuzzy matches only after an introduction.
+  const nameIntroduction=/\b(?:named|called|name\s+is)\s+$/i.test(before);
+  if(plain.length>=5&&plain.length<=24){
+   const candidate=collapse(plain);
+   if(fuzzyNames.some(name=>adjacentNameTypo(candidate,name)||(nameIntroduction&&distanceAtMostOne(candidate,name))))add(start,end,'fuzzy','one_edit_name');
+  }
  }
  // Compact short runs only; never concatenate a whole sentence and match substrings.
  for(let i=0;i<tokens.length;i++){

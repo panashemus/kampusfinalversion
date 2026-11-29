@@ -11,3 +11,7 @@ test('bounds work on long/untrusted inputs and does not match names inside innoc
 test('fragmented chunks and targeted threats are rejected',()=>{for(const text of ['kat.lego','boitu-melo','I will hurt you'])assert.equal(moderateText(text).allowed,false,text);});
 test('clear noun/verb uses stay safe near institution references and colloquial greetings',()=>{for(const text of ['I hope my ex from UB has a nice holiday','Looking for a one bedroom near UB','Bro I need help with lecture notes','What a blessing after that exam','We have faith in this group'])assert.equal(moderateText(text).allowed,true,text);});
 test('overlapping anonymization spans are merged without deleting surrounding text',()=>{assert.equal(autoAnonymize('hello Katlego there',[{start:6,end:10},{start:9,end:13}]),'hello [someone] there');});
+test('allows anonymous anecdotes and ordinary photo captions without waiving real identifiers',()=>{
+ for(const text of ['Some guy dropped his chips. (my friend took this photo)','This guy sent me a screenshot','My ex took these pictures','My friend took this photo at the party'])assert.equal(moderateText(text).allowed,true,text);
+ for(const text of ['My friend photographed Katlego','This guy called Katlegu took the photo','My ex sent a photo to @example'])assert.equal(moderateText(text).allowed,false,text);
+});
