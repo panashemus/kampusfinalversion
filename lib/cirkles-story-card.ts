@@ -4,7 +4,7 @@ import {cirkleLabel} from './cirkles';
 
 export const STORY_CARD_PALETTE={midnight:'rgb(11,22,17)',surface:'rgb(21,36,28)',pine:'rgb(255,222,77)',sage:'rgb(139,163,150)'};
 const escape=(text:string)=>text.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&apos;'}[c]!));
-export type StoryCardInput={id:string;text:string;circle:string;visibility:string;approved:boolean;category?:string;isOwner?:boolean;anonymous?:boolean;moderationStatus?:string};
+export type StoryCardInput={id:string;text:string;circle:string;visibility:string;approved:boolean;category?:string;isOwner?:boolean;anonymous?:boolean;moderationStatus?:string;attachments?:string[]};
 
 // Campus-only posts can be exported by their authors, not by other readers or admins.
 // Public sharing still requires approval, and private drafts never leave Kampus.
@@ -31,21 +31,30 @@ function wrap(text:string,limit:number){
  return lines;
 }
 
-export function buildStoryCard(post:StoryCardInput){
+export function buildStoryCard(post:StoryCardInput, embeddedImages:readonly string[] = []){
  if(!canExportStory(post))throw Error('Only approved public posts or your own approved campus posts can be exported.');
+ const photos=embeddedImages.slice(0,4);
+ if(photos.some(photo=>!/^data:image\/webp;base64,[A-Za-z0-9+/]+={0,2}$/.test(photo)))throw Error('Attachment format is unavailable.');
+ const textHeight=photos.length?640:1040;
  const p=STORY_CARD_PALETTE;
  const accent=post.circle==='tezember'?'rgb(255,195,95)':post.circle==='confessions'?'rgb(248,163,176)':post.circle==='unpopular-takes'?'rgb(190,187,255)':post.circle==='holiday-linkup'?'rgb(157,230,196)':p.pine;
  let font=60,lines=wrap(post.text,25);
  for(const size of [54,50,46,42,38,34]){
-  if(lines.length*Math.ceil(font*1.3)<=1040)break;
+  if(lines.length*Math.ceil(font*1.3)<=textHeight)break;
   font=size;lines=wrap(post.text,Math.floor(820/(font*0.57)));
  }
- const step=Math.ceil(font*1.3),max=Math.floor(1040/step),truncated=lines.length>max;
+ const step=Math.ceil(font*1.3),max=Math.floor(textHeight/step),truncated=lines.length>max;
  const displayed=lines.slice(0,max);
  if(truncated)displayed[max-1]=Array.from(displayed[max-1]).slice(0,-2).join('')+'…';
  const label=post.circle?cirkleLabel(post.circle):post.category||'Community';
  const author='ANONYMOUS KAMPER';
- const top=430+Math.max(0,Math.min(200,(1040-displayed.length*step)/2));
+ const top=430+Math.max(0,Math.min(200,(textHeight-displayed.length*step)/2));
+ const columns=photos.length>1?2:1, rows=Math.ceil(photos.length/2);
+ const cellWidth=columns===1?880:432, cellHeight=rows===1?380:182;
+ const photoMarkup=photos.map((photo,i)=>{
+  const x=100+(i%columns)*(cellWidth+16),y=1120+Math.floor(i/columns)*(cellHeight+16);
+  return `<rect x="${x}" y="${y}" width="${cellWidth}" height="${cellHeight}" rx="16" fill="${p.midnight}"/><image x="${x}" y="${y}" width="${cellWidth}" height="${cellHeight}" href="${photo}" preserveAspectRatio="xMidYMid meet"/>`;
+ }).join('');
  return '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">'+
  '<defs><linearGradient id="card-bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="'+p.surface+'"/><stop offset="1" stop-color="'+p.midnight+'"/></linearGradient><radialGradient id="halo"><stop stop-color="'+accent+'" stop-opacity=".21"/><stop offset="1" stop-color="'+accent+'" stop-opacity="0"/></radialGradient><clipPath id="frame"><rect x="54" y="100" width="972" height="1670" rx="56"/></clipPath></defs>'+
  '<rect width="1080" height="1920" fill="'+p.midnight+'"/><rect x="54" y="100" width="972" height="1670" rx="56" fill="url(#card-bg)" stroke="'+p.pine+'" stroke-opacity=".32" stroke-width="2"/>'+
@@ -54,6 +63,6 @@ export function buildStoryCard(post:StoryCardInput){
  '<g font-family="Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><text x="226" y="237" font-size="64" font-weight="700" letter-spacing="-2" fill="white">Cirkles</text>'+
  '<rect x="100" y="292" width="880" height="2" fill="'+accent+'" opacity=".25"/><rect x="100" y="316" width="'+Math.min(800,Math.max(260,Array.from(label).length*20+52))+'" height="55" rx="27" fill="'+accent+'" fill-opacity=".12" stroke="'+accent+'" stroke-opacity=".55"/><text x="126" y="352" font-size="30" font-weight="700" fill="'+accent+'">'+escape(label)+'</text><text x="100" y="410" font-size="23" letter-spacing="3" fill="'+p.sage+'">'+author+'</text><text x="920" y="435" text-anchor="end" font-size="110" font-weight="700" fill="'+accent+'" opacity=".25">“</text>'+
  displayed.map((line,i)=>'<text x="100" y="'+(top+font+i*step)+'" font-size="'+font+'" fill="white">'+escape(line)+'</text>').join('')+
- (truncated?'<text x="100" y="1515" font-size="25" fill="'+p.sage+'">Excerpt · Read the full post on Kampus</text>':'')+
+ (truncated?'<text x="100" y="'+(photos.length?1100:1515)+'" font-size="25" fill="'+p.sage+'">Excerpt · Read the full post on Kampus</text>':'')+photoMarkup+
  '<rect x="100" y="1550" width="880" height="2" fill="'+accent+'" opacity=".25"/><rect x="100" y="1584" width="880" height="125" rx="30" fill="'+accent+'" fill-opacity=".09" stroke="'+accent+'" stroke-opacity=".3"/><text x="130" y="1621" font-size="21" font-weight="700" letter-spacing="3" fill="'+p.sage+'">JOIN THE CONVERSATION</text><text x="130" y="1679" font-size="52" font-weight="700" fill="'+accent+'">kampusbw.site</text><circle cx="918" cy="1646" r="34" fill="'+accent+'"/><text x="918" y="1660" font-size="43" text-anchor="middle" fill="'+p.midnight+'">↗</text><image x="100" y="1740" width="38" height="45" href="'+brandTreeData+'"/><text x="150" y="1773" font-size="30" font-weight="900" fill="white">KAMPUS<tspan fill="'+p.pine+'">.</tspan></text></g></svg>';
 }

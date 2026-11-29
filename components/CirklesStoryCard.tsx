@@ -1,6 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import {authHeaders} from '@/lib/supabase';
+import {attachmentDataUrl,fetchAttachment} from '@/lib/cirkles-attachments';
 import {Download,Share2,Loader2} from 'lucide-react';
 import {Dialog,DialogTrigger,DialogContent,DialogTitle,DialogDescription} from '@/components/ui/dialog';
 import {buildStoryCard,canExportStory,type StoryCardInput} from '@/lib/cirkles-story-card';
@@ -20,15 +21,17 @@ async function renderCard(svg:string):Promise<Blob>{
 export default function CirklesStoryCard({post,adminHint=false}:{post:StoryCardInput;adminHint?:boolean}){
  const [open,setOpen]=useState(false),[file,setFile]=useState<File|null>(null),[preview,setPreview]=useState(''),[notice,setNotice]=useState('');
  const [busy,setBusy]=useState(false);
+ const [includePhotos,setIncludePhotos]=useState(false);
  const [promo,setPromo]=useState<{id:string;svg:string}|null>(null),[requesting,setRequesting]=useState(false);
  const requestRef=useRef<AbortController|null>(null);
  const standardAllowed=open&&canExportStory(post);
  const adminEligible=adminHint&&post.moderationStatus==='approved'&&['campus','public','private'].includes(post.visibility);
  const svg=open?(standardAllowed?buildStoryCard(post):promo?.id===post.id?promo.svg:''):'';
+ const photoKey=standardAllowed?post.attachments?.join(' ')||'':'';
  const allowed=Boolean(svg);
  const onOpenChange=(next:boolean)=>{
   requestRef.current?.abort();requestRef.current=null;
-  setPromo(null);setRequesting(false);setNotice('');setOpen(next);
+  setPromo(null);setRequesting(false);setNotice('');setIncludePhotos(false);setOpen(next);
  };
  useEffect(()=>()=>requestRef.current?.abort(),[]);
  const requestPromo=async()=>{
@@ -46,14 +49,19 @@ export default function CirklesStoryCard({post,adminHint=false}:{post:StoryCardI
  useEffect(()=>{
   setFile(null);setPreview('');setNotice('');
   if(!svg)return;
-  let active=true,previewUrl='';
-  renderCard(svg).then(blob=>{
+  let active=true,previewUrl='';const controller=new AbortController();
+  const prepare=async()=>{
+   if (!includePhotos||!photoKey) return renderCard(svg);
+   const photos=await Promise.all(photoKey.split(' ').map(async url=>attachmentDataUrl(await fetchAttachment(url,controller.signal,true))));
+   return renderCard(buildStoryCard({id:post.id,text:post.text,circle:post.circle,category:post.category,visibility:post.visibility,approved:post.approved,isOwner:post.isOwner,moderationStatus:post.moderationStatus},photos));
+  };
+  prepare().then(blob=>{
    if(!active)return;
    previewUrl=URL.createObjectURL(blob);
    setFile(new File([blob],'kampus-cirkles.png',{type:'image/png'}));setPreview(previewUrl);
-  }).catch(()=>{if(active)setNotice('Could not create the card. Close and try again.');});
-  return()=>{active=false;if(previewUrl)URL.revokeObjectURL(previewUrl);};
- },[svg]);
+  }).catch(()=>{if(active)setNotice(includePhotos?'An attachment could not be loaded. Reopen to retry, or uncheck the option for a text-only card.':'Could not create the card. Close and try again.');});
+  return()=>{active=false;controller.abort();if(previewUrl)URL.revokeObjectURL(previewUrl);};
+ },[svg,includePhotos,photoKey,post.id,post.text,post.circle,post.category,post.visibility,post.approved,post.isOwner,post.moderationStatus]);
  const share=async()=>{
   if(!file||!allowed)return;
   setBusy(true);setNotice('');
@@ -69,12 +77,13 @@ export default function CirklesStoryCard({post,adminHint=false}:{post:StoryCardI
   <DialogTrigger asChild><button type="button" aria-label="Share post card" title="Share post card" className="min-h-11 min-w-11 shrink-0 flex items-center justify-center rounded-full bg-midnight/50 text-pine hover:bg-white/5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-pine"><Share2 size={19} strokeWidth={1.8}/></button></DialogTrigger>
   <DialogContent className="z-[1300] w-[calc(100%-1.5rem)] max-w-sm max-h-[90dvh] overflow-y-auto rounded-2xl bg-surface border-pine/30 text-white p-4" overlayClassName="z-[1299]">
    <DialogTitle>Share post card</DialogTitle>
-   <DialogDescription className="text-sage text-xs">{allowed?'A branded, text-only 1080 × 1920 card for stories and TikTok. No profile details or attachments are exported.':'Approved public posts and your own approved campus posts can be exported. The designated administrator can generate anonymous promotional cards from accessible posts.'}</DialogDescription>
+   <DialogDescription className="text-sage text-xs">{allowed?'An anonymous 1080 × 1920 card for stories and TikTok. Photos are optional where sharing is allowed.':'Approved public posts and your own approved campus posts can be exported. The designated administrator can generate anonymous text cards from accessible posts.'}</DialogDescription>
    {!allowed&&adminEligible&&<div className="space-y-3 rounded-xl border border-pine/30 p-3">
     <p className="text-xs font-bold text-pine">Admin promotional export</p>
     <button type="button" disabled={requesting} onClick={()=>void requestPromo()} className="min-h-11 w-full rounded-xl bg-pine font-bold text-midnight disabled:opacity-50">{requesting?'Preparing card…':'Generate promotional card'}</button>
    </div>}
    {allowed&&<>
+    {photoKey&&<label className="flex items-start gap-2 text-sm text-sage"><input type="checkbox" checked={includePhotos} onChange={event=>{setFile(null);setPreview('');setIncludePhotos(event.target.checked);}} className="mt-1 accent-pine"/><span>Include photos in the exported card. Only include them if you have permission to share them outside Kampus.</span></label>}
     {post.visibility!=='public'&&<p className="text-xs text-pine">Sharing this image makes the text visible outside its original audience. Only promote content covered by author permission.</p>}
     {preview?
       // eslint-disable-next-line @next/next/no-img-element

@@ -1,4 +1,5 @@
 import {createClient} from '@supabase/supabase-js';
+import {postMediaPath} from './cirkles-media';
 import {boundedJson,requireUser,HttpError,errorResponse} from './auth';
 import {moderateText,MODERATION_MESSAGE,type ModerationMatch} from '../moderation';
 import {CIRKLES,CIRKLE_PROMPTS,CLASSIC_CATEGORIES} from '../cirkles';
@@ -17,12 +18,8 @@ export function validateCirklesSubmission(raw:unknown,kind:SubmissionKind,userId
  if(p.story_prompt!=null&&!(CIRKLE_PROMPTS as readonly unknown[]).includes(p.story_prompt))throw new HttpError(400,'Choose an available story prompt.');
  const images=p.images==null?[]:p.images;
  if(!Array.isArray(images)||images.length>4||images.some(v=>typeof v!=='string'||v.length>1200))throw new HttpError(400,'Attach up to four images.');
- const origin=process.env.NEXT_PUBLIC_SUPABASE_URL;
- for(const value of images){let parsed:URL;try{parsed=new URL(value);}catch{throw new HttpError(400,'Reattach your images.');}
-  const prefix='/storage/v1/object/public/post_media/'+userId+'/';
-  if(parsed.origin!==origin||!parsed.pathname.startsWith(prefix)||parsed.search||parsed.hash||decodeURIComponent(parsed.pathname).includes('..'))throw new HttpError(403,'Only your own uploaded images may be attached.');
- }
- return {text:p.text.trim(),category:p.category,post_kind:circle==='confessions'?'confession':p.post_kind,visibility:p.visibility,circle_slug:circle,story_prompt:circle?p.story_prompt||null:null,images};
+ if(images.some(reference=>!postMediaPath(reference,userId)))throw new HttpError(403,'Only your own uploaded images may be attached.');
+ return {text:p.text.trim(),category:p.category,post_kind:circle==='confessions'?'confession':p.post_kind,visibility:p.visibility,circle_slug:circle,story_prompt:circle?p.story_prompt||null:null,images,show_attachments:p.show_attachments===true};
 }
 
 export async function submitCirkles(req:Request,kind:SubmissionKind){
@@ -41,6 +38,10 @@ export async function submitCirkles(req:Request,kind:SubmissionKind){
   const {data:reserved,error:budgetError}=await admin.rpc('cirkles_reserve_attempt',{actor:user.id,kind});
   if(budgetError)throw new HttpError(503,'Posting controls are temporarily unavailable. Keep your draft and retry.');
   if(!reserved)throw new HttpError(429,'A little breathing room — wait a few seconds before trying again. Your draft is safe.');
+  if (kind === 'post' && 'images' in payload && payload.images?.length) {
+   const checks=await Promise.all(payload.images.map(reference=>admin.storage.from('post_media').exists(postMediaPath(reference,user.id)!)));
+   if(checks.some(check=>check.error||!check.data))throw new HttpError(422,'One of your images could not be found. Remove it and upload it again before posting.');
+  }
   let result=moderateText(payload.text);let mode='deterministic';
   if(result.allowed){
    const {data:aiBudget}=await admin.rpc('cirkles_reserve_ai');

@@ -10,7 +10,8 @@ import type { CommunityCategory, Comment, Profile } from '@/lib/types';
 import CommentThread from '@/components/CommentThread';
 import AdSlot from '@/components/AdSlot';
 import PublicProfileModal from '@/components/PublicProfileModal';
-import ImageUploader from '@/components/ImageUploader';
+import {attachmentUrls} from '@/lib/cirkles-attachments';
+import {ImagePlus} from 'lucide-react';
 import Lightbox from '@/components/Lightbox';
 import ReportModal from '@/components/ReportModal';
 import ContextActions from './ContextActions';
@@ -37,6 +38,7 @@ type FeedPostRow = {
   upvotes: number;
   created_at: string;
   images: string[] | null;
+  attachment_count?: number;
   is_anonymous?: boolean;
   is_blasted?: boolean;
   impact_score?: number;
@@ -110,11 +112,14 @@ export default function CommunityHub({
   useEffect(()=>{if(askModalType&&!composerDialog.current?.open)composerDialog.current?.showModal();},[askModalType]);
   const [newCategory, setNewCategory] = useState<Exclude<CommunityCategory, 'All Questions'>>('General');
   const [newImages, setNewImages] = useState<string[]>([]);
+  const attachmentInput = useRef<HTMLInputElement>(null);
+  const uploadInFlight = useRef(false);
+  const [uploadingImages,setUploadingImages]=useState(false);
   
   const [profileUser, setProfileUser] = useState<{ id: string; username: string } | null>(null);
   const [posting, setPosting] = useState(false);
   const [reportPost, setReportPost] = useState<EnhancedCommunityPost | null>(null);
-  const [lightboxImages, setLightboxImages] = useState<string[] | null>(null);
+  const [lightboxImages, setLightboxImages] = useState<{images:string[];index:number} | null>(null);
   const [menuOpenId, setMenuOpenId] = useState<string | null>(null);
 
   const myName = profile ? (profile.username ? `@${profile.username}` : profile.email.split('@')[0]) : 'student';
@@ -182,7 +187,7 @@ export default function CommunityHub({
               is_anonymous: hidden,
             };
           }),
-        images: p.images ?? [],
+        images: typeof p.attachment_count === 'number' ? attachmentUrls(p.id,p.attachment_count) : (p.images ?? []),
       };
     });
     // Ignore slower obsolete responses, e.g. overlapping realtime and polling refreshes.
@@ -282,9 +287,26 @@ export default function CommunityHub({
     toast({ title: 'Comment deleted' });
   };
 
+  const attachFiles = async (files:File[]) => {
+    if (!profile || posting || uploadInFlight.current || !files.length) return;
+    if (files.length > 4-newImages.length) {
+      setSubmissionError('Attach up to four photos. Remove a photo before adding another.');
+      return;
+    }
+    uploadInFlight.current=true;
+    setUploadingImages(true);
+    setSubmissionError('');
+    try {
+      const urls=await uploadImages(files,profile.id);
+      setNewImages(previous=>[...previous,...urls]);
+      if(urls.length!==files.length)setSubmissionError('Some photos did not upload. Use JPEG, PNG or WebP files up to 5 MB and retry the missing photos.');
+    } catch {setSubmissionError('The upload failed. Check your connection and try again.');}
+    finally {uploadInFlight.current=false;setUploadingImages(false);}
+  };
+
   const submitQuestion = async () => {
     const text = newQuestion.trim();
-    if (!text || !profile || !askModalType || posting) return;
+    if (!text || !profile || !askModalType || posting || uploadInFlight.current) return;
     setSubmissionError('');setServerModeration(null);
     if(!localModeration.allowed){setServerModeration(localModeration);return;}
     setPosting(true);
@@ -292,7 +314,7 @@ export default function CommunityHub({
     try {
       await publishCirkles('posts',{
         text,category:newCategory,post_kind: isAnonymous ? 'confession' : 'question',
-        visibility:publicPost?'public':'campus',images:newImages,
+        visibility:publicPost?'public':'campus',images:newImages,show_attachments:true,
         circle_slug:composeCircle,story_prompt:storyPrompt,
       });
       // Clear only a confirmed save; refresh errors must never suggest reposting.
@@ -337,7 +359,7 @@ export default function CommunityHub({
           visible.map((post) => (
             <div id={'post-'+post.id} key={post.id} className={`bg-surface rounded-2xl p-4 flex flex-col gap-3 relative border ${post.circleSlug||post.is_blasted ? 'border-pine/30' : 'border-gray-800'}`}>
               <div className="absolute top-2 right-2 z-10 flex items-center gap-1">
-                <CirklesStoryCard adminHint={Boolean(profile?.is_admin)} post={{id:post.id,text:post.text,circle:post.circleSlug||'',category:post.category,visibility:post.visibility,approved:post.approved,isOwner:post.isOwner,anonymous:post.is_anonymous,moderationStatus:post.moderationStatus}}/>
+                <CirklesStoryCard adminHint={Boolean(profile?.is_admin)} post={{id:post.id,text:post.text,circle:post.circleSlug||'',category:post.category,visibility:post.visibility,approved:post.approved,isOwner:post.isOwner,anonymous:post.is_anonymous,moderationStatus:post.moderationStatus,attachments:post.images.filter(src=>src.startsWith('/api/cirkles/media/'))}}/>
                 <button
                   aria-label="Post actions"
                   onClick={() => setMenuOpenId(menuOpenId === post.id ? null : post.id)}
@@ -413,7 +435,7 @@ export default function CommunityHub({
                   {post.images.map((img, i) => (
                     <button
                       key={i}
-                      onClick={() => setLightboxImages(post.images)}
+                      onClick={() => setLightboxImages({images:post.images,index:i})}
                       className="w-full aspect-video rounded-xl overflow-hidden border border-gray-800"
                     >
                       <SecureImage src={img} alt={`post-img-${i}`} className="w-full h-full object-cover" />
@@ -536,14 +558,7 @@ export default function CommunityHub({
                   }
                   if (imageFiles.length > 0) {
                     e.preventDefault();
-                    if (profile) {
-                      uploadImages(imageFiles, profile.id).then((urls) => {
-                        if (urls.length > 0) {
-                          setNewImages((prev) => [...prev, ...urls]);
-                          toast({ title: 'Image pasted', description: `${urls.length} image(s) attached.` });
-                        }
-                      });
-                    }
+                    void attachFiles(imageFiles);
                   }
                 }}
                 placeholder={askModalType === 'anonymous' ? "Spill the tea. No names allowed..." : "e.g. Where is the safest parking after 8pm on campus?"}
@@ -560,23 +575,31 @@ export default function CommunityHub({
             <CirklesModerationNotice text={newQuestion} result={serverModeration||localModeration} onChange={text=>{setNewQuestion(text);setServerModeration(null);setSubmissionError('');}}/>
             {submissionError&&<p role="alert" className="text-xs text-pine">{submissionError}</p>}
             {storyPrompt&&<blockquote className="border-l-2 border-pine/40 pl-3 text-xs text-sage">{storyPrompt}</blockquote>}
-            <p className="text-xs text-sage">Names and identifying details are checked before posting. Photos are not automatically scanned: only attach images you have permission to share.</p>
+            <p className="text-xs text-sage">Names and identifying details in your text are checked before posting. Photos are visible to readers who can access the post and can identify people. Only attach photos you have permission to share.</p>
             <p className="text-xs text-sage shrink-0">Students who opt in to browser alerts can receive a notification about new campus posts. Public posts are reviewed before sharing.</p>
 
             {profile && (
               <div className="shrink-0">
-                <ImageUploader
-                  userId={profile.id}
-                  onUploaded={(urls) => setNewImages((prev) => [...prev, ...urls])}
-                  onError={(msg) => toast({ title: 'Upload failed', description: msg, variant: 'destructive' })}
-                />
+                <button type="button" disabled={posting||uploadingImages||newImages.length>=4} onClick={()=>attachmentInput.current?.click()} className="foundation-action text-xs">
+                  <ImagePlus size={16}/>{uploadingImages?'Uploading photos…':'Add Image'}
+                </button>
+                <span className="ml-2 text-sage text-xs">or paste into the post</span>
+                <input ref={attachmentInput} type="file" accept="image/jpeg,image/png,image/webp" multiple hidden onChange={event=>{
+                  const files=Array.from(event.currentTarget.files||[]);event.currentTarget.value='';void attachFiles(files);
+                }}/>
+                {newImages.length>0&&<div className="mt-2 flex flex-wrap gap-2">
+                  {newImages.map((src,i)=><div key={src} className="relative h-16 w-16 overflow-hidden rounded-lg border border-gray-800">
+                    <SecureImage src={src} alt={'Attached photo '+(i+1)} className="h-full w-full object-cover"/>
+                    <button type="button" aria-label={'Remove photo '+(i+1)} disabled={posting} onClick={()=>setNewImages(previous=>previous.filter(url=>url!==src))} className="absolute right-0 top-0 rounded-bl-lg bg-black/80 p-1"><X size={15}/></button>
+                  </div>)}
+                </div>}
               </div>
             )}
 
             <div className="pt-2 shrink-0">
               <button
                 onClick={submitQuestion}
-                disabled={newQuestion.trim().length < 5 || posting || !localModeration.allowed}
+                disabled={newQuestion.trim().length < 5 || posting || uploadingImages || !localModeration.allowed}
                 className="w-full h-12 rounded-xl font-bold text-base active:scale-95 transition-transform disabled:opacity-40 flex items-center justify-center gap-2 shadow-lg bg-pine text-black"
               >
                 {posting && <Loader2 className="w-5 h-5 animate-spin" strokeWidth={2} />}
@@ -599,7 +622,7 @@ export default function CommunityHub({
       )}
 
       {lightboxImages && (
-        <Lightbox images={lightboxImages} onClose={() => setLightboxImages(null)} />
+        <Lightbox images={lightboxImages.images} initialIndex={lightboxImages.index} onClose={() => setLightboxImages(null)} />
       )}
 
       {profileUser && (
