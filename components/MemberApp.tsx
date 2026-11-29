@@ -69,8 +69,8 @@ const RadarMap = dynamic(() => import('@/components/RadarMap'), {
 });
 
 const HEADER_TITLES: Record<Exclude<View, 'auth'>, string> = {
-  kritic: 'Kampus Kritic',
-  radar: 'Kampus Radar',
+  kritic: 'Kritic',
+  radar: 'Radar',
   hustle: 'Hustle Hub',
   community: 'Cirkles',
   escrow: 'Payments paused',
@@ -528,7 +528,10 @@ export default function MemberApp({initialProfile, destination, onNavigate, onDi
         <header className="sticky top-0 z-[1000] bg-midnight border-b border-gray-800 px-4 py-3.5 flex items-center justify-between shrink-0">
           <span className="text-white font-black text-lg tracking-tight flex items-center gap-2">
             {activeView==='community'?<CirklesLogo variant="nav" size={26} className="text-pine"/>:<><span className="hidden min-[420px]:inline-flex"><BrandMark size="sm"/></span><span className="min-[420px]:hidden"><KampusLogo className="h-7 w-auto"/></span></>}
-            {activeView==='auth'?'':HEADER_TITLES[activeView]}
+            {activeView !== 'auth' && <span>
+              {(activeView === 'kritic' || activeView === 'radar') && <span className="min-[420px]:hidden">Kampus </span>}
+              {HEADER_TITLES[activeView]}
+            </span>}
           </span>
           <div className="flex items-center gap-2.5">
             <a href="/expansion" className="text-pine text-xs border border-pine/30 rounded-full px-2 py-2" aria-label="Where should Kampus go next?">Go next?</a>
