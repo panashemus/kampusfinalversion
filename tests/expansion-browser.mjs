@@ -1,0 +1,15 @@
+const {chromium}=await import(process.env.KAMPUS_PLAYWRIGHT_MODULE||'playwright-core');
+import fs from 'node:fs';
+fs.mkdirSync('test-results/expansion',{recursive:true});
+const browser=await chromium.launch({channel:'msedge',headless:true});
+const context=await browser.newContext({viewport:{width:390,height:844}});const page=await context.newPage();page.setDefaultTimeout(20000);const errors=[];page.on('pageerror',e=>errors.push(e.message));
+await page.goto('http://localhost:3000/expansion');await page.getByRole('button',{name:'Where should Kampus go next?'}).click();await page.getByRole('combobox',{name:'Country or territory'}).selectOption('BW');await page.getByLabel('City',{exact:true}).fill('Gaborone');await page.getByRole('combobox',{name:/University or institution/}).fill('University of Botswana');await page.getByLabel('Anything you’d like us to know?').fill('LOCAL QA ONLY — persistence and consent check');await page.screenshot({path:'test-results/expansion/form-mobile.png',fullPage:true});
+await page.waitForTimeout(2100);await page.getByRole('button',{name:'Share my interest'}).click();await page.getByText('You’re part of what comes next.').waitFor();console.log('PASS guest saved and confirmation shown');
+const denied=await page.request.get('http://localhost:3000/api/expansion/admin');if(denied.status()!==401)throw Error('guest admin not denied');
+await page.addInitScript(()=>localStorage.setItem('sb-127-auth-token',JSON.stringify({access_token:'qa-owner',refresh_token:'qa-refresh',expires_at:Math.floor(Date.now()/1000)+3600,expires_in:3600,token_type:'bearer',user:{id:'d6d538f3-2623-483a-a8bd-c4fa25a01797',email:'musungwa60@gmail.com'}})));
+await page.goto('http://localhost:3000/expansion/admin');await page.getByText('LOCAL QA ONLY — persistence and consent check').first().waitFor();await page.locator('.leaflet-interactive').first().waitFor();await page.screenshot({path:'test-results/expansion/admin-mobile.png',fullPage:true});console.log('PASS owner dashboard retrieves persisted guest response');
+const member=await page.request.get('http://localhost:3000/api/expansion/admin',{headers:{Authorization:'Bearer qa-member'}});if(member.status()!==403)throw Error('member admin not denied');console.log('PASS nonowner rejected despite matching email');
+await page.setViewportSize({width:1440,height:1000});await page.screenshot({path:'test-results/expansion/admin-desktop.png',fullPage:true});
+await page.locator('.leaflet-interactive').last().click();await page.getByText('Showing Botswana · Clear country filter').waitFor();console.log('PASS real map country marker drilldown');
+const downloadPromise=page.waitForEvent('download');await page.getByRole('button',{name:'Export CSV'}).click();const download=await downloadPromise;await download.saveAs('test-results/expansion/local-export.csv');if(!fs.readFileSync('test-results/expansion/local-export.csv','utf8').includes('LOCAL QA ONLY'))throw Error('missing CSV record');
+console.log('PASS CSV export; browser errors:',JSON.stringify(errors));if(errors.length)throw Error('browser errors');await browser.close();

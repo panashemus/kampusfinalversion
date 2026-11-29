@@ -5,6 +5,7 @@ import { supabase } from '@/lib/supabase';
 import type { Profile } from '@/lib/types';
 import PublicReviewQueue from './PublicReviewQueue';
 import CirklesAdminPanel from './CirklesAdminPanel';
+import ExpansionAdmin from './ExpansionAdmin';
 
 export default function AdminDashboard({ onClose, adminProfile }: { onClose: () => void; adminProfile: Profile | null }) {
   const [pending, setPending] = useState<{ id: string; status: string; created_at: string }[]>([]);
@@ -22,10 +23,11 @@ export default function AdminDashboard({ onClose, adminProfile }: { onClose: () 
   }, [adminProfile?.is_admin]);
   return (
     <div className="fixed inset-0 z-[8000] bg-black/80 grid place-items-center p-4">
-      <section className="w-full max-w-lg bg-surface border border-gray-800 rounded-2xl p-6 max-h-[85vh] overflow-y-auto text-white">
+      <section className="w-full max-w-5xl bg-surface border border-gray-800 rounded-2xl p-6 max-h-[85vh] overflow-y-auto text-white">
         <div className="flex items-center justify-between gap-4"><h2 className="font-bold flex items-center gap-2"><ShieldAlert size={20}/>Kampus administration</h2><button aria-label="Close" onClick={onClose}><X/></button></div>
         {!adminProfile?.is_admin ? <p className="text-pine mt-5">Access denied.</p> : <>
           <CirklesAdminPanel/>
+          <ExpansionAdmin/>
           <p className="text-sage text-sm mt-4">Kampus is free. New charges, escrow checkouts, paid entitlements, and manual payment approval controls are disabled.</p>
           <PublicReviewQueue />
           <h3 className="font-semibold mt-6">Historical escrow records (read only)</h3>

@@ -7,8 +7,12 @@ import {parseDestination,destinationHash,safeReturnDestination,type Destination}
 import type {Profile} from '@/lib/types';
 import GuestPreview from '@/components/GuestPreview';
 import AuthScreen from '@/components/AuthScreen';
+import ExpansionCard from '@/components/ExpansionCard';
+import {Dialog,DialogContent,DialogTitle,DialogDescription} from '@/components/ui/dialog';
 const MemberApp=dynamic(()=>import('@/components/MemberApp'),{loading:()=> <p className="p-8 text-sage" role="status">Opening your campus…</p>});
 export default function Home(){
+ const [interestOpen,setInterestOpen]=useState(false);
+ useEffect(()=>{const receive=(event:MessageEvent)=>{const frame=document.querySelector<HTMLIFrameElement>('iframe[title="Discover Kampus"]');if(frame&&event.source===frame.contentWindow&&event.data?.type==='kampus-open-expansion')setInterestOpen(true);};const key=(event:KeyboardEvent)=>{if(event.key==='Escape')setInterestOpen(false);};window.addEventListener('message',receive);window.addEventListener('keydown',key);return()=>{window.removeEventListener('message',receive);window.removeEventListener('keydown',key);};},[]);
  const [profile,setProfile]=useState<Profile|null>(null);
  const [destination,setDestination]=useState<Destination>({module:'discover'});
  const [checking,setChecking]=useState(true);const [error,setError]=useState('');
@@ -46,6 +50,6 @@ export default function Home(){
  if(destination.module==='auth')return <AuthScreen onVerified={resume} onExplore={()=>navigate(parseDestination(safeReturnDestination(sessionStorage.getItem('kampus:return'))))}/>;
  if(profile)return <MemberApp key={profile.id} initialProfile={profile} destination={destination} onNavigate={navigate} onDisconnect={()=>{setProfile(null);navigate({module:'discover'});}}/>;
  // The showcase is isolated from the authenticated app and existing deep links.
- if(destination.module==='discover'&&!error&&!destination.search)return <iframe title="Discover Kampus" src="/landing/index.html" sandbox="allow-scripts allow-forms allow-top-navigation-by-user-activation" className="w-full h-[100dvh] flex-1 border-0 bg-midnight" />;
+ if(destination.module==='discover'&&!error&&!destination.search)return <><iframe title="Discover Kampus" src="/landing/index.html" sandbox="allow-scripts allow-forms allow-top-navigation-by-user-activation" className="w-full h-[100dvh] flex-1 border-0 bg-midnight" /><Dialog open={interestOpen} onOpenChange={setInterestOpen}><DialogContent className="max-w-3xl max-h-[90dvh] overflow-y-auto bg-midnight border-gray-700 p-3 pt-10"><DialogTitle className="sr-only">Where should Kampus go next?</DialogTitle><DialogDescription className="sr-only">Share your expansion interest. No launch is promised.</DialogDescription><ExpansionCard initiallyOpen/></DialogContent></Dialog></>;
  return <GuestPreview destination={destination} onNavigate={navigate} onSignIn={requestAuth} sessionError={error}/>;
 }

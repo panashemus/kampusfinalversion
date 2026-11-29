@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.cjs",
     "test:db": "node tests/database.mjs",
+    "test:expansion:db": "node tests/expansion.database.mjs",
     "test:kritic:live": "node scripts/kritic-provider-smoke.mjs"
   },
   "dependencies": {

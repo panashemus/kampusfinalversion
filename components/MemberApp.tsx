@@ -530,6 +530,7 @@ export default function MemberApp({initialProfile, destination, onNavigate, onDi
             {activeView==='auth'?'Kampus':HEADER_TITLES[activeView]}
           </span>
           <div className="flex items-center gap-2.5">
+            <a href="/expansion" className="text-pine text-xs border border-pine/30 rounded-full px-2 py-2" aria-label="Where should Kampus go next?">Go next?</a>
             {isAdminUser && (
               <button
                 onClick={() => setShowAdmin(true)}
