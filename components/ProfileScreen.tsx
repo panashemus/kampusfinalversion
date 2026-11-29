@@ -470,7 +470,7 @@ export default function ProfileScreen({
             </div>
 
             <p className="text-sage text-xs leading-relaxed">
-              Lend your anonymized distinction assignments or test solutions for{' '}
+              Share distinction assignments or test solutions after removing names and personal details for{' '}
               <strong className="text-white">
                 {localCourse || schoolInfo.code}
               </strong>
@@ -599,9 +599,10 @@ export default function ProfileScreen({
             <span className="text-pine text-[10px] font-black uppercase tracking-wider">
               Contribute Academic Work
             </span>
-            <span className="text-white font-bold text-xs truncate">
-              Lend 80%+ Coursework to Kritic Vault
+            <span className="text-white font-bold text-xs">
+              Contribute 80%+ coursework
             </span>
+            <span className="text-sage text-xs mt-1">Optional. Remove names and personal details; educational use requires your consent.</span>
           </div>
         </div>
         <button
