@@ -3,7 +3,28 @@ require.extensions['.ts']=(module,file)=>module._compile(ts.transpileModule(fs.r
 const {classifyCirkles,resetCirklesModelCache}=require('../lib/server/cirkles-ai.ts');
 const {validateCirklesSubmission}=require('../lib/server/cirkles-submit.ts');
 const {canExportStory,buildStoryCard}=require('../lib/cirkles-story-card.ts');
+const {postMediaPath,canExportAttachment}=require('../lib/server/cirkles-media.ts');
 const user='11111111-1111-4111-8111-111111111111';
+test('photo cards require inline raster data and preserve anonymous attribution',()=>{
+ const post={id:user,text:'A perfectly ordinary student story',circle:'tezember',visibility:'campus',approved:false,isOwner:true,moderationStatus:'approved'};
+ const data='data:image/webp;base64,UklGRg==';
+ const card=buildStoryCard(post,[data]);
+ assert.ok(card.includes(data));assert.match(card,/ANONYMOUS KAMPER/);assert.ok(!card.includes(user));
+ assert.ok(!buildStoryCard(post).includes(data));
+ for(const img of ['https://example.test/a.jpg','data:image/svg+xml;base64,UklGRg==','data:image/webp;base64,a"/>'])assert.throws(()=>buildStoryCard(post,[img]));
+});
+test('Cirkles photo paths and sharing enforce origin, ownership and audience',()=>{
+ const origin='https://storage.example.test';const prefix=origin+'/storage/v1/object/public/post_media/';
+ assert.equal(postMediaPath(prefix+user+'/170-image.png',user,origin),user+'/170-image.png');
+ for(const ref of [prefix+user+'/%2fother.png',prefix+user+'/image.svg',prefix+user+'/image.webp?token=private',prefix+'other/image.png','https://other.test/image.png'])assert.equal(postMediaPath(ref,user,origin),null);
+ const campus={visibility:'campus',is_owner:false,public_approved:false,moderation_status:'approved'};
+ assert.equal(canExportAttachment(campus),false);
+ assert.equal(canExportAttachment({...campus,is_owner:true}),true);
+ assert.equal(canExportAttachment({...campus,visibility:'public'}),false);
+ assert.equal(canExportAttachment({...campus,visibility:'public',public_approved:true}),true);
+ assert.equal(canExportAttachment({...campus,visibility:'private',is_owner:true}),false);
+ assert.equal(canExportAttachment({...campus,is_owner:true,moderation_status:'blocked'}),false);
+});
 test('semantic classifier discovers a permitted Flash model and validates a strict verdict',async()=>{
  resetCirklesModelCache();const calls=[];const fetcher=async(url,opts)=>{calls.push({url,opts});return Response.json(url.includes('generateContent')?{candidates:[{content:{parts:[{text:JSON.stringify({allowed:false,category:'coded_doxxing',flagged_phrase:'the person',suggestion:'Use a placeholder.'})}]}}]}:{models:[{name:'models/gemini-2.5-flash-lite',supportedGenerationMethods:['generateContent']},{name:'models/gemini-4-carbon',supportedGenerationMethods:['generateContent']}]});};
  const r=await classifyCirkles('the person',{apiKey:'synthetic-test-key',fetcher});assert.equal(r.mode,'semantic');assert.equal(r.verdict.allowed,false);assert.equal(calls.length,2);assert.match(calls[1].url,/gemini-2.5-flash-lite/);assert.doesNotMatch(calls[1].url,/carbon|argon/);assert.equal(JSON.parse(calls[1].opts.body).generationConfig.responseMimeType,'application/json');
