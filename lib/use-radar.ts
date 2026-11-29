@@ -47,16 +47,19 @@ export function useRadar(userId?: string) {
       return;
     }
     if (document.hidden) return;
-    const { data: result, error: e } = await supabase.rpc("radar_snapshot");
-    if (version !== generation.current) return;
-    if (e) {
-      setData((previous) => ({ ...empty, own: previous.own }));
-      setError("Radar connections could not load. Try again.");
-    } else {
+    try {
+      const { data: result, error: e } = await supabase.rpc("radar_snapshot");
+      if (version !== generation.current) return;
+      if (e || !result || !Array.isArray(result.friends) || !Array.isArray(result.shares) || !Array.isArray(result.blocked)) throw e || new Error('Invalid radar snapshot');
       setData(result as Snapshot);
       setError("");
+    } catch {
+      if (version !== generation.current) return;
+      setData((previous) => ({ ...empty, own: previous.own }));
+      setError("Connections are temporarily unavailable. The campus map is still available; check your connection and retry.");
+    } finally {
+      if (version === generation.current) setLoading(false);
     }
-    setLoading(false);
   }, [userId]);
   const invalidate = useCallback(() => {
     generation.current++;

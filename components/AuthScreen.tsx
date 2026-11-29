@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react';
 import { ArrowLeft, MailCheck } from 'lucide-react';
 import KampusLogo from '@/components/KampusLogo';
+import LegalModal from '@/components/LegalModal';
 import { supabase, isSupabaseConfigured } from '@/lib/supabase';
 import { loadMyProfile } from '@/lib/profile';
 import type { Profile } from '@/lib/types';
@@ -20,6 +21,7 @@ export default function AuthScreen({
   const [password, setPassword] = useState('');
   const [course, setCourse] = useState('');
   const [signup, setSignup] = useState(false);
+  const [legal, setLegal] = useState<'terms' | 'privacy' | null>(null);
   const [step, setStep] = useState<'form' | 'verify'>('form');
   const [pendingEmail, setPendingEmail] = useState('');
   const [code, setCode] = useState('');
@@ -232,7 +234,7 @@ export default function AuthScreen({
               </label>
               {error && <p role="alert" className="text-red-300 text-sm">{error}</p>}
               {notice && <p role="status" className="text-pine text-sm">{notice}</p>}
-              {signup && <p className="text-xs text-sage">By creating an account, you agree to the <a className="underline" href="/policies" target="_blank" rel="noopener">Terms of Service</a> and have read the privacy information. Marketing alerts are separate and optional.</p>}
+              {signup && <p className="text-xs text-sage">By signing up, you agree to the <button type="button" className="underline text-pine" onClick={() => setLegal('terms')}>Terms of Service</button> and acknowledge the <button type="button" className="underline text-pine" onClick={() => setLegal('privacy')}>Privacy Policy</button>. Marketing alerts are separate and optional.</p>}
               <button disabled={busy} className="foundation-primary w-full">{busy ? 'Please wait…' : signup ? 'Create student account' : 'Sign in'}</button>
             </form>
             <button type="button" className="min-h-11 text-sage text-sm underline" onClick={() => { setSignup(!signup); setError(''); setNotice(''); }}>
@@ -242,6 +244,7 @@ export default function AuthScreen({
           </>
         )}
       </div>
+      <LegalModal type={legal} onClose={() => setLegal(null)} />
     </main>
   );
 }
