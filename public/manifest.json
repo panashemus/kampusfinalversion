@@ -1,11 +1,11 @@
 {
-  "name": "Kampus \u2014 Botswana Beta",
+  "name": "Kampus — Your campus. Connected.",
   "short_name": "Kampus",
-  "description": "Your verified student safety network \u2014 campus radar, secure trades, and community rewards.",
+  "description": "Explore student conversations, academic support, campus discovery and student businesses in Botswana.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#0B1611",
+  "theme_color": "#0B1611",
   "orientation": "portrait",
   "icons": [
     {
