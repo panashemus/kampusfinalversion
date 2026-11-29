@@ -48,11 +48,14 @@ export function buildStoryCard(post:StoryCardInput, embeddedImages:readonly stri
  if(truncated)displayed[max-1]=Array.from(displayed[max-1]).slice(0,-2).join('')+'…';
  const label=post.circle?cirkleLabel(post.circle):post.category||'Community';
  const author='ANONYMOUS KAMPER';
- const top=430+Math.max(0,Math.min(200,(textHeight-displayed.length*step)/2));
+ const top=photos.length?455:430+Math.max(0,Math.min(200,(textHeight-displayed.length*step)/2));
+ const excerptY=photos.length?top+displayed.length*step+25:1515;
+ const photoTop=top+displayed.length*step+(truncated?52:28);
  const columns=photos.length>1?2:1, rows=Math.ceil(photos.length/2);
- const cellWidth=columns===1?880:432, cellHeight=rows===1?380:182;
+ const cellWidth=columns===1?880:432;
+ const cellHeight=photos.length?Math.floor((1518-photoTop-(rows-1)*16)/rows):0;
  const photoMarkup=photos.map((photo,i)=>{
-  const x=100+(i%columns)*(cellWidth+16),y=1120+Math.floor(i/columns)*(cellHeight+16);
+  const x=100+(i%columns)*(cellWidth+16),y=photoTop+Math.floor(i/columns)*(cellHeight+16);
   return `<rect x="${x}" y="${y}" width="${cellWidth}" height="${cellHeight}" rx="16" fill="${p.midnight}"/><image x="${x}" y="${y}" width="${cellWidth}" height="${cellHeight}" href="${photo}" preserveAspectRatio="xMidYMid meet"/>`;
  }).join('');
  return '<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">'+
@@ -60,9 +63,9 @@ export function buildStoryCard(post:StoryCardInput, embeddedImages:readonly stri
  '<rect width="1080" height="1920" fill="'+p.midnight+'"/><rect x="54" y="100" width="972" height="1670" rx="56" fill="url(#card-bg)" stroke="'+p.pine+'" stroke-opacity=".32" stroke-width="2"/>'+
  '<g clip-path="url(#frame)"><circle cx="985" cy="210" r="440" fill="url(#halo)"/><circle cx="1000" cy="180" r="210" fill="none" stroke="'+accent+'" stroke-opacity=".14" stroke-width="2"/><circle cx="1000" cy="180" r="160" fill="none" stroke="'+accent+'" stroke-opacity=".22" stroke-width="2"/><circle cx="1000" cy="180" r="110" fill="none" stroke="'+accent+'" stroke-opacity=".35" stroke-width="3"/><circle cx="840" cy="180" r="7" fill="'+accent+'"/><circle cx="924" cy="316" r="4" fill="'+accent+'"/><circle cx="75" cy="1710" r="300" fill="url(#halo)"/><rect x="100" y="119" width="110" height="6" rx="3" fill="'+accent+'"/><rect x="222" y="119" width="28" height="6" rx="3" fill="'+accent+'" opacity=".4"/></g>'+
  '<g transform="translate(100 167) scale(.85)" fill="none" stroke="'+p.pine+'" stroke-linecap="round"><g stroke-width="15"><path d="M54 17 A48 48 0 0 1 99 97"/><path d="M33 28 A48 48 0 0 0 30 98"/><path d="M48 110 A48 48 0 0 0 78 111"/></g><circle cx="64" cy="64" r="24" stroke-width="7"/></g>'+
- '<g font-family="Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><text x="226" y="237" font-size="64" font-weight="700" letter-spacing="-2" fill="white">Cirkles</text>'+
+ '<g font-family="Arial, sans-serif, Apple Color Emoji, Segoe UI Emoji"><text x="226" y="237" font-size="64" font-weight="700" letter-spacing="-2" fill="white">Cirkles</text><g id="kampus-brand" transform="translate(770 176)"><image x="0" y="0" width="46" height="54" href="'+brandTreeData+'"/><text x="55" y="38" font-size="31" font-weight="900" fill="white">KAMPUS<tspan fill="'+p.pine+'">.</tspan></text></g>'+
  '<rect x="100" y="292" width="880" height="2" fill="'+accent+'" opacity=".25"/><rect x="100" y="316" width="'+Math.min(800,Math.max(260,Array.from(label).length*20+52))+'" height="55" rx="27" fill="'+accent+'" fill-opacity=".12" stroke="'+accent+'" stroke-opacity=".55"/><text x="126" y="352" font-size="30" font-weight="700" fill="'+accent+'">'+escape(label)+'</text><text x="100" y="410" font-size="23" letter-spacing="3" fill="'+p.sage+'">'+author+'</text><text x="920" y="435" text-anchor="end" font-size="110" font-weight="700" fill="'+accent+'" opacity=".25">“</text>'+
  displayed.map((line,i)=>'<text x="100" y="'+(top+font+i*step)+'" font-size="'+font+'" fill="white">'+escape(line)+'</text>').join('')+
- (truncated?'<text x="100" y="'+(photos.length?1100:1515)+'" font-size="25" fill="'+p.sage+'">Excerpt · Read the full post on Kampus</text>':'')+photoMarkup+
- '<rect x="100" y="1550" width="880" height="2" fill="'+accent+'" opacity=".25"/><rect x="100" y="1584" width="880" height="125" rx="30" fill="'+accent+'" fill-opacity=".09" stroke="'+accent+'" stroke-opacity=".3"/><text x="130" y="1621" font-size="21" font-weight="700" letter-spacing="3" fill="'+p.sage+'">JOIN THE CONVERSATION</text><text x="130" y="1679" font-size="52" font-weight="700" fill="'+accent+'">kampusbw.site</text><circle cx="918" cy="1646" r="34" fill="'+accent+'"/><text x="918" y="1660" font-size="43" text-anchor="middle" fill="'+p.midnight+'">↗</text><image x="100" y="1740" width="38" height="45" href="'+brandTreeData+'"/><text x="150" y="1773" font-size="30" font-weight="900" fill="white">KAMPUS<tspan fill="'+p.pine+'">.</tspan></text></g></svg>';
+ (truncated?'<text x="100" y="'+excerptY+'" font-size="25" fill="'+p.sage+'">Excerpt · Read the full post on Kampus</text>':'')+photoMarkup+
+ '<rect x="100" y="1550" width="880" height="2" fill="'+accent+'" opacity=".25"/><rect x="100" y="1584" width="880" height="125" rx="30" fill="'+accent+'" fill-opacity=".09" stroke="'+accent+'" stroke-opacity=".3"/><text x="130" y="1621" font-size="21" font-weight="700" letter-spacing="3" fill="'+p.sage+'">JOIN THE CONVERSATION</text><text x="130" y="1679" font-size="52" font-weight="700" fill="'+accent+'">kampusbw.site</text><circle cx="918" cy="1646" r="34" fill="'+accent+'"/><text x="918" y="1660" font-size="43" text-anchor="middle" fill="'+p.midnight+'">↗</text></g></svg>';
 }

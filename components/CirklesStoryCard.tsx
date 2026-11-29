@@ -21,17 +21,18 @@ async function renderCard(svg:string):Promise<Blob>{
 export default function CirklesStoryCard({post,adminHint=false}:{post:StoryCardInput;adminHint?:boolean}){
  const [open,setOpen]=useState(false),[file,setFile]=useState<File|null>(null),[preview,setPreview]=useState(''),[notice,setNotice]=useState('');
  const [busy,setBusy]=useState(false);
- const [includePhotos,setIncludePhotos]=useState(false);
+ const [photoPreference,setPhotoPreference]=useState<boolean|null>(null);
  const [promo,setPromo]=useState<{id:string;svg:string}|null>(null),[requesting,setRequesting]=useState(false);
  const requestRef=useRef<AbortController|null>(null);
  const standardAllowed=open&&canExportStory(post);
  const adminEligible=adminHint&&post.moderationStatus==='approved'&&['campus','public','private'].includes(post.visibility);
  const svg=open?(standardAllowed?buildStoryCard(post):promo?.id===post.id?promo.svg:''):'';
  const photoKey=standardAllowed?post.attachments?.join(' ')||'':'';
+ const includePhotos=Boolean(photoKey)&&(photoPreference??Boolean(post.isOwner));
  const allowed=Boolean(svg);
  const onOpenChange=(next:boolean)=>{
   requestRef.current?.abort();requestRef.current=null;
-  setPromo(null);setRequesting(false);setNotice('');setIncludePhotos(false);setOpen(next);
+  setPromo(null);setRequesting(false);setNotice('');setPhotoPreference(null);setOpen(next);
  };
  useEffect(()=>()=>requestRef.current?.abort(),[]);
  const requestPromo=async()=>{
@@ -58,7 +59,7 @@ export default function CirklesStoryCard({post,adminHint=false}:{post:StoryCardI
   prepare().then(blob=>{
    if(!active)return;
    previewUrl=URL.createObjectURL(blob);
-   setFile(new File([blob],'kampus-cirkles.png',{type:'image/png'}));setPreview(previewUrl);
+   setFile(new File([blob],includePhotos?'kampus-cirkles-photo.png':'kampus-cirkles.png',{type:'image/png'}));setPreview(previewUrl);
   }).catch(()=>{if(active)setNotice(includePhotos?'An attachment could not be loaded. Reopen to retry, or uncheck the option for a text-only card.':'Could not create the card. Close and try again.');});
   return()=>{active=false;controller.abort();if(previewUrl)URL.revokeObjectURL(previewUrl);};
  },[svg,includePhotos,photoKey,post.id,post.text,post.circle,post.category,post.visibility,post.approved,post.isOwner,post.moderationStatus]);
@@ -83,8 +84,8 @@ export default function CirklesStoryCard({post,adminHint=false}:{post:StoryCardI
     <button type="button" disabled={requesting} onClick={()=>void requestPromo()} className="min-h-11 w-full rounded-xl bg-pine font-bold text-midnight disabled:opacity-50">{requesting?'Preparing card…':'Generate promotional card'}</button>
    </div>}
    {allowed&&<>
-    {photoKey&&<label className="flex items-start gap-2 text-sm text-sage"><input type="checkbox" checked={includePhotos} onChange={event=>{setFile(null);setPreview('');setIncludePhotos(event.target.checked);}} className="mt-1 accent-pine"/><span>Include photos in the exported card. Only include them if you have permission to share them outside Kampus.</span></label>}
-    {post.visibility!=='public'&&<p className="text-xs text-pine">Sharing this image makes the text visible outside its original audience. Only promote content covered by author permission.</p>}
+    {photoKey&&<label className="flex items-start gap-2 text-sm text-sage"><input type="checkbox" checked={includePhotos} onChange={event=>{setFile(null);setPreview('');setPhotoPreference(event.target.checked);}} className="mt-1 accent-pine"/><span>Include photos in the exported card. Only share photos you have permission to share outside Kampus.</span></label>}
+    {post.visibility!=='public'&&<p className="text-xs text-pine">Sharing the card takes its contents outside the post’s original audience.</p>}
     {preview?
       // eslint-disable-next-line @next/next/no-img-element
       <img src={preview} alt="Preview of your Kampus Cirkles sharing card" className="mx-auto block max-h-[53dvh] max-w-full rounded-xl border border-pine/20 object-contain"/>
