@@ -174,7 +174,7 @@ export async function POST(req: Request) {
     }
 
     // One reservation for the entire operation, including any provider failover.
-    const { data: reserved, error: budgetError } = await db.rpc('reserve_kritic_request_v2');
+    const { data: reserved, error: budgetError } = await db.rpc('reserve_kritic_request_v3');
     if (budgetError) {
       throw new HttpError(503, 'Kritic usage controls are temporarily unavailable. Please try again later.');
     }
@@ -246,7 +246,7 @@ export async function POST(req: Request) {
         is_preview: false,
       }, { headers: { 'Cache-Control': 'no-store' } });
     } catch {
-      await releaseUnsuccessfulReservation(reserved.ticket);
+      if (reserved.ticket) await releaseUnsuccessfulReservation(reserved.ticket);
       if (learning.recoveryHint && !input.filePaths.length && !input.images.length && !input.sourcePostId && !exam && !assessment && reserved.remaining!==0) {
         console.info('[Kritic delivery] Reviewed exercise hint served during provider outage.');
         return NextResponse.json({ reply:learning.recoveryHint, benchmark_used:'Original practice · Saved tutor hint', is_preview:false },{headers:{'Cache-Control':'no-store'}});

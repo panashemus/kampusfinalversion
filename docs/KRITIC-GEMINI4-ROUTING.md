@@ -8,6 +8,8 @@ Ordinary tutoring starts with Gemini 3.5 Flash-Lite. Substantial requests and fi
 
 ## Hydrogen
 
+The verified founder account has an unlimited Kritic request allowance. The database checks the established owner identity and current verified admin profile on every request. Owner requests skip both student counters and never create a final-turn entitlement. They use the same free model capacity as other requests. Disabling the admin role or losing verified status removes the exemption.
+
 The trial defaults off. Only an atomic final reservation, eligible input, available rolling allowance and both server-side approvals can reach Hydrogen. The trial caps are four attempts per rolling minute and fifteen per rolling day. Input is conservatively bounded, media is excluded from the trial, thinking is LOW and there is one Hydrogen attempt. Do not set the approval flags without confirming the deployed key's project, billing status and a controlled rollout. Revert the flag and redeploy to stop the trial.
 
 ## Knowledge release
