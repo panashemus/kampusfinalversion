@@ -8,6 +8,7 @@ import { generateKriticReply, selectKriticModels, type GeminiContent } from '@/l
 import { uploadPrivateKriticFile, deletePrivateKriticFiles } from '@/lib/kritic-files';
 import { extractKriticDocument } from '@/lib/kritic-document-extract';
 import { learningContext } from '@/lib/kritic-learning';
+import { matchesKampusKey } from '@/lib/kritic-key-verification';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -217,7 +218,8 @@ export async function POST(req: Request) {
       const inputBound=Buffer.byteLength(JSON.stringify(contents))+Buffer.byteLength(instruction)+512;
       const hasMedia = privateFiles.length>0 || input.images.length>0;
       const trial = reserved.final===true && reserved.remaining===0 && !hasMedia && inputBound<48000 &&
-        process.env.KRITIC_HYDROGEN_TRIAL_ENABLED==='true' && process.env.KRITIC_VERIFIED_FREE_PROJECT==='gen-lang-client-0200868167';
+        process.env.KRITIC_HYDROGEN_TRIAL_ENABLED==='true' && process.env.KRITIC_VERIFIED_FREE_PROJECT==='gen-lang-client-0200868167' &&
+        matchesKampusKey(apiKey, process.env.KRITIC_KAMPUS_KEY_SHA256);
       const { reply, fallbackUsed, model } = await generateKriticReply({
         apiKey, primaryModel:reserved.remaining===0 ? 'gemini-3.8-flash' : primaryModel, fallbackModels, allowPaidModels,
         quickAnswer: quickAnswer && reserved.remaining!==0,
