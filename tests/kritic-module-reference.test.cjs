@@ -28,3 +28,11 @@ test('References require a matching topic and cap the extra context', () => {
   assert.equal(getKriticModuleReference('PHY112 momentum and vectors and energy').cues.length, 2);
   assert.equal(getKriticModuleReference('BIO111 meiosis').module, 'BIO111');
 });
+
+test('MAT111 cues are topic-specific and aligned with the indexed course materials', () => {
+  assert.equal(resolveKriticModule('My friend is struggling with MAT 111'), 'MAT111');
+  assert.equal(getKriticModuleReference('MAT111'), undefined);
+  assert.equal(getKriticModuleReference('MAT111 complex numbers').module, 'MAT111');
+  assert.match(getKriticModuleReference('MAT111 logarithmic functions').cues[0], /domain restrictions/i);
+  assert.match(getKriticModuleReference('MAT111 Cartesian plane').cues[0], /coordinate-plane/i);
+});

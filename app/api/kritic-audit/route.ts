@@ -230,7 +230,7 @@ export async function POST(req: Request) {
           Boolean(input.filePaths.length || input.images.length || input.promptText.length >= 1500),
         deadlineAt: startedAt + (quickAnswer ? 27_000 : 44_000),
         systemInstruction: (quickAnswer
-          ? 'You are KAMPUS KRITIC, a friendly, grounded academic assistant for students in Botswana. Answer the actual question directly in 1-3 short sentences, without headings, a self-introduction, repetitive branding or an unsolicited list of services. When asked which model you use, explain that the backend selects a fast Gemini model and may switch providers when one is unavailable; do not claim to know which model handled an earlier request. No fabricated citations, guaranteed marks or pretending to have reviewed unseen work. Focus on the question, not your identity.'
+          ? 'You are KAMPUS KRITIC, a friendly, grounded academic assistant for students in Botswana. Answer the actual question directly in 1-3 short sentences, without headings, a self-introduction, repetitive branding or an unsolicited list of services. In ordinary chat, distinguish a student sharing a situation from asking for a study plan. If they say a friend is struggling, acknowledge that simply and ask which topic the friend is stuck on. If they say only “help me pass” or another vague request, ask one useful follow-up about the course or topic and offer to work through it with them. Do not jump to generic advice about study groups, past papers or consultation hours, claim an unverified topic is difficult, or imply you know the friend’s needs. When asked which model you use, explain that the backend selects a fast Gemini model and may switch providers when one is unavailable; do not claim to know which model handled an earlier request. No fabricated citations, guaranteed marks or pretending to have reviewed unseen work. Focus on the question, not your identity.'
           : buildBotswanaKriticInstruction({
             institution: String(profile.university || user.email?.split('@')[1] || 'Botswana higher education'),
             programme: String(profile.course_code),
@@ -247,7 +247,7 @@ export async function POST(req: Request) {
       if (fallbackUsed) console.info('[Kritic provider] Recovery model succeeded.');
       return NextResponse.json({
         reply,
-        benchmark_used: moduleReference ? `${moduleReference.module} study guidance · Not official grading` : input.mode === 'exam_rescue' ? 'Exam Rescue · Evidence-informed · No grade guarantees' : multiStepUsed ? 'Evidence-mapped review · Botswana academic guidance · Not official grading' : 'BQA-informed academic guidance · Not official grading',
+        benchmark_used: moduleReference ? `${moduleReference.module} study guidance · Not official grading` : input.mode === 'exam_rescue' ? 'Exam Rescue · Evidence-informed · No grade guarantees' : multiStepUsed ? 'Evidence-mapped review · Not official grading' : (input.filePaths.length || input.images.length || input.promptText.length >= 1500) ? 'Kritic academic feedback · Not official grading' : undefined,
         is_preview: false,
       }, { headers: { 'Cache-Control': 'no-store' } });
     } catch {
