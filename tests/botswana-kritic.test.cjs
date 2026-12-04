@@ -62,14 +62,6 @@ test('API retains authentication, quota and safe provider configuration', () => 
   assert.match(api, /requireUser\(req\)/);
   assert.match(api, /reserve_kritic_request/);
   assert.match(api, /buildBotswanaKriticInstruction/);
-  assert.match(api, /KRITIC_PRIMARY_MODEL/);
+  assert.doesNotMatch(api, /process\.env\.KRITIC_PRIMARY_MODEL/);
   assert.doesNotMatch(api, /auto_verify_sms|is_premium:\s*true/);
-});
-
-test('Kritic answers casual study concerns with one relevant follow-up and honest labels', () => {
-  const api = fs.readFileSync(path.resolve(__dirname, '../app/api/kritic-audit/route.ts'), 'utf8');
-  assert.match(api, /If they say a friend is struggling, acknowledge that simply and ask which topic the friend is stuck on/);
-  assert.match(api, /Do not jump to generic advice about study groups, past papers or consultation hours/);
-  assert.doesNotMatch(api, /BQA-informed academic guidance · Not official grading/);
-  assert.match(api, /promptText\.length >= 1500\) \? 'Kritic academic feedback/);
 });

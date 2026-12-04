@@ -1,4 +1,5 @@
 'use client';
+import dynamic from 'next/dynamic';
 import SecureImage from './SecureImage';
 
 import { useState, useEffect, useRef } from 'react';
@@ -61,78 +62,7 @@ const PROMPT_STARTERS = [
 ];
 const EXAM_STARTERS = ['help me pass','Find the weak areas in my marked work and lecture slides','quiz me','Make a revision plan for the topics I am struggling with'];
 
-function renderInlineBold(text: string, isUser: boolean) {
-  const parts = text.split(/(\*\*[^*]+\*\*)/g);
-  return parts.map((part, i) => {
-    if (part.startsWith('**') && part.endsWith('**')) {
-      return (
-        <strong
-          key={i}
-          className={isUser ? 'font-black text-black' : 'font-bold text-pine'}
-        >
-          {part.slice(2, -2)}
-        </strong>
-      );
-    }
-    return <span key={i}>{part}</span>;
-  });
-}
-
-function renderFormattedContent(content: string, isUser: boolean) {
-  const lines = content.split('\n');
-  return (
-    <div className="flex flex-col gap-1.5">
-      {lines.map((rawLine, idx) => {
-        const line = rawLine.trimEnd();
-        if (!line.trim()) {
-          return <div key={idx} className="h-1" />;
-        }
-        if (/^#{1,3}\s+/.test(line)) {
-          const cleanHeading = line.replace(/^#{1,3}\s+/, '').replace(/\*\*/g, '');
-          return (
-            <h4
-              key={idx}
-              className={`text-xs font-black uppercase tracking-wider mt-1.5 ${
-                isUser ? 'text-black' : 'text-pine'
-              }`}
-            >
-              {cleanHeading}
-            </h4>
-          );
-        }
-        if (/^[-*]\s+/.test(line)) {
-          const bulletBody = line.replace(/^[-*]\s+/, '');
-          return (
-            <div key={idx} className="flex items-start gap-2 pl-1">
-              <span
-                className={`mt-1.5 w-1.5 h-1.5 rounded-full shrink-0 ${
-                  isUser ? 'bg-black' : 'bg-pine'
-                }`}
-              />
-              <span
-                className={`text-xs leading-relaxed ${
-                  isUser ? 'text-black font-semibold' : 'text-white'
-                }`}
-              >
-                {renderInlineBold(bulletBody, isUser)}
-              </span>
-            </div>
-          );
-        }
-        return (
-          <p
-            key={idx}
-            className={`text-xs leading-relaxed whitespace-pre-wrap ${
-              isUser ? 'text-black font-semibold' : 'text-white'
-            }`}
-          >
-            {renderInlineBold(line, isUser)}
-          </p>
-        );
-      })}
-    </div>
-  );
-}
+const KriticAnswer = dynamic(()=>import('./KriticAnswer'));
 
 export default function KampusKritic({
   profile, sourcePostId, onReturnToSource,
@@ -186,29 +116,14 @@ export default function KampusKritic({
   const [sending, setSending] = useState(false);
 
   // Free to use with server-enforced daily and platform-wide AI budgets.
-  const [promptsUsed, setPromptsUsed] = useState<number>(profile?.kritic_prompts_used ?? 0);
-
   const fileInputRef = useRef<HTMLInputElement>(null);
   const conversationScrollRef = useRef<HTMLDivElement>(null);
   const followNewMessagesRef = useRef(false);
-
-  useEffect(() => {
-    if (typeof profile?.kritic_prompts_used === 'number') {
-      setPromptsUsed(profile.kritic_prompts_used);
-    }
-  }, [profile?.kritic_prompts_used]);
 
   // Load saved chat history from sessionStorage + Supabase
   useEffect(() => {
     if (!profile?.id) return;
     const storageKey = `kampus_kritic_sessions_${profile.id}`;
-    const usedKey = `kampus_kritic_used_${profile.id}`;
-
-    const localUsed = Number(sessionStorage.getItem(usedKey) || '0');
-    if (localUsed > (profile.kritic_prompts_used || 0)) {
-      setPromptsUsed(localUsed);
-    }
-
     const savedRaw = sessionStorage.getItem(storageKey);
     if (savedRaw) {
       try {
@@ -409,7 +324,7 @@ export default function KampusKritic({
   const handleSend = async () => {
     const textToSend = input.trim();
     if ((!textToSend && pendingImages.length === 0) || sending) return;
-    const inputError=validateKriticPrompt(textToSend,pendingImages.length>0||!!sourcePostId,!!examTopic.trim());
+    const inputError=validateKriticPrompt(textToSend,pendingImages.length>0||!!sourcePostId,!!examTopic.trim() || messages.some(m=>m.role==="assistant"), messages.some(m=>m.role==="assistant"));
     if(inputError){toast({title:'Academic request needed',description:inputError,variant:'destructive'});return;}
 
 
@@ -484,7 +399,9 @@ export default function KampusKritic({
           filePaths: uploadedPaths,
           fileKinds:attachedKinds,
           mode,examTopic:examTopic.trim(),examDate,
-          history: updatedMessages,
+          history: messages.slice(-40).map(({role, content}, index, turns) => ({
+            role, content: content.slice(0, index < turns.length - 12 ? 400 : 3200),
+          })),
           sourcePostId,
           courseCode: profile?.course_code || '',
         }),
@@ -492,12 +409,12 @@ export default function KampusKritic({
 
       const data = await res.json();
       if(!res.ok)throw new Error(data.error || "Kritic could not complete this request.");
+      if (!data.reply?.trim()) throw new Error('Kritic returned an empty reply. Please retry.');
       const assistantMsg: KriticMessage = {
         id: `assistant-${Date.now()}`,
         role: 'assistant',
         content:
-          data.reply ||
-          'Kampus Kritic is currently in development and does not yet source student coursework.',
+          data.reply,
         images: [],
         benchmark_used: data.benchmark_used,
         created_at: new Date().toISOString(),
@@ -506,23 +423,9 @@ export default function KampusKritic({
       const finalMessages = [...updatedMessages, assistantMsg];
       setMessages(finalMessages);
 
-      if (!data.is_preview) {
-        const nextUsed = promptsUsed + 1;
-        setPromptsUsed(nextUsed);
-        if (profile?.id) {
-          sessionStorage.setItem(
-            `kampus_kritic_used_${profile.id}`,
-            String(nextUsed)
-          );
-          await supabase
-            .from('profiles')
-            .update({ kritic_prompts_used: nextUsed })
-            .eq('id', profile.id);
-          if (onProfileUpdate && profile) {
-            onProfileUpdate({ ...profile, kritic_prompts_used: nextUsed });
-          }
-        }
-      }
+      if (data.remaining === 1) toast({ title: 'One question left today', description: 'Use it for the part you most want help with.' });
+      else if (data.remaining === 0) toast({ title: 'Daily allowance used', description: 'You can still read this conversation and your saved revision material.' });
+      else if (data.remaining === 3) toast({ title: 'Three questions left today' });
 
       const existingIdx = sessions.findIndex((s) => s.id === currentSessionId);
       let nextSessions: KriticChatSession[];
@@ -706,8 +609,7 @@ export default function KampusKritic({
         </details>
         <KriticExamIntake mode={mode} onModeChange={setMode} topic={examTopic} onTopicChange={setExamTopic} examDate={examDate} onDateChange={setExamDate} onFiles={handleFilesSelected} uploading={uploadingImage||sending}/>
         <div className="px-4 py-4 flex flex-col gap-4">
-        {/* Explicit Pre-Launch Disclaimer Banner */}
-        <div className="bg-surface border border-pine/40 rounded-2xl p-3.5 flex items-start gap-3">
+        {pendingImages.length > 0 && <div className="bg-surface border border-pine/40 rounded-2xl p-3.5 flex items-start gap-3">
           <AlertCircle className="w-4 h-4 text-pine shrink-0 mt-0.5" />
           <div className="flex flex-col gap-0.5">
             <span className="text-pine text-[11px] font-black uppercase tracking-wider">
@@ -720,7 +622,7 @@ export default function KampusKritic({
               {' '}<a href="https://www.bqa.org.bw/departments-divisions/national-credit-and-qualifications-framework-services-ncqfs" target="_blank" rel="noopener noreferrer" className="text-pine underline">Read BQA guidance</a>.
             </p>
           </div>
-        </div>
+        </div>}
 
         {/* Clean Personalized Intro When Chat Is Empty */}
         {messages.length === 0 && (
@@ -781,7 +683,7 @@ export default function KampusKritic({
               }`}
             >
               <div
-                className={`max-w-[90%] rounded-2xl p-4 flex flex-col gap-2.5 ${
+                className={`min-w-0 break-words max-w-[90%] rounded-2xl p-4 flex flex-col gap-2.5 ${
                   isUser
                     ? 'bg-pine text-black font-medium rounded-tr-sm'
                     : 'bg-surface border border-gray-800 text-white rounded-tl-sm'
@@ -827,7 +729,7 @@ export default function KampusKritic({
                   </div>
                 )}
 
-                {renderFormattedContent(m.content, isUser)}
+                {isUser ? <p className="whitespace-pre-wrap">{m.content}</p> : <KriticAnswer text={m.content}/>}
               </div>
               <span className="text-sage text-[10px] px-1">
                 {isUser ? displayUsername : 'Kampus Kritic'} ·{' '}

@@ -27,11 +27,15 @@ export function isValidKriticCourse(value: unknown): value is string {
     value.trim().length <= 120 && !/[<>\x00-\x1f]/.test(value) &&
     !placeholders.test(value.trim()) && new Set((value.match(/[a-z]/gi) || []).map(c => c.toLowerCase())).size >= 2;
 }
-export function validateKriticPrompt(prompt: string, hasEvidence: boolean, hasTopic = false): string | null {
+export function validateKriticPrompt(prompt: string, hasEvidence: boolean, hasTopic = false, continuation = false): string | null {
   const t = prompt.trim();
   if (!t) return hasEvidence ? null : 'Add your question or attach previous work or lecture material.';
   if (greetings.test(t)) return 'Kritic is for academic help. Try “help me pass”, “quiz me”, or attach your work and say “evaluate”.';
   const normalized = t.toLowerCase().replace(/[!?.:,;]+$/g, '').replace(/\s+/g,' ').trim();
+  if (/^[a-z]{2,5}[ -]?\d{3}$/i.test(t) || /^(?:i.m cooked|i keep failing|i got \d{1,3}%|my exam is tomorrow|idk where to start|i don.t get this|why|again|idk|i don.t know|make it harder|make it easier|explain again|give me another one|another one)$/i.test(normalized)) return null;
+  if (/^(?:thanks?|thank you|ok(?:ay)?|cool|lol)[.! ]*$/i.test(t)) return 'Send your next academic question when you are ready.';
+  if (/^(?:mark my assignment|write my assignment|what should i revise|explain question (?:two|\d+))$/i.test(normalized)) return null;
+  if (continuation && t.length <= 120 && /[\p{L}\p{N}]/u.test(t) && !/^(thanks?|thank you|ok(?:ay)?|cool|lol|(.)\2+)$/i.test(normalized)) return null;
   if (intents.has(normalized)) {
     if (needsEvidence.has(normalized) && !hasEvidence) return 'Attach the work you want evaluated, or describe your academic problem in more detail.';
     if (['quiz me','test me','mock exam','practice questions'].includes(normalized) && !hasEvidence && !hasTopic)
