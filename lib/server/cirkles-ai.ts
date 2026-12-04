@@ -2,7 +2,7 @@ import {isNonIdentifyingNameFlag} from '../moderation';
 
 export type SemanticVerdict={allowed:boolean;category:'clean'|'name_drop'|'coded_doxxing'|'harassment';flagged_phrase:string|null;suggestion:string};
 type Options={apiKey?:string;fetcher?:typeof fetch;reserveAttempt?:(model:string)=>Promise<boolean>;timeoutMs?:number};
-const ALLOWED_MODELS=['gemini-2.5-flash-lite','gemini-3.5-flash-lite' ];
+const ALLOWED_MODELS=['gemini-3.5-flash-lite' ];
 let modelCache:{name:string;until:number}|null=null;
 export function resetCirklesModelCache(){modelCache=null;}
 export async function classifyCirkles(text:string,{apiKey=process.env.GEMINI_API_KEY,fetcher=fetch,reserveAttempt,timeoutMs=3500}:Options={}){

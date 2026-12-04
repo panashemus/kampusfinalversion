@@ -36,3 +36,8 @@ test('Ordinary requests ignore Hydrogen supplied as a model override',async()=>{
  const output=await generateKriticReply({apiKey:'test',primaryModel:'gemini-4-hydrogen',fallbackModels:['gemini-4-hydrogen'],contents:[],systemInstruction:'test',fetcher:async url=>{assert.ok(!url.includes('hydrogen'));return {ok:true,json:async()=>({candidates:[{content:{parts:[{text:'OK'}]}}]})};}});
  assert.ok(!output.model.includes('hydrogen'));
 });
+
+test('Recognises saved UB display name without assigning other universities to UB',()=>{
+ assert.equal(learningContext('MATH111',[],'UB (University of Botswana)').institutional,true);
+ assert.equal(learningContext('MATH111',[],'Unknown').institutional,false);
+});
