@@ -79,7 +79,7 @@ test('server uses the service-only refund RPC on failed generation and retains q
   assert.match(source,/release_failed_kritic_request/);
   assert.match(source,/SUPABASE_SERVICE_ROLE_KEY/);
   assert.match(source,/generateKriticReply/);
-  assert.match(source,/releaseUnsuccessfulReservation\(user\.id, bucket\)/);
+  assert.match(source,/releaseUnsuccessfulReservation\(reserved\.ticket\)/);
 });
 
 test('10 MB files travel through the Gemini Files API rather than the generateContent JSON body',async()=>{
@@ -118,7 +118,7 @@ test('exam quality floor rejects both inadequate responses', async () => {
   await assert.rejects(()=>generateKriticReply({...base,minReplyChars:500,fetcher:async()=>validReply('Too brief for a detailed assessment')}),/All configured academic AI providers failed/);
 });
 
-test('Kritic uses free Hydrogen before both established Gemini fallback models', async () => {
+test('Eligible final turn tries Hydrogen once before Flash recovery', async () => {
   const {selectKriticModels, FREE_KRITIC_MODELS} = require('../lib/kritic-provider.ts');
   assert.deepEqual(
     selectKriticModels('gemini-4-hydrogen', ['gemini-3.6-flash']),
@@ -128,7 +128,7 @@ test('Kritic uses free Hydrogen before both established Gemini fallback models',
   const seen = [];
   const result = await generateKriticReply({
     ...base,
-    primaryModel: 'gemini-4-hydrogen',
+    primaryModel: 'gemini-3.5-flash-lite', finalTrial:true, reserveAttempt:async()=>true,
     fallbackModels: ['gemini-3.6-flash'],
     fetcher: async (url,opts) => {
       seen.push(url);
@@ -137,9 +137,9 @@ test('Kritic uses free Hydrogen before both established Gemini fallback models',
     },
   });
   assert.deepEqual(seen.map(url => url.split('/models/')[1].split(':')[0]), [
-    'gemini-4-hydrogen','gemini-3.6-flash','gemini-2.5-flash-lite',
+    'gemini-4-hydrogen','gemini-3.5-flash-lite','gemini-3.6-flash',
   ]);
-  assert.equal(result.model, 'gemini-2.5-flash-lite');
+  assert.equal(result.model, 'gemini-3.6-flash');
   assert.equal(result.fallbackUsed, true);
   assert.equal(result.multiStepUsed, false);
 });
@@ -155,7 +155,7 @@ test('Carbon and Argon are never selected with the default zero-paid-model polic
     ['gemini-4-argon','gemini-3.6-flash','gemini-2.5-flash-lite'],
   );
   const route = fs.readFileSync(path.resolve(__dirname,'../app/api/kritic-audit/route.ts'),'utf8');
-  assert.match(route,/KRITIC_PAID_MODELS_ENABLED === 'I_ACCEPT_PAID_API_CHARGES'/);
+  assert.match(route,/const allowPaidModels = false/);
   assert.doesNotMatch(route,/process\.env\.OPENAI_API_KEY|api\.openai\.com/);
 });
 
@@ -176,7 +176,7 @@ test('complex coursework first maps evidence, then verifies it in final academic
     },
   });
   assert.equal(calls.length,2);
-  assert.equal(result.model,'gemini-4-hydrogen');
+  assert.equal(result.model,'gemini-3.6-flash');
   assert.equal(result.fallbackUsed,false);
   assert.equal(result.multiStepUsed,true);
   const planning=JSON.parse(calls[0].options.body);
@@ -236,7 +236,7 @@ test('2.5-model requests use thinkingBudget, not unsupported thinkingLevel', asy
 
 test('route disables extra model pass unless explicitly enabled and defaults away from Hydrogen',()=>{
  const route=fs.readFileSync(path.resolve(__dirname,'../app/api/kritic-audit/route.ts'),'utf8');
- assert.match(route,/KRITIC_EVIDENCE_PASS_ENABLED === 'true'/);
+ assert.match(route,/multiStep:false/);
  assert.match(route,/quickAnswer \? 'gemini-3.5-flash-lite' : 'gemini-3.8-flash'/);
  assert.match(route,/Answer the actual question directly/);
  assert.doesNotMatch(route,/process\.env\.OPENAI_API_KEY/);
@@ -245,9 +245,9 @@ test('route disables extra model pass unless explicitly enabled and defaults awa
 test('model-status questions return a truthful no-quota fast path without the provider',()=>{
  const route=fs.readFileSync(path.resolve(__dirname,'../app/api/kritic-audit/route.ts'),'utf8');
  assert.match(route,/modelStatusQuestion/);
- assert.match(route,/Hydrogen is temporarily not the default/);
+ assert.match(route,/final daily question may qualify/);
  assert.match(route,/is_preview: true, \/\/ informational system reply/);
  const statusIndex=route.indexOf('if (modelStatusQuestion)');
- const quotaIndex=route.indexOf("db.rpc('reserve_kritic_request')");
+ const quotaIndex=route.indexOf("db.rpc('reserve_kritic_request_v2')");
  assert.ok(statusIndex > 0 && statusIndex < quotaIndex);
 });

@@ -26,12 +26,12 @@ export function validateKriticInput(raw:unknown):KriticInput {
   if(examDate&&!Number.isFinite(Date.parse(examDate)))throw new Error('Invalid exam date.');
   const rawHistory=b.history??[];
   if(!Array.isArray(rawHistory)||rawHistory.length>100)throw new Error('Conversation history is too long.');
-  const history=rawHistory.slice(-6).map(m=>{
+  const history=rawHistory.slice(-40).map((m,index,turns)=>{
     if(!m||typeof m!=='object'||!['user','assistant'].includes(m.role)||typeof m.content!=='string'||m.content.length>12000)throw new Error('Invalid conversation history.');
-    return {role:m.role as 'user'|'assistant',content:m.content.slice(0,4000)};
+    return {role:m.role as 'user'|'assistant',content:m.content.slice(0,index < turns.length-12 ? 400 : 3200)};
   });
   if(b.sourcePostId!==undefined&&(typeof b.sourcePostId!=='string'||!UUID.test(b.sourcePostId)))throw new Error('Invalid discussion reference.');
-  const promptError=validateKriticPrompt(b.promptText,images.length+filePaths.length>0||!!b.sourcePostId,!!examTopic.trim());
+  const promptError=validateKriticPrompt(b.promptText,images.length+filePaths.length>0||!!b.sourcePostId,!!examTopic.trim() || history.some(m=>m.role==="assistant"), history.some(m=>m.role==="assistant"));
   if(promptError)throw new Error(promptError);
   return {promptText:b.promptText.trim(),images,filePaths,fileKinds:kinds as KriticFileKind[],mode,examTopic:examTopic.trim(),examDate,history,sourcePostId:b.sourcePostId as string|undefined};
 }

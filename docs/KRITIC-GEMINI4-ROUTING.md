@@ -1,25 +1,21 @@
-# Kritic emergency reliability hotfix — 17 November 2026
+# Kritic academic routing
 
-## Incident
-Vercel Production logs confirmed `gemini-4-hydrogen` timeouts and HTTP 503 errors, plus repeated HTTP 503 errors on `gemini-3.6-flash` and intermittent 503/timeouts on `gemini-3.5-flash-lite`. The old Hydrogen-first flow could take nearly a minute and fail. The database's request-quota refund RPC rejected server-side releases due to an unreliable role-claim guard.
+## Production policy
 
-## Current default routing
-- **Short conversational questions:** `gemini-3.5-flash-lite`, then `gemini-2.5-flash-lite`, then `gemini-3.8-flash`. Use shorter per-model timeouts, low thinking and constrained response length.
-- **Substantial tasks and attachments:** `gemini-3.8-flash`, then `gemini-2.5-flash`, then `gemini-3.5-flash-lite`. Keep Botswana-specific rubric and BQA context, with larger response budgets but bounded request time.
-- Google's older 2.5 models may not be available to new projects. Provider 404/429/503 will fall through, not get mistaken for actual student feedback. No guaranteed availability during upstream outages.
-- **Hydrogen** remains a selectable model ID, but is not the default during the ongoing instability. Argon and Carbon remain disabled unless explicitly opted into paid API use. No OpenAI API calls, and never use the key pasted into chat.
-- **Extra evidence-inventory model pass is OFF by default.** Enable only with `KRITIC_EVIDENCE_PASS_ENABLED=true` after monitoring latency, billing and reliability.
-- **Provider-status FAQs** are answered locally without consuming a quota reservation, with accurate statements about adaptive routing.
+A verified student receives up to 20 academic interactions per UTC day, subject to the shared 100-interaction daily site budget. Clarification about the provider is local. The database issues a reservation before generation. When every model fails, the server refunds that reservation. Model failures still consume provider attempts. Existing answers remain readable after the budget closes.
 
-## Technical safeguards
-- Gemini 2.5 models use `thinkingBudget` rather than unsupported `thinkingLevel`. 
-- Server-side Supabase auth and student course requirement remain mandatory for academic review; document uploads and clean-up unchanged.
-- On provider failure, return a clear error, do not fabricate a critique, and attempt a backend-only quota refund.
-- Supabase migration `kritic_secure_refund_grants_20261117` removed the optional JWT-claim guard while preserving EXECUTE **only** for `service_role` (both `anon` and `authenticated` forbidden). Two historically failed requests for the owner's authenticated account were refunded after verifying logs and usage counts, reducing today's used count from 3 to 1.
-- Production keys are server-side. `KRITIC_PRIMARY_MODEL` may override the first model, but not whitelist restrictions. The legacy `KRITIC_MODEL` environment setting is retained in Vercel but no longer drives the adaptive default. The override should remain **unset**.
+Ordinary tutoring starts with Gemini 3.5 Flash-Lite. Substantial requests and final-turn consolidation prefer 3.8 Flash. Fallbacks use the permitted Lite or Flash models with the same history and evidence. The production route disables paid models, Search grounding and the optional evidence pass. Cirkles classification and Kritic reserve generation capacity in the same database before contacting a model. Cirkles keeps a deterministic moderation fallback.
 
-## Validation
-Run `pnpm test`, `pnpm typecheck`, `pnpm lint` and `pnpm build` before deployment. Verify preview and production routes. Observe server logs for 502s, upstream 503s, failed refund attempts, and actual latency over time. Unit tests with mock fetch validate routing logic, **not** live Google availability; a real API smoke test was deliberately not made without verifying the Google project's billing state.
+## Hydrogen
 
-## Rollback
-If the new route fails, restore the previous commit or set an approved `KRITIC_PRIMARY_MODEL` and redeploy. Never silently enable a paid model.
+The trial defaults off. Only an atomic final reservation, eligible input, available rolling allowance and both server-side approvals can reach Hydrogen. The trial caps are four attempts per rolling minute and fifteen per rolling day. Input is conservatively bounded, media is excluded from the trial, thinking is LOW and there is one Hydrogen attempt. Do not set the approval flags without confirming the deployed key's project, billing status and a controlled rollout. Revert the flag and redeploy to stop the trial.
+
+## Knowledge release
+
+The private pack repository contains original teaching activities. The server reads its compact JSON from the sensitive production setting KRITIC_ACADEMIC_PACKS. Ordinary previews run on test fixtures or general subject guidance. The public repository contains retrieval code and synthetic fixtures. Keep original documents, private submissions and identity-bearing manifests outside both repositories. Current institutional coverage is narrow. Historical UB outlines must never be presented as a current syllabus or official rubric.
+
+## Operations
+
+Run pnpm test, pnpm typecheck, pnpm lint, pnpm build, pnpm run test:db and node tests/kritic-budget.database.mjs. To exercise the route live, use a verified operator account and ordinary synthetic coursework. The optional smoke script uses KRITIC_SMOKE_STUDENT_TOKEN and never logs it. Review provider attempts by model and feature in the admin dashboard. Vercel function logs carry routing outcome and latency without prompt contents. Raw provider counts are distinct from completed student requests.
+
+Rollback by restoring the preceding production deployment and reverting the application release. Keep the additive database migration in place during rollback because the earlier RPCs still work. Do not delete reservation data or reset counters. Restore a previous reviewed private pack version and redeploy to roll back only the teaching content.

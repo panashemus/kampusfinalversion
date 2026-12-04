@@ -45,7 +45,10 @@ export async function submitCirkles(req:Request,kind:SubmissionKind){
   let result=moderateText(payload.text);let mode='deterministic';
   if(result.allowed){
    const {data:aiBudget}=await admin.rpc('cirkles_reserve_ai');
-   const semantic=aiBudget?await classifyCirkles(payload.text):{verdict:null,mode:'deterministic_fallback'};mode=semantic.mode;
+   const semantic=aiBudget?await classifyCirkles(payload.text,{reserveAttempt:async model=>{
+     const {data,error}=await admin.rpc('reserve_gemini_attempt',{p_model:model,p_feature:'cirkles',p_input:4096+Buffer.byteLength(payload.text)});
+     return !error && data===true;
+   }}):{verdict:null,mode:'deterministic_fallback'};mode=semantic.mode;
    if(semantic.verdict&&!semantic.verdict.allowed){
     const phrase=semantic.verdict.flagged_phrase;const start=phrase?payload.text.indexOf(phrase):-1;
     const matches:ModerationMatch[]=start>=0?[{start,end:start+phrase!.length,layer:'semantic',rule:semantic.verdict.category}]:[];

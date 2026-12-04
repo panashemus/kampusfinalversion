@@ -28,6 +28,7 @@ export type KriticGeneration = {
   multiStepUsed: boolean;
 };
 type GeminiResponse = {
+  usageMetadata?: {promptTokenCount?:number; candidatesTokenCount?:number};
   candidates?: Array<{
     finishReason?: string;
     content?: { parts?: Array<{ text?: string; thought?: boolean }> };
@@ -43,6 +44,8 @@ export type KriticGenerationOptions = {
   greeting?: boolean;
   quickAnswer?: boolean;
   multiStep?: boolean;
+  finalTrial?: boolean;
+  reserveAttempt?: (model:string)=>Promise<boolean>;
   deadlineAt?: number;
   minReplyChars?: number;
   fetcher?: typeof fetch;
@@ -74,7 +77,7 @@ function visibleGoogleText(payload: GeminiResponse): string {
     ?.filter((part): part is { text: string; thought?: boolean } =>
       typeof part.text === 'string' && part.thought !== true)
     .map(part => part.text)
-    .join('\n')
+    .join('')
     .trim() || '';
 }
 
@@ -124,7 +127,7 @@ async function attemptGemini({
     }
     const result = await response.json() as GeminiResponse;
     const reply = visibleGoogleText(result);
-    if (!reply) {
+    if (!reply || (result.candidates?.[0]?.finishReason && result.candidates[0].finishReason !== 'STOP')) {
       logger('provider_empty', model, result.candidates?.[0]?.finishReason || 'unknown');
       return null;
     }
@@ -132,6 +135,9 @@ async function attemptGemini({
       logger('provider_too_short', model, String(reply.length));
       return null;
     }
+    const usage = result.usageMetadata;
+    if (Number.isSafeInteger(usage?.promptTokenCount) && Number.isSafeInteger(usage?.candidatesTokenCount))
+      logger('provider_tokens', model, String(usage?.promptTokenCount) + '/' + String(usage?.candidatesTokenCount));
     return reply;
   } catch (error) {
     logger('provider_transport', model, error instanceof Error ? error.name : 'unknown');
@@ -150,13 +156,14 @@ async function attemptGemini({
 export async function generateKriticReply({
   apiKey, primaryModel, fallbackModels = [], allowPaidModels = false,
   systemInstruction, contents, greeting = false, quickAnswer = false, multiStep = false,
-  deadlineAt = Date.now() + 50_000, minReplyChars = 0,
+  finalTrial = false, reserveAttempt, deadlineAt = Date.now() + 50_000, minReplyChars = 0,
   fetcher = fetch, logger = () => {},
 }: KriticGenerationOptions): Promise<KriticGeneration> {
-  const models = selectKriticModels(primaryModel, fallbackModels, allowPaidModels);
+  const models = selectKriticModels(primaryModel, fallbackModels, allowPaidModels).filter(m=>m!=='gemini-4-hydrogen');
+  if (finalTrial && reserveAttempt) models.unshift('gemini-4-hydrogen');
   let evidenceMap: string | null = null;
   // Never run a second model pass on a greeting or when the request is near its deadline.
-  if (multiStep && !greeting && deadlineAt - Date.now() >= 38_000) {
+  if (multiStep && !reserveAttempt && !finalTrial && !greeting && deadlineAt - Date.now() >= 38_000) {
     const planningModel = models[0];
     evidenceMap = await attemptGemini({
       model: planningModel, apiKey, fetcher, logger,
@@ -187,6 +194,11 @@ export async function generateKriticReply({
     const model = models[index];
     const remaining = deadlineAt - Date.now();
     if (remaining < 2_500) break;
+    if (reserveAttempt) {
+      try {
+        if (!await reserveAttempt(model)) { logger('capacity_skipped',model,'unavailable'); continue; }
+      } catch { logger('capacity_skipped',model,'ledger unavailable'); continue; }
+    }
     const fallback = index > 0;
     const lite = model.includes('flash-lite');
     // Keep a small share of the remaining deadline for each recovery model.
@@ -199,8 +211,8 @@ export async function generateKriticReply({
     );
     const reply = await attemptGemini({
       model, apiKey, systemInstruction, contents: finalContents, fetcher, logger,
-      timeoutMs, minReplyChars, quickAnswer,
-      thinkingLevel: greeting || lite || quickAnswer ? 'low' : 'medium',
+      timeoutMs: model==='gemini-4-hydrogen' ? Math.min(8000,timeoutMs) : timeoutMs, minReplyChars, quickAnswer,
+      thinkingLevel: model==='gemini-4-hydrogen' || greeting || lite || quickAnswer ? 'low' : 'medium',
       maxOutputTokens: greeting ? 512 : quickAnswer ? 1300 : lite ? 4096 : 6144,
     });
     if (reply) {
