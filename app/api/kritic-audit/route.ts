@@ -7,6 +7,7 @@ import { buildBotswanaKriticInstruction, buildExamRescueInstruction } from '@/li
 import { generateKriticReply, selectKriticModels, type GeminiContent } from '@/lib/kritic-provider';
 import { uploadPrivateKriticFile, deletePrivateKriticFiles } from '@/lib/kritic-files';
 import { extractKriticDocument } from '@/lib/kritic-document-extract';
+import { getKriticModuleReference } from '@/lib/kritic-module-reference';
 
 export const runtime = 'nodejs';
 export const maxDuration = 60;
@@ -104,6 +105,14 @@ export async function POST(req: Request) {
     const parts: Array<Record<string, unknown>> = [
       { text: input.promptText || (input.mode === 'exam_rescue' ? 'Evaluate the uploaded academic material and prepare a grounded exam revision plan.' : 'Review the attached coursework, its reasoning, evidence, structure and correctness.') },
     ];
+    const moduleReference = getKriticModuleReference([input.examTopic, input.promptText].filter(Boolean).join('\n'));
+    if (moduleReference) {
+      parts.push({ text: [
+        `Optional Kritic study cues for ${moduleReference.module}. These are general guidance, not official marking criteria or predictions.`,
+        ...moduleReference.cues,
+        'Apply these cues only if relevant to the question. Prioritize any applicable rubric supplied by the student.',
+      ].join('\n') });
+    }
     if (input.mode === 'exam_rescue') parts.push({ text: [
       'EXAM RESCUE CONTEXT. Student-declared module/topic: ' + (input.examTopic || 'not specified') + '.',
       'Exam date: ' + (input.examDate || 'not specified') + '.',
@@ -238,7 +247,7 @@ export async function POST(req: Request) {
       if (fallbackUsed) console.info('[Kritic provider] Recovery model succeeded.');
       return NextResponse.json({
         reply,
-        benchmark_used: input.mode === 'exam_rescue' ? 'Exam Rescue · Evidence-informed · No grade guarantees' : multiStepUsed ? 'Evidence-mapped review · Botswana academic guidance · Not official grading' : 'BQA-informed academic guidance · Not official grading',
+        benchmark_used: moduleReference ? `${moduleReference.module} study guidance · Not official grading` : input.mode === 'exam_rescue' ? 'Exam Rescue · Evidence-informed · No grade guarantees' : multiStepUsed ? 'Evidence-mapped review · Botswana academic guidance · Not official grading' : 'BQA-informed academic guidance · Not official grading',
         is_preview: false,
       }, { headers: { 'Cache-Control': 'no-store' } });
     } catch {

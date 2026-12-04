@@ -693,6 +693,17 @@ export default function KampusKritic({
           into overlapping nested scroll areas on smaller screens. */}
       <div ref={conversationScrollRef} aria-label="Kritic study materials and conversation" className="flex-1 min-h-0 overflow-y-auto overscroll-y-contain no-scrollbar">
         {sourcePostId&&<div className="p-4 border-b border-gray-800 text-sm"><button className="text-pine min-h-11" onClick={()=>onReturnToSource?.(sourcePostId)}>← Return to the original discussion</button><p className="text-sage">Review the question before sending. Your critique stays private.</p>{sourceError&&<p role="alert" className="text-red-300">{sourceError}</p>}</div>}
+        <details className="mx-4 mt-3 rounded-xl border border-gray-800 bg-surface text-sm">
+          <summary className="flex min-h-11 cursor-pointer items-center gap-2 px-3 font-semibold text-pine focus-visible:outline focus-visible:outline-2 focus-visible:outline-pine">
+            <BookOpen className="h-4 w-4 shrink-0" aria-hidden="true" />
+            How to use Kritic <span className="ml-auto text-sage" aria-hidden="true">⌄</span>
+          </summary>
+          <ol className="list-decimal space-y-2 px-4 pb-4 pl-8 text-sage">
+            <li>Type a question or paste the work you want feedback on. Add the module code and topic if you know them, for example <strong className="text-white">CHE101: limiting reagents</strong>.</li>
+            <li>Attach your work or rubric if it helps. Preparing for an exam? Choose <strong className="text-white">Exam Rescue</strong> to get a revision plan.</li>
+            <li>Send one request. Use the feedback to make revisions and check marking advice against your lecturer’s rubric.</li>
+          </ol>
+        </details>
         <KriticExamIntake mode={mode} onModeChange={setMode} topic={examTopic} onTopicChange={setExamTopic} examDate={examDate} onDateChange={setExamDate} onFiles={handleFilesSelected} uploading={uploadingImage||sending}/>
         <div className="px-4 py-4 flex flex-col gap-4">
         {/* Explicit Pre-Launch Disclaimer Banner */}
@@ -700,12 +711,12 @@ export default function KampusKritic({
           <AlertCircle className="w-4 h-4 text-pine shrink-0 mt-0.5" />
           <div className="flex flex-col gap-0.5">
             <span className="text-pine text-[11px] font-black uppercase tracking-wider">
-              Botswana-Aligned Feedback — Benchmark Archive Coming Later
+              Academic feedback
             </span>
             <p className="text-sage text-xs leading-relaxed">
               Kritic uses public BQA assessment principles to guide detailed feedback for{' '}
               <strong className="text-white">{profile?.course_code || 'your programme'}</strong>.
-              Your lecturer&apos;s rubric takes priority. Contributed student exemplars are not yet integrated, and Kritic is not an official marker.
+              Kritic adds module study cues when available. Your lecturer&apos;s rubric takes priority.
               {' '}<a href="https://www.bqa.org.bw/departments-divisions/national-credit-and-qualifications-framework-services-ncqfs" target="_blank" rel="noopener noreferrer" className="text-pine underline">Read BQA guidance</a>.
             </p>
           </div>
