@@ -211,7 +211,7 @@ export async function generateKriticReply({
     );
     const reply = await attemptGemini({
       model, apiKey, systemInstruction, contents: finalContents, fetcher, logger,
-      timeoutMs: model==='gemini-4-hydrogen' ? Math.min(8000,timeoutMs) : timeoutMs, minReplyChars, quickAnswer,
+      timeoutMs: model==='gemini-4-hydrogen' ? Math.min(30_000, Math.max(1, deadlineAt - Date.now() - 12_000)) : timeoutMs, minReplyChars, quickAnswer,
       thinkingLevel: model==='gemini-4-hydrogen' || greeting || lite || quickAnswer ? 'low' : 'medium',
       maxOutputTokens: greeting ? 512 : quickAnswer ? 1300 : lite ? 4096 : 6144,
     });

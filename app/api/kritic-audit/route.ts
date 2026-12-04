@@ -228,7 +228,7 @@ export async function POST(req: Request) {
           const {data,error}=await admin.rpc('reserve_gemini_attempt',{p_model:modelName,p_feature:'kritic',p_input:hasMedia?200000:inputBound});
           return !error && data===true;
         },
-        deadlineAt: startedAt + (quickAnswer && reserved.remaining!==0 ? 27_000 : 44_000),
+        deadlineAt: startedAt + (trial ? 55_000 : quickAnswer && reserved.remaining!==0 ? 27_000 : 44_000),
         systemInstruction:instruction,
         contents,
         greeting: false, // Greetings are rejected before quota reservation.

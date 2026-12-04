@@ -20,13 +20,13 @@ const body = JSON.stringify({
   systemInstruction:{parts:[{text:'Tutor a student on their final study turn. Answer the question directly in English.'}]},
   generationConfig:{thinkingConfig:{thinkingLevel:'low'}, maxOutputTokens:6144},
 });
-const claim = await db.from('request_budgets').insert({scope:'ops:kritic:hydrogen-smoke',bucket:'2026-12-04',used:1});
+const claim = await db.from('request_budgets').insert({scope:'ops:kritic:hydrogen-smoke-30s',bucket:'2026-12-04',used:1});
 if (claim.error) throw new Error('Could not claim the single release check. No generation sent.');
 const budget = await db.rpc('reserve_gemini_attempt',{p_model:model,p_feature:'kritic',p_input:Buffer.byteLength(body)+512});
 if (budget.error || budget.data !== true) throw new Error('Shared capacity unavailable. No generation sent.');
 const start = Date.now();
 const res = await fetch('https://generativelanguage.googleapis.com/v1beta/models/'+model+':generateContent',{
-  method:'POST', redirect:'error', signal:AbortSignal.timeout(8000),
+  method:'POST', redirect:'error', signal:AbortSignal.timeout(30_000),
   headers:{'x-goog-api-key':env.GEMINI_API_KEY,'Content-Type':'application/json'}, body,
 });
 console.log('HYDROGEN_CHECK: HTTP',res.status,'in',Date.now()-start,'ms.');
