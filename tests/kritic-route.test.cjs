@@ -62,4 +62,23 @@ test('A verified student receives contextual teaching through the application ro
   assert.equal(refunds,2, 'The owner never refunds units from the student pool');
   assert.equal(attempts.length,calls.length);
   assert.ok(attempts.every(model=>!model.includes('hydrogen')));
+  fail=false;
+  process.env.KRITIC_HYDROGEN_TRIAL_ENABLED='true';
+  process.env.KRITIC_VERIFIED_FREE_PROJECT='gen-lang-client-0200868167';
+  process.env.KRITIC_KAMPUS_KEY_SHA256=require('node:crypto').createHash('sha256').update('test-only').digest('hex');
+  for (remaining=19; remaining>=1; remaining--) {
+    assert.equal((await send()).status,200);
+    assert.doesNotMatch(calls.at(-1).url,/hydrogen/);
+  }
+  remaining=0;
+  assert.equal((await send()).status,200);
+  assert.match(calls.at(-1).url,/gemini-4-hydrogen/);
+  assert.equal(calls.at(-1).body.generationConfig.thinkingConfig.thinkingLevel,'low');
+  remaining=null;
+  assert.equal((await send()).status,200);
+  assert.doesNotMatch(calls.at(-1).url,/hydrogen/);
+  remaining=0;
+  process.env.GEMINI_API_KEY='different-project-fixture';
+  assert.equal((await send()).status,200);
+  assert.match(calls.at(-1).url,/gemini-3.8-flash/);
 });
