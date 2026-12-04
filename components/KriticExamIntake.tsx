@@ -4,6 +4,7 @@ import {FileCheck2, BookOpenText, ShieldAlert, GraduationCap} from 'lucide-react
 import type {KriticMode,KriticFileKind} from '@/lib/kritic-intake';
 
 type Props={
+  unlimited:boolean;
   mode:KriticMode;onModeChange:(value:KriticMode)=>void;
   topic:string;onTopicChange:(value:string)=>void;
   examDate:string;onDateChange:(value:string)=>void;
@@ -11,7 +12,7 @@ type Props={
   uploading:boolean;
 };
 const accept='.pdf,.docx,.doc,.txt,.jpg,.jpeg,.png,.webp';
-export default function KriticExamIntake({mode,onModeChange,topic,onTopicChange,examDate,onDateChange,onFiles,uploading}:Props){
+export default function KriticExamIntake({unlimited,mode,onModeChange,topic,onTopicChange,examDate,onDateChange,onFiles,uploading}:Props){
   const markedRef=useRef<HTMLInputElement>(null);
   const notesRef=useRef<HTMLInputElement>(null);
   return <section aria-label="Kritic study options" className="border-b border-gray-800 p-3.5 sm:p-4 space-y-3">
@@ -60,6 +61,6 @@ export default function KriticExamIntake({mode,onModeChange,topic,onTopicChange,
         <p className="text-[11px] leading-relaxed text-sage">4 files maximum; 10 MB per file, 25 MB combined. Files are processed by Google Gemini AI. Remove student numbers, names and other personal details before uploading. <strong className="text-white">This is a study aid, not official marking. It cannot predict your exam or guarantee a pass.</strong></p>
       </div>
     </div>:<p className="text-xs leading-relaxed text-sage">Review drafts, rubrics, calculations or citations. Upload coursework in the composer below. Feedback is independent, not a lecturer&apos;s official grade.</p>}
-    <p className="text-[11px] text-sage">20 requests per student per UTC day, subject to shared daily capacity. Greetings and empty prompts are rejected before AI usage.</p>
+    <p className="text-xs text-sage">{unlimited ? 'Owner account · No daily Kritic request limit. AI availability depends on provider capacity.' : '20 requests per student per UTC day, subject to shared daily capacity. Greetings and empty prompts are rejected before AI usage.'}</p>
   </section>;
 }

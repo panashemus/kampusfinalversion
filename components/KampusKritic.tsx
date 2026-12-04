@@ -114,6 +114,15 @@ export default function KampusKritic({
   const [pendingNames,setPendingNames]=useState<string[]>([]);
   const [uploadingImage, setUploadingImage] = useState(false);
   const [sending, setSending] = useState(false);
+  const [unlimitedOwnerId, setUnlimitedOwnerId] = useState<string | null>(null);
+  useEffect(() => {
+    if (!profile?.id || !profile.is_admin) return;
+    let active = true;
+    supabase.rpc('has_unlimited_kritic_requests').then(({data}) => {
+      if (active) setUnlimitedOwnerId(data === true ? profile.id : null);
+    });
+    return () => { active = false; };
+  }, [profile?.id, profile?.is_admin]);
 
   // Free to use with server-enforced daily and platform-wide AI budgets.
   const fileInputRef = useRef<HTMLInputElement>(null);
@@ -607,7 +616,7 @@ export default function KampusKritic({
             <li>Send one request. Use the feedback to make revisions and check marking advice against your lecturer’s rubric.</li>
           </ol>
         </details>
-        <KriticExamIntake mode={mode} onModeChange={setMode} topic={examTopic} onTopicChange={setExamTopic} examDate={examDate} onDateChange={setExamDate} onFiles={handleFilesSelected} uploading={uploadingImage||sending}/>
+        <KriticExamIntake unlimited={Boolean(profile?.is_admin && unlimitedOwnerId === profile.id)} mode={mode} onModeChange={setMode} topic={examTopic} onTopicChange={setExamTopic} examDate={examDate} onDateChange={setExamDate} onFiles={handleFilesSelected} uploading={uploadingImage||sending}/>
         <div className="px-4 py-4 flex flex-col gap-4">
         {pendingImages.length > 0 && <div className="bg-surface border border-pine/40 rounded-2xl p-3.5 flex items-start gap-3">
           <AlertCircle className="w-4 h-4 text-pine shrink-0 mt-0.5" />

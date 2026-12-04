@@ -15,7 +15,7 @@ test('A verified student receives contextual teaching through the application ro
   let remaining=19, fail=false, refunds=0;
   const attempts=[];
   const db = {from:()=>({select:()=>({eq:()=>({single:async()=>({data:profile})})})}),
-    rpc: async()=>({data:{ticket:'synthetic',remaining,final:remaining===0}})};
+    rpc: async()=>({data:{ticket:remaining===null ? null : 'synthetic',remaining,final:remaining===0}})};
   const admin = {rpc:async(name,params)=>{
     if (name==='release_failed_kritic_request_v2') refunds++;
     else { assert.equal(name,'reserve_gemini_attempt'); attempts.push(params.p_model); }
@@ -57,6 +57,9 @@ test('A verified student receives contextual teaching through the application ro
   assert.equal(hint.status,200);
   assert.match((await hint.json()).benchmark_used,/Saved tutor hint/);
   assert.equal(refunds,2);
+  remaining=null;
+  assert.equal((await send()).status,200);
+  assert.equal(refunds,2, 'The owner never refunds units from the student pool');
   assert.equal(attempts.length,calls.length);
   assert.ok(attempts.every(model=>!model.includes('hydrogen')));
 });

@@ -248,6 +248,6 @@ test('model-status questions return a truthful no-quota fast path without the pr
  assert.match(route,/final daily question may qualify/);
  assert.match(route,/is_preview: true, \/\/ informational system reply/);
  const statusIndex=route.indexOf('if (modelStatusQuestion)');
- const quotaIndex=route.indexOf("db.rpc('reserve_kritic_request_v2')");
+ const quotaIndex=route.indexOf("db.rpc('reserve_kritic_request_v3')");
  assert.ok(statusIndex > 0 && statusIndex < quotaIndex);
 });

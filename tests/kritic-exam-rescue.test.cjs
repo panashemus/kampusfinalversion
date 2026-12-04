@@ -53,7 +53,7 @@ test('exam intake preserves roles, validates optional date, and enforces four at
 test('server checks verified student and course before reserving or uploading',()=>{
   const courseIndex=route.indexOf('if (!isValidKriticCourse(profile.course_code))');
   const uploadIndex=route.indexOf('admin.storage.from');
-  const reserveIndex=route.indexOf("rpc('reserve_kritic_request_v2')");
+  const reserveIndex=route.indexOf("rpc('reserve_kritic_request_v3')");
   assert.ok(courseIndex>0 && courseIndex<uploadIndex && courseIndex<reserveIndex);
   assert.match(route,/buildExamRescueInstruction/);
   assert.match(route,/kindLabel\(privateFiles\[index\]\.kind\)/);
