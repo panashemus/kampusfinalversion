@@ -30,7 +30,7 @@ test('A verified student receives contextual teaching through the application ro
   process.env.NEXT_PUBLIC_SUPABASE_URL='https://example.test';
   process.env.SUPABASE_SERVICE_ROLE_KEY='mocked-in-process';
   process.env.GEMINI_API_KEY='test-only';
-  process.env.KRITIC_ACADEMIC_PACKS ||= JSON.stringify({MAT111:{topics:'algebra',task:'Factor x² − 7x + 12',hint:'factor pairs',check:'multiply',historical:'Historical UB outlines'}});
+  process.env.KRITIC_ACADEMIC_PACKS ||= JSON.stringify({MAT111:{topics:'algebra',task:'Factor x² − 7x + 12 = 0.',hint:'factor pairs',check:'multiply',historical:'Historical UB outlines'}});
   const {POST}=require('../app/api/kritic-audit/route.ts');
   const calls=[];
   t.mock.method(global,'fetch',async(url,opts)=>{
@@ -51,6 +51,12 @@ test('A verified student receives contextual teaching through the application ro
   fail=true;
   assert.equal((await send()).status,502);
   assert.equal(refunds,1);
+  remaining=17;
+  history[1].content='Factor x² − 7x + 12 = 0.';
+  const hint=await send();
+  assert.equal(hint.status,200);
+  assert.match((await hint.json()).benchmark_used,/Saved tutor hint/);
+  assert.equal(refunds,2);
   assert.equal(attempts.length,calls.length);
   assert.ok(attempts.every(model=>!model.includes('hydrogen')));
 });

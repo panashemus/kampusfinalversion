@@ -106,7 +106,7 @@ export default function KampusKritic({
   const [sourceError,setSourceError]=useState('');
   useEffect(()=>{if(!sourcePostId)return;const controller=new AbortController();setSourceError('');
   (async()=>{try{const res=await fetch('/api/interconnect/source?post='+sourcePostId,{headers:await authHeaders(),signal:controller.signal});const body=await res.json();if(!res.ok)throw new Error(body.error);setInput(body.text);setActiveSessionId(null);setMessages([]);}catch(e){if(!controller.signal.aborted)setSourceError(e instanceof Error?e.message:'Source unavailable.');}})();return()=>controller.abort();},[sourcePostId]);
-  const [mode,setMode]=useState<KriticMode>(sourcePostId?'coursework_review':'exam_rescue');
+  const [mode,setMode]=useState<KriticMode>('coursework_review');
   const [examTopic,setExamTopic]=useState('');
   const [examDate,setExamDate]=useState('');
   const [pendingImages, setPendingImages] = useState<string[]>([]);
@@ -833,7 +833,7 @@ export default function KampusKritic({
 
             rows={1}
             placeholder={
-              mode==='exam_rescue' ? 'Ask for a revision plan, exam practice, or evaluation…' : 'Message Kritic or attach your assignment…'
+              mode==='exam_rescue' ? 'Ask for a revision plan, exam practice, or evaluation…' : 'Ask Kritic a question or attach your work…'
             }
             className="flex-1 h-11 max-h-24 rounded-xl bg-ink border border-gray-800 px-3.5 py-3 text-white placeholder:text-sage/60 text-xs outline-none focus:border-pine transition-colors resize-none overflow-hidden no-scrollbar"
           />
