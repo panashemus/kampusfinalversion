@@ -191,7 +191,7 @@
       "academic_period": "2021/22",
       "finding_type": "course_structure",
       "research_question": "Who qualifies for ICT121/ICT122 exemption and what deadline applies?",
-      "conclusion": "Students with >=70% in BGCSE/GCSE/GCE Computer Studies or ICT, full 7-module ICDL certification (excluding AutoCAD), returning UB students within 5 years who passed ICT121/122, or approved university transfers may apply for exemption by submitting a request letter and certified documents to the Computer Science HOD strictly during the registration window.",
+      "conclusion": "The archived UB ICT guide lists application routes during registration for qualifying school results of at least 70%, seven-module ICDL credentials, returning students within five years who passed both ICT121 and ICT122, eligible interfaculty transfers and documented equivalent university courses. It specifies a letter to the Computer Science HOD with certified evidence. Check the current rules and deadline with UB.",
       "supporting_evidence": "Page 3 of the 2021/22 UB Computer Science outline lists all five eligibility criteria, required certified attachments (certificate, transcript/outline, UB ID, admission letter), and stresses that no requests are accepted after registration closes.",
       "counterevidence": "Online uncertified result downloads are explicitly rejected, and partial ICDL or AutoCAD-only certificates do not qualify.",
       "uncertainties": "Office room numbers or online submission portals may update between academic years; students should verify current HOD submission instructions during registration week.",
@@ -207,11 +207,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-ICT121-005",
@@ -269,7 +270,7 @@
       "academic_period": "2009-2021/22",
       "finding_type": "misconception",
       "research_question": "What key distinction between the Internet, the World Wide Web, browsers, URLs, and protocols is tested in ICT121?",
-      "conclusion": "The Internet is the global physical and wireless infrastructure of interconnected networks communicating via TCP/IP and unique IP addresses, whereas the World Wide Web (WWW) is just one multimedia application running on top of the Internet using browsers, URLs (protocol + domain name), hyperlinks, and HTTP.",
+      "conclusion": "The Internet is the global physical and wireless infrastructure of interconnected networks communicating via TCP/IP and unique IP addresses, whereas the World Wide Web (WWW) is just one multimedia application running on top of the Internet using browsers, URLs (for an HTTPS example, scheme and host; a host can be an IP address), hyperlinks, and HTTP.",
       "supporting_evidence": "ICT121 Internet lecture slides explicitly include a dedicated section contrasting WWW vs Internet, listing email, chat, and WWW as separate Internet applications; archived MCQ Q64 directly tests HTTP as a set of rules between web clients and servers.",
       "counterevidence": "Everyday speech uses 'Internet' and 'Web' interchangeably, which reinforces the exam error of picking WWW as the network infrastructure itself.",
       "uncertainties": "Modern webmail runs inside browsers, causing some students to forget that email itself is an Internet service distinct from the WWW.",
@@ -386,12 +387,12 @@
       "academic_period": "2017-2021/22",
       "finding_type": "assessment_insight",
       "research_question": "Why do late-semester IT & Society and Security units matter disproportionately in the ICT121 final exam?",
-      "conclusion": "Although taught in the final teaching week (Health & Safety/ergonomics, security threats, viruses, backups, strong passwords, privacy, copyright, software licensing, and computers in everyday life), these units supply fast, definition-based MCQ marks on the 100-question final that students often forfeit by stopping revision after Word labs.",
+      "conclusion": "The archived outline and lecture notes cover ergonomics, security, backups, privacy, copyright, licensing and everyday IT use late in the course. These materials establish teaching coverage. They supply no student-outcome evidence for ranking the difficulty or frequency of missed marks.",
       "supporting_evidence": "Units 1.5, 1.6, and 1.7 lecture notes and Week 9/13 calendar entries explicitly assign Health & Safety, Backups, Passwords, Viruses, Copyright, and Everyday Computing immediately before final exams.",
       "counterevidence": "Because they appear after Test 2, students rarely get formative test practice on them before encountering them in the final exam.",
       "uncertainties": "Exact MCQ count per unit is not published in outlines, though syllabus objectives explicitly require explaining social issues and everyday computer applications.",
       "alternative_interpretations": "Spending one focused evening summarizing Units 1.5-1.7 yields one of the highest marks-per-hour returns in ICT121.",
-      "proposed_student_explanation": "Do not ignore Week 9-13 topics: ergonomics, backups, malware, passwords, copyright, and everyday IT applications are easy late-semester MCQ marks.",
+      "proposed_student_explanation": "Include the late-semester IT and society topics in revision. Practise explaining one example of each concept from your outline.",
       "source_refs": [
         {
           "source_hash": "0297a7d4e7f9",
@@ -568,7 +569,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "practical_scenario",
-      "student_response": "Picture a typical UB fresher arriving at the campus computer labs in Week 5 for Test 1 without checking their Moodle lab slot or student ID—they spend fifteen anxious minutes sorting access instead of answering questions. Avoid that scramble by verifying three practical habits right now. First, bring your UB ID card to every class and test, and keep your phone switched off during labs because exam regulations apply inside lab tests too. Second, practice each MS Word exercise twice: build a folder tree in Windows, format a formal letter with shortcuts (`Ctrl+B`, `Ctrl+E`, `Ctrl+R`), insert a structured table, and run a Mail Merge linking a main letter to a recipient list. Third, if you hold 70%+ in BGCSE Computer Studies or full 7-module ICDL, submit certified exemption paperwork to the Computer Science HOD before registration closes.",
+      "student_response": "Picture a typical UB fresher arriving at the campus computer labs in Week 5 for Test 1 without checking their Moodle lab slot or student ID—they spend fifteen anxious minutes sorting access instead of answering questions. Avoid that scramble by verifying three practical habits right now. First, bring your UB ID card to every class and test, and keep your phone switched off during labs because exam regulations apply inside lab tests too. Second, practice each MS Word exercise twice: build a folder tree in Windows, format a formal letter with shortcuts (`Ctrl+B`, `Ctrl+E`, `Ctrl+R`), insert a structured table, and run a Mail Merge linking a main letter to a recipient list. Third, if you hold 70%+ in BGCSE Computer Studies or full 7-module ICDL, submit certified exemption paperwork to the Computer Science HOD before registration closes. These were the archived registration rules. Confirm current criteria and dates with the department.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -625,7 +626,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "step_by_step_explanation",
-      "student_response": "Follow a four-stage workflow to clear ICT121 above the 50% threshold comfortably. Step 1: Audit administration in Week 1—confirm your faculty code on ASAS and register one weekly two-hour lab period on Moodle (or lodge certified BGCSE >=70% / 7-module ICDL exemption papers before registration ends). Step 2: Master core computer fluency during Weeks 1-4—directory paths, desktop management, URLs, web browsers, email etiquette, and Moodle navigation. Step 3: Execute every Word Processing lab task in Weeks 5-7—character styling, alignment, cut-and-paste editing, proofing lines, tables, templates, and Mail Merge. Step 4: Condense the late theory block into one-page tables—CPU/RAM/storage hardware, system versus application software, network topologies and hardware (NIC, modem, router), plus security, backups, and copyright law—then quiz yourself under strict timing.",
+      "student_response": "Follow a four-stage workflow to clear ICT121 above the 50% threshold comfortably. Step 1: Audit administration in Week 1—confirm your faculty code on ASAS and register one weekly two-hour lab period on Moodle (or lodge certified BGCSE >=70% / 7-module ICDL exemption papers before registration ends). Step 2: Master core computer fluency during Weeks 1-4—directory paths, desktop management, URLs, web browsers, email etiquette, and Moodle navigation. Step 3: Execute every Word Processing lab task in Weeks 5-7—character styling, alignment, cut-and-paste editing, proofing lines, tables, templates, and Mail Merge. Step 4: Condense the late theory block into one-page tables—CPU/RAM/storage hardware, system versus application software, network topologies and hardware (NIC, modem, router), plus security, backups, and copyright law—then quiz yourself under strict timing. These were the archived registration rules. Confirm current criteria and dates with the department.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1254,7 +1255,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "marking_mistake",
-      "student_response": "Students rarely fail ICT121 because the ideas are mathematically hard; they fail through four preventable traps documented across UB outlines. Trap 1: registering under the wrong faculty code (such as signing up for FoH while in FoS), which breaks mark posting on ASAS. Trap 2: missing your assigned two-hour Moodle lab slot on test weeks or forgetting your student ID. Trap 3: trying to apply for a BGCSE >=70% or ICDL exemption after registration closes—late requests are rejected outright, leaving students behind on missed CA tests. Trap 4: skipping late-semester Security, Backups, and Copyright notes while assuming Word basics alone will carry a 100-question final. Eliminate those four pitfalls and passing becomes straightforward.",
+      "student_response": "Students rarely fail ICT121 because the ideas are mathematically hard; they fail through four preventable traps documented across UB outlines. Trap 1: registering under the wrong faculty code (such as signing up for FoH while in FoS), which breaks mark posting on ASAS. Trap 2: missing your assigned two-hour Moodle lab slot on test weeks or forgetting your student ID. Trap 3: trying to apply for a BGCSE >=70% or ICDL exemption after registration closes—late requests are rejected outright, leaving students behind on missed CA tests. Trap 4: skipping late-semester Security, Backups, and Copyright notes while assuming Word basics alone will carry a 100-question final. Eliminate those four pitfalls and passing becomes straightforward. These were the archived registration rules. Confirm current criteria and dates with the department.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1369,8 +1370,8 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "active_recall",
-      "student_response": "Passive rereading fails in ICT121 because MCQ distractors look plausible until you pull exact definitions from memory. Switch completely to closed-book recall drills after every lecture. Close your slides and write out: the five parts of a data communication system (message, sender, receiver, medium, protocol), four hardware categories, two software classes, three network topologies, and both components of a Mail Merge. Next, test yourself on Word shortcuts (`Ctrl+A`, `Ctrl+B`, `Ctrl+U`, `Ctrl+E`, `Ctrl+R`) and proofing colors (red for spelling, blue for grammar) without opening Microsoft Word. Score yourself immediately and repeat only the missed cards two days later. Ten minutes of active retrieval beats two hours of highlighting notes.",
-      "exercise_prompt": "Close your notes and list: (a) the 5 data communication components, (b) what red vs blue wavy lines mean in MS Word, and (c) the two parts of every URL.",
+      "student_response": "Passive rereading fails in ICT121 because MCQ distractors look plausible until you pull exact definitions from memory. Switch completely to closed-book recall drills after every lecture. Close your slides and write out: the five parts of a data communication system (message, sender, receiver, medium, protocol), four hardware categories, two software classes, three network topologies, and both components of a Mail Merge. Next, test yourself on Word shortcuts (`Ctrl+A`, `Ctrl+B`, `Ctrl+U`, `Ctrl+E`, `Ctrl+R`) and proofing colors (red for spelling, blue for grammar) without opening Microsoft Word. Score yourself immediately and repeat only the missed cards two days later. Use the next review to check whether you can explain each missed item unaided.",
+      "exercise_prompt": "Close your notes and list: (a) the 5 data communication components, (b) what red vs blue wavy lines mean in MS Word, and (c) the scheme and host in https://www.ub.bw/.",
       "exercise_solution": "(a) Message, sender, receiver, transmission medium, protocol. (b) Red wavy line = spelling error; blue wavy line = grammar or misused-word error. (c) Protocol (e.g., http/https) and domain name (e.g., www.ub.bw).",
       "finding_ids": [
         "FND-UB-ICT121-006",
@@ -1601,7 +1602,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "step_by_step_explanation",
-      "student_response": "Start ICT121 with setup, then follow its exact three-block progression. Step 1 (Admin check): confirm your ASAS registration matches your faculty code (`FoS`, `FoB`, `FET`, `FoH`, `FoHS`, `FoE`, or `FoSS`) and pick one two-hour lab slot in Moodle—or submit certified BGCSE >=70% / 7-module ICDL exemption papers before registration closes. Step 2 (Core desktop & web skills): learn Windows desktop management, folders, file paths, web browsers, URLs, search engines, and email. Step 3 (Word & IT theory): complete all five MS Word labs (formatting, tables, Mail Merge) before tackling Hardware, Software, Information Networks, and IT & Society. Starting with file management and Word builds immediate lab confidence before theory units speed up.",
+      "student_response": "Start ICT121 with setup, then follow its exact three-block progression. Step 1 (Admin check): confirm your ASAS registration matches your faculty code (`FoS`, `FoB`, `FET`, `FoH`, `FoHS`, `FoE`, or `FoSS`) and pick one two-hour lab slot in Moodle—or submit certified BGCSE >=70% / 7-module ICDL exemption papers before registration closes. Step 2 (Core desktop & web skills): learn Windows desktop management, folders, file paths, web browsers, URLs, search engines, and email. Step 3 (Word & IT theory): complete all five MS Word labs (formatting, tables, Mail Merge) before tackling Hardware, Software, Information Networks, and IT & Society. Starting with file management and Word builds immediate lab confidence before theory units speed up. These were the archived registration rules. Confirm current criteria and dates with the department.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1988,9 +1989,9 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "active_recall",
-      "student_response": "Run this closed-book final-exam checklist across all seven ICT121 units; any item you cannot explain in fifteen seconds needs immediate review. Unit 1: define data vs information and list the five basic computer components. Unit 2: explain file paths, extensions, and Recycle Bin behavior. Unit 3: separate Internet from WWW, name both parts of a URL, and explain HTTP vs TCP/IP. Unit 4: recall Word shortcuts (`Ctrl+B`, `Ctrl+U`, `Ctrl+E`, `Ctrl+R`, `Ctrl+A`), red vs blue proofing underlines, and Mail Merge's Main Document + Data Source. Unit 5: distinguish CPU, RAM, and secondary storage. Unit 6: define OS vs application software and list five data-communication elements plus star/bus/ring topologies. Unit 7: define backups, malware, ergonomics, and copyright.",
-      "exercise_prompt": "Test yourself: what does WYSIWYG stand for in MS Word, and which two parts make up every URL?",
-      "exercise_solution": "WYSIWYG = 'What You See Is What You Get' (your screen previews how the printed document will look). Every URL has at least a protocol (e.g., https://) and a domain name (e.g., www.ub.bw).",
+      "student_response": "Run this closed-book final-exam checklist across all seven ICT121 units; any item you cannot explain in fifteen seconds needs immediate review. Unit 1: define data vs information and list the five basic computer components. Unit 2: explain file paths, extensions, and Recycle Bin behavior. Unit 3: separate Internet from WWW, identify the scheme and host of an HTTPS URL, and explain HTTP vs TCP/IP. Unit 4: recall Word shortcuts (`Ctrl+B`, `Ctrl+U`, `Ctrl+E`, `Ctrl+R`, `Ctrl+A`), red vs blue proofing underlines, and Mail Merge's Main Document + Data Source. Unit 5: distinguish CPU, RAM, and secondary storage. Unit 6: define OS vs application software and list five data-communication elements plus star/bus/ring topologies. Unit 7: define backups, malware, ergonomics, and copyright.",
+      "exercise_prompt": "Test yourself: what does WYSIWYG stand for in MS Word, and identify the scheme and host in https://www.ub.bw/.",
+      "exercise_solution": "WYSIWYG = 'What You See Is What You Get' (your screen previews how the printed document will look). In https://www.ub.bw/, https is the scheme and www.ub.bw is the host. A host may also be an IP address.",
       "finding_ids": [
         "FND-UB-ICT121-005",
         "FND-UB-ICT121-006",
@@ -2047,7 +2048,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "marking_mistake",
-      "student_response": "Five recurring mistakes cost UB students easy marks in ICT121. First, enrolling under the wrong faculty section code on ASAS (`FoS`, `FoB`, `FET`, `FoH`, `FoHS`, `FoE`, `FoSS`) or attending an unregistered Moodle lab slot—test marks can fail to sync to your transcript. Second, waiting past registration closure to submit BGCSE >=70% or 7-module ICDL exemption requests; late submissions are denied. Third, treating a web browser (Chrome/Edge) or search engine (Google) as an operating system on MCQs. Fourth, confusing the Internet (interconnected physical networks) with the World Wide Web (hyperlinked web pages). Fifth, skipping Week 9-13 Security, Backups, and Copyright slides because they fall after Test 2, leaving easy final-exam points behind.",
+      "student_response": "Five recurring mistakes cost UB students easy marks in ICT121. First, enrolling under the wrong faculty section code on ASAS (`FoS`, `FoB`, `FET`, `FoH`, `FoHS`, `FoE`, `FoSS`) or attending an unregistered Moodle lab slot—test marks can fail to sync to your transcript. Second, waiting past registration closure to submit BGCSE >=70% or 7-module ICDL exemption requests; late submissions are denied. Third, treating a web browser (Chrome/Edge) or search engine (Google) as an operating system on MCQs. Fourth, confusing the Internet (interconnected physical networks) with the World Wide Web (hyperlinked web pages). Fifth, skipping Week 9-13 Security, Backups, and Copyright slides because they fall after Test 2, leaving easy final-exam points behind. These were the archived registration rules. Confirm current criteria and dates with the department.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -2422,9 +2423,9 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "worked_example",
-      "student_response": "Try this late-semester IT & Society and Administrative check—both areas surprise unprepared students:\n1. A student saves a copy of their final project inside a second folder on the same laptop hard drive and calls it a backup. Why does this fail the ICT121 backup standard?\n2. Installing one single-user commercial software license onto ten lab computers without permission violates which legal concept?\n3. A first-year student scored 76% in BGCSE Computer Studies and wants an ICT121 exemption in Week 4 after registration closed. Will the application succeed?\nAnswer all three concisely, paying attention to off-site storage, intellectual property law, and UB's strict registration-window rule.",
+      "student_response": "Try this late-semester IT & Society and Administrative check—both areas surprise unprepared students:\n1. A student saves a copy of their final project inside a second folder on the same laptop hard drive and calls it a backup. Why does this fail the ICT121 backup standard?\n2. Installing one single-user commercial software license onto ten lab computers without permission violates which legal concept?\n3. A first-year student scored 76% in BGCSE Computer Studies and wants an ICT121 exemption in Week 4 after registration closed. Will the application succeed?\nAnswer all three concisely, paying attention to off-site storage, intellectual property law, and UB's strict registration-window rule. These were the archived registration rules. Confirm current criteria and dates with the department.",
       "exercise_prompt": "Evaluate the same-drive backup claim, identify the legal violation for unauthorized multi-PC copying, and rule on a Week 4 exemption request.",
-      "exercise_solution": "1: A true backup must be stored away from the original drive (external disk/cloud) so hardware failure, theft, or malware does not wipe both copies. 2: Software copyright / software piracy (license infringement). 3: No—although >=70% BGCSE Computer Studies meets the academic threshold, UB requires certified exemption applications to be submitted strictly during registration before it closes.",
+      "exercise_solution": "1: A true backup must be stored away from the original drive (external disk/cloud) so hardware failure, theft, or malware does not wipe both copies. 2: Software copyright / software piracy (license infringement). 3: No—although >=70% BGCSE Computer Studies meets the academic threshold, the archived guide restricted applications to the registration period; confirm the current rule with the department.",
       "finding_ids": [
         "FND-UB-ICT121-004",
         "FND-UB-ICT121-009"

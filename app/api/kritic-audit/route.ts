@@ -101,7 +101,7 @@ export async function POST(req: Request) {
     // The revision prefix also invalidates previously cached, disputed content.
     if (input.idempotencyKey) {
       input.idempotencyKey = createHash('sha256').update(JSON.stringify([
-        'astra-1', profile.university, profile.course_code, userEligibility.deliverDirect,
+        process.env.VERCEL_GIT_COMMIT_SHA || 'astra-2', profile.university, profile.course_code, userEligibility.deliverDirect,
         input.idempotencyKey, input.mode, input.promptText, input.chatId, input.sourcePostId,
         input.history, input.examTopic, input.examDate, input.fileKinds, input.filePaths, input.images,
       ])).digest('hex');

@@ -258,12 +258,12 @@
       "academic_period": "2016-2022",
       "finding_type": "concept_relationship",
       "research_question": "What Excel chart placement and chart-type distinctions are taught in ICT122?",
-      "conclusion": "Excel charts can be placed either as an Embedded Chart (an object sitting alongside data on the worksheet) or a Chart Sheet (a dedicated tab inside the workbook). Choosing the right chart type is tested conceptually: Bar/Column charts compare values across items, Line charts plot trends over time, and Pie charts show how individual parts contribute as percentages of one whole.",
+      "conclusion": "An archived Excel lecture distinguishes an embedded chart on a worksheet from a chart on a dedicated chart sheet. It illustrates comparisons with bars, change over time with lines and parts of one whole with a pie.",
       "supporting_evidence": "ICT122 Lecture 4 Excel Charts and Graphs (`ccbf43a89663`) explicitly defines embedded chart vs chart sheet and contrasts Bar, Line, and Pie chart purposes.",
       "counterevidence": "Students frequently pick a Pie chart for multi-year time trends when a Line chart is the standard answer.",
-      "uncertainties": "Minor ribbon menu placement shifts between Excel versions, while chart selection logic stays constant.",
+      "uncertainties": "At least one supporting item lacks an independently verified institutional header. This finding describes the cited document; current course-wide requirements require a current outline.",
       "alternative_interpretations": "Match the question keyword directly to the chart: 'compare categories' -> Bar/Column, 'trend over time' -> Line, 'percentage/share of whole' -> Pie.",
-      "proposed_student_explanation": "Know Embedded Chart (on the data sheet) vs Chart Sheet (own tab), and match purpose to type: Bar/Column = compare items, Line = trend over time, Pie = percentage of a whole.",
+      "proposed_student_explanation": "If the exercise asks for a separate chart tab, create a chart sheet. Use a column or bar chart for comparisons, a line chart for change over time and a pie chart for a few nonnegative shares of a whole.",
       "source_refs": [
         {
           "source_hash": "ccbf43a89663",
@@ -274,11 +274,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-ICT122-006",
@@ -343,12 +344,12 @@
       "academic_period": "2015/16-2020",
       "finding_type": "assessment_insight",
       "research_question": "What PowerPoint topics and Moodle assignment compliance rules affect ICT122 coursework marks?",
-      "conclusion": "The final two weeks cover Microsoft PowerPoint (presentation basics, slide layout, graphics, and charts), and individual CA assignments integrate all three tools (Excel, Access, PowerPoint). Strict compliance rules apply: files must be uploaded through the Moodle Assignment Tool before the deadline (email submissions and late files are rejected), work must be saved/backed up on OneDrive, personal details must be complete, and copying or collusion earns zero under the UB Academic Honesty policy.",
-      "supporting_evidence": "ICT122 2019/20 Assignment 1 (`87f97c13c01c`, 50 marks) and 2015/16 calendar/slides (`86954b5d5667`, `8bc0c4c76268`) explicitly specify Excel+Access+PowerPoint integration, strict Moodle-only upload, OneDrive backup, and zero-mark penalties for late/copied/incomplete submissions.",
-      "counterevidence": "Students who finish Excel and Access correctly still lose all assignment marks by emailing files past deadline or forgetting to attach one of the required application files.",
+      "conclusion": "One archived assignment required Moodle upload, rejected email and late work, and directed students to back up to UB OneDrive. An earlier archived introduction instead specified Blackboard. Submission channels and deadlines must be checked against the actual assignment.",
+      "supporting_evidence": "The UB assignment 87f97c13c01c requires Moodle and OneDrive backup. The introductory slides 86954b5d5667 name Blackboard, a week-12 deadline and a 70% final examination.",
+      "counterevidence": "The two archived offerings explicitly use different learning platforms.",
       "uncertainties": "Exact file naming conventions and marks per question change every semester.",
       "alternative_interpretations": "Submitting clean, individual files 24 hours early on Moodle guarantees full CA safety.",
-      "proposed_student_explanation": "Finish PowerPoint basics cleanly, back up on OneDrive, upload all required Excel/Access/PowerPoint files strictly via Moodle's Assignment Tool before deadline, and never share working files.",
+      "proposed_student_explanation": "Read the assignment notice for its upload channel, file list and deadline. A historical ICT122 assignment required Moodle and rejected email. An older course introduction named Blackboard.",
       "source_refs": [
         {
           "source_hash": "87f97c13c01c",
@@ -366,11 +367,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     }
   ],
   "responses": [
@@ -399,7 +401,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "historical_assessment_insight",
-      "student_response": "UB ICT122 historically weights coursework at 30% (an individual Excel/Access/PowerPoint Moodle assignment or two mid-semester tests) and the Final Exam at 70% (commonly 100 multiple-choice questions). Because Excel and Access take roughly nine of twelve teaching weeks, concentrate your weekly effort there first. Register your two-hour lab slot by Week 2 and treat every lab sheet as exam rehearsal. In Excel, lock down workbook vs worksheet terminology, colon range notation (`B3:E8`), default alignment (numbers right, text left), formulas starting with `=`, BEDMAS, and relative (`A1`) versus absolute (`$A$1`) references. In Access, master Tables (fields = columns, records = rows), Primary Keys, relational links, Forms, Queries, and Reports. Finally, upload your own original CA files strictly through Moodle before the deadline—late or emailed submissions receive zero.",
+      "student_response": "UB ICT122 historically weights coursework at 30% (an individual Excel/Access/PowerPoint Moodle assignment or two mid-semester tests) and the Final Exam at 70% (commonly 100 multiple-choice questions). Because Excel and Access take roughly nine of twelve teaching weeks, concentrate your weekly effort there first. Register your two-hour lab slot by Week 2 and treat every lab sheet as exam rehearsal. In Excel, lock down workbook vs worksheet terminology, colon range notation (`B3:E8`), default alignment (numbers right, text left), formulas starting with `=`, BEDMAS, and relative (`A1`) versus absolute (`$A$1`) references. In Access, master Tables (fields = columns, records = rows), Primary Keys, relational links, Forms, Queries, and Reports. Finally, upload your own original CA files strictly through Moodle before the deadline—late or emailed submissions receive zero. Check the platform named on your own assignment. Archived offerings used both Moodle and Blackboard.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -514,7 +516,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "step_by_step_explanation",
-      "student_response": "Build a clean pass in ICT122 across four consecutive stages. Stage 1 (Excel Core, Weeks 2-4): drill active-cell anatomy (Name Box, Formula Bar, Fill Handle), workbook vs worksheet, colon ranges (`B3:E8`), `=` formula syntax, and BEDMAS order. Stage 2 (Excel Power, Weeks 5-7): practice relative vs `$A$1` absolute referencing until automatic, then build hands-on sheets using `SUM`, `AVERAGE`, `IF`, `SUMIF`, `ROUNDUP`, `VLOOKUP`, plus embedded Bar, Line, and Pie charts. Stage 3 (Access Relational Model, Weeks 8-12): design two linked tables with Primary Keys, set Data Types and Validation Rules in Design View, build a Form for entry, run Select and Parameter Queries, and export a formatted Report. Stage 4 (PowerPoint & CA): finalize slide visuals, back up on OneDrive, and submit early on Moodle.",
+      "student_response": "Build a clean pass in ICT122 across four consecutive stages. Stage 1 (Excel Core, Weeks 2-4): drill active-cell anatomy (Name Box, Formula Bar, Fill Handle), workbook vs worksheet, colon ranges (`B3:E8`), `=` formula syntax, and BEDMAS order. Stage 2 (Excel Power, Weeks 5-7): practice relative vs `$A$1` absolute referencing until automatic, then build hands-on sheets using `SUM`, `AVERAGE`, `IF`, `SUMIF`, `ROUNDUP`, `VLOOKUP`, plus embedded Bar, Line, and Pie charts. Stage 3 (Access Relational Model, Weeks 8-12): design two linked tables with Primary Keys, set Data Types and Validation Rules in Design View, build a Form for entry, run Select and Parameter Queries, and export a formatted Report. Stage 4 (PowerPoint & CA): finalize slide visuals, back up on OneDrive, and submit early on Moodle. Check the platform named on your own assignment. Archived offerings used both Moodle and Blackboard.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -739,7 +741,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "marking_mistake",
-      "student_response": "Four avoidable blunders account for most ICT122 failures. Blunder 1: losing part or all of your 30% CA by uploading late, emailing the lecturer instead of using Moodle's Assignment Tool, omitting personal ID details, or copying a classmate's Excel/Access file (which triggers a zero under UB's Academic Honesty policy). Blunder 2: typing fixed numbers instead of dynamic cell-reference formulas in spreadsheets, breaking calculations whenever inputs update. Blunder 3: leaving Access fields as default Text when they hold numbers for calculations, or omitting a Primary Key before trying to join two tables. Blunder 4: ignoring PowerPoint charts and Access Field Properties (Validation Rule vs Validation Text, Input Mask) before the 100-MCQ final. Guard those four points and passing is secure.",
+      "student_response": "Four avoidable blunders account for most ICT122 failures. Blunder 1: losing part or all of your 30% CA by uploading late, emailing the lecturer instead of using Moodle's Assignment Tool, omitting personal ID details, or copying a classmate's Excel/Access file (which triggers a zero under UB's Academic Honesty policy). Blunder 2: typing fixed numbers instead of dynamic cell-reference formulas in spreadsheets, breaking calculations whenever inputs update. Blunder 3: leaving Access fields as default Text when they hold numbers for calculations, or omitting a Primary Key before trying to join two tables. Blunder 4: ignoring PowerPoint charts and Access Field Properties (Validation Rule vs Validation Text, Input Mask) before the 100-MCQ final. Guard those four points and passing is secure. Check the platform named on your own assignment. Archived offerings used both Moodle and Blackboard.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1201,7 +1203,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "marking_mistake",
-      "student_response": "Six classic mistakes drain marks in ICT122 exams and practical assignments. First, writing Excel ranges with a dash or semicolon (`B3-E8` or `B3;E8`) instead of a colon (`B3:E8`). Second, omitting `=` at the start of a formula (`10+50` stays plain text instead of calculating `60`). Third, swapping Workbook (the entire `.xlsx` file) and Worksheet (one row-and-column grid). Fourth, dragging a formula referencing a single constant cell without `$A$1` absolute locking, causing wrong totals down the column. Fifth, reversing Access table terms on MCQs—in Access, **Fields replace columns** and **Records replace rows**, not the reverse. Sixth, missing strict Moodle upload deadlines or copying a friend's assignment file, which earns an automatic zero.",
+      "student_response": "Six classic mistakes drain marks in ICT122 exams and practical assignments. First, writing Excel ranges with a dash or semicolon (`B3-E8` or `B3;E8`) instead of a colon (`B3:E8`). Second, omitting `=` at the start of a formula (`10+50` stays plain text instead of calculating `60`). Third, swapping Workbook (the entire `.xlsx` file) and Worksheet (one row-and-column grid). Fourth, dragging a formula referencing a single constant cell without `$A$1` absolute locking, causing wrong totals down the column. Fifth, reversing Access table terms on MCQs—in Access, **Fields replace columns** and **Records replace rows**, not the reverse. Sixth, missing strict Moodle upload deadlines or copying a friend's assignment file, which earns an automatic zero. Check the platform named on your own assignment. Archived offerings used both Moodle and Blackboard.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [

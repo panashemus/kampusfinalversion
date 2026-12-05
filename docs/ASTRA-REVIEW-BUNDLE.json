@@ -1,6 +1,6 @@
 {
   "bundle_version": "2026-12-05.1",
-  "generated_at": "2026-12-05T12:10:24.002Z",
+  "generated_at": "2026-12-05T19:12:29.497Z",
   "privacy_guarantee": "Contains zero student PII, zero Google Drive URLs, zero credentials, and zero verbatim copyrighted excerpts.",
   "independent_review_note": "See individual review statuses and ASTRA-INDEPENDENT-AUDIT.md for the scope of verification.",
   "corpus_summary": {
@@ -20,10 +20,10 @@
     "responses": 601,
     "published_responses": 601,
     "review_breakdown": {
-      "evidence_verified": 117,
+      "evidence_verified": 108,
       "single_model_reviewed": 9,
-      "independently_reviewed": 5,
-      "disputed": 4,
+      "independently_reviewed": 15,
+      "disputed": 3,
       "rejected": 0
     }
   },
@@ -668,7 +668,7 @@
       "topic_scope": "active_vs_facilitated_transport",
       "finding_type": "concept_relationship",
       "research_question": "How are biological membrane barriers, facilitated diffusion, and active transport compared in UB BIO111 assessments?",
-      "conclusion": "Historical UB papers test both the hydrophobic lipid bilayer barrier (hydrophilic phosphate heads facing aqueous environments, hydrophobic fatty-acid tails excluding polar solutes inward) and the exact overlap and divergence between facilitated diffusion and active transport: BOTH require specific membrane transport/carrier proteins, whereas facilitated diffusion is passive (down the concentration gradient, no ATP) and active transport pumps solutes against the gradient using cellular energy (typically ATP hydrolysis).",
+      "conclusion": "Historical UB papers test both the hydrophobic lipid bilayer barrier (hydrophilic phosphate heads facing aqueous environments, hydrophobic fatty-acid tails excluding polar solutes inward) and the exact overlap and divergence between facilitated diffusion and active transport: BOTH require specific membrane transport/carrier proteins, whereas facilitated diffusion is passive (down the electrochemical gradient for an ion or the concentration gradient for an uncharged solute, no ATP) and active transport pumps solutes uphill using energy supplied directly or by coupling to another gradient.",
       "supporting_evidence": "The exact MCQ 'Facilitated diffusion and active transport both... require the use of proteins as carriers' appeared in both Test 2 2016 (Q25) and Final Exam 2019 (Q2). Final Exam 2019 Q1 and Q6 tested lipids as the barrier to hydrophilic materials and phospholipids forming the bilayer. Test 2 2016 Q2 and Q17 tested bidirectional entry/exit regulation and inward-facing hydrophobic tails. Test 1 2009 Section B explicitly awarded 2 marks for stating active transport moves against a concentration gradient using ATP while passive transport moves down a gradient without energy input.",
       "counterevidence": "None; membrane transport comparison is consistently tested in both MCQ and short-answer formats.",
       "uncertainties": "Bulk transport (endocytosis/exocytosis) and cotransport details appear less prominently in the archived questions than passive vs facilitated vs active transport.",
@@ -1232,12 +1232,12 @@
       "topic_scope": "GENERAL",
       "finding_type": "marking_mistake",
       "research_question": "What exact criteria do BIO112 markers require when defining algal sexual reproduction modes?",
-      "conclusion": "Historical UB botany marking guidance explicitly states that defining algal sexual reproduction—isogamy, anisogamy, and oogamy—requires specifying BOTH gamete motility AND relative gamete size for full marks: isogamy (equal-sized, both motile), anisogamy (unequal—small male, large female—both motile), and oogamy (small motile male fusing with a large stationary/non-motile female gamete).",
+      "conclusion": "An archived botany quiz key explicitly asks for gamete size and motility in its examples of isogamy, anisogamy and oogamy. The UB 2018 key separately lists these three forms. Equal versus unequal gamete size distinguishes isogamy from anisogamy; motility in the quiz examples should not be generalised to all species.",
       "supporting_evidence": "In the botany quiz marking key (7160c6650539 Q2), the marker added an explicit grading note beneath isogamy, anisogamy, and oogamy: 'Here I was looking for motility and gamete sizes in your definitions.' The same key tests core algal traits (no protective gametangia, no embryo stage, undifferentiated thallus with rhizoids), asexual reproduction (fragmentation and spores), and cyanobacterial/algal pigment matching. The official 2018 UB Plant Diversity Marking Scheme (7c0bb4560ac2 Sec B Q12) directly tests listing isogamy, anisogamy, and oogamy.",
       "counterevidence": "None; the grading criterion is stated verbatim in the reviewed botany quiz key and echoed in the 2018 official test.",
-      "uncertainties": "Because the botany quiz key is tutor-compiled rather than an official senate exam, exact half-mark deductions on university finals may vary, though naming both size and motility is biologically complete everywhere.",
+      "uncertainties": "At least one supporting item lacks an independently verified institutional header. This finding describes the cited document; current course-wide requirements require a current outline.",
       "alternative_interpretations": "Writing only 'gametes of different sizes' for anisogamy fails to separate it from oogamy, where the large female egg is non-motile (stationary).",
-      "proposed_student_explanation": "Whenever you define algal sexual reproduction in BIO112, always state BOTH **relative size** AND **motility**: Isogamy = equal size, both motile; Anisogamy = unequal size (small male, large female), BOTH motile; Oogamy = small motile male fuses with a large STATIONARY female egg.",
+      "proposed_student_explanation": "For the archived quiz examples, state gamete size and mobility separately. The key describes equal motile gametes, unequal motile gametes, and a large stationary egg with a small motile sperm.",
       "source_refs": [
         {
           "source_hash": "7160c6650539",
@@ -1255,8 +1255,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -1390,7 +1390,7 @@
       "topic_scope": "porifera_vs_cnidaria",
       "finding_type": "concept_relationship",
       "research_question": "What exact structural, cellular, and functional contrasts separate Porifera from Cnidaria in UB BIO112 assessments?",
-      "conclusion": "Historical UB Animal Diversity tests treat Porifera vs Cnidaria as the foundational evolutionary jump from cellular-grade Parazoa to tissue-grade Radiata: Porifera (sponges) exhibit asymmetry, no true tissues/germ layers/mouth/digestive cavity/muscles/nerves, intracellular digestion, skeletal support via calcareous/siliceous spicules, and specialized cells—flagellated choanocytes (create water currents and filter-feed), porocytes (regulate incurrent ostia—water EXITS, never enters, through the osculum), and totipotent amoebocytes (distribute nutrients). Cnidaria (jellyfish, corals, anemones, Hydra, colonial Hydrozoan Obelia) exhibit radial symmetry, diploblastic tissue organization (ectoderm + endoderm separated by acellular mesoglea), an incomplete gastrovascular cavity, stinging nematocysts (prey capture and defense), a simple nerve net, planula larva, and dimorphic body forms (sessile asexual polyp vs free-swimming sexual medusa with thicker mesoglea).",
+      "conclusion": "Historical UB Animal Diversity tests treat Porifera vs Cnidaria as the foundational evolutionary jump from cellular-grade Parazoa to tissue-grade Radiata: Porifera (sponges) exhibit asymmetry, no true tissues/germ layers/mouth/digestive cavity/muscles/nerves, intracellular digestion, skeletal support via calcareous/siliceous spicules, and specialized cells—flagellated choanocytes (create water currents and filter-feed), porocytes (regulate incurrent ostia—water EXITS, never enters, through the osculum), and totipotent amoebocytes (distribute nutrients). Cnidaria (jellyfish, corals, anemones, Hydra, colonial Hydrozoan Obelia) exhibit radial symmetry, diploblastic tissue organization (ectoderm + endoderm separated by mesoglea, an extracellular matrix that in some species contains cells), an incomplete gastrovascular cavity, stinging nematocysts (prey capture and defense), a simple nerve net, planula larva, and body forms in species with both stages (sessile asexual polyp vs free-swimming sexual medusa with thicker mesoglea).",
       "supporting_evidence": "The 2009 UB Animal Diversity official answer key (8ef03689d822) directly tests Cnidarian radial symmetry (Q1), false water entry via osculum (Q7), choanocyte current/feeding (Q14), medusa vs polyp differing in mesoglea (Q15), colonial Hydrozoa Obelia (Q16), sponge absence of mouth/gut/muscles/nerves (Q19), true tissue layers linking Cnidarians to other eumetazoans (Q23–24, Q26), acellular mesoglea (Q27), and a 6-mark breakdown of choanocytes, amoebocytes, and porocytes (Q33). Quizzes 3 & 4 (451055f72b3f, f13698c83d6b), the 2020 Test (Q2, Q8, Q11, Q14), and 2003 Exam (Q13, Q15) test these same traits.",
       "counterevidence": "Notice an imperfect student-quiz distractor in 451055f72b3f Q11 asking about 'two layers' in Porifera; official UB marking guidance (8ef03689d822 Q26 & 2020 Test Q2) explicitly classifies Porifera as Parazoa with NO true germ layers or tissues—always trust the official UB classification.",
       "uncertainties": "Detailed life-cycle alternation between polyp and medusa in Obelia vs Aurelia appears in MCQs but full diagram rubrics for cnidarian life cycles are not present in the archive.",
@@ -2041,12 +2041,12 @@
       "topic_scope": "ionic_vs_covalent",
       "finding_type": "concept_relationship",
       "research_question": "How does UB CHE 101 contrast ionic crystal lattices against discrete covalent molecules to explain melting/boiling points?",
-      "conclusion": "UB CHE 101 contrasts ionic bonding (electron transfer from metal to nonmetal forming a giant 3D electrostatic crystal lattice with high m.p./b.p.) against covalent bonding (electron sharing between nonmetals forming discrete molecules whose lower m.p./b.p. are governed by weaker intermolecular forces, not covalent bond strength).",
+      "conclusion": "In the archived introductory examples, ionic solids form extended lattices, whereas simple molecular substances contain covalent bonds within discrete molecules. Melting a molecular solid overcomes intermolecular attractions. Network covalent solids such as diamond extend covalent bonding throughout the structure and require a different explanation.",
       "supporting_evidence": "Both UB outlines (dab9b8b6467d L4-L5, 941beaac7fd8 L5-L6) explicitly state 'existence of discrete molecules and reason for relatively low m.p. and b.p. of molecular compounds' directly alongside 'giant structure of a crystal lattice; reason for high m.p. and b.p. of ionic compounds'. Lecture 28 (acb10e578ec6) reinforces discrete molecules held by shared electron pairs, Tutorial 3 Q3.4(b) (93f5d5ae3f69) traps students who call NaCl a 'molecule', and Chapter 11 (bf7a79735d2a) ranks molecular vapor pressure/volatility by London dispersion, dipole-dipole, and hydrogen bonding.",
       "counterevidence": "Network covalent solids (e.g., diamond, SiO2) have very high melting points because covalent bonds extend throughout a giant lattice, though CHE 101 introductory outlines focus primarily on simple discrete molecular compounds vs. ionic lattices.",
       "uncertainties": "None—the distinction between overcoming ionic lattice forces vs. intermolecular forces between discrete molecules is core UB syllabus content.",
       "alternative_interpretations": "The #1 misconception is claiming molecular compounds boil at low temperatures 'because covalent bonds are weak'; covalent bonds stay intact during boiling, while weak intermolecular forces break.",
-      "proposed_student_explanation": "Ionic compounds have high melting/boiling points because melting must disrupt strong electrostatic attractions across an entire 3D crystal lattice; simple covalent compounds melt and boil much lower because you only overcome weak intermolecular forces between discrete molecules, leaving the strong internal covalent bonds intact.",
+      "proposed_student_explanation": "Identify the structure first. Sodium chloride has an ionic lattice, ice contains discrete water molecules held together by intermolecular forces, and diamond has an extended covalent network.",
       "source_refs": [
         {
           "source_hash": "dab9b8b6467d",
@@ -2227,12 +2227,12 @@
       "topic_scope": "le_chatelier",
       "finding_type": "marking_mistake",
       "research_question": "How are Le Chatelier's Principle equilibrium-shift answers scored in historical UB CHE 102 marking schemes?",
-      "conclusion": "Historical UB CHE 102 marking guidance explicitly splits each 3-mark Le Chatelier item into 1 mark for the correct verdict ('effective / not effective' or shift direction) and 2 marks for the mechanistic justification (moles of gas comparison, catalyst irrelevance to position, endothermic/exothermic $K_c(T)$ dependence, or product removal).",
+      "conclusion": "One archived equilibrium key awards one mark for judging whether each change is effective and two for its reason. The worked items distinguish temperature, volume, catalyst and product removal. This marking split applies to the identified question.",
       "supporting_evidence": "In the 2011 Test 2 Marking Scheme (ca7b9c8f934f, Section B Q4), four equilibrium disturbances carry '[3 marks each: 1 for the correct choice of Effective or not effective, 2 for the correct reason]': (i) pressure/volume change ineffective when reactant and product gas moles are equal; (ii) catalyst ineffective because it does not alter equilibrium position; (iii) heating effective because $K_c$ increases with $T$ for endothermic reactions; (iv) removing product NO effective because equilibrium shifts right. The 2019-2020 outline (ea61b7e87653, 4.2) also stresses using $Q$ vs. $K$ and temperature dependence of $K_c$.",
       "counterevidence": "Students who guess the direction right without writing the quantitative mole-count or $K_c(T)$ reason cap out at 1/3 (33%) on that question.",
-      "uncertainties": "While exact point allocations can shift slightly across papers, the verdict + mechanistic-reason structure is standard across UB equilibrium marking.",
+      "uncertainties": "At least one supporting item lacks an independently verified institutional header. This finding describes the cited document; current course-wide requirements require a current outline.",
       "alternative_interpretations": "Framing every disturbance around $Q$ vs. $K_c$—noting that ONLY temperature changes $K_c$ itself—prevents the most common MCQ errors (such as claiming catalysts or concentration changes alter $K_c$, tested in ca7b9c8f934f MCQ 20).",
-      "proposed_student_explanation": "In UB CHE 102 Le Chatelier questions, state BOTH the verdict (1 mark) and the exact chemical mechanism (2 marks): compare gaseous moles for pressure/volume, note catalysts change speed without shifting position or $K_c$, link temperature shifts to $\\Delta H$ changing $K_c$, and state concentration/removal shifts via $Q$ vs. $K_c$.",
+      "proposed_student_explanation": "For the archived three-mark item, state the direction or lack of effect and explain it using the balanced reaction. A catalyst accelerates equilibration in both directions without changing the equilibrium composition.",
       "source_refs": [
         {
           "source_hash": "ca7b9c8f934f",
@@ -2250,8 +2250,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -2815,12 +2815,12 @@
       "topic_scope": "paragraph_structure",
       "finding_type": "worked_example",
       "research_question": "What exact body-paragraph blueprint is taught in COM141 for synthesizing academic sources?",
-      "conclusion": "COM141's Development Paragraph Structure worksheet mandates synthesizing at least two cited sources inside a single coherent body paragraph through a strict sequence: (1) Topic Sentence stating the paragraph claim; (2) writer's own words explaining/developing the argument; (3) signalling phrase introducing Evidence 1 (quote or paraphrase with APA citation); (4) writer's own analysis/interpretation of Evidence 1; (5) transition/signposting word introducing Evidence 2 (with citation) + writer's interpretation linking both sources; and (6) Concluding sentence tying the synthesis back to the essay's main thesis.",
+      "conclusion": "An archived development-paragraph worksheet asks the writer to synthesize at least two sources in one paragraph. Its model uses a topic sentence, introduced evidence, interpretation, a transition to the second source, further interpretation and a closing link. Apply the model to that exercise and check the instructions for other assignments.",
       "supporting_evidence": "Development Paragraph Structure worksheet (`c8cd1cb413a8`) lays out this exact 8-slot blueprint requiring 2+ synthesized sources, signalling phrases, citations, reader interpretation, and transitions; Guide to Signposts (`379c0df55179`) reinforces inter- and intra-paragraph signposting.",
       "counterevidence": "Students frequently drop standalone quotes without signalling phrases or stop immediately after a citation without analyzing what the source proves—known as 'quote dumping.'",
-      "uncertainties": "Short timed exam paragraphs may allow one strong piece of evidence when sources are closed-book, whereas researched essays explicitly require multi-source synthesis.",
-      "alternative_interpretations": "Your own voice must bookend and interpret every source—the sources support your topic sentence rather than replacing your argument.",
-      "proposed_student_explanation": "Follow COM141's Development Paragraph blueprint: Topic Sentence -> your explanation -> Signalling phrase + Source 1 + your analysis -> Transition + Source 2 + your analysis -> Concluding tie-back.",
+      "uncertainties": "The cited files lack an independently verified UB header. They support the description of this worksheet, while current COM141 marking requirements remain unconfirmed.",
+      "alternative_interpretations": "Other paragraph structures can support synthesis.",
+      "proposed_student_explanation": "Build a paragraph around one claim. Introduce and cite two pieces of evidence, explain how they relate, and link the result to your thesis. This is the sequence in the archived worksheet.",
       "source_refs": [
         {
           "source_hash": "c8cd1cb413a8",
@@ -2837,9 +2837,9 @@
           "locator": "pages 2-3 — Signposting in Essays"
         }
       ],
-      "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "evidence_strength": "medium",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -2894,7 +2894,7 @@
       "topic_scope": "apa_referencing_plagiarism",
       "finding_type": "marking_mistake",
       "research_question": "What APA referencing rules and plagiarism traps are tested most strictly in COM141?",
-      "conclusion": "COM141 enforces two-part APA referencing: brief In-Text Citations (narrative `Surname (Year)` or parenthetical `(Surname, Year)`, `et al.` for multi-author sources, page numbers for direct quotes, and `A (Year) cited in B (Year)` for secondary citations) strictly paired with a complete alphabetical **Reference List** containing ONLY sources actually cited in the text (distinct from a **Bibliography** of broader background reading). Plagiarism encompasses six distinct offenses: Complete/Direct verbatim copying, **Inappropriate Paraphrasing / Patchwriting** (swapping a few words while retaining original structure without credit), **Mosaic/Patchwork plagiarism** (stitching multiple uncited sources), **Source-based plagiarism** (fabricated sources or hiding a secondary source), **Collusion**, and **Self-plagiarism** (reusing your own previous work without citing).",
+      "conclusion": "COM141 enforces two-part APA referencing: brief In-Text Citations (narrative `Surname (Year)` or parenthetical `(Surname, Year)`, under APA 7, both names for two authors and the first author plus `et al.` for three or more unless ambiguous, page numbers for direct quotes, and `A (Year) cited in B (Year)` for secondary citations) strictly paired with a complete alphabetical **Reference List** containing ONLY sources actually cited in the text (distinct from a **Bibliography** of broader background reading). Plagiarism encompasses six distinct offenses: Complete/Direct verbatim copying, **Inappropriate Paraphrasing / Patchwriting** (swapping a few words while retaining original structure without credit), **Mosaic/Patchwork plagiarism** (stitching multiple uncited sources), **Source-based plagiarism** (fabricated sources or hiding a secondary source), **Collusion**, and **Self-plagiarism** (reusing your own previous work without citing).",
       "supporting_evidence": "Referencing and Plagiarism slides (`f8151d4a3677` slides 4-22), Examples of Plagiarism (`f45d4fc46e42`), and APA Style Guides (`c2895ba015f1`, `41fff39752cf`, `24df29421d75`) explicitly codify Reference List vs Bibliography, narrative/parenthetical/secondary APA citations, and all six plagiarism forms.",
       "counterevidence": "Archived COM141 handouts reference APA 6th edition (including place of publication before publisher and `et al.` differences), whereas APA 7th dropped publisher city—students should confirm whether their lecturer grades strictly on APA 6th or 7th.",
       "uncertainties": "Minor punctuation conventions between APA 6th (e.g., publisher location, `et al.` threshold) and APA 7th should be checked against the current semester rubric, though the core Author-Year pairing and anti-plagiarism rules are identical.",
@@ -2937,12 +2937,12 @@
       "topic_scope": "GENERAL",
       "finding_type": "course_structure",
       "research_question": "What scientific information-literacy skills are taught through UB Library Module 4 in COM141?",
-      "conclusion": "COM141 Module 4 trains science students to navigate UB Library resources (print, electronic databases, reference works, UB Library Catalogue, EBSCOhost, and Google Scholar versus general Google) using structured keyword/synonym search strategies, distinguish primary from secondary scientific sources, and critically evaluate every source by authority, publication date/timeliness, domain type (educational/institutional vs commercial), accuracy, validity, and bias before citing it ethically.",
+      "conclusion": "The archived UB Library module trains students to search the catalogue and databases, including EBSCOhost, compare Google Scholar with a general search, distinguish primary from secondary sources and evaluate sources by authority, timeliness, accuracy, validity and viewpoint.",
       "supporting_evidence": "COM141 Library Module outline (`6470791a9f53`) and UB Library Brochure (`f5e2de0d7b52`) specify the three library sessions (orientation + keyword/synonym search -> UB Catalogue & EBSCOhost -> Google Scholar) and six source-evaluation criteria.",
       "counterevidence": "Relying solely on top general Google blog results undermines scientific credibility and triggers evaluation penalties on COM141 research tasks.",
       "uncertainties": "Specific database interfaces update over time, though keyword/synonym searching and credibility criteria stay unchanged.",
       "alternative_interpretations": "Using UB Library's EBSCOhost and Google Scholar directly supplies clean citation metadata that cuts APA referencing errors in half.",
-      "proposed_student_explanation": "Search UB Library Catalogue, EBSCOhost, and Google Scholar with keyword synonyms, separate primary from secondary science sources, and vet authority, date, domain, and bias before citing.",
+      "proposed_student_explanation": "Use synonyms to locate a study in the catalogue or a research database. Check what the authors measured, when it was published and what evidence supports their conclusion.",
       "source_refs": [
         {
           "source_hash": "6470791a9f53",
@@ -2960,8 +2960,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -3095,7 +3095,7 @@
       "topic_scope": "GENERAL",
       "finding_type": "course_structure",
       "research_question": "Who qualifies for ICT121/ICT122 exemption and what deadline applies?",
-      "conclusion": "Students with >=70% in BGCSE/GCSE/GCE Computer Studies or ICT, full 7-module ICDL certification (excluding AutoCAD), returning UB students within 5 years who passed ICT121/122, or approved university transfers may apply for exemption by submitting a request letter and certified documents to the Computer Science HOD strictly during the registration window.",
+      "conclusion": "The archived UB ICT guide lists application routes during registration for qualifying school results of at least 70%, seven-module ICDL credentials, returning students within five years who passed both ICT121 and ICT122, eligible interfaculty transfers and documented equivalent university courses. It specifies a letter to the Computer Science HOD with certified evidence. Check the current rules and deadline with UB.",
       "supporting_evidence": "Page 3 of the 2021/22 UB Computer Science outline lists all five eligibility criteria, required certified attachments (certificate, transcript/outline, UB ID, admission letter), and stresses that no requests are accepted after registration closes.",
       "counterevidence": "Online uncertified result downloads are explicitly rejected, and partial ICDL or AutoCAD-only certificates do not qualify.",
       "uncertainties": "Office room numbers or online submission portals may update between academic years; students should verify current HOD submission instructions during registration week.",
@@ -3111,8 +3111,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -3167,7 +3167,7 @@
       "topic_scope": "internet_vs_www",
       "finding_type": "misconception",
       "research_question": "What key distinction between the Internet, the World Wide Web, browsers, URLs, and protocols is tested in ICT121?",
-      "conclusion": "The Internet is the global physical and wireless infrastructure of interconnected networks communicating via TCP/IP and unique IP addresses, whereas the World Wide Web (WWW) is just one multimedia application running on top of the Internet using browsers, URLs (protocol + domain name), hyperlinks, and HTTP.",
+      "conclusion": "The Internet is the global physical and wireless infrastructure of interconnected networks communicating via TCP/IP and unique IP addresses, whereas the World Wide Web (WWW) is just one multimedia application running on top of the Internet using browsers, URLs (for an HTTPS example, scheme and host; a host can be an IP address), hyperlinks, and HTTP.",
       "supporting_evidence": "ICT121 Internet lecture slides explicitly include a dedicated section contrasting WWW vs Internet, listing email, chat, and WWW as separate Internet applications; archived MCQ Q64 directly tests HTTP as a set of rules between web clients and servers.",
       "counterevidence": "Everyday speech uses 'Internet' and 'Web' interchangeably, which reinforces the exam error of picking WWW as the network infrastructure itself.",
       "uncertainties": "Modern webmail runs inside browsers, causing some students to forget that email itself is an Internet service distinct from the WWW.",
@@ -3275,12 +3275,12 @@
       "topic_scope": "GENERAL",
       "finding_type": "assessment_insight",
       "research_question": "Why do late-semester IT & Society and Security units matter disproportionately in the ICT121 final exam?",
-      "conclusion": "Although taught in the final teaching week (Health & Safety/ergonomics, security threats, viruses, backups, strong passwords, privacy, copyright, software licensing, and computers in everyday life), these units supply fast, definition-based MCQ marks on the 100-question final that students often forfeit by stopping revision after Word labs.",
+      "conclusion": "The archived outline and lecture notes cover ergonomics, security, backups, privacy, copyright, licensing and everyday IT use late in the course. These materials establish teaching coverage. They supply no student-outcome evidence for ranking the difficulty or frequency of missed marks.",
       "supporting_evidence": "Units 1.5, 1.6, and 1.7 lecture notes and Week 9/13 calendar entries explicitly assign Health & Safety, Backups, Passwords, Viruses, Copyright, and Everyday Computing immediately before final exams.",
       "counterevidence": "Because they appear after Test 2, students rarely get formative test practice on them before encountering them in the final exam.",
       "uncertainties": "Exact MCQ count per unit is not published in outlines, though syllabus objectives explicitly require explaining social issues and everyday computer applications.",
       "alternative_interpretations": "Spending one focused evening summarizing Units 1.5-1.7 yields one of the highest marks-per-hour returns in ICT121.",
-      "proposed_student_explanation": "Do not ignore Week 9-13 topics: ergonomics, backups, malware, passwords, copyright, and everyday IT applications are easy late-semester MCQ marks.",
+      "proposed_student_explanation": "Include the late-semester IT and society topics in revision. Practise explaining one example of each concept from your outline.",
       "source_refs": [
         {
           "source_hash": "0297a7d4e7f9",
@@ -3497,12 +3497,12 @@
       "topic_scope": "GENERAL",
       "finding_type": "concept_relationship",
       "research_question": "What Excel chart placement and chart-type distinctions are taught in ICT122?",
-      "conclusion": "Excel charts can be placed either as an Embedded Chart (an object sitting alongside data on the worksheet) or a Chart Sheet (a dedicated tab inside the workbook). Choosing the right chart type is tested conceptually: Bar/Column charts compare values across items, Line charts plot trends over time, and Pie charts show how individual parts contribute as percentages of one whole.",
+      "conclusion": "An archived Excel lecture distinguishes an embedded chart on a worksheet from a chart on a dedicated chart sheet. It illustrates comparisons with bars, change over time with lines and parts of one whole with a pie.",
       "supporting_evidence": "ICT122 Lecture 4 Excel Charts and Graphs (`ccbf43a89663`) explicitly defines embedded chart vs chart sheet and contrasts Bar, Line, and Pie chart purposes.",
       "counterevidence": "Students frequently pick a Pie chart for multi-year time trends when a Line chart is the standard answer.",
-      "uncertainties": "Minor ribbon menu placement shifts between Excel versions, while chart selection logic stays constant.",
+      "uncertainties": "At least one supporting item lacks an independently verified institutional header. This finding describes the cited document; current course-wide requirements require a current outline.",
       "alternative_interpretations": "Match the question keyword directly to the chart: 'compare categories' -> Bar/Column, 'trend over time' -> Line, 'percentage/share of whole' -> Pie.",
-      "proposed_student_explanation": "Know Embedded Chart (on the data sheet) vs Chart Sheet (own tab), and match purpose to type: Bar/Column = compare items, Line = trend over time, Pie = percentage of a whole.",
+      "proposed_student_explanation": "If the exercise asks for a separate chart tab, create a chart sheet. Use a column or bar chart for comparisons, a line chart for change over time and a pie chart for a few nonnegative shares of a whole.",
       "source_refs": [
         {
           "source_hash": "ccbf43a89663",
@@ -3513,8 +3513,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -3576,12 +3576,12 @@
       "topic_scope": "GENERAL",
       "finding_type": "assessment_insight",
       "research_question": "What PowerPoint topics and Moodle assignment compliance rules affect ICT122 coursework marks?",
-      "conclusion": "The final two weeks cover Microsoft PowerPoint (presentation basics, slide layout, graphics, and charts), and individual CA assignments integrate all three tools (Excel, Access, PowerPoint). Strict compliance rules apply: files must be uploaded through the Moodle Assignment Tool before the deadline (email submissions and late files are rejected), work must be saved/backed up on OneDrive, personal details must be complete, and copying or collusion earns zero under the UB Academic Honesty policy.",
-      "supporting_evidence": "ICT122 2019/20 Assignment 1 (`87f97c13c01c`, 50 marks) and 2015/16 calendar/slides (`86954b5d5667`, `8bc0c4c76268`) explicitly specify Excel+Access+PowerPoint integration, strict Moodle-only upload, OneDrive backup, and zero-mark penalties for late/copied/incomplete submissions.",
-      "counterevidence": "Students who finish Excel and Access correctly still lose all assignment marks by emailing files past deadline or forgetting to attach one of the required application files.",
+      "conclusion": "One archived assignment required Moodle upload, rejected email and late work, and directed students to back up to UB OneDrive. An earlier archived introduction instead specified Blackboard. Submission channels and deadlines must be checked against the actual assignment.",
+      "supporting_evidence": "The UB assignment 87f97c13c01c requires Moodle and OneDrive backup. The introductory slides 86954b5d5667 name Blackboard, a week-12 deadline and a 70% final examination.",
+      "counterevidence": "The two archived offerings explicitly use different learning platforms.",
       "uncertainties": "Exact file naming conventions and marks per question change every semester.",
       "alternative_interpretations": "Submitting clean, individual files 24 hours early on Moodle guarantees full CA safety.",
-      "proposed_student_explanation": "Finish PowerPoint basics cleanly, back up on OneDrive, upload all required Excel/Access/PowerPoint files strictly via Moodle's Assignment Tool before deadline, and never share working files.",
+      "proposed_student_explanation": "Read the assignment notice for its upload channel, file list and deadline. A historical ICT122 assignment required Moodle and rejected email. An older course introduction named Blackboard.",
       "source_refs": [
         {
           "source_hash": "87f97c13c01c",
@@ -3599,8 +3599,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -4008,12 +4008,12 @@
       "topic_scope": "twelve_tables_roman_law",
       "finding_type": "misconception",
       "research_question": "What historical chain is required to argue Roman-law reception into modern Botswana without falling into anachronism?",
-      "conclusion": "The Twelve Tables do NOT apply directly as binding law in modern Botswana, and a surface resemblance between an ancient Roman rule and a modern rule establishes only a **comparison**, never legal **reception**. To argue genuine reception into Botswana, students must trace the intervening chain of authority: Archaic/Classical Roman law -> Justinian's *Corpus Juris Civilis* (6th century CE) -> medieval European reception and 17th-century Dutch jurists fusing Roman doctrine with Germanic custom into **Roman-Dutch common law** -> Cape Colony law -> the **Bechuanaland Protectorate General Administration Proclamation of 10 June 1891**, as modified by Botswana statutes and judicial precedent.",
-      "supporting_evidence": "Verified Southern African legal history and the General Administration Proclamation of 10 June 1891 establish the exact institutional conduit through which Cape Roman-Dutch common law entered Botswana.",
-      "counterevidence": "Many archaic Twelve Tables rules (like *nexum* debt bondage or *talio* physical retaliation) were abolished even inside later Roman law centuries before Justinian and were never received into Roman-Dutch law at all.",
+      "conclusion": "Similarities between a Twelve Tables rule and a modern Botswana rule require a separate inquiry into reception. Proclamation No. 36 of 1909 s 1 repealed s 19 of the proclamation of 10 June 1891 for the Protectorate. Section 2 received applicable Cape law as it stood on 10 June 1891, subject to existing local instruments. Later Cape statutes required special application by proclamation. A contemporary claim needs authority showing that the particular rule survived later local legislation and precedent.",
+      "supporting_evidence": "The preamble records doubts about s 19. Sections 1–3 of the authenticated 1909 instrument distinguish the repeal, the reference date for Cape law and commencement on Gazette publication.",
+      "counterevidence": "The 1959 General Law (Cape Statutes) Revision Act s 2 discontinued many received Cape statutes, with express exceptions.",
       "uncertainties": "Whether a specific modern Roman-Dutch rule (e.g., *actio iniuriarum* or *acquisitive prescription*) survives unchanged in Botswana always depends on verifying whether a Botswana statute has superseded it.",
-      "alternative_interpretations": "Distinguishing 'resemblance/comparison' from 'traced institutional reception' instantly separates strong Roman Law essays from weak ones.",
-      "proposed_student_explanation": "Never claim the Twelve Tables apply directly in Botswana—a similarity proves only comparison; real reception runs via *Corpus Juris Civilis* -> Roman-Dutch common law -> Cape Colony -> 1891 Bechuanaland Proclamation.",
+      "alternative_interpretations": "A comparison between remedies can be justified independently of any claim about legal transmission.",
+      "proposed_student_explanation": "For an essay on reception, identify the specific Cape rule, test whether it was in force on 10 June 1891, and check its applicability and later Botswana law. Cite Proclamation No. 36 of 1909 ss 1–2 for the reception date and statutory limits.",
       "source_refs": [
         {
           "source_hash": "pub_bw_bechuanaland_proc_1891",
@@ -4028,11 +4028,18 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Comparison vs Verified Reception Standard"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "evidence_strength": "high",
-      "review_status": "disputed",
-      "independent_review_status": "disputed",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -4044,7 +4051,7 @@
       "topic_scope": "botswana_dual_legal_system",
       "finding_type": "concept_relationship",
       "research_question": "What are the core pillars of Botswana's dual legal system and how should legal-history answers distinguish courts from Parliament?",
-      "conclusion": "Botswana operates a dual (plural) legal system anchored by the supreme **Constitution of Botswana** (1966) and **statutory legislation** enacted by Parliament, alongside two substantive law streams: **Roman-Dutch common law** (received via the 10 June 1891 Proclamation and developed by Botswana courts) and **Customary law** (administered through Customary Courts and regulated under the Customary Law Act Cap 16:01, valid where consistent with morality, humanity, natural justice, and written legislation). In legal-history analysis, organize chronologically by period, state who gained jurisdiction over which matters and what changed in practice, and strictly distinguish a **judicial holding** (e.g., *Attorney-General v Dow* [1992] BLR 119 (CA)) from a **subsequent legislative amendment** (e.g., Citizenship Amendment Act, 1995).",
+      "conclusion": "Botswana operates a dual (plural) legal system anchored by the supreme **Constitution of Botswana** (1966) and **statutory legislation** enacted by Parliament, alongside two substantive law streams: **Roman-Dutch common law** (received through the 1891 proclamation as clarified by Proclamation No. 36 of 1909 ss 1–2 and developed by Botswana courts) and **Customary law** (administered through Customary Courts and regulated under the Customary Law Act Cap 16:01, valid where consistent with morality, humanity, natural justice, and written legislation). In legal-history analysis, organize chronologically by period, state who gained jurisdiction over which matters and what changed in practice, and strictly distinguish a **judicial holding** (e.g., *Attorney-General v Dow* [1992] BLR 119 (CA)) from a **subsequent legislative amendment** (e.g., Citizenship Amendment Act, 1995).",
       "supporting_evidence": "Verified public constitutional, statutory, and appellate authorities—Constitution of Botswana, General Administration Proclamation of 10 June 1891, Customary Law Act (Cap 16:01), and *Attorney-General v Dow* [1992] BLR 119 (CA) followed by the 1995 statutory amendment—define Botswana's dual legal order.",
       "counterevidence": "Treating Customary law and Roman-Dutch common law as totally sealed silos misses internal choice-of-law rules governing when customary or common law applies to a particular dispute.",
       "uncertainties": "Detailed procedural rules of Customary Courts and statutory amendments must always be checked against current official Laws of Botswana consolidations.",
@@ -4071,6 +4078,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA) & Citizenship Amendment Act 1995"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "evidence_strength": "high",
@@ -4149,7 +4163,7 @@
       "supporting_evidence": "Source d5442f951ba9 (2023-2024 Sem 1) specifies CA = average of 3 tests (33%), Exam = 67%, Final Mark = (2*Exam + CA)/3, and prints 'NB: A STUDENT SCORING BELOW 40% IN CA CANNOT SIT FOR FINAL EXAMINATION.' Sources 1a812ddd8e16 (2018) and 08f6782b3edb (2019) confirm the same 33% CA / 67% Exam (1:2) split and 2-hour final exam.",
       "counterevidence": "Source a8296e70dc08 (2021-2022 Sem 1, online/hybrid delivery) used 4 online quizzes, 2 tests, and a Term Paper rather than 3 in-person tests, and its extracted pages do not show the 40% CA clause. Source 08f6782b3edb (2019) averaged 3 tests plus 3 quizzes rather than 3 tests alone.",
       "uncertainties": "Departmental assessment ratios (such as moving toward 50/50 as seen in 2024-2025 MAT122) or quiz inclusions can change by semester; current cohorts must verify their active Moodle outline.",
-      "alternative_interpretations": "Even if quizzes are added back into CA or weights shift, the 40% CA eligibility bar remains a high-stakes early gate because recovering from two poor tests is mathematically difficult.",
+      "alternative_interpretations": "The archive documents different assessment arrangements in 2021–22, including a term paper. A student needs the applicable current scheme to determine eligibility.",
       "proposed_student_explanation": "In historical UB MAT111 outlines, CA counted 33% (typically 3 tests) and the 2-hour exam counted 67%, with the 2023-2024 scheme enforcing a strict 40% minimum CA to sit the final exam; confirm exact weights on your current Moodle outline.",
       "source_refs": [
         {
@@ -4182,8 +4196,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -4324,7 +4338,7 @@
       "topic_scope": "rational_inequalities",
       "finding_type": "misconception",
       "research_question": "Why do students consistently lose marks on MAT111 rational and polynomial inequalities?",
-      "conclusion": "Students lose marks by cross-multiplying by an expression containing x (whose sign is unknown) or by closing brackets on denominator zeros when solving >= or <= rational inequalities instead of moving all terms to one side and using a sign chart.",
+      "conclusion": "Incorrect solutions can result from cross-multiplying by an expression containing x (whose sign is unknown) or by closing brackets on denominator zeros when solving >= or <= rational inequalities instead of moving all terms to one side and using a sign chart.",
       "supporting_evidence": "Rational and polynomial inequalities recur across May 2022 Q10(a) ((x-1)/(x+2) >= 0, 6 marks, 4eff720ec9c6), May 2009 Q7(b) (((x-2)(x+1))/(x-4) < 0, 8 marks, 43ed1fd36899), Nov 2008 Q2(b) ((x-2)(2x+1) > 0, 3687172f7254), Special Test 2 Q2(c) (8 marks, 488bda73bdd4), and Tutorial 5 Q4-Q5 (c943aa2397b0).",
       "counterevidence": "If a student rigorously splits into two cases (denominator > 0 and denominator < 0) and unions valid intersections, cross-multiplying can yield the right answer, though it is far more error-prone under exam time pressure.",
       "uncertainties": "Marking schemes for Section B 6-8 mark rational inequalities are not in the corpus, so exact penalty splits between sign-chart errors and bracket errors are inferred from standard UB rubric practice.",
@@ -4610,7 +4624,7 @@
       "topic_scope": "trigonometric_equations",
       "finding_type": "misconception",
       "research_question": "What trigonometric skills are repeatedly examined in UB MAT111, and why do students lose half their marks on trig equations and identities?",
-      "conclusion": "UB MAT111 final exams consistently assess reference angles and exact special-angle values without a calculator, one-sided trigonometric identity verification (such as tan(theta) + cot(theta) = sec(theta)csc(theta)), double-angle evaluations, and solving trig equations over a full interval like [0, 2pi] or [0, 360 deg]. Students routinely lose marks by reporting only one quadrant solution, dividing out a trig factor like sin(x), or manipulating both sides of an identity.",
+      "conclusion": "UB MAT111 final exams consistently assess reference angles and exact special-angle values without a calculator, one-sided trigonometric identity verification (such as tan(theta) + cot(theta) = sec(theta)csc(theta)), double-angle evaluations, and solving trig equations over a full interval like [0, 2pi] or [0, 360 deg]. Incomplete solution sets can result from reporting only one quadrant solution, dividing out a trig factor like sin(x), or using a non-reversible step when manipulating both sides of an identity.",
       "supporting_evidence": "May 2022 (4eff720ec9c6) tests reference angle and exact sin/cos of 405 deg [Q6a, 6m], trig identity verification [Q6b, Q8b: tan(theta)+cot(theta)=csc(theta)sec(theta), 5m], finding sec(x) from sin(x)=1/2 in Q1 [Q8a, 3m], and solving 2cos(x)+1=0 on [0, 360 deg] [Q8c, 6m]. May 2009 Q10 (43ed1fd36899) tests 2cos^2(theta)-sin(theta)=1 on [0, 2pi] [8m], proving cot+tan=sec*csc [6m], and cos(arctan(-3/4)) [6m]. Nov 2008 Q5 (3687172f7254) tests cos(2a) from quadrant-constrained sin(a).",
       "counterevidence": "Because Trigonometry sits in Weeks 13-15 (d5442f951ba9), it rarely appears on Tests 1-3, so students get almost no graded CA feedback on trig before encountering 15-25 marks of trig on the final exam.",
       "uncertainties": "Questions specify either radians ([0, 2pi]) or degrees ([0, 360 deg]); answering in the wrong unit forfeits accuracy marks.",
@@ -4753,7 +4767,7 @@
       "topic_scope": "GENERAL",
       "finding_type": "teaching_strategy",
       "research_question": "What textbook and tutorial workflow best prepares students for MAT111's cumulative algebraic demands?",
-      "conclusion": "Historical UB MAT111 outlines and tutorial worksheets map weekly exercises directly to the UB-customized Cengage edition of Ron Larson's Precalculus ('Introductory Mathematics', ISBN 978-1-4737-5405-8). Mastering Weeks 1-4 mechanics (exponents, radicals, factoring, rational expressions) immediately prevents compounding failure in Weeks 5-15.",
+      "conclusion": "Historical UB MAT111 outlines and tutorial worksheets map weekly exercises directly to the UB-customized Cengage edition of Ron Larson's Precalculus ('Introductory Mathematics', ISBN 978-1-4737-5405-8). Mastering Weeks 1-4 mechanics (exponents, radicals, factoring, rational expressions) provides prerequisites for later problems.",
       "supporting_evidence": "Sources d5442f951ba9 (2023-2024), a8296e70dc08 (2021-2022), 08f6782b3edb (2019), and 1a812ddd8e16 (2018) all designate the UB Customized Ron Larson Precalculus textbook as the main reference. Tutorial 1 (f46e5ccb6cec) directly assigns numbered problem sets from Sections P.1, P.2, and P.3.",
       "counterevidence": "Some students treat MAT111 as easy BGCSE revision during Weeks 1-3 and skip early Larson tutorial sets, only to stall when factoring and radical rationalization reappear inside domains, asymptotes, and quadratic-form exponentials.",
       "uncertainties": "While the Larson customized text has been stable across 2018-2024 outlines, specific assigned tutorial numbers change each semester.",
@@ -4796,7 +4810,7 @@
       "topic_scope": "GENERAL",
       "finding_type": "course_structure",
       "research_question": "What are the CA-to-exam weighting, minimum CA gate, test structure, and institutional support channels in historical UB MAT122 outlines?",
-      "conclusion": "In the 2024-2025 Sem 2 UB MAT122 course scheme, a minimum CA of 40% is strictly required to sit the final exam, and CA carries 50% of the final mark (average of three 1.5-hour tests covering at least 90% of course content) alongside a 50% 2-hour final exam: Final Mark = (CA + EXAM)/2. The scheme also documents daily Maths Clinic hours (Room 233/G5, 09:00-13:00 and 14:00-17:00).",
+      "conclusion": "In the 2024-2025 Sem 2 UB MAT122 course scheme, a minimum CA of 40% is strictly required to sit the final exam, and CA carries 50% of the final mark (average of three 1.5-hour tests covering at least 90% of course content) alongside a 50% 2-hour final exam: Final Mark = (CA + EXAM)/2. The scheme also documents working-day Maths Clinic hours (Room 233/G5, 09:00-13:00 and 14:00-17:00).",
       "supporting_evidence": "Source c0fd8b9c98de (2024-2025 Sem 2) Section 1 explicitly states 'A minimum continuous assessment (CA) mark of 40% is required to sit for final examinations.' Section 10.3 lists Maths Clinic (Room 233/G5) hours, and Section 11 specifies Three Tests (1.5 hours each), 2-hour Written Examination, Category Weight CA = 50 / EXAM = 50, Final Mark = (CA + EXAM)/2.",
       "counterevidence": "Historical UB MAT111 schemes used a 33% CA / 67% Exam ratio (1:2) rather than 50/50, and earlier MAT122 cohorts (e.g., 2017 Test 1, 7e20fd90af9a) used 60-minute tests rather than 90-minute tests—showing that weighting and test lengths can evolve across years.",
       "uncertainties": "No MAT122 final exam papers are present in the corpus, so final exam section splits (e.g., compulsory vs. choice questions) are not directly verifiable from the dossier and must be checked on current Moodle announcements.",
@@ -4819,8 +4833,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -4875,7 +4889,7 @@
       "topic_scope": "parametric_differentiation",
       "finding_type": "misconception",
       "research_question": "What are the highest-frequency mathematical traps in UB MAT122 parametric equations and parametric calculus questions?",
-      "conclusion": "UB MAT122 explicitly tests eliminating parameters, finding tangent lines, and computing BOTH dy/dx and d^2y/dx^2 for parametric curves. The signature failure is writing d^2y/dx^2 = y''(t)/x''(t) instead of differentiating dy/dx with respect to t and dividing by dx/dt a SECOND time: d^2y/dx^2 = [d/dt(dy/dx)] / (dx/dt). A secondary trap is losing parameter domain restrictions when eliminating t (e.g., x = sqrt(t), y = t - 5 gives y = x^2 - 5 ONLY for x >= 0).",
+      "conclusion": "UB MAT122 explicitly tests eliminating parameters, finding tangent lines, and computing BOTH dy/dx and d^2y/dx^2 for parametric curves. One incorrect method is writing d^2y/dx^2 = y''(t)/x''(t) instead of differentiating dy/dx with respect to t and dividing by dx/dt a SECOND time: d^2y/dx^2 = [d/dt(dy/dx)] / (dx/dt). A secondary trap is losing parameter domain restrictions when eliminating t (e.g., x = sqrt(t), y = t - 5 gives y = x^2 - 5 ONLY for x >= 0).",
       "supporting_evidence": "Source 811ae536df83 (MAT122 Revision Test 3, Apr 2023) devotes Q1-Q6 to plane curves and parametric calculus: Q1(a) x = sqrt(t), y = t - 5; Q1(b) x = tan^2(theta), y = sec^2(theta); Q5 dy/dx; and Q6 explicitly demands 'Find dy/dx and d^2y/dx^2, then find the slope and the equation of a tangent line' for (a) x = 4t, y = 3t - 2, (b) x = t + 1, y = t^2 + 3t, and (c) x = 4cos(theta), y = 4sin(theta) at theta = pi/4. Parametric equations also occupy Week 7 of 2024-2025 (c0fd8b9c98de) and Sections 1-2 of Test 3 Scope (c9b1c65c0c2b).",
       "counterevidence": "When x(t) is linear with dx/dt = 1 (such as Q6(b) x = t + 1), dividing by dx/dt = 1 leaves d^2y/dx^2 numerically equal to d/dt(dy/dx), which hides the missing division step—whereas on x = 4cos(theta), y = 4sin(theta), forgetting the extra division by -4sin(theta) yields a completely wrong concavity and second derivative.",
       "uncertainties": "Official marking schemes for parametric test questions are not in the corpus, so exact mark splits between dy/dx, d^2y/dx^2, and tangent line setup are inferred from standard calculus rubrics.",
@@ -4918,7 +4932,7 @@
       "topic_scope": "limits_at_infinity",
       "finding_type": "misconception",
       "research_question": "Why do students get wrong signs on MAT122 limits as x approaches negative infinity, especially when square roots appear?",
-      "conclusion": "When evaluating limits as x -> -infinity involving sqrt(x^2 + ...), students routinely write sqrt(x^2) = x instead of sqrt(x^2) = |x| = -x for x < 0, which flips the sign of the limit or misses a second distinct horizontal asymptote. Dividing top and bottom by the highest denominator power must preserve the negative sign when bringing x inside an even root.",
+      "conclusion": "When evaluating limits as x -> -infinity involving sqrt(x^2 + ...), a sign error occurs if one writes sqrt(x^2) = x instead of sqrt(x^2) = |x| = -x for x < 0, which flips the sign of the limit or misses a second distinct horizontal asymptote. Dividing top and bottom by the highest denominator power must preserve the negative sign when bringing x inside an even root.",
       "supporting_evidence": "Source 811ae536df83 (MAT122 Revision Test 3 Q13(d)) directly tests lim_{x -> -infinity} (2x^2 + 1) / sqrt(x^2 - x), alongside Q13(b) lim_{x -> -infinity} 5x^2 / (x + 3). Week 2 Lecture Notes (93573f88af2b, Pages 1-6) establish limits at +-infinity, horizontal asymptotes, degree comparison rules for rational functions, and slant asymptotes via long division. 2021 Test 3 Q2 (dbc261c433c0) and Resit Q2 (f8a0519fd413) also devote 6-10 marks to limits at infinity.",
       "counterevidence": "Pure rational functions (ratio of two polynomials with no radicals) always have the SAME horizontal asymptote at +infinity and -infinity, which lulls students into assuming limits at -infinity behave identically when radicals like sqrt(x^2 - x) appear.",
       "uncertainties": "In 93573f88af2b (Week 2 Lecture Note), Example 10(c) and Example 12 have minor OCR/typographical sign glitches in the source PDF, so students must verify signs carefully from first principles (substituting a large negative test number like x = -1000 is an instant sanity check).",
@@ -5004,7 +5018,7 @@
       "topic_scope": "extrema_and_concavity",
       "finding_type": "misconception",
       "research_question": "How heavily is curve analysis (increasing/decreasing, concavity, inflection points, derivative tests) weighted in MAT122 tests, and what conceptual errors cost marks?",
-      "conclusion": "Full curve-analysis questions carry massive weight in historical UB MAT122 Test 3 papers (17 to 23 out of 50 marks—34% to 46% of the entire test!). The three main errors are: (1) declaring every solution of f''(x) = 0 an inflection point without verifying a sign change in f''(x), (2) calling a vertical asymptote (where concavity changes but f is undefined) an inflection point, and (3) misinterpreting f''(c) = 0 as 'no extremum' instead of 'Second Derivative Test inconclusive—use First Derivative Test.'",
+      "conclusion": "Full curve-analysis questions carry massive weight in historical UB MAT122 Test 3 papers (17 to 23 out of 50 marks—34% to 46% of the entire test!). Three errors to check for are: (1) declaring every solution of f''(x) = 0 an inflection point without verifying a sign change in f''(x), (2) calling a vertical asymptote (where concavity changes but f is undefined) an inflection point, and (3) misinterpreting f''(c) = 0 as 'no extremum' instead of 'Second Derivative Test inconclusive—use First Derivative Test.'",
       "supporting_evidence": "In 2021 Test 3 (dbc261c433c0), Q1 alone carries 17/50 marks (critical points, Second Derivative Test, increasing/decreasing, concavity/inflection for -x^3 + 6x^2 - 5). In 2021 Test 3 Resit (f8a0519fd413), Q1 carries 23/50 marks (intercepts, critical points, inc/dec, First Derivative Test, concavity/inflection, sketch for (1/4)x^3 - 3x). Revision Test 3 Q12(b) (811ae536df83) specifically includes f(x) = x^4 - 4x^3 + 2 where f''(0) = 0 (inconclusive!), and Q9(e)/Q14 include rational functions with vertical asymptotes.",
       "counterevidence": "For simple cubics like -x^3 + 6x^2 - 5, the unique root of f''(x) = 0 always changes sign and gives a valid inflection point, which encourages students to skip the f'' sign table on quartics like f(x) = x^4 (where f''(0) = 0 is NOT an inflection point).",
       "uncertainties": "Questions sometimes ask for 'critical numbers' (x-values only) vs. 'critical points' or 'points of inflection' (ordered pairs (x, f(x))); writing full ordered pairs (x, f(x)) after naming x protects marks under both conventions.",
@@ -5047,7 +5061,7 @@
       "topic_scope": "trigonometry_preliminaries",
       "finding_type": "misconception",
       "research_question": "What trigonometry foundations appear in historical MAT122 materials, and how do students confuse co-terminal and reference angles?",
-      "conclusion": "Several historical UB MAT122 cohorts (2017 and 2022-2023) tested angle conversions, co-terminal angles, reference angles, exact non-calculator values, and basic trig equations early in the semester. Students routinely confuse co-terminal angles (theta +- 360 deg*k or theta +- 2pi*k, sharing the same terminal ray) with reference angles (strictly acute positive angle in (0, pi/2) measured to the horizontal x-axis), or measure reference angles to the vertical y-axis.",
+      "conclusion": "Several historical UB MAT122 cohorts (2017 and 2022-2023) tested angle conversions, co-terminal angles, reference angles, exact non-calculator values, and basic trig equations early in the semester. Distinguish co-terminal angles (theta +- 360 deg*k or theta +- 2pi*k, sharing the same terminal ray) with reference angles (strictly acute positive angle in (0, pi/2) measured to the horizontal x-axis), or measure reference angles to the vertical y-axis.",
       "supporting_evidence": "Source 7916336143d2 (MAT122 Lesson 1, Feb 2023, 25 pages) covers Angles and Their Measures, Degree/Radian Measure, and Right Triangle Trigonometry. Source a4d70512d37a (MAT122 Revision Test, Mar 1, 2023) tests quadrants, standard position sketching, and co-terminal angles for angles like -600 deg and -7pi/4. Source 7e20fd90af9a (2017 MAT122 Test 1 Q2-Q4) tests converting 240 deg to radians, evaluating sin(390 deg) without a calculator, amplitude/period, and solving sin(x) - 2sin(x)cos(x) = 0 on [0, 2pi).",
       "counterevidence": "The 2024-2025 MAT122 outline (c0fd8b9c98de) no longer schedules a dedicated Lesson 1 on angle measures and instead assumes MAT111 trigonometry as a prerequisite from Week 1.",
       "uncertainties": "Whether standalone angle-conversion questions appear on Test 1 varies by semester; students should check their current Moodle outline while still keeping trig fluency sharp for calculus.",
@@ -5361,7 +5375,7 @@
       "topic_scope": "collisions_momentum",
       "finding_type": "marking_mistake",
       "research_question": "Where do students lose marks in UB PHY112 impulse and average impact force questions?",
-      "conclusion": "UB impulse questions consistently feature a ball given in grams that rebounds opposite to its approach direction; omitting the negative velocity sign on rebound and failing to convert grams to kilograms are the primary calculation failures.",
+      "conclusion": "UB impulse questions consistently feature a ball given in grams that rebounds opposite to its approach direction; omitting the negative velocity sign on rebound and failing to convert grams to kilograms both give incorrect impulses.",
       "supporting_evidence": "2019/20 Test 2 A2 uses a 360 g ball approaching at 4 m/s and turning back at 8 m/s over 0.3 s; 2023/24 Test 2 Q2(b) uses a 530 g ball approaching at 3.5 m/s and kicked back at 5.0 m/s over 0.3 s; 2022 Daily Quiz uses a 150 g baseball moving at 25 m/s hit back at 40 m/s over 0.015 s.",
       "counterevidence": "One-way acceleration impulses without direction reversal do not flip signs, though unit conversion to SI kilograms remains mandatory.",
       "uncertainties": "Whether examiners award partial credit if sign is flipped only in impulse magnitude while direction is stated verbally is undocumented.",
@@ -5404,7 +5418,7 @@
       "topic_scope": "banked_curves",
       "finding_type": "concept_relationship",
       "research_question": "How does UB PHY112 assess horizontal circular motion, flat curves, and banked curves?",
-      "conclusion": "UB assessments directly pair flat-road cornering (static friction supplies centripetal force, yielding mu_s = v^2/(rg)) with frictionless banked curves (horizontal normal component supplies centripetal force, yielding tan(theta) = v^2/(rg)), alongside rpm-to-rad/s conversions and conical pendulums.",
+      "conclusion": "UB assessments directly pair flat-road cornering (static friction supplies centripetal force, requiring mu_s ≥ v²/(rg), with equality at impending slip) with frictionless banked curves (horizontal normal component supplies centripetal force, yielding tan(theta) = v^2/(rg)), alongside rpm-to-rad/s conversions and conical pendulums.",
       "supporting_evidence": "2019/20 Test 2 A4 asks for both the flat-road friction coefficient and the frictionless banking angle for a 24 m/s car on a 65 m radius curve; 2007 Final A3, 2014/15 Test 2 A1/B5, 2019/20 Test 2 B4a, and Tutorial MC9 test rpm-to-rad/s conversions, ultracentrifuge accelerations in multiples of g, and conical pendulums.",
       "counterevidence": "Banked curves with friction included did not appear in the sampled past papers, though standard Giancoli mechanics treatments cover them; students should verify if current tutorials include friction on banked curves.",
       "uncertainties": "Recent 2023-2024 sampled papers weighted circular motion less heavily than 2014-2019 papers, though the topic remains part of standard mechanics.",
@@ -6459,7 +6473,7 @@
       "topic_scope": "electrostatics_superposition",
       "finding_type": "marking_mistake",
       "research_question": "How do UB PHY122 tests contrast vector force/field superposition against scalar potential and assembly energy?",
-      "conclusion": "Historical UB Test 1 and Quiz 1 papers pair 2D vector force/field problems (squares, right triangles, x-y coordinate grids, and hanging repelling spheres) directly with scalar electric potential V and system assembly energy U. Using signed charges inside vector magnitudes or double-counting charge pairs in U = sum_{i<j} k q_i q_j / r_{ij} are the primary errors.",
+      "conclusion": "Historical UB Test 1 and Quiz 1 papers pair 2D vector force/field problems (squares, right triangles, x-y coordinate grids, and hanging repelling spheres) directly with scalar electric potential V and system assembly energy U. Using signed charges inside vector magnitudes or double-counting charge pairs in U = sum_{i<j} k q_i q_j / r_{ij} can each produce an incorrect result.",
       "supporting_evidence": "2019 Test 1 tests midpoint field of opposite charges (A5), potential & energy from -5 nC and -4 uC (A6), two-charge assembly energy (A8), 4 charges on a 30 cm square (B1b), and 2D field at (0, 80) cm (B2). 2021 Test 1 Q1-Q3 use one 3-charge grid for (1) Coulomb force vector, (2) resultant field vector at origin, and (3) total assembly energy, plus hanging charged balls at 15 degrees (Q8). EM1 Quiz Q3-Q4 test 3-charge triangles and hanging spheres.",
       "counterevidence": "For 1D collinear charges, components collapse to simple +/- signs along one axis, though drawing arrow directions first still prevents sign slips.",
       "uncertainties": "Whether 2023-2025 Test 1 papers continue using multi-question shared-figure arrays (like 2021 Figure A for Q1-Q3) cannot be confirmed without post-2021 tests.",
@@ -6593,7 +6607,7 @@
         "FND-UB-BIO112-007",
         "FND-UB-BIO112-008"
       ],
-      "student_response": "Stop memorizing organisms one species at a time—historical UB BIO112 tests reward **evolutionary contrast tables**. Build four master comparison sheets and you cover the core of both semester halves:\n1. **Non-vascular plant phyla:** Bryophyta (mosses: caulidia/phyllidia, protonema, peristome teeth) vs Hepatophyta (liverworts: most ancient, *Marchantia* elaters) vs Anthocerophyta (hornworts: single chloroplast per cell, horn-like sporangium).\n2. **Plant life-cycle shift:** Gametophyte-dominant non-vascular plants (dependent sporophyte) vs sporophyte-dominant vascular plants (tracheids/xylem with lignin).\n3. **Porifera vs Cnidaria:** Asymmetrical cellular Parazoa (choanocytes, spicules, no true tissues) vs radially symmetrical diploblastic Radiata (nematocysts, polyp/medusa, mesoglea).\n4. **Protostomes vs Deuterostomes:** Spiral/determinate cleavage, blastopore->mouth, schizocoely vs radial/indeterminate cleavage, enterocoely.\nContrasts turn hundreds of Latin terms into a logical ladder.",
+      "student_response": "Stop memorizing organisms one species at a time—historical UB BIO112 tests reward **evolutionary contrast tables**. Build four master comparison sheets and you cover the core of both semester halves:\n1. **Non-vascular plant phyla:** Bryophyta (mosses: caulidia/phyllidia, protonema, peristome teeth) vs Hepatophyta (liverworts: most ancient, *Marchantia* elaters) vs Anthocerophyta (hornworts: often one chloroplast per cell, horn-like sporangium).\n2. **Plant life-cycle shift:** Gametophyte-dominant non-vascular plants (dependent sporophyte) vs sporophyte-dominant vascular plants (tracheids/xylem with lignin).\n3. **Porifera vs Cnidaria:** Asymmetrical cellular Parazoa (choanocytes, spicules, no true tissues) vs radially symmetrical diploblastic Radiata (nematocysts, polyp/medusa, mesoglea).\n4. **Protostomes vs Deuterostomes:** Spiral/determinate cleavage, blastopore->mouth, schizocoely vs radial/indeterminate cleavage, enterocoely.\nContrasts turn hundreds of Latin terms into a logical ladder.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "academic_review_status": "evidence_verified",
@@ -6760,7 +6774,7 @@
         "FND-UB-ICT122-006",
         "FND-UB-ICT122-007"
       ],
-      "student_response": "UB ICT122 historically weights coursework at 30% (an individual Excel/Access/PowerPoint Moodle assignment or two mid-semester tests) and the Final Exam at 70% (commonly 100 multiple-choice questions). Because Excel and Access take roughly nine of twelve teaching weeks, concentrate your weekly effort there first. Register your two-hour lab slot by Week 2 and treat every lab sheet as exam rehearsal. In Excel, lock down workbook vs worksheet terminology, colon range notation (`B3:E8`), default alignment (numbers right, text left), formulas starting with `=`, BEDMAS, and relative (`A1`) versus absolute (`$A$1`) references. In Access, master Tables (fields = columns, records = rows), Primary Keys, relational links, Forms, Queries, and Reports. Finally, upload your own original CA files strictly through Moodle before the deadline—late or emailed submissions receive zero.",
+      "student_response": "UB ICT122 historically weights coursework at 30% (an individual Excel/Access/PowerPoint Moodle assignment or two mid-semester tests) and the Final Exam at 70% (commonly 100 multiple-choice questions). Because Excel and Access take roughly nine of twelve teaching weeks, concentrate your weekly effort there first. Register your two-hour lab slot by Week 2 and treat every lab sheet as exam rehearsal. In Excel, lock down workbook vs worksheet terminology, colon range notation (`B3:E8`), default alignment (numbers right, text left), formulas starting with `=`, BEDMAS, and relative (`A1`) versus absolute (`$A$1`) references. In Access, master Tables (fields = columns, records = rows), Primary Keys, relational links, Forms, Queries, and Reports. Finally, upload your own original CA files strictly through Moodle before the deadline—late or emailed submissions receive zero. Check the platform named on your own assignment. Archived offerings used both Moodle and Blackboard.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "academic_review_status": "evidence_verified",
@@ -6834,7 +6848,7 @@
         "FND-BW-LAW-008",
         "FND-BW-LAW-009"
       ],
-      "student_response": "Law feels overwhelming at first because students try to memorize whole chapters like history instead of learning **how legal reasoning works**. Start by anchoring yourself to three core foundations of Botswana LLB study. First, map **where law comes from**: Botswana's supreme Constitution, Acts of Parliament, received Roman-Dutch common law (1891 Proclamation), and Customary law (Cap 16:01). Second, learn **case reading**: pull only four layers from every judgment—Material Facts, Legal Issue, *Ratio Decidendi* (binding rule), and Holding. Third, master **IRAC** (Issue -> Rule -> Application -> Conclusion) so every answer applies verified authority directly to facts rather than summarizing notes. Check your exact faculty course outline to see which substantive modules come first, then apply those three tools to every lecture.",
+      "student_response": "Law feels overwhelming at first because students try to memorize whole chapters like history instead of learning **how legal reasoning works**. Start by anchoring yourself to three core foundations of Botswana LLB study. First, map **where law comes from**: Botswana's supreme Constitution, Acts of Parliament, received Roman-Dutch common law (1891 Proclamation), and Customary law (Cap 16:01). Second, learn **case reading**: pull only four layers from every judgment—Material Facts, Legal Issue, *Ratio Decidendi* (binding rule), and Holding. Third, master **IRAC** (Issue -> Rule -> Application -> Conclusion) so every answer applies verified authority directly to facts rather than summarizing notes. Check your exact faculty course outline to see which substantive modules come first, then apply those three tools to every lecture. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "academic_review_status": "evidence_verified",

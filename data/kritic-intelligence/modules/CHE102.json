@@ -188,12 +188,12 @@
       "academic_period": "2011-2022",
       "finding_type": "marking_mistake",
       "research_question": "How are Le Chatelier's Principle equilibrium-shift answers scored in historical UB CHE 102 marking schemes?",
-      "conclusion": "Historical UB CHE 102 marking guidance explicitly splits each 3-mark Le Chatelier item into 1 mark for the correct verdict ('effective / not effective' or shift direction) and 2 marks for the mechanistic justification (moles of gas comparison, catalyst irrelevance to position, endothermic/exothermic $K_c(T)$ dependence, or product removal).",
+      "conclusion": "One archived equilibrium key awards one mark for judging whether each change is effective and two for its reason. The worked items distinguish temperature, volume, catalyst and product removal. This marking split applies to the identified question.",
       "supporting_evidence": "In the 2011 Test 2 Marking Scheme (ca7b9c8f934f, Section B Q4), four equilibrium disturbances carry '[3 marks each: 1 for the correct choice of Effective or not effective, 2 for the correct reason]': (i) pressure/volume change ineffective when reactant and product gas moles are equal; (ii) catalyst ineffective because it does not alter equilibrium position; (iii) heating effective because $K_c$ increases with $T$ for endothermic reactions; (iv) removing product NO effective because equilibrium shifts right. The 2019-2020 outline (ea61b7e87653, 4.2) also stresses using $Q$ vs. $K$ and temperature dependence of $K_c$.",
       "counterevidence": "Students who guess the direction right without writing the quantitative mole-count or $K_c(T)$ reason cap out at 1/3 (33%) on that question.",
-      "uncertainties": "While exact point allocations can shift slightly across papers, the verdict + mechanistic-reason structure is standard across UB equilibrium marking.",
+      "uncertainties": "At least one supporting item lacks an independently verified institutional header. This finding describes the cited document; current course-wide requirements require a current outline.",
       "alternative_interpretations": "Framing every disturbance around $Q$ vs. $K_c$—noting that ONLY temperature changes $K_c$ itself—prevents the most common MCQ errors (such as claiming catalysts or concentration changes alter $K_c$, tested in ca7b9c8f934f MCQ 20).",
-      "proposed_student_explanation": "In UB CHE 102 Le Chatelier questions, state BOTH the verdict (1 mark) and the exact chemical mechanism (2 marks): compare gaseous moles for pressure/volume, note catalysts change speed without shifting position or $K_c$, link temperature shifts to $\\Delta H$ changing $K_c$, and state concentration/removal shifts via $Q$ vs. $K_c$.",
+      "proposed_student_explanation": "For the archived three-mark item, state the direction or lack of effect and explain it using the balanced reaction. A catalyst accelerates equilibration in both directions without changing the equilibrium composition.",
       "source_refs": [
         {
           "source_hash": "ca7b9c8f934f",
@@ -211,11 +211,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-CHE102-004",

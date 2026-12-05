@@ -318,12 +318,12 @@
       "academic_period": "General / Current",
       "finding_type": "misconception",
       "research_question": "What historical chain is required to argue Roman-law reception into modern Botswana without falling into anachronism?",
-      "conclusion": "The Twelve Tables do NOT apply directly as binding law in modern Botswana, and a surface resemblance between an ancient Roman rule and a modern rule establishes only a **comparison**, never legal **reception**. To argue genuine reception into Botswana, students must trace the intervening chain of authority: Archaic/Classical Roman law -> Justinian's *Corpus Juris Civilis* (6th century CE) -> medieval European reception and 17th-century Dutch jurists fusing Roman doctrine with Germanic custom into **Roman-Dutch common law** -> Cape Colony law -> the **Bechuanaland Protectorate General Administration Proclamation of 10 June 1891**, as modified by Botswana statutes and judicial precedent.",
-      "supporting_evidence": "Verified Southern African legal history and the General Administration Proclamation of 10 June 1891 establish the exact institutional conduit through which Cape Roman-Dutch common law entered Botswana.",
-      "counterevidence": "Many archaic Twelve Tables rules (like *nexum* debt bondage or *talio* physical retaliation) were abolished even inside later Roman law centuries before Justinian and were never received into Roman-Dutch law at all.",
+      "conclusion": "Similarities between a Twelve Tables rule and a modern Botswana rule require a separate inquiry into reception. Proclamation No. 36 of 1909 s 1 repealed s 19 of the proclamation of 10 June 1891 for the Protectorate. Section 2 received applicable Cape law as it stood on 10 June 1891, subject to existing local instruments. Later Cape statutes required special application by proclamation. A contemporary claim needs authority showing that the particular rule survived later local legislation and precedent.",
+      "supporting_evidence": "The preamble records doubts about s 19. Sections 1–3 of the authenticated 1909 instrument distinguish the repeal, the reference date for Cape law and commencement on Gazette publication.",
+      "counterevidence": "The 1959 General Law (Cape Statutes) Revision Act s 2 discontinued many received Cape statutes, with express exceptions.",
       "uncertainties": "Whether a specific modern Roman-Dutch rule (e.g., *actio iniuriarum* or *acquisitive prescription*) survives unchanged in Botswana always depends on verifying whether a Botswana statute has superseded it.",
-      "alternative_interpretations": "Distinguishing 'resemblance/comparison' from 'traced institutional reception' instantly separates strong Roman Law essays from weak ones.",
-      "proposed_student_explanation": "Never claim the Twelve Tables apply directly in Botswana—a similarity proves only comparison; real reception runs via *Corpus Juris Civilis* -> Roman-Dutch common law -> Cape Colony -> 1891 Bechuanaland Proclamation.",
+      "alternative_interpretations": "A comparison between remedies can be justified independently of any claim about legal transmission.",
+      "proposed_student_explanation": "For an essay on reception, identify the specific Cape rule, test whether it was in force on 10 June 1891, and check its applicability and later Botswana law. Cite Proclamation No. 36 of 1909 ss 1–2 for the reception date and statutory limits.",
       "source_refs": [
         {
           "source_hash": "pub_bw_bechuanaland_proc_1891",
@@ -338,15 +338,22 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Comparison vs Verified Reception Standard"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "evidence_strength": "high",
-      "review_status": "disputed",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
       "publication_status": "published",
-      "independent_review_status": "disputed"
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-BW-LAW-008",
@@ -358,7 +365,7 @@
       "academic_period": "General / Current",
       "finding_type": "concept_relationship",
       "research_question": "What are the core pillars of Botswana's dual legal system and how should legal-history answers distinguish courts from Parliament?",
-      "conclusion": "Botswana operates a dual (plural) legal system anchored by the supreme **Constitution of Botswana** (1966) and **statutory legislation** enacted by Parliament, alongside two substantive law streams: **Roman-Dutch common law** (received via the 10 June 1891 Proclamation and developed by Botswana courts) and **Customary law** (administered through Customary Courts and regulated under the Customary Law Act Cap 16:01, valid where consistent with morality, humanity, natural justice, and written legislation). In legal-history analysis, organize chronologically by period, state who gained jurisdiction over which matters and what changed in practice, and strictly distinguish a **judicial holding** (e.g., *Attorney-General v Dow* [1992] BLR 119 (CA)) from a **subsequent legislative amendment** (e.g., Citizenship Amendment Act, 1995).",
+      "conclusion": "Botswana operates a dual (plural) legal system anchored by the supreme **Constitution of Botswana** (1966) and **statutory legislation** enacted by Parliament, alongside two substantive law streams: **Roman-Dutch common law** (received through the 1891 proclamation as clarified by Proclamation No. 36 of 1909 ss 1–2 and developed by Botswana courts) and **Customary law** (administered through Customary Courts and regulated under the Customary Law Act Cap 16:01, valid where consistent with morality, humanity, natural justice, and written legislation). In legal-history analysis, organize chronologically by period, state who gained jurisdiction over which matters and what changed in practice, and strictly distinguish a **judicial holding** (e.g., *Attorney-General v Dow* [1992] BLR 119 (CA)) from a **subsequent legislative amendment** (e.g., Citizenship Amendment Act, 1995).",
       "supporting_evidence": "Verified public constitutional, statutory, and appellate authorities—Constitution of Botswana, General Administration Proclamation of 10 June 1891, Customary Law Act (Cap 16:01), and *Attorney-General v Dow* [1992] BLR 119 (CA) followed by the 1995 statutory amendment—define Botswana's dual legal order.",
       "counterevidence": "Treating Customary law and Roman-Dutch common law as totally sealed silos misses internal choice-of-law rules governing when customary or common law applies to a particular dispute.",
       "uncertainties": "Detailed procedural rules of Customary Courts and statutory amendments must always be checked against current official Laws of Botswana consolidations.",
@@ -385,6 +392,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA) & Citizenship Amendment Act 1995"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "evidence_strength": "high",
@@ -484,7 +498,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "foundational_principle",
-      "student_response": "Law feels overwhelming at first because students try to memorize whole chapters like history instead of learning **how legal reasoning works**. Start by anchoring yourself to three core foundations of Botswana LLB study. First, map **where law comes from**: Botswana's supreme Constitution, Acts of Parliament, received Roman-Dutch common law (1891 Proclamation), and Customary law (Cap 16:01). Second, learn **case reading**: pull only four layers from every judgment—Material Facts, Legal Issue, *Ratio Decidendi* (binding rule), and Holding. Third, master **IRAC** (Issue -> Rule -> Application -> Conclusion) so every answer applies verified authority directly to facts rather than summarizing notes. Check your exact faculty course outline to see which substantive modules come first, then apply those three tools to every lecture.",
+      "student_response": "Law feels overwhelming at first because students try to memorize whole chapters like history instead of learning **how legal reasoning works**. Start by anchoring yourself to three core foundations of Botswana LLB study. First, map **where law comes from**: Botswana's supreme Constitution, Acts of Parliament, received Roman-Dutch common law (1891 Proclamation), and Customary law (Cap 16:01). Second, learn **case reading**: pull only four layers from every judgment—Material Facts, Legal Issue, *Ratio Decidendi* (binding rule), and Holding. Third, master **IRAC** (Issue -> Rule -> Application -> Conclusion) so every answer applies verified authority directly to facts rather than summarizing notes. Check your exact faculty course outline to see which substantive modules come first, then apply those three tools to every lecture. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -506,6 +520,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "IRAC Method"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -597,7 +618,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "misconception_correction",
-      "student_response": "Almost everyone feels blank in law initially because of three widespread misconceptions. First, law is NOT memorizing every statute word-for-word; it is identifying the right legal issue, locating verified authority, and arguing how each condition fits proved facts. Second, sharing Roman-Dutch common law with South Africa does NOT mean South African statutes bind Botswana—never cite South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana Acts (Botswana's Wills Act is Cap 31:04). Third, studying ancient Roman law does NOT mean the Twelve Tables operate directly today; historical parallels require proving reception via Justinian's *Corpus Juris Civilis*, Dutch jurists, and the 1891 Proclamation. Clearing those three myths instantly brings the entire discipline into focus.",
+      "student_response": "Almost everyone feels blank in law initially because of three widespread misconceptions. First, law is NOT memorizing every statute word-for-word; it is identifying the right legal issue, locating verified authority, and arguing how each condition fits proved facts. Second, sharing Roman-Dutch common law with South Africa does NOT mean South African statutes bind Botswana—never cite South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana Acts (Botswana's Wills Act is Cap 31:04). Third, studying ancient Roman law does NOT mean the Twelve Tables operate directly today; historical parallels require proving reception via Justinian's *Corpus Juris Civilis*, Dutch jurists, and the 1891 Proclamation. Clearing those three myths instantly brings the entire discipline into focus. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -619,6 +640,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "1891 Proclamation"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -799,7 +827,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "weak_vs_strong_answer",
-      "student_response": "Compare how a struggling beginner versus a confident LLB student approaches a new topic like Botswana's dual legal system. The **weak approach** copies ten pages of textbook prose, blurs colonial proclamations with independence legislation, and writes 'the *Unity Dow* case changed the Citizenship Act' without distinguishing courts from Parliament. The **strong approach** organizes history cleanly by period (pre-colonial customary governance -> 1891 Proclamation receiving Cape Roman-Dutch law -> 1966 Constitution -> post-independence decisions), specifies exactly who gained jurisdiction over which matters, and notes sharply that *Attorney-General v Dow* [1992] BLR 119 (CA) struck down discriminatory provisions judicially while Parliament later enacted the Citizenship Amendment Act in 1995. Start organizing your own notes around sharp institutional distinctions like that.",
+      "student_response": "Compare how a struggling beginner versus a confident LLB student approaches a new topic like Botswana's dual legal system. The **weak approach** copies ten pages of textbook prose, blurs colonial proclamations with independence legislation, and writes 'the *Unity Dow* case changed the Citizenship Act' without distinguishing courts from Parliament. The **strong approach** organizes history cleanly by period (pre-colonial customary governance -> 1891 Proclamation receiving Cape Roman-Dutch law -> 1966 Constitution -> post-independence decisions), specifies exactly who gained jurisdiction over which matters, and notes sharply that *Attorney-General v Dow* [1992] BLR 119 (CA) struck down discriminatory provisions judicially while Parliament later enacted the Citizenship Amendment Act in 1995. Start organizing your own notes around sharp institutional distinctions like that. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -813,6 +841,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -847,9 +882,9 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "diagnostic_question",
-      "student_response": "Pinpoint exactly where your confusion sits by answering four rapid diagnostic questions—do not worry if some feel rusty. (1) In a court judgment, what separates the binding *ratio decidendi* from *obiter dicta*? (2) In Botswana's legal system, what did the Proclamation of 10 June 1891 introduce? (3) In Jurisprudence, what is H.L.A. Hart's test for legal validity, and how does it differ from Aquinas's natural law? (4) In Conflict of Laws, which connecting factor governs immovable property (land) versus movable property? Whichever prompt left you blank identifies the exact foundation to study tonight—method/cases (#1), Botswana legal history (#2), jurisprudence (#3), or private international law (#4).",
-      "exercise_prompt": "Answer all four baseline law checks: (1) ratio vs obiter, (2) 1891 Proclamation effect, (3) Hart vs Aquinas validity test, (4) immovables vs movables connecting factor.",
-      "exercise_solution": "(1) *Ratio decidendi* is the binding legal principle necessary to decide the issue; *obiter dicta* are non-binding side remarks. (2) Received Cape Colony Roman-Dutch common law as at 10 June 1891 into the Bechuanaland Protectorate. (3) Hart tests validity by social pedigree under the Rule of Recognition (independent of morality); Aquinas requires moral conformity with natural reason (*lex iniusta non est lex*). (4) Immovables = *lex situs* (law where land sits); movables/succession generally = *lex domicilii* (law of relevant domicile at the decisive date).",
+      "student_response": "Pinpoint exactly where your confusion sits by answering four rapid diagnostic questions—do not worry if some feel rusty. (1) In a court judgment, what separates the binding *ratio decidendi* from *obiter dicta*? (2) In Botswana's legal system, what did the Proclamation of 10 June 1891 introduce? (3) In Jurisprudence, what is H.L.A. Hart's test for legal validity, and how does it differ from Aquinas's natural law? (4) In Conflict of Laws, which connecting factor governs immovable property (land) versus movable property? Whichever prompt left you blank identifies the exact foundation to study tonight—method/cases (#1), Botswana legal history (#2), jurisprudence (#3), or private international law (#4). For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
+      "exercise_prompt": "Answer all four baseline law checks: (1) ratio vs obiter, (2) role of the 1891 and 1909 proclamations, (3) Hart vs Aquinas validity test, (4) immovables vs movables connecting factor.",
+      "exercise_solution": "(1) *Ratio decidendi* is the binding legal principle necessary to decide the issue; *obiter dicta* are non-binding side remarks. (2) Received Cape Colony Roman-Dutch common law as at 10 June 1891 into the Bechuanaland Protectorate. (3) Hart tests validity by social pedigree under the Rule of Recognition (independent of morality); Aquinas requires moral conformity with natural reason (*lex iniusta non est lex*). (4) Immovables = *lex situs* (law where land sits); movables/succession generally = *lex domicilii* (law of relevant domicile at the decisive date). Proclamation No. 36 of 1909 ss 1–2 replaced the 1891 reception clause and fixed 10 June 1891 as the Cape-law reference date.",
       "finding_ids": [
         "FND-BW-LAW-002",
         "FND-BW-LAW-004",
@@ -870,6 +905,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Hart vs Aquinas"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -953,7 +995,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "revision_roadmap",
-      "student_response": "Follow a four-stage foundation map tailored to Botswana LLB coursework (always checking your specific university syllabus for module codes and required readings). **Stage 1 — Legal Method**: master IRAC, statutory reading, and four-part case briefing (*ratio* vs *obiter*). **Stage 2 — Legal System & History**: chart Botswana's dual system—Constitution, statutes, 1891 reception of Roman-Dutch common law, and Customary law (Cap 16:01). **Stage 3 — Roman Law & Historical Foundations**: connect Twelve Tables IV-VIII to practical Roman consequences and trace reception accurately through *Corpus Juris Civilis* and Dutch jurists. **Stage 4 — Theoretical & Cross-Border Reasoning**: compare Aquinas, Austin, Hart, and Fuller in Jurisprudence, and practice the four-step Conflict of Laws framework. Move through one stage at a time so concepts interlock.",
+      "student_response": "Follow a four-stage foundation map tailored to Botswana LLB coursework (always checking your specific university syllabus for module codes and required readings). **Stage 1 — Legal Method**: master IRAC, statutory reading, and four-part case briefing (*ratio* vs *obiter*). **Stage 2 — Legal System & History**: chart Botswana's dual system—Constitution, statutes, 1891 reception of Roman-Dutch common law, and Customary law (Cap 16:01). **Stage 3 — Roman Law & Historical Foundations**: connect Twelve Tables IV-VIII to practical Roman consequences and trace reception accurately through *Corpus Juris Civilis* and Dutch jurists. **Stage 4 — Theoretical & Cross-Border Reasoning**: compare Aquinas, Austin, Hart, and Fuller in Jurisprudence, and practice the four-step Conflict of Laws framework. Move through one stage at a time so concepts interlock. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -976,6 +1018,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Foundational LLB Progression"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1065,7 +1114,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "real_world_application",
-      "student_response": "Ground abstract LLB readings in everyday Botswana legal realities so every concept sticks naturally. When a family settles a village land or estate dispute at the kgotla, you are watching Botswana's **Customary law** stream operating under the Customary Law Act (Cap 16:01). When a Gaborone commercial bank enforces a contract or mortgage in the High Court, you are watching received **Roman-Dutch common law** (entered via the 1891 Proclamation) alongside modern Botswana **statutes**. When a citizen challenges discriminatory legislation before the Court of Appeal—as occurred in *Attorney-General v Dow* [1992] BLR 119 (CA)—you are watching **constitutional supremacy** in action. Connecting lecture readings to real kgotla, High Court, and parliamentary processes turns dense terminology into lived intuition.",
+      "student_response": "Ground abstract LLB readings in everyday Botswana legal realities so every concept sticks naturally. When a family settles a village land or estate dispute at the kgotla, you are watching Botswana's **Customary law** stream operating under the Customary Law Act (Cap 16:01). When a Gaborone commercial bank enforces a contract or mortgage in the High Court, you are watching received **Roman-Dutch common law** (entered via the 1891 Proclamation) alongside modern Botswana **statutes**. When a citizen challenges discriminatory legislation before the Court of Appeal—as occurred in *Attorney-General v Dow* [1992] BLR 119 (CA)—you are watching **constitutional supremacy** in action. Connecting lecture readings to real kgotla, High Court, and parliamentary processes turns dense terminology into lived intuition. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1085,6 +1134,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA)"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1119,7 +1175,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "concept_comparison",
-      "student_response": "Mastering six sharp conceptual boundaries early prevents 80% of beginner LLB confusion. (1) ***Lex lata* vs *lex ferenda***: law as it currently stands versus law as it ought to be reformed. (2) ***De facto* vs *de jure***: power exercised in fact versus authority recognized lawfully. (3) ***Ratio decidendi* vs *obiter dicta***: a court's binding core principle versus non-binding side remarks. (4) **Comparison vs Reception**: noticing that a Twelve Tables rule resembles a modern rule is comparison; proving reception requires tracing institutional transmission through *Corpus Juris Civilis*, Roman-Dutch jurists, and the 1891 Proclamation. (5) **Codification vs Positivism**: writing codes is a legislative form; positivism is a theory of social validity criteria. (6) **Court judgment vs Statutory amendment**: striking down a law judicially differs from Parliament amending the Act.",
+      "student_response": "Use these six distinctions to check your reasoning. (1) ***Lex lata* vs *lex ferenda***: law as it currently stands versus law as it ought to be reformed. (2) ***De facto* vs *de jure***: power exercised in fact versus authority recognized lawfully. (3) ***Ratio decidendi* vs *obiter dicta***: a court's binding core principle versus non-binding side remarks. (4) **Comparison vs Reception**: noticing that a Twelve Tables rule resembles a modern rule is comparison; proving reception requires tracing institutional transmission through *Corpus Juris Civilis*, Roman-Dutch jurists, and the 1891 Proclamation. (5) **Codification vs Positivism**: writing codes is a legislative form; positivism is a theory of social validity criteria. (6) **Court judgment vs Statutory amendment**: striking down a law judicially differs from Parliament amending the Act. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1135,6 +1191,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Core Legal Distinctions"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1219,7 +1282,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "marking_mistake",
-      "student_response": "Avoid five classic rookie errors right from your first LLB lecture. Error 1: writing long lecture summaries instead of spotting the exact legal issue asked. Error 2: guessing statutory section numbers or importing South African statutes (such as Wills Act 7 of 1953 or Domicile Act 3 of 1992) into Botswana domestic problems instead of verifying Botswana's own Acts (like Cap 31:04). Error 3: misusing Latin pairs—swapping *de facto/de jure* with *lex lata/lex ferenda*. Error 4: claiming the Roman Twelve Tables operate directly today rather than proving historical reception via *Corpus Juris Civilis* and the 1891 Proclamation. Error 5: ending an essay without testing your argument against one serious counterexample. Guarding against those five habits puts you ahead of most first-year cohorts immediately.",
+      "student_response": "Avoid five classic rookie errors right from your first LLB lecture. Error 1: writing long lecture summaries instead of spotting the exact legal issue asked. Error 2: guessing statutory section numbers or importing South African statutes (such as Wills Act 7 of 1953 or Domicile Act 3 of 1992) into Botswana domestic problems instead of verifying Botswana's own Acts (like Cap 31:04). Error 3: misusing Latin pairs—swapping *de facto/de jure* with *lex lata/lex ferenda*. Error 4: claiming the Roman Twelve Tables operate directly today rather than proving historical reception via *Corpus Juris Civilis* and the 1891 Proclamation. Error 5: ending an essay without testing your argument against one serious counterexample. Guarding against those five habits puts you ahead of most first-year cohorts immediately. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1242,6 +1305,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Common Legal Writing Deductions"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1324,7 +1394,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "active_recall",
-      "student_response": "Stop rereading massive law textbooks cover-to-cover—passive reading evaporates within forty-eight hours. Start with active retrieval cards instead. On the front of each card, write a concrete trigger: 'What are the 4 Conflict of Laws steps?', 'How did Hart refute Austin's sovereign-command model?', 'What did Table IV *patria potestas* do in practice?', or 'Which 1891 instrument received Cape Roman-Dutch law into Botswana?' On the back, write three tight bullets—rule, verified authority, and one counterexample or pitfall. At the end of every week, test yourself aloud without peeking, then apply two recalled rules to a fresh hypothetical scenario. Short active bursts build recall speed far faster than marathon highlighting.",
+      "student_response": "Stop rereading massive law textbooks cover-to-cover—passive reading evaporates within forty-eight hours. Start with active retrieval cards instead. On the front of each card, write a concrete trigger: 'What are the 4 Conflict of Laws steps?', 'How did Hart refute Austin's sovereign-command model?', 'What did Table IV *patria potestas* do in practice?', or 'Which 1891 instrument received Cape Roman-Dutch law into Botswana?' On the back, write three tight bullets—rule, verified authority, and one counterexample or pitfall. At the end of every week, test yourself aloud without peeking, then apply two recalled rules to a fresh hypothetical scenario. Short active bursts build recall speed far faster than marathon highlighting. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": "Closed-book check: how did H.L.A. Hart use power-conferring rules (like making a will or contract) to refute John Austin's command theory?",
       "exercise_solution": "Austin claimed every law is a sovereign command backed by a threat of punishment (duty-imposing). Hart showed that power-conferring rules (making a valid will, contract, or marriage) do not punish non-compliance—they merely render an improper act legally void/null, disproving the gunman-command model.",
       "finding_ids": [
@@ -1339,6 +1409,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Hart — Power-Conferring Rules Critique of Austin"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1422,7 +1499,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "alternative_technique",
-      "student_response": "If walls of dense legal text numb your brain, flip immediately to **visual flowcharts and debate tables**. Draw three one-page maps before reading another textbook chapter. Map 1: a vertical **Botswana Sources Pyramid** showing the Constitution at the apex, Acts of Parliament beneath it, and parallel branches for Roman-Dutch common law (linked via 1891 Proclamation -> Cape -> Dutch jurists -> *Corpus Juris Civilis*) and Customary law (Cap 16:01). Map 2: a **Jurisprudence Matrix** comparing Aquinas, Austin, Hart, and Fuller across three columns—Validity Test, Role of Morality, and Classic Counterexample. Map 3: a **Conflict of Laws Decision Tree** branching Forum -> Characterization -> Immovable (*lex situs*) vs Movable (*lex domicilii* + date) -> Governing Law. Visual architecture turns wordy doctrine into instant clarity.",
+      "student_response": "If walls of dense legal text numb your brain, flip immediately to **visual flowcharts and debate tables**. Draw three one-page maps before reading another textbook chapter. Map 1: a vertical **Botswana Sources Pyramid** showing the Constitution at the apex, Acts of Parliament beneath it, and parallel branches for Roman-Dutch common law (linked via 1891 Proclamation -> Cape -> Dutch jurists -> *Corpus Juris Civilis*) and Customary law (Cap 16:01). Map 2: a **Jurisprudence Matrix** comparing Aquinas, Austin, Hart, and Fuller across three columns—Validity Test, Role of Morality, and Classic Counterexample. Map 3: a **Conflict of Laws Decision Tree** branching Forum -> Characterization -> Immovable (*lex situs*) vs Movable (*lex domicilii* + date) -> Governing Law. Visual architecture turns wordy doctrine into instant clarity. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1438,6 +1515,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Visual Mapping for Law Foundations"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1724,7 +1808,7 @@
         "reject_if_personal_grade": true
       },
       "teaching_approach": "weak_vs_strong_answer",
-      "student_response": "Notice what separates a weak Roman Law script from a high-scoring one. A **weak answer** merely translates rules from Tables IV-VIII and asserts 'this rule from the Twelve Tables still applies in Botswana today because both punish theft or protect property.' A **strong answer** does two disciplined things. First, it ties every ancient rule to its concrete practical consequence in Republican Rome (e.g., how Table IV's three-sale emancipation tempered lifelong *patria potestas*, or how Table VIII's move from *talio* retaliation toward fixed fines institutionalized public order). Second, whenever linking Roman law to modern Botswana, it explicitly separates mere **comparison** (surface resemblance) from **traced reception** via intervening authorities: Justinian's *Corpus Juris Civilis* -> Dutch Roman-Dutch jurists -> Cape Colony -> Botswana's 10 June 1891 Proclamation.",
+      "student_response": "Notice what separates a weak Roman Law script from a high-scoring one. A **weak answer** merely translates rules from Tables IV-VIII and asserts 'this rule from the Twelve Tables still applies in Botswana today because both punish theft or protect property.' A **strong answer** does two disciplined things. First, it ties every ancient rule to its concrete practical consequence in Republican Rome (e.g., how Table IV's three-sale emancipation tempered lifelong *patria potestas*, or how Table VIII's move from *talio* retaliation toward fixed fines institutionalized public order). Second, whenever linking Roman law to modern Botswana, it explicitly separates mere **comparison** (surface resemblance) from **traced reception** via intervening authorities: Justinian's *Corpus Juris Civilis* -> Dutch Roman-Dutch jurists -> Cape Colony -> Botswana's 10 June 1891 Proclamation. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1745,6 +1829,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Reception vs Comparison"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -1778,7 +1869,7 @@
         "reject_if_personal_grade": true
       },
       "teaching_approach": "historical_assessment_insight",
-      "student_response": "Organize Botswana Legal System and Legal History essays strictly by **legal period**, answering three sharp questions for every instrument you cite: (1) **Who gained power?** (2) **Over which persons or matters?** (3) **What actually changed in practice?** Trace cleanly across pre-colonial customary tribunals -> the 1885 Protectorate and 10 June 1891 General Administration Proclamation (receiving Cape Roman-Dutch common law while leaving local customary courts operating alongside colonial administration) -> the 1966 Independence Constitution and Customary Law Act (Cap 16:01) -> post-independence constitutional review. Crucially, always distinguish a **court judgment** from a **later legislative amendment**: for example, *Attorney-General v Dow* [1992] BLR 119 (CA) invalidated discriminatory citizenship sections judicially, whereas Parliament formally amended the statute via the Citizenship Amendment Act of 1995.",
+      "student_response": "Organize Botswana Legal System and Legal History essays strictly by **legal period**, answering three sharp questions for every instrument you cite: (1) **Who gained power?** (2) **Over which persons or matters?** (3) **What actually changed in practice?** Trace cleanly across pre-colonial customary tribunals -> the 1885 Protectorate and 10 June 1891 General Administration Proclamation (receiving Cape Roman-Dutch common law while leaving local customary courts operating alongside colonial administration) -> the 1966 Independence Constitution and Customary Law Act (Cap 16:01) -> post-independence constitutional review. Crucially, always distinguish a **court judgment** from a **later legislative amendment**: for example, *Attorney-General v Dow* [1992] BLR 119 (CA) invalidated discriminatory citizenship sections judicially, whereas Parliament formally amended the statute via the Citizenship Amendment Act of 1995. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -1798,6 +1889,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2104,7 +2202,7 @@
         "reject_if_numbers": true
       },
       "teaching_approach": "revision_roadmap",
-      "student_response": "Pass Roman Law and Botswana Legal System together by anchoring both to **institutional consequences and verified historical transmission**. In Roman Law, build a single table covering Twelve Tables IV-VIII (*patria potestas*, agnatic succession/tutelage, *mancipatio*/*usucapio*/*nexum*, neighbour land duties, *iniuria*/*talio*/theft), noting the exact practical Roman impact of each rule—and always trace modern links through *Corpus Juris Civilis* -> Dutch jurists -> Cape Colony -> the 10 June 1891 Proclamation rather than claiming Twelve Tables apply directly today. In Botswana Legal System, timeline pre-colonial customary governance -> 1891 reception -> 1966 Constitution & Customary Law Act (Cap 16:01) -> post-independence cases like *Attorney-General v Dow* [1992] BLR 119 (CA) versus Parliament's 1995 amendment. Precise periodization earns reliable upper-band marks.",
+      "student_response": "Pass Roman Law and Botswana Legal System together by anchoring both to **institutional consequences and verified historical transmission**. In Roman Law, build a single table covering Twelve Tables IV-VIII (*patria potestas*, agnatic succession/tutelage, *mancipatio*/*usucapio*/*nexum*, neighbour land duties, *iniuria*/*talio*/theft), noting the exact practical Roman impact of each rule—and always trace modern links through *Corpus Juris Civilis* -> Dutch jurists -> Cape Colony -> the 10 June 1891 Proclamation rather than claiming Twelve Tables apply directly today. In Botswana Legal System, timeline pre-colonial customary governance -> 1891 reception -> 1966 Constitution & Customary Law Act (Cap 16:01) -> post-independence cases like *Attorney-General v Dow* [1992] BLR 119 (CA) versus Parliament's 1995 amendment. Precise periodization earns reliable upper-band marks. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -2126,6 +2224,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "1891 Proclamation"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2258,7 +2363,7 @@
         "reject_if_personal_grade": true
       },
       "teaching_approach": "marking_mistake",
-      "student_response": "Six recurring errors cost Botswana LLB students the heaviest marks. First, **cross-jurisdictional statute mixing**: citing South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana law instead of verifying Botswana statutes (like Wills Act Cap 31:04)—or inventing section numbers from memory. Second, **off-issue textbook dumps** instead of structured IRAC application to proved facts. Third, **Jurisprudence swaps**: confusing *de facto/de jure* with *lex lata/lex ferenda*, equating codification with positivism, or treating university disciplinary rules as state statutory law. Fourth, **Conflict of Laws shortcuts**: failing to identify *whose* domicile matters and *at what date*, or forgetting *lex situs* for immovables. Fifth, **Roman Law anachronism**: claiming Twelve Tables apply directly today without tracing *Corpus Juris Civilis* -> Roman-Dutch law -> 1891 Proclamation. Sixth, **omitting counterarguments**.",
+      "student_response": "Six recurring errors cost Botswana LLB students the heaviest marks. First, **cross-jurisdictional statute mixing**: citing South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana law instead of verifying Botswana statutes (like Wills Act Cap 31:04)—or inventing section numbers from memory. Second, **off-issue textbook dumps** instead of structured IRAC application to proved facts. Third, **Jurisprudence swaps**: confusing *de facto/de jure* with *lex lata/lex ferenda*, equating codification with positivism, or treating university disciplinary rules as state statutory law. Fourth, **Conflict of Laws shortcuts**: failing to identify *whose* domicile matters and *at what date*, or forgetting *lex situs* for immovables. Fifth, **Roman Law anachronism**: claiming Twelve Tables apply directly today without tracing *Corpus Juris Civilis* -> Roman-Dutch law -> 1891 Proclamation. Sixth, **omitting counterarguments**. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -2282,6 +2387,13 @@
           "authority": "anonymized_pedagogical_pattern",
           "academic_year": "current",
           "locator": "Top Law Marking Traps"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2423,7 +2535,7 @@
         "reject_if_personal_grade": true
       },
       "teaching_approach": "misunderstanding_diagnosis",
-      "student_response": "Two historical fallacies repeatedly pull down Roman Law and Botswana Legal History scripts. First, **jumping across 2,400 years**: claiming that a Twelve Tables rule 'still applies in Botswana' merely because modern law has a similar rule. A surface parallel supports only a **comparison**; proving **reception** demands tracing intervening institutional bridges—Justinian's *Corpus Juris Civilis* -> Dutch Roman-Dutch jurists -> Cape Colony -> the Bechuanaland Protectorate Proclamation of 10 June 1891—and checking whether local statutes modified it. Second, **collapsing courts into Parliament**: writing that *Attorney-General v Dow* [1992] BLR 119 (CA) amended the Citizenship Act directly, instead of distinguishing the Court of Appeal's constitutional invalidation from Parliament's subsequent Citizenship Amendment Act of 1995.",
+      "student_response": "Two historical fallacies repeatedly pull down Roman Law and Botswana Legal History scripts. First, **jumping across 2,400 years**: claiming that a Twelve Tables rule 'still applies in Botswana' merely because modern law has a similar rule. A surface parallel supports only a **comparison**; proving **reception** demands tracing intervening institutional bridges—Justinian's *Corpus Juris Civilis* -> Dutch Roman-Dutch jurists -> Cape Colony -> the Bechuanaland Protectorate Proclamation of 10 June 1891—and checking whether local statutes modified it. Second, **collapsing courts into Parliament**: writing that *Attorney-General v Dow* [1992] BLR 119 (CA) amended the Citizenship Act directly, instead of distinguishing the Court of Appeal's constitutional invalidation from Parliament's subsequent Citizenship Amendment Act of 1995. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -2444,6 +2556,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2643,7 +2762,7 @@
       "teaching_approach": "active_recall",
       "student_response": "Check your Roman Law precision with three quick diagnostic prompts:\n1. Pick one rule from **Table IV** (*patria potestas*) and one from **Table VIII** (*iniuria*/*talio*) of the Twelve Tables (451-450 BCE) and state its concrete practical consequence in early Republican Rome.\n2. Critique this student sentence: 'Because Table VII regulated overhanging tree branches between neighbours and modern Botswana neighbour law addresses encroaching branches, Table VII is binding law in Botswana today.'\n3. List the exact **four-link historical reception chain** required to connect Roman legal principles to modern Botswana.\nAnswer all three cleanly before checking the key.",
       "exercise_prompt": "Answer Roman Law Q1 (Table IV + Table VIII practical consequences), Q2 (critique the direct-binding Table VII claim), and Q3 (4-link reception chain into Botswana).",
-      "exercise_solution": "1: Table IV gave the *paterfamilias* lifelong control over children yet introduced emancipation after three sales of a son, creating a formal exit from household authority; Table VIII shifted delicts from raw retaliation (*talio*) toward fixed monetary penalties for bodily harm/insult (*iniuria*), curbing private blood feuds. 2: Flawed—a functional resemblance supports only a **comparison**, not direct binding authority; Twelve Tables do not operate directly in modern Botswana. 3: Roman law -> Justinian's *Corpus Juris Civilis* (6th c. CE) -> 17th-century Dutch Roman-Dutch common law -> Cape Colony law -> Bechuanaland Protectorate Proclamation of 10 June 1891 (subject to local statute and precedent).",
+      "exercise_solution": "1: Table IV gave the *paterfamilias* lifelong control over children yet introduced emancipation after three sales of a son, creating a formal exit from household authority; Table VIII shifted delicts from raw retaliation (*talio*) toward fixed monetary penalties for bodily harm/insult (*iniuria*), curbing private blood feuds. 2: Flawed—a functional resemblance supports only a **comparison**, not direct binding authority; Twelve Tables do not operate directly in modern Botswana. 3: Roman law -> Justinian's *Corpus Juris Civilis* (6th c. CE) -> 17th-century Dutch Roman-Dutch common law -> Cape Colony law -> Bechuanaland Protectorate Proclamation of 10 June 1891 (subject to local statute and precedent). Proclamation No. 36 of 1909 ss 1–2 replaced the 1891 reception clause and fixed 10 June 1891 as the Cape-law reference date.",
       "finding_ids": [
         "FND-BW-LAW-006",
         "FND-BW-LAW-007"
@@ -2662,6 +2781,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "1891 Proclamation"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2697,7 +2823,7 @@
       "teaching_approach": "worked_example",
       "student_response": "Test your Botswana Legal System accuracy across three concise items:\n1. Name the **four primary legal pillars** operating inside Botswana's legal order, identifying which document sits supreme above all others.\n2. Under what general statutory framework is **Customary law** recognized and limited in Botswana, and when does written legislation override it?\n3. Correct this imprecise exam statement: 'In 1992 the Court of Appeal in *Unity Dow* passed the Citizenship Amendment Act granting equal citizenship transmission.'\nWrite crisp institutional answers separating executive/colonial proclamations, courts, and Parliament before reviewing the model solution.",
       "exercise_prompt": "Answer Q1 (4 Botswana legal pillars + supreme instrument), Q2 (Customary law framework & limits), and Q3 (correct the *Unity Dow* judgment vs legislation error).",
-      "exercise_solution": "1: Constitution of Botswana (supreme law), Statutory Legislation (Acts of Parliament), received Roman-Dutch common law (10 June 1891 Proclamation), and Customary law. 2: Customary Law Act (Cap 16:01) governs application of customary law, which applies where not incompatible with written legislation or contrary to morality, humanity, or natural justice. 3: Courts do not pass Acts—in *Attorney-General v Dow* [1992] BLR 119 (CA) the Court of Appeal judicially declared discriminatory Citizenship Act provisions unconstitutional, and Parliament subsequently enacted the Citizenship Amendment Act in 1995.",
+      "exercise_solution": "1: Constitution of Botswana (supreme law), Statutory Legislation (Acts of Parliament), received Roman-Dutch common law (10 June 1891 Proclamation), and Customary law. 2: Customary Law Act (Cap 16:01) governs application of customary law, which applies where not incompatible with written legislation or contrary to morality, humanity, or natural justice. 3: Courts do not pass Acts—in *Attorney-General v Dow* [1992] BLR 119 (CA) the Court of Appeal judicially declared discriminatory Citizenship Act provisions unconstitutional, and Parliament subsequently enacted the Citizenship Amendment Act in 1995. Proclamation No. 36 of 1909 ss 1–2 replaced the 1891 reception clause and fixed 10 June 1891 as the Cape-law reference date.",
       "finding_ids": [
         "FND-BW-LAW-008"
       ],
@@ -2722,6 +2848,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2945,7 +3078,7 @@
         "reject_if_followup_reference": true
       },
       "teaching_approach": "foundational_principle",
-      "student_response": "Compiled in 451-450 BCE by the Decemvirs to make Roman rules public and curb arbitrary patrician control, the **Twelve Tables** shaped early Republican life through concrete practical rules—especially **Tables IV-VIII**: Table IV (*patria potestas*, giving fathers lifelong household power tempered by three-sale emancipation); Table V (agnatic intestate succession and tutelage); Table VI (formal property transfer via *mancipatio*, *usucapio* prescription, and harsh *nexum* debt bondage); Table VII (land boundaries and neighbour rights over overhanging branches); and Table VIII (delicts—*iniuria*, retaliatory *talio* transitioning toward fixed monetary penalties, and theft). Crucially, the Twelve Tables do **not** apply directly in modern Botswana: a surface similarity proves only **comparison**. To establish **reception**, trace the institutional chain: Roman law -> Justinian's ***Corpus Juris Civilis*** -> 17th-century **Roman-Dutch common law** -> Cape Colony -> Botswana's **10 June 1891 Proclamation**.",
+      "student_response": "Compiled in 451-450 BCE by the Decemvirs to make Roman rules public and curb arbitrary patrician control, the **Twelve Tables** shaped early Republican life through concrete practical rules—especially **Tables IV-VIII**: Table IV (*patria potestas*, giving fathers lifelong household power tempered by three-sale emancipation); Table V (agnatic intestate succession and tutelage); Table VI (formal property transfer via *mancipatio*, *usucapio* prescription, and harsh *nexum* debt bondage); Table VII (land boundaries and neighbour rights over overhanging branches); and Table VIII (delicts—*iniuria*, retaliatory *talio* transitioning toward fixed monetary penalties, and theft). Crucially, the Twelve Tables do **not** apply directly in modern Botswana: a surface similarity proves only **comparison**. To establish **reception**, trace the institutional chain: Roman law -> Justinian's ***Corpus Juris Civilis*** -> 17th-century **Roman-Dutch common law** -> Cape Colony -> Botswana's **10 June 1891 Proclamation**. For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -2966,6 +3099,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "10 June 1891 Proclamation"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -3011,7 +3151,7 @@
         "reject_if_followup_reference": true
       },
       "teaching_approach": "foundational_principle",
-      "student_response": "Botswana operates a **dual (plural) legal system** anchored at the top by the supreme **Constitution of Botswana (1966)** and **Acts of Parliament** (statutory legislation), beneath which two distinct substantive law streams operate side by side. First, **Roman-Dutch common law** entered the Bechuanaland Protectorate via the **General Administration Proclamation of 10 June 1891** (receiving Cape Colony law as at that date) and continues evolving through binding Botswana Court of Appeal and High Court decisions. Second, **Customary law**—rooted in Batswana traditional norms and administered largely through Customary Courts—is formally recognized under the **Customary Law Act (Cap 16:01)** provided it does not conflict with written legislation, morality, humanity, or natural justice. In exams, organize legal development chronologically by period and always separate court holdings (like *Attorney-General v Dow* [1992] BLR 119 (CA)) from later parliamentary enactments (Citizenship Amendment Act, 1995).",
+      "student_response": "Botswana operates a **dual (plural) legal system** anchored at the top by the supreme **Constitution of Botswana (1966)** and **Acts of Parliament** (statutory legislation), beneath which two distinct substantive law streams operate side by side. First, **Roman-Dutch common law** entered the Bechuanaland Protectorate via the **General Administration Proclamation of 10 June 1891** (receiving Cape Colony law as at that date) and continues evolving through binding Botswana Court of Appeal and High Court decisions. Second, **Customary law**—rooted in Batswana traditional norms and administered largely through Customary Courts—is formally recognized under the **Customary Law Act (Cap 16:01)** provided it does not conflict with written legislation, morality, humanity, or natural justice. In exams, organize legal development chronologically by period and always separate court holdings (like *Attorney-General v Dow* [1992] BLR 119 (CA)) from later parliamentary enactments (Citizenship Amendment Act, 1995). For the reception date, cite Proclamation No. 36 of 1909 ss 1–2. It replaced the earlier clause and specified which Cape law applied.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -3038,6 +3178,13 @@
           "authority": "public_authority",
           "academic_year": "current",
           "locator": "Customary Law Act (Cap 16:01)"
+        },
+        {
+          "source_hash": "pub_bw_proc_36_1909",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "1909",
+          "locator": "Proclamation No. 36 of 1909, ss 1–3. https://elaws.gov.bw/PDF/Bulletin/OIC_1890-1929/1890-1929/PROCLAMATION-NO.-36-OF-1909.pdf"
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",

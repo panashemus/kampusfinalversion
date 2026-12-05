@@ -685,12 +685,12 @@
       "academic_period": "2019-2024",
       "finding_type": "concept_relationship",
       "research_question": "How does UB CHE 101 contrast ionic crystal lattices against discrete covalent molecules to explain melting/boiling points?",
-      "conclusion": "UB CHE 101 contrasts ionic bonding (electron transfer from metal to nonmetal forming a giant 3D electrostatic crystal lattice with high m.p./b.p.) against covalent bonding (electron sharing between nonmetals forming discrete molecules whose lower m.p./b.p. are governed by weaker intermolecular forces, not covalent bond strength).",
+      "conclusion": "In the archived introductory examples, ionic solids form extended lattices, whereas simple molecular substances contain covalent bonds within discrete molecules. Melting a molecular solid overcomes intermolecular attractions. Network covalent solids such as diamond extend covalent bonding throughout the structure and require a different explanation.",
       "supporting_evidence": "Both UB outlines (dab9b8b6467d L4-L5, 941beaac7fd8 L5-L6) explicitly state 'existence of discrete molecules and reason for relatively low m.p. and b.p. of molecular compounds' directly alongside 'giant structure of a crystal lattice; reason for high m.p. and b.p. of ionic compounds'. Lecture 28 (acb10e578ec6) reinforces discrete molecules held by shared electron pairs, Tutorial 3 Q3.4(b) (93f5d5ae3f69) traps students who call NaCl a 'molecule', and Chapter 11 (bf7a79735d2a) ranks molecular vapor pressure/volatility by London dispersion, dipole-dipole, and hydrogen bonding.",
       "counterevidence": "Network covalent solids (e.g., diamond, SiO2) have very high melting points because covalent bonds extend throughout a giant lattice, though CHE 101 introductory outlines focus primarily on simple discrete molecular compounds vs. ionic lattices.",
       "uncertainties": "None—the distinction between overcoming ionic lattice forces vs. intermolecular forces between discrete molecules is core UB syllabus content.",
       "alternative_interpretations": "The #1 misconception is claiming molecular compounds boil at low temperatures 'because covalent bonds are weak'; covalent bonds stay intact during boiling, while weak intermolecular forces break.",
-      "proposed_student_explanation": "Ionic compounds have high melting/boiling points because melting must disrupt strong electrostatic attractions across an entire 3D crystal lattice; simple covalent compounds melt and boil much lower because you only overcome weak intermolecular forces between discrete molecules, leaving the strong internal covalent bonds intact.",
+      "proposed_student_explanation": "Identify the structure first. Sodium chloride has an ionic lattice, ice contains discrete water molecules held together by intermolecular forces, and diamond has an extended covalent network.",
       "source_refs": [
         {
           "source_hash": "dab9b8b6467d",
