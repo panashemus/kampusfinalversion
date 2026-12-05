@@ -1,0 +1,3523 @@
+{
+  "module_code": "PHY122",
+  "module_title": "Electricity, Magnetism and Elements of Modern Physics",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "BSc",
+  "discipline": "Physics",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "PHY122",
+    "PHYS122",
+    "PHY 122",
+    "PHY121",
+    "ELECTRICITY AND MAGNETISM"
+  ],
+  "topic_keywords": {
+    "null_point_electrostatics": [
+      "null point",
+      "zero electric field",
+      "zero field",
+      "electric field zero",
+      "neutral point",
+      "opposite charges null point",
+      "locate null point"
+    ],
+    "capacitors_series_parallel": [
+      "capacitor",
+      "capacitors",
+      "capacitance",
+      "dielectric",
+      "dielectrics",
+      "series and parallel capacitors",
+      "capacitors vs resistors",
+      "energy stored in a capacitor"
+    ],
+    "photoelectric_effect": [
+      "photoelectric",
+      "photoelectric effect",
+      "work function",
+      "threshold frequency",
+      "stopping potential",
+      "photoelectrons",
+      "einstein photoelectric",
+      "photon energy"
+    ],
+    "si_prefixes_units": [
+      "prefix",
+      "prefixes",
+      "microcoulomb",
+      "nanocoulomb",
+      "unit conversion",
+      "electron volt",
+      "ev to joules",
+      "si units"
+    ],
+    "parallel_plate_motion": [
+      "parallel plate",
+      "parallel plates",
+      "uniform electric field",
+      "proton deflection",
+      "electron deflection",
+      "strike the plate",
+      "trajectory in electric field"
+    ],
+    "dc_circuits_kirchhoff": [
+      "kirchhoff",
+      "wheatstone",
+      "potentiometer",
+      "resistivity",
+      "internal resistance",
+      "emf",
+      "terminal voltage",
+      "stretched wire",
+      "drift velocity",
+      "temperature coefficient"
+    ],
+    "galvanometer_meters": [
+      "galvanometer",
+      "shunt",
+      "multiplier",
+      "ammeter",
+      "voltmeter",
+      "converting galvanometer"
+    ],
+    "electrostatics_superposition": [
+      "coulomb",
+      "superposition",
+      "assembly energy",
+      "electric potential",
+      "potential energy",
+      "hanging spheres",
+      "point charges in a plane"
+    ],
+    "magnetism_cro": [
+      "magnetism",
+      "magnetic field",
+      "solenoid",
+      "lorentz force",
+      "cathode ray oscilloscope",
+      "cro",
+      "moving charge in magnetic field"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-PHY122-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "academic_period": "2010-2023",
+      "finding_type": "course_structure",
+      "research_question": "How is UB PHY122 structured across the semester and how have historical tests been formatted?",
+      "conclusion": "UB PHY122 splits into two blocks: Weeks 1-10 cover Electricity and Magnetism (Electrostatics, Capacitors, Current Electricity & Circuits, Galvanometers/Bridges, Magnetism & CRO) and Weeks 11-14 introduce Modern Physics (Blackbody, Photoelectric Effect, Bohr Atom, Wave-Particle Duality, Compton/Diffraction), referencing Giancoli 4th Ed. Historical 2-hour Test 1 structures shifted between Section A (8x5 marks = 40%) + Section B (2 of 3 x 30 marks = 60%) in 2019 and any 8 of 10 x 10-mark questions in 2021, alongside 50-minute quizzes.",
+      "supporting_evidence": "Course outline explicitly maps Weeks 1-10 to Electricity & Magnetism and Weeks 11-14 to Introduction to Modern Physics (noting legacy PHY121 alignment on page 2). 2019 Test 1 uses 2 hr Section A (8x5) + Section B (2 of 3 x 30); 2021 Test 1 uses 2 hr any 8 of 10 x 10 marks; EM1 Quiz runs 50 minutes.",
+      "counterevidence": "The course outline teaching plan dates from 2010/11 and test layouts changed between 2019 and 2021, so exact weekly pacing and current exam format cannot be assumed unchanged without checking Moodle.",
+      "uncertainties": "Current-semester continuous assessment vs final exam weightings, laboratory requirements, and exact Test 2 / Final Exam paper layouts are not present in the extracted PHY122 corpus.",
+      "alternative_interpretations": "Placing Modern Physics in the final four weeks creates a late-semester conceptual pivot from classical vector fields/circuits to quantum energy quantization.",
+      "proposed_student_explanation": "In the historical UB PHY122 outline, Weeks 1-10 cover Electricity & Magnetism and Weeks 11-14 cover Modern Physics (with Giancoli as recommended text), while 2-hour Test 1 papers varied between Section A/B splits (2019) and 8-of-10 ten-mark sets (2021). Confirm your current semester dates and test structure on Moodle.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "798040b2bb0b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "EM1 Quiz, Q1-Q4"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "null_point_electrostatics",
+      "academic_period": "2019-2021",
+      "finding_type": "misconception",
+      "research_question": "How does UB PHY122 test electrostatic null points and where do students err?",
+      "conclusion": "UB PHY122 Test 1 papers repeatedly test locating the zero-field null point for two opposite, unequal point charges on an axis with a sketch. Because fields from opposite charges point in the same direction between them, the null point must lie outside the segment, closer to the charge of smaller magnitude, solved cleanly by equating magnitudes and taking the positive square root rather than expanding blindly.",
+      "supporting_evidence": "Course outline Week 2 explicitly lists Null Point. 2019 Test 1 B2(d) places q1 = -36 uC at x = 0 cm and q2 = +4 uC at x = 60 cm; 2021 Test 1 Q4 places Q1 = +4 uC at 0 cm and Q2 = -9 uC at 50 cm and explicitly asks \"With the aid of a sketch, locate the null point by calculations.\"",
+      "counterevidence": "When two point charges have the *same* sign, their fields oppose *between* them, so the null point lies strictly inside the segment (still closer to the smaller-magnitude charge).",
+      "uncertainties": "Exact mark breakdown between the required field-direction sketch and algebraic solution is only partially visible in OCR brackets.",
+      "alternative_interpretations": "Choosing square-number charge ratios (4 vs 9, 4 vs 36) strongly signals examiners expect students to take clean square roots of |q1|/x^2 = |q2|/(x+d)^2 instead of grinding a messy quadratic.",
+      "proposed_student_explanation": "For two opposite unequal charges, their electric fields point the *same* way between them—so the null point sits **outside** the pair, on the side of the smaller-magnitude charge $|q_{\\text{small}}|$. Equate $\\frac{|q_{\\text{small}}|}{x^2} = \\frac{|q_{\\text{large}}|}{(x+d)^2}$ and take the positive square root immediately.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "si_prefixes_units",
+      "academic_period": "2019-2023",
+      "finding_type": "marking_mistake",
+      "research_question": "Which unit and SI-prefix traps recur across UB PHY122 assessments and assignments?",
+      "conclusion": "UB PHY122 questions routinely combine mixed SI prefixes—uC, nC, mC, cm, mm, nm, g, kV, mm^2, cm^-3, and eV—inside single problems. Failing to convert before squaring distances (cm^2 = 10^-4 m^2, mm^2 = 10^-6 m^2) or inverting volume-density scaling (1 cm^-3 = 10^6 m^-3) causes catastrophic power-of-ten errors.",
+      "supporting_evidence": "2019 Test 1 cover lists 1 nC, 1 uC, 1 mC, 1 nm, 1 eV and mixes 0.5 g (A1), 8.00 nm (A3), 16 cm (A5), -5 nC and -4 uC at 6 cm (A6), and 1.2 g with -5 uC (B3); 2021 Test 1 mixes 4 g (Q8), 3 mm (Q9), and 2 mC, +1.5 kV, 30 cm (Q10); Assignment EM5 (2023) mixes 0.321 mm radius (Q2a) and 1 mm^2 area with electrons/cm^3 (Q5).",
+      "counterevidence": "In pure ratio problems such as null-point location where k and charge prefixes cancel on both sides, keeping lengths in cm is valid as long as the final coordinate unit is stated explicitly.",
+      "uncertainties": "Marks penalized for a single power-of-ten conversion error versus full method credit are not explicitly published in a formal rubric.",
+      "alternative_interpretations": "Printing prefix reminders on Test 1 cover pages indicates lecturers expect strict SI conversion discipline rather than forgiving prefix omissions.",
+      "proposed_student_explanation": "Convert every prefix to base SI before calculating: $\\mu\\text{C}=10^{-6}\\text{ C}$, $\\text{nC}=10^{-9}\\text{ C}$, $\\text{mC}=10^{-3}\\text{ C}$, $\\text{cm}=10^{-2}\\text{ m}$, $\\text{mm}=10^{-3}\\text{ m}$, $\\text{nm}=10^{-9}\\text{ m}$, $\\text{g}=10^{-3}\\text{ kg}$, and watch area/volume powers ($1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$, $1\\text{ cm}^{-3} = 10^6\\text{ m}^{-3}$).",
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "798040b2bb0b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "EM1 Quiz, Q1-Q4"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "parallel_plate_motion",
+      "academic_period": "2019-2021",
+      "finding_type": "worked_example",
+      "research_question": "How does UB PHY122 assess motion of protons and electrons in uniform parallel-plate electric fields?",
+      "conclusion": "UB PHY122 directly links electrostatics with 2D kinematics and energy: charges launched perpendicular to uniform E between parallel plates follow a parabolic trajectory with horizontal transit time t = L/v_0 and transverse deflection y = 1/2 (qE/m) t^2, tested against plate spacing d to decide if the particle strikes a plate; parallel motion uses v^2 = u^2 + 2as or Delta K = -q Delta V.",
+      "supporting_evidence": "Course outline Week 2 specifies motion of charges in a uniform electric field parallel and perpendicular to initial velocity. 2021 Test 1 Q7 tracks a proton entering horizontally between 2.5 cm-spaced, 10 cm-wide plates at E = 400 N/C (trajectory sketch, a, t, y, strike check); Q6 and Q9 accelerate/decelerate electrons along uniform fields; 2019 Test 1 B3 evaluates plate potential differences, work, and release speed.",
+      "counterevidence": "When a particle moves strictly parallel to field lines rather than perpendicular, motion is 1D (no parabolic deflection), and energy conservation q Delta V = -Delta K is often faster than finding acceleration first.",
+      "uncertainties": "Whether gravity must be ignored is explicitly stated in 2021 Q7 (and generally negligible for electrons/protons in strong fields), whereas macroscopic charged spheres in 2019 A1/2021 Q8 *do* require mg.",
+      "alternative_interpretations": "Examiners deliberately mix protons (m_p = 1.67 x 10^-27 kg, +e, accelerates along E) and electrons (m_e = 9.11 x 10^-31 kg, -e, accelerates opposite to E) to catch copied mass or sign errors.",
+      "proposed_student_explanation": "Between parallel plates of length $L$ and gap $d$, treat perpendicular entry like horizontal projectile motion: $t = L/v_0$, transverse acceleration $a_y = \\frac{|q|E}{m}$ (toward negative plate for a proton, positive plate for an electron), and deflection $y = \\tfrac{1}{2}a_y t^2$. Compare $y$ to $d$ to check if it hits the plate.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "capacitors_series_parallel",
+      "academic_period": "2010-2023",
+      "finding_type": "misconception",
+      "research_question": "What core rules and misconceptions govern capacitors in series, parallel, and with dielectrics in UB PHY122?",
+      "conclusion": "Week 4 of the UB PHY122 outline covers series/parallel capacitors, stored energy, and dielectric effects. Capacitor combination rules are algebraically opposite to resistors (parallel adds directly C_eq = C_1 + C_2 with common V; series adds reciprocally 1/C_eq = 1/C_1 + 1/C_2 with common Q), and inserting a dielectric (C = kappa C_0) increases stored energy if connected to a battery (fixed V) but decreases it if isolated (fixed Q).",
+      "supporting_evidence": "Course outline Week 4 explicitly prescribes \"combination of Capacitors in series and in parallel, potential energy in a capacitor, effects of dielectric on capacitance and energy,\" contrasting with Week 7 resistor combinations.",
+      "counterevidence": "No standalone past-test capacitor numerical sheet was extracted in the small 6-document PHY122 corpus, so exact UB exam problem variants for mixed capacitor networks should be checked against current tutorials.",
+      "uncertainties": "Relative exam weighting of capacitor networks versus DC resistor networks in recent UB PHY122 Test 2 or Finals cannot be confirmed from the limited past-paper sample.",
+      "alternative_interpretations": "Teaching capacitors in Week 4 and resistors in Week 7 separates them by three weeks, making formula cross-contamination very common during final-exam revision.",
+      "proposed_student_explanation": "Capacitors combine **opposite** to resistors: in **parallel**, voltage $V$ is shared and $C_{\\text{eq}} = C_1 + C_2$; in **series**, charge $Q$ is shared and $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$. For dielectrics ($C = \\kappa C_0$), use $U = \\tfrac{1}{2}CV^2$ if battery stays connected (fixed $V$), and $U = \\frac{Q^2}{2C}$ if disconnected (fixed $Q$).",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "evidence_strength": "medium",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "dc_circuits_kirchhoff",
+      "academic_period": "2010-2023",
+      "finding_type": "assessment_insight",
+      "research_question": "Which current-electricity, resistivity, and DC circuit concepts recur in UB PHY122 materials?",
+      "conclusion": "Weeks 5-8 of the syllabus plus 2023 Assignment EM5 and Test II Prep focus on five recurring quantitative tasks: resistivity R = rho L/A (especially constant-volume wire stretching where L -> kL gives R -> k^2 R), drift velocity v_d = I/(nAe), temperature dependence R = R_0[1 + alpha(T - T_0)], battery EMF with internal resistance V = E - Ir, multi-loop Kirchhoff rules, and Wheatstone bridge / potentiometer balance.",
+      "supporting_evidence": "2023 Assignment EM5 tests electron-count current, nichrome resistance, wire stretched to 1.25L, platinum/gold temperature coefficient alpha, and copper current density J, drift velocity v_d, and E = rho J. Test II Prep repeats wire stretching (1.4L), copper drift velocity, platinum alpha, battery internal resistance r and terminal p.d., and multi-resistor network analysis. Course outline Weeks 7-8 explicitly prescribe Kirchhoff first/second laws, multi-loop circuits, Wheatstone bridge, and potentiometer.",
+      "counterevidence": "No multi-loop Kirchhoff or Wheatstone past-exam paper was extracted in the small corpus, so students must practice those specifically from current tutorial sheets and Giancoli.",
+      "uncertainties": "Exact exam balance between resistivity/drift-velocity calculations and multi-loop Kirchhoff/Wheatstone problems varies by lecturer and test date.",
+      "alternative_interpretations": "Repeating wire-stretching (1.25L in EM5; 1.4L in Test II Prep) and platinum resistivity problems across documents strongly signals high assessment salience in Test 2.",
+      "proposed_student_explanation": "When a wire stretches to $kL$ at constant volume, area shrinks to $A/k$, so resistance scales by **$k^2$** ($R' = k^2 R_0$), not $k$. For circuits, track $V = \\mathcal{E} - Ir$, apply Kirchhoff junction ($\\sum I = 0$) and loop ($\\sum \\Delta V = 0$) rules with consistent sign conventions, and use $\\frac{R_1}{R_2} = \\frac{R_3}{R_4}$ for a balanced Wheatstone bridge.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "galvanometer_meters",
+      "academic_period": "2010-2023",
+      "finding_type": "concept_relationship",
+      "research_question": "What specifically does UB PHY122 require for converting a galvanometer into an ammeter or voltmeter?",
+      "conclusion": "Week 8 of the UB PHY122 outline specifically requires range-conversion calculations for turning a galvanometer into an ammeter (low-resistance shunt in parallel, R_s = I_g R_g / (I - I_g)) or voltmeter (high-resistance multiplier in series, R_m = V / I_g - R_g), while explicitly excluding the internal working principle and physical construction of the galvanometer.",
+      "supporting_evidence": "Course outline (pp. 1 & 2, Week 8) explicitly states: \"Galvanometer as a Voltmeter and Ammeter (excluding principles of working and construction), converting a galvanometer to an ammeter and voltmeter for high ranges.\"",
+      "counterevidence": "Because no past Test 2 or Final Exam paper is in the extracted PHY122 corpus, confirm with your lecturer whether internal galvanometer torque construction remains excluded in the current semester.",
+      "uncertainties": "Multi-range ammeter/voltmeter tap switching complexity is not visible without current tutorial sheets.",
+      "alternative_interpretations": "Explicitly excluding construction focuses marks cleanly on circuit-divider logic (current divider for ammeter, voltage divider for voltmeter).",
+      "proposed_student_explanation": "To convert a galvanometer ($R_g$, full-scale current $I_g$): build an **ammeter** of range $I$ by adding a small **parallel shunt** $R_s = \\frac{I_g R_g}{I - I_g}$ to bypass excess current; build a **voltmeter** of range $V$ by adding a large **series multiplier** $R_m = \\frac{V}{I_g} - R_g$ to drop excess voltage.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "evidence_strength": "medium",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-008",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "photoelectric_effect",
+      "academic_period": "2010-2023",
+      "finding_type": "concept_relationship",
+      "research_question": "What Modern Physics principles (Weeks 11-14) are prescribed in UB PHY122 and what traps arise?",
+      "conclusion": "Weeks 11-14 of the UB PHY122 syllabus cover blackbody radiation (Wien lambda_max T = b, Stefan-Boltzmann P proportional to T^4), the photoelectric effect (K_max = hf - phi = eV_0), Bohr hydrogen quantization (E_n = -13.6 eV / n^2, Delta E = hf), atomic spectra (IR, visible, X-rays), de Broglie wavelength (lambda = h/p), and qualitative Compton/diffraction wave-particle duality. Key traps are confusing intensity with frequency in photoemission and mixing eV with Joules.",
+      "supporting_evidence": "Course outline Weeks 11-14 explicitly list Wien law, Stefan-Boltzmann law, Photoelectric effect, Thomson/Rutherford/Bohr models, quantized energy levels, atomic spectra, diffraction, de Broglie wavelength, and qualitative Compton/X-ray/electron/neutron diffraction. Both 2019 and 2021 Test 1 headers include 1 eV = 1.6 x 10^-19 J.",
+      "counterevidence": "No past Final Exam Modern Physics questions were extracted in the 6-document PHY122 corpus, so exact depth of Bohr derivations versus numerical photoelectric questions must be verified against current UB lecture slides.",
+      "uncertainties": "Whether Planck constant h and hc shortcut values are printed on the Final Exam cover sheet is unverified in the corpus.",
+      "alternative_interpretations": "Because Modern Physics arrives in the final four weeks right before exams, concise equation mastery (photoelectric + Bohr + de Broglie + Wien/Stefan) offers high return per study hour.",
+      "proposed_student_explanation": "In Einstein's photoelectric equation $K_{\\max} = hf - \\phi = \\frac{hc}{\\lambda} - \\phi = eV_0$, **frequency $f$** (above threshold $f_0 = \\phi/h$) controls maximum kinetic energy and stopping potential $V_0$, whereas **intensity** controls emission rate (photocurrent). Always convert $\\text{eV} \\leftrightarrow \\text{J}$ via $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$ before mixing with SI units.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "evidence_strength": "medium",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-009",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "electrostatics_superposition",
+      "academic_period": "2019-2021",
+      "finding_type": "marking_mistake",
+      "research_question": "How do UB PHY122 tests contrast vector force/field superposition against scalar potential and assembly energy?",
+      "conclusion": "Historical UB Test 1 and Quiz 1 papers pair 2D vector force/field problems (squares, right triangles, x-y coordinate grids, and hanging repelling spheres) directly with scalar electric potential V and system assembly energy U. Using signed charges inside vector magnitudes or double-counting charge pairs in U = sum_{i<j} k q_i q_j / r_{ij} are the primary errors.",
+      "supporting_evidence": "2019 Test 1 tests midpoint field of opposite charges (A5), potential & energy from -5 nC and -4 uC (A6), two-charge assembly energy (A8), 4 charges on a 30 cm square (B1b), and 2D field at (0, 80) cm (B2). 2021 Test 1 Q1-Q3 use one 3-charge grid for (1) Coulomb force vector, (2) resultant field vector at origin, and (3) total assembly energy, plus hanging charged balls at 15 degrees (Q8). EM1 Quiz Q3-Q4 test 3-charge triangles and hanging spheres.",
+      "counterevidence": "For 1D collinear charges, components collapse to simple +/- signs along one axis, though drawing arrow directions first still prevents sign slips.",
+      "uncertainties": "Whether 2023-2025 Test 1 papers continue using multi-question shared-figure arrays (like 2021 Figure A for Q1-Q3) cannot be confirmed without post-2021 tests.",
+      "alternative_interpretations": "Putting force, field, and assembly energy back-to-back on the exact same 3-charge diagram directly tests whether students switch cleanly from vector resolution (|q| + arrows) to signed scalar sums.",
+      "proposed_student_explanation": "Split electrostatics strictly into **vectors** vs **scalars**: for $\\vec{F}$ and $\\vec{E}$, compute magnitudes using $|q|$, draw arrows by attraction/repulsion, and sum $x,y$ components. For $V = \\sum\\frac{kq_i}{r_i}$ and assembly energy $U = \\sum_{i<j}\\frac{kq_iq_j}{r_{ij}}$, plug **signed** charges directly and count every distinct pair once (3 pairs for 3 charges).",
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "798040b2bb0b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "EM1 Quiz, Q1-Q4"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-PHY122-010",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "magnetism_cro",
+      "academic_period": "2010-2023",
+      "finding_type": "unresolved_uncertainty",
+      "research_question": "What magnetism and CRO topics are prescribed in UB PHY122, and what evidence gaps exist?",
+      "conclusion": "Weeks 9-10 of the UB PHY122 outline prescribe magnetic poles (no monopoles), magnetic field intensity, magnetic force on moving charges (F = qv x B), magnetic fields from a long straight wire, coil, and solenoid, and Cathode Ray Oscilloscope (CRO) applications. However, no historical Test 2 or Final Exam questions for Magnetism/CRO exist in the extracted corpus.",
+      "supporting_evidence": "Course outline Weeks 9-10 explicitly enumerate poles, no monopoles, force on moving charges, B-fields of long wire, coil, and solenoid, and application to CRO.",
+      "counterevidence": "The absence of Magnetism/CRO past questions in the corpus reflects small archive size (6 extracted documents) rather than omission from UB exams.",
+      "uncertainties": "Exact UB notation, formula-sheet constants (such as mu_0 = 4 pi x 10^-7 T m/A), and balance between qualitative CRO questions vs quantitative Ampere/Biot-Savart calculations could not be verified from historical exams.",
+      "alternative_interpretations": "CRO applications connect Week 2 electric deflection directly with Week 9-10 magnetic deflection, making crossed-field / deflection comparisons worth checking in current lecture notes.",
+      "proposed_student_explanation": "Historical UB PHY122 outlines place Magnetism ($\\vec{F} = q\\vec{v}\\times\\vec{B}$, magnetic fields of a long straight wire, circular coil, and solenoid) and Cathode Ray Oscilloscope (CRO) applications in Weeks 9-10, though past-exam coverage is absent from our archive—verify exact scope and formula constants on Moodle.",
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "evidence_strength": "low",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-PHY122-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "In the historical UB PHY122 outline, Weeks 1–10 cover **Electricity & Magnetism** and Weeks 11–14 introduce **Modern Physics**. Historical 2-hour Test 1 formats shifted between Section A ($8\\times 5 = 40\\%$) plus Section B (any $2$ of $3\\times 30 = 60\\%$) in 2019 and any $8$ of $10$ ten-mark questions in 2021—confirm your current semester test format and weighting on Moodle.\n\nTo pass reliably across both halves:\n- **Bank Test 1 electrostatics early:** master 2D vector $\\vec{F}/\\vec{E}$ superposition, scalar $V/U$ sums, null points, and parallel-plate trajectories.\n- **Lock Weeks 4–8 circuit templates:** capacitor combinations, wire stretching ($R' = k^2 R_0$), internal resistance ($V = \\mathcal{E} - Ir$), Kirchhoff loops, and galvanometer shunt/multiplier range conversions.\n- **Never leave Weeks 11–14 until exam week:** photoelectric, Bohr, and de Broglie equations offer fast, high-return final marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "The fastest way to lift your PHY122 score is eliminating **SI prefix and exponent slips**, which appear in almost every historical UB Test 1 and tutorial problem (2019–2023):\n\n- **Charge prefixes:** $\\text{mC} = 10^{-3}\\text{ C}$, $\\mu\\text{C} = 10^{-6}\\text{ C}$, $\\text{nC} = 10^{-9}\\text{ C}$.\n- **Distance & mass prefixes:** $\\text{cm} = 10^{-2}\\text{ m}$, $\\text{mm} = 10^{-3}\\text{ m}$, $\\text{nm} = 10^{-9}\\text{ m}$, $\\text{g} = 10^{-3}\\text{ kg}$.\n- **Squared and cubed conversions (biggest leak):** in $F = \\frac{kq_1q_2}{r^2}$ and $R = \\frac{\\rho L}{A}$, convert *before* squaring: $1\\text{ mm}^2 = 10^{-6}\\text{ m}^2$ and free-electron density $1\\text{ cm}^{-3} = 10^6\\text{ m}^{-3}$!\n- **Energy units:** convert $\\text{eV} \\leftrightarrow \\text{J}$ via $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$ before mixing with Planck's constant $h$.\n\nWrite a two-line SI conversion box at the top of every solution before touching your calculator.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Three opposite-pair reversals trip up PHY122 students every semester. Lock this contrast table early and verify current topic coverage on Moodle:\n\n| Pair | Rule A | Rule B |\n|---|---|---|\n| **Electrostatic quantities** | $\\vec{F}, \\vec{E}$ are **vectors** (use $|q|$, draw arrows, sum $x,y$) | $V, U$ are **scalars** (plug signed $q$ directly; no components) |\n| **Series vs Parallel** | **Capacitors:** parallel adds ($C_1+C_2$), series reciprocals | **Resistors:** series adds ($R_1+R_2$), parallel reciprocals |\n| **Galvanometer conversion** | **Ammeter:** tiny **parallel shunt** $R_s = \\frac{I_g R_g}{I - I_g}$ | **Voltmeter:** huge **series multiplier** $R_m = \\frac{V}{I_g} - R_g$ |\n\nChecking which column a question belongs to before writing formulas prevents instant zero-mark inversions.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-007",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Tackle PHY122 in four clean stages matching the historical 14-week UB teaching sequence (confirm exact test cutoffs on Moodle):\n\n1. **Stage 1 — Electrostatics (Weeks 1–3):** Coulomb's law in 2D, vector $\\vec{E}$ at a point, null points outside opposite unequal charges, parallel-plate proton/electron deflection, and scalar potential $V$ / assembly energy $U$.\n2. **Stage 2 — Capacitors & DC Circuits (Weeks 4–8):** capacitor series/parallel + dielectrics, wire-stretching resistivity ($R'=k^2R_0$), drift velocity, temperature coefficient $\\alpha$, EMF + internal resistance, Kirchhoff loops, Wheatstone bridge, and galvanometer meters.\n3. **Stage 3 — Magnetism & CRO (Weeks 9–10):** Lorentz force $\\vec{F} = q\\vec{v}\\times\\vec{B}$, fields of wires/coils/solenoids, and CRO beam deflection.\n4. **Stage 4 — Modern Physics (Weeks 11–14):** Wien/Stefan-Boltzmann laws, photoelectric effect, Bohr hydrogen levels, de Broglie wavelength, and Compton/diffraction duality.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Your PHY112 mechanics toolkit directly earns big PHY122 Test 1 marks! In historical UB Test 1 papers (2019, 2021), two recurring 10- to 30-mark problems simply plug electric force $F_E = |q|E$ into mechanics:\n\n- **Parallel-plate deflection (2021 Q7):** a proton enters horizontally with speed $v_0$ between plates of length $L$ and gap $d$. Horizontal flight time is $t = \\frac{L}{v_0}$; transverse acceleration is $a_y = \\frac{q_p E}{m_p}$; deflection is $y = \\tfrac{1}{2}a_y t^2$. Compare $y$ against $d$ to prove whether it strikes the negative plate.\n- **Hanging charged spheres (2019 A1, 2021 Q8, Quiz Q4):** draw an FBD with tension $T$, weight $mg$, and horizontal electric force $F_E$: $T\\cos\\theta = mg$ and $T\\sin\\theta = F_E \\implies \\tan\\theta = \\frac{F_E}{mg}$.\n\nWatch particle mass carefully ($m_e = 9.11\\times 10^{-31}\\text{ kg}$ vs $m_p = 1.67\\times 10^{-27}\\text{ kg}$).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "798040b2bb0b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "EM1 Quiz, Q1-Q4"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Correcting three stubborn PHY122 myths stops students from throwing away entire 10-mark questions:\n\n1. **\"The null point is always between two charges.\"** False—between *opposite* charges, both electric field vectors point in the *same* direction, so they can never cancel inside. The null point sits **outside**, closer to the smaller-magnitude charge.\n2. **\"Stretching a wire to $1.4L$ increases resistance by $1.4\\times$.\"** False—tested in both 2023 Assignment EM5 and Test II Prep! Stretching preserves volume ($AL = A'L'$), shrinking area to $A/1.4$, so $R' = (1.4)^2 R_0 = 1.96 R_0$.\n3. **\"Brighter light gives photoelectrons more kinetic energy.\"** False—higher *intensity* emits more electrons per second (larger photocurrent), whereas *frequency* ($f > f_0$) controls $K_{\\max} = hf - \\phi$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        },
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-07",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Break every PHY122 calculation (2D charge arrays, multi-loop DC circuits, or quantum spectra) into five repeatable lines so you never freeze on long questions:\n\n1. **Draw & Sign:** sketch charge force/field arrows, plate polarities, or Kirchhoff loop directions first—historical UB Test 1 papers explicitly award marks for labelled sketches.\n2. **Base-SI Strip:** convert $\\mu\\text{C}, \\text{nC}, \\text{cm}, \\text{mm}, \\text{nm}, \\text{g}, \\text{kV}, \\text{eV}$ into SI base units immediately.\n3. **Pick Vector vs Scalar Law:** component sum for $\\vec{F}, \\vec{E}, \\vec{B}$; signed scalar algebra for $V, U, \\sum \\Delta V = 0, K_{\\max} = hf - \\phi$.\n4. **Simplify Ratios Early:** in null-point, Wheatstone, or wire-stretch problems, cancel $k$, $\\rho$, or $10^{-6}$ before touching your calculator.\n5. **Direction & Units Check:** attach units and state direction (angle or \"toward $+x$\") for every vector result.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002",
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-08",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Use the front page of UB PHY122 papers as a tactical checklist! Historical 2019 and 2021 Test 1 covers print $g = 9.8\\text{ m s}^{-2}$, $k = 9 \\times 10^9\\text{ N m}^2\\text{C}^{-2}$, $q_e = -1.6 \\times 10^{-19}\\text{ C}$, $m_e = 9.11 \\times 10^{-31}\\text{ kg}$, $m_p = 1.67 \\times 10^{-27}\\text{ kg}$, $\\varepsilon_0 = 8.85 \\times 10^{-12}$, and $1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$ (confirm what your current sitting provides):\n\n- **Never waste memory on constants:** spend that mental bandwidth on sign rules and diagram setup.\n- **Harvest sketch marks:** UB Test 1 explicitly requests diagrams for 4-charge squares, null points, parallel-plate trajectories, and hanging-sphere FBDs—even a clean labelled diagram secures early partial credit.\n- **Triage choice papers (e.g., 8 of 10 or 2 of 3):** secure quick scaling ($1/r^2$), potential ($V=kQ/r$), and uniform-field ($\\Delta V = Ed$) questions first.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-09",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Because PHY122 spans electrostatics, circuits, magnetism, and Modern Physics in one semester, passive reading causes formulas to blur together. Run twice-weekly 15-minute closed-book recall checks on these six pillars:\n\n1. Null-point condition for opposite vs same-sign charges.\n2. Parallel-plate hit check ($y = \\frac{qEL^2}{2mv_0^2}$ vs gap $d$).\n3. Capacitor vs resistor series/parallel + dielectric energy under constant $V$ vs constant $Q$.\n4. Constant-volume stretched wire resistance ($R' = k^2 R_0$) & drift velocity ($v_d = \\frac{I}{nAe}$).\n5. Galvanometer parallel shunt $R_s$ vs series multiplier $R_m$.\n6. Photoelectric $K_{\\max} = hf - \\phi = eV_0$ and Bohr levels $E_n = -\\frac{13.6\\text{ eV}}{n^2}$.\n\nTest your circuit intuition right now with the quick diagnostic below.",
+      "exercise_prompt": "A wire of resistance $R_0 = 8.0\\,\\Omega$ is uniformly stretched to $1.5$ times its original length at constant volume. What is its new resistance?",
+      "exercise_solution": "At constant volume $A'L' = AL$, stretching to $L' = 1.5L$ reduces cross-sectional area to $A' = A/1.5$. Thus $R' = \\rho\\frac{L'}{A'} = \\rho\\frac{1.5L}{A/1.5} = (1.5)^2 R_0 = 2.25 \\times 8.0 = 18.0\\,\\Omega$.",
+      "finding_ids": [
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-007",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PASS-10",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how do i pass phy122",
+        "help me pass phy122",
+        "phy122 is finishing me",
+        "struggling with phy122",
+        "how to survive phy122",
+        "i am failing phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Pair UB's recommended textbook (*Giancoli — Physics for Scientists and Engineers with Modern Physics*, cited in the historical UB outline) with weekly tutorial assignments like EM5 using a disciplined 3-block weekly routine (confirm current schedule on Moodle):\n\n- **Block 1 (Tutorial-First Practice, 60 min):** solve every tutorial sheet problem unaided before tutorials—notice how historical UB Test 2 prep questions closely echo EM5 exercises (wire stretching, platinum $\\alpha$, copper drift velocity).\n- **Block 2 (End-of-Chapter Mixed Drills, 45 min):** pick $3$ problems from Giancoli covering topics missing from old Test 1 archives—especially **capacitors/dielectrics, Kirchhoff loops, Wheatstone bridges, galvanometers, magnetism/CRO, and Modern Physics**.\n- **Block 3 (15-min Formula Contrast Audit):** check units, signs, and vector-vs-scalar distinctions across your week's work.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "where do i start phy122",
+        "how to start studying phy122",
+        "i dont understand phy122",
+        "lost in phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Start PHY122 from the exact foundation sequence of the historical UB teaching plan (confirm your current weekly calendar on Moodle):\n\n1. **SI Prefixes & Coulomb's Law (Week 1):** nail $\\mu\\text{C}, \\text{nC}, \\text{cm}, \\text{nm}$ conversions and 2D vector addition of electric forces ($F = \\frac{k|q_1 q_2|}{r^2}$).\n2. **Electric Fields, Null Points & Uniform Plates (Week 2):** master $\\vec{E} = \\vec{F}/q_0$, locating zero-field null points, and 2D proton/electron deflection between parallel plates.\n3. **Potential, Energy & Capacitors (Weeks 3–4):** switch to scalar sums ($V = \\sum \\frac{kq_i}{r_i}$, $U = \\sum_{i<j}\\frac{kq_iq_j}{r_{ij}}$), then series/parallel capacitors and dielectrics.\n4. **Current Electricity, Magnetism & Modern Physics (Weeks 5–14):** progress through Ohm/resistivity, Kirchhoff/meters, $\\vec{B}$-fields/CRO, and photoelectric/Bohr quantum basics.\n\nGetting Step 1–2 solid unlocks the entire first half of the course.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "what is phy122 about",
+        "overview of phy122",
+        "beginners guide to phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "UB PHY122 (*Electricity, Magnetism and Elements of Modern Physics*) follows a clean two-part arc in the historical UB syllabus (check Moodle for current weighting and lab details):\n\n- **Part 1 — Electricity & Magnetism (Weeks 1–10):** begins with stationary charges (Coulomb's law, electric field, null points, potential, capacitors & dielectrics), moves to flowing charges (current, resistivity, drift velocity, EMF/internal resistance, Kirchhoff loops, Wheatstone bridge, galvanometer ammeters/voltmeters), and closes with magnetic fields of currents, $\\vec{F} = q\\vec{v}\\times\\vec{B}$, and CRO deflection.\n- **Part 2 — Introduction to Modern Physics (Weeks 11–14):** shifts to quantum radiation and atoms—blackbody radiation (Wien & Stefan-Boltzmann), photoelectric effect, Bohr's hydrogen energy levels, de Broglie waves, and qualitative Compton/diffraction duality.\n\nStart with **Coulomb's law and vector field superposition**; they directly anchor Test 1.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-008",
+        "FND-UB-PHY122-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "idk where to start phy122",
+        "starting from zero phy122",
+        "how do i even start phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Feeling lost in PHY122? Run this 3-day starter reset to get grounded before your next quiz or test:\n\n1. **Day 1 — Prefix & Vector Refresh (45 min):** drill converting $\\mu\\text{C}, \\text{nC}, \\text{cm}, \\text{mm}, \\text{nm}$ into base SI, and review breaking 2D vectors into $x, y$ components from PHY112.\n2. **Day 2 — Core Electrostatics Quartet (60 min):** work one example each of (a) 3-charge Coulomb force on a right triangle, (b) null point of opposite unequal charges, (c) scalar assembly energy $U = \\sum_{i<j}\\frac{kq_iq_j}{r_{ij}}$, and (d) proton deflection inside parallel plates.\n3. **Day 3 — Align With Current Week (45 min):** open Moodle and your latest tutorial assignment (e.g., EM5 on resistivity and drift velocity) and attempt every problem solo before class.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002",
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-START-04",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "where should i start phy122",
+        "am lost in phy122",
+        "confused by phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Check two baseline PHY122 instincts right now so you start at the right level instead of repeating what you already know:\n\n- **Check 1 (Vector vs Scalar):** given two charges $+3\\,\\mu\\text{C}$ and $-3\\,\\mu\\text{C}$ separated by $16\\text{ cm}$, is the **electric field** at the midpoint zero or nonzero? *(Nonzero—both fields point toward the negative charge so they ADD, whereas scalar electric potential $V$ cancels to zero!)*\n- **Check 2 (Uniform Field Voltage):** can you connect field strength $E$ and plate gap $d$ via $\\Delta V = Ed$ with nanometre or centimetre prefixes converted cleanly?\n\nTry the quick warm-up problem below—if prefixes or signs trip you up, spend two focused sessions on Week 1–2 electrostatics first.",
+      "exercise_prompt": "A uniform electric field of $5.0 \\times 10^6\\text{ V m}^{-1}$ exists across a biological cell membrane of thickness $8.0\\text{ nm}$. Calculate the potential difference $\\Delta V$ across the membrane.",
+      "exercise_solution": "Convert $d = 8.0\\text{ nm} = 8.0 \\times 10^{-9}\\text{ m}$. For a uniform field, $\\Delta V = Ed = (5.0 \\times 10^6)(8.0 \\times 10^{-9}) = 4.0 \\times 10^{-2}\\text{ V} = 40\\text{ mV}$.",
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-EXAM-01",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "what should i focus on for phy122 exam",
+        "phy122 exam format",
+        "how is phy122 assessed",
+        "what comes in phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Historical UB PHY122 assessments show two important realities (always confirm your current semester layout and scope on Moodle):\n\n- **Test 1 (Weeks 1–3 Electrostatics):** 2-hour papers shifted from Section A ($8\\times 5 = 40\\%$) + Section B (any $2$ of $3\\times 30 = 60\\%$) in 2019 to any $8$ of $10$ ten-mark questions in 2021. Recurring staples: 2D multi-charge force/field superposition, scalar potential & assembly energy, null points of opposite unequal charges, hanging charged spheres in equilibrium, and parallel-plate proton/electron trajectories.\n- **Test 2 & Final Exam (Weeks 4–14):** our archive holds current-electricity tutorials (resistivity, stretched wires, temperature $\\alpha$, drift velocity, internal resistance) plus the 14-week outline (capacitors, Kirchhoff, galvanometers, Wheatstone, magnetism/CRO, and Modern Physics), though archived Test 2/Final papers are sparse—verify exact exam weighting with your lecturer.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-EXAM-02",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "what to focus on for test 1 phy122",
+        "high yield topics phy122",
+        "phy122 test 1 scope"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "For **Test 1 (Electrostatics)**, historical UB PHY122 papers (2019, 2021, Quiz 1) test six recurring calculation archetypes—confirm your exact Test 1 cutoff on Moodle:\n\n1. **2D charge arrays (grids, triangles, squares):** net Coulomb force on a charge, resultant $\\vec{E}$ vector at a point, and scalar assembly energy $U = \\sum_{i<j}\\frac{kq_iq_j}{r_{ij}}$.\n2. **Null point with sketch:** opposite unequal charges on the $x$-axis (e.g., $+4\\,\\mu\\text{C}$ and $-9\\,\\mu\\text{C}$).\n3. **Parallel-plate kinematics & energy:** proton/electron deflection $y = \\frac{qEL^2}{2mv_0^2}$ plus \"will it hit the plate?\", and $\\Delta K = -q\\Delta V$.\n4. **Hanging charged spheres:** FBD tension & equilibrium $\\tan\\theta = \\frac{F_E}{mg}$.\n5. **Quadratic charge-sum problems:** given $Q_1 + Q_2$ and either force $F$ or potential energy $U$, solve for $Q_1, Q_2$.\n6. **Quick scaling & uniform-field voltage:** $F \\propto 1/r^2$ and $\\Delta V = Ed$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002",
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "798040b2bb0b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "EM1 Quiz, Q1-Q4"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-EXAM-03",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "what to focus on for test 2 phy122",
+        "current electricity and modern physics focus phy122",
+        "phy122 final exam topics"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Across Weeks 4–14 of the UB PHY122 outline and current-electricity tutorial sheets (verify current semester exam emphasis on Moodle), concentrate revision on three distinct scoring zones:\n\n- **Capacitors & Resistive Circuits (Weeks 4–8):** capacitor series/parallel + dielectric energy changes; wire stretching ($R' = k^2 R_0$); resistivity temperature dependence $R = R_0[1+\\alpha(T-T_0)]$; drift velocity $v_d = \\frac{I}{nAe}$ & $E = \\rho J$; battery internal resistance $V = \\mathcal{E} - Ir$; multi-loop Kirchhoff equations; balanced Wheatstone bridge; and galvanometer shunt/multiplier range conversion.\n- **Magnetism & CRO (Weeks 9–10):** $\\vec{F} = q\\vec{v}\\times\\vec{B}$, fields of straight wire, coil, and solenoid, plus CRO beam control.\n- **Modern Physics (Weeks 11–14):** Wien/Stefan-Boltzmann blackbody laws, photoelectric effect ($K_{\\max}=hf-\\phi=eV_0$), Bohr hydrogen energy transitions, de Broglie $\\lambda=h/p$, and qualitative Compton/diffraction.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-007",
+        "FND-UB-PHY122-008",
+        "FND-UB-PHY122-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-EXAM-04",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "modern physics exam focus phy122",
+        "important topics for phy122 final",
+        "phy122 past paper focus"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Do not underestimate **Weeks 11–14 (Modern Physics)** on the UB PHY122 final exam just because early tests focus heavily on electrostatics and circuits. Historical syllabus allocation devotes nearly a third of the semester (4 of 14 weeks) to Modern Physics, and because our archive lacks recent Final Exam papers, verify exact weighting with your lecturer on Moodle.\n\nHigh-return Modern Physics items from the UB outline:\n- **Photoelectric effect:** link threshold frequency $f_0 = \\phi/h$, maximum kinetic energy $K_{\\max} = \\frac{hc}{\\lambda} - \\phi$, and stopping potential $V_0 = K_{\\max}/e$, cleanly separating intensity vs frequency effects.\n- **Bohr hydrogen atom:** energy levels $E_n = -\\frac{13.6\\text{ eV}}{n^2}$ and photon emission/absorption $\\Delta E = hf = \\frac{hc}{\\lambda}$.\n- **Radiation & duality:** Wien's law ($\\lambda_{\\max}T = b$), Stefan-Boltzmann ($P \\propto T^4$), de Broglie $\\lambda = h/(mv)$, and qualitative diffraction/Compton evidence.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-MIST-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "common mistakes in phy122",
+        "what mistakes should i avoid phy122",
+        "traps in phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Four prefix and sign mistakes account for most avoidable mark losses in historical UB PHY122 Test 1 and EM5 scripts (2019–2023):\n\n1. **Squaring unconverted lengths:** plugging $6\\text{ cm}$ instead of $0.06\\text{ m}$ into $F = \\frac{kq_1q_2}{r^2}$ misses by $10^4$; plugging $1\\text{ mm}^2$ as $10^{-3}\\text{ m}^2$ instead of $10^{-6}\\text{ m}^2$ misses current density $J = I/A$ by $10^3$.\n2. **Inverting volume-density units:** copper electron density $8.45 \\times 10^{22}\\text{ cm}^{-3}$ equals $8.45 \\times 10^{28}\\text{ m}^{-3}$ (multiply by $10^6$, not $10^{-6}$!).\n3. **Dropping charge signs in scalar $V$ and $U$:** potential near $-5\\text{ nC}$ is *negative*, and potential energy of two negative charges is *positive* (repulsive work done!).\n4. **Using electron mass for a proton:** check the cover sheet—$m_p = 1.67\\times 10^{-27}\\text{ kg}$ is $1836\\times$ heavier than $m_e$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-MIST-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "why do students lose marks phy122",
+        "silly mistakes in phy122",
+        "phy122 pitfalls"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Across electrostatics and DC circuits in UB PHY122, students routinely fall into four conceptual traps:\n\n- **Searching between opposite charges for a null point:** between $+q_1$ and $-q_2$, both electric fields point toward the negative charge, so they *add*—never cancel. Always place $x$ outside on the smaller-$|q|$ side.\n- **Applying resistor formulas to capacitors:** capacitors in parallel **add directly** ($C_{\\text{eq}} = C_1 + C_2$), while capacitors in series add reciprocally ($\\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$).\n- **Forgetting area shrinks when a wire stretches:** lengthening a wire by factor $k$ at constant volume multiplies resistance by $k^2$, not $k$.\n- **Swapping ammeter shunt and voltmeter multiplier:** ammeters need a small **parallel** shunt; voltmeters need a large **series** multiplier.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002",
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-MIST-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "where students mess up phy122",
+        "why do people fail phy122",
+        "marking traps phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Compare how students lose vs earn marks on two high-value UB PHY122 Test 1 staples:\n\n- **3-charge assembly energy (2021 Test 1 Q3):**\n  - *Weak:* sums all 6 ordered pairs ($U_{12}+U_{21}+\\dots$), doubling the answer, or drops minus signs on negative charges.\n  - *Strong:* counts each **unique pair once** ($U = U_{12} + U_{13} + U_{23}$), plugs signed $q_i$ with SI distances, and interprets negative $U$ as bound/attractive work.\n- **Parallel-plate deflection (2021 Test 1 Q7):**\n  - *Weak:* mixes plate length $L$ ($10\\text{ cm}$) with plate separation $d$ ($2.5\\text{ cm}$), or answers \"yes/no\" on hitting the plate without comparing computed $y$ to $d$.\n  - *Strong:* computes $t = L/v_0$, $a_y = qE/m$, $y = \\tfrac{1}{2}a_y t^2$, and explicitly compares $y$ vs $d$ to justify impact or escape.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-MIST-04",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "modern physics mistakes phy122",
+        "capacitor dielectric mistakes phy122",
+        "misconceptions in phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "In the second half of PHY122 (capacitors & Modern Physics from the UB syllabus), three subtle misunderstandings wreck otherwise clean algebra:\n\n1. **Dielectric energy depends on battery connection:** inserting dielectric $\\kappa$ always multiplies capacitance ($C = \\kappa C_0$), *but* if the battery stays connected ($V$ constant), energy **increases** ($U = \\tfrac{1}{2}\\kappa C_0 V^2$); if disconnected ($Q$ constant), energy **decreases** ($U = \\frac{Q^2}{2\\kappa C_0}$).\n2. **Photoelectric $\\text{eV}$ vs Joules collision:** computing $hf$ in Joules and subtracting work function $\\phi$ given in $\\text{eV}$ directly is invalid—convert both to the same unit via $1\\text{ eV} = 1.6\\times 10^{-19}\\text{ J}$.\n3. **Electron moving to higher potential:** because $q_e < 0$, an electron naturally accelerates toward **higher** electric potential $V$ (losing potential energy $q_e\\Delta V < 0$ while gaining kinetic energy).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "give me a practice question phy122",
+        "quiz me phy122",
+        "test me phy122",
+        "sample question phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Test one of the most reliable UB PHY122 Test 1 questions (2019 B2d, 2021 Q4) with this original **electrostatic null-point** drill:\n\n**Problem:** Two point charges $Q_1 = +1.0\\,\\mu\\text{C}$ and $Q_2 = -4.0\\,\\mu\\text{C}$ lie on the $x$-axis at $x = 0\\text{ cm}$ and $x = 30\\text{ cm}$ respectively.\n(a) Sketch the configuration and indicate the directions of $\\vec{E}_1$ and $\\vec{E}_2$ in all three regions along the $x$-axis (left of $Q_1$, between them, and right of $Q_2$).\n(b) Locate the exact $x$-coordinate of the null point by calculation.\n\n*Check:* before touching algebra, confirm why the region between $0\\text{ cm}$ and $30\\text{ cm}$ cannot contain the null point.",
+      "exercise_prompt": "Point charges $Q_1 = +1.0\\,\\mu\\text{C}$ at $x = 0\\text{ cm}$ and $Q_2 = -4.0\\,\\mu\\text{C}$ at $x = 30\\text{ cm}$ lie on the $x$-axis. With a region sketch, locate the $x$-coordinate of the zero-field null point.",
+      "exercise_solution": "(a) Between the charges, $\\vec{E}_1$ (away from $+$) and $\\vec{E}_2$ (toward $-$) both point right ($+x$), so they add. Outside, they oppose; cancellation requires being closer to the smaller magnitude $|Q_1| = 1.0\\,\\mu\\text{C}$, i.e. to the left of $Q_1$ at distance $d > 0$ ($x = -d$). (b) $\\frac{k|Q_1|}{d^2} = \\frac{k|Q_2|}{(d+30)^2} \\Rightarrow \\frac{1.0}{d^2} = \\frac{4.0}{(d+30)^2}$. Taking the positive square root: $\\frac{1}{d} = \\frac{2}{d+30} \\Rightarrow d + 30 = 2d \\Rightarrow d = 30\\text{ cm}$. Null point is at $x = -30\\text{ cm}$ ($30\\text{ cm}$ left of $Q_1$).",
+      "finding_ids": [
+        "FND-UB-PHY122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "parallel plate practice phy122",
+        "practice problem phy122",
+        "drill me phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Drill UB's signature **parallel-plate proton deflection** setup (modeled on 2021 Test 1 Q7). Ignore gravity and use $q_p = +1.6 \\times 10^{-19}\\text{ C}$, $m_p = 1.67 \\times 10^{-27}\\text{ kg}$:\n\n**Problem:** Two horizontal parallel plates of length $L = 8.0\\text{ cm}$ are separated by $d = 2.0\\text{ cm}$ with a uniform downward electric field $E = 500\\text{ N C}^{-1}$ (top plate positive, bottom plate negative). A proton enters horizontally right next to the positive plate at $v_0 = 8.0 \\times 10^4\\text{ m s}^{-1}$.\nCalculate (a) the proton's downward acceleration, (b) the time needed to cross the full plate length, (c) the downward deflection $y$, and (d) state with reason whether the proton strikes the negative plate.",
+      "exercise_prompt": "A proton ($q_p=1.6\\times 10^{-19}\\text{ C}$, $m_p=1.67\\times 10^{-27}\\text{ kg}$) enters horizontally near the top positive plate at $v_0 = 8.0\\times 10^4\\text{ m s}^{-1}$ between plates of length $8.0\\text{ cm}$, gap $2.0\\text{ cm}$, and downward $E = 500\\text{ N C}^{-1}$. Find (a) $a_y$, (b) transit time $t$, (c) vertical deflection $y$, and (d) whether it strikes the negative plate.",
+      "exercise_solution": "Convert $L = 0.080\\text{ m}$, $d = 0.020\\text{ m}$. (a) $a_y = \\frac{q_p E}{m_p} = \\frac{(1.6\\times 10^{-19})(500)}{1.67\\times 10^{-27}} \\approx 4.79 \\times 10^{10}\\text{ m s}^{-2}$ downward. (b) $t = \\frac{L}{v_0} = \\frac{0.080}{8.0\\times 10^4} = 1.0 \\times 10^{-6}\\text{ s}$. (c) $y = \\tfrac{1}{2}a_y t^2 = 0.5(4.79\\times 10^{10})(1.0\\times 10^{-6})^2 = 0.0240\\text{ m} = 2.40\\text{ cm}$. (d) Since $y = 2.40\\text{ cm} > d = 2.0\\text{ cm}$, **yes**, the proton strikes the negative plate before exiting.",
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "circuit practice question phy122",
+        "give me a question phy122",
+        "warm up question phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Combine two recurring UB PHY122 current-electricity tasks—**constant-volume wire stretching** (EM5 Q2b & Test II Prep Q1) and **battery internal resistance** (Test II Prep Q4)—in one fast 5-minute drill:\n\n**Problem:** A uniform metal wire of resistance $R_0 = 12.0\\,\\Omega$ is stretched uniformly at constant volume until its length becomes $1.5$ times its original length. The stretched wire is then connected across a battery of EMF $\\mathcal{E} = 15.0\\text{ V}$ and internal resistance $r = 3.0\\,\\Omega$.\nCalculate:\n(a) the new resistance $R$ of the stretched wire,\n(b) the current $I$ supplied by the battery, and\n(c) the terminal potential difference $V$ across the battery.\n\nRemember why $R$ does *not* simply equal $1.5 \\times 12.0\\,\\Omega$!",
+      "exercise_prompt": "A $12.0\\,\\Omega$ wire is stretched at constant volume to $1.5$ times its length, then connected to a $15.0\\text{ V}$ battery with internal resistance $3.0\\,\\Omega$. Find (a) the stretched resistance $R$, (b) circuit current $I$, and (c) terminal voltage $V$.",
+      "exercise_solution": "(a) Constant volume ($AL = A'L'$): $L' = 1.5L \\Rightarrow A' = A/1.5$, so $R = (1.5)^2 R_0 = 2.25 \\times 12.0 = 27.0\\,\\Omega$. (b) $I = \\frac{\\mathcal{E}}{R + r} = \\frac{15.0}{27.0 + 3.0} = 0.50\\text{ A}$. (c) $V = \\mathcal{E} - Ir = 15.0 - (0.50)(3.0) = 13.5\\text{ V}$ (check: $IR = 0.50 \\times 27.0 = 13.5\\text{ V}$).",
+      "finding_ids": [
+        "FND-UB-PHY122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PRAC-04",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "modern physics practice phy122",
+        "photoelectric practice question phy122",
+        "diagnostic question phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Test your **Weeks 11–14 Modern Physics** unit-conversion and photoelectric mastery before exam season catches up (using $h = 6.63 \\times 10^{-34}\\text{ J s}$, $c = 3.00 \\times 10^8\\text{ m s}^{-1}$, $1\\text{ eV} = 1.60 \\times 10^{-19}\\text{ J}$):\n\n**Problem:** Ultraviolet radiation of wavelength $\\lambda = 250\\text{ nm}$ falls on a clean metal plate whose work function is $\\phi = 3.20\\text{ eV}$.\n(a) Calculate the energy of one incident photon in Joules and in electron-volts ($\\text{eV}$).\n(b) Determine the maximum kinetic energy $K_{\\max}$ (in $\\text{eV}$) of emitted photoelectrons.\n(c) State the stopping potential $V_0$ needed to halt the fastest electrons.\n\nWatch the $\\text{nm}\\to\\text{m}$ and $\\text{J}\\to\\text{eV}$ conversions carefully!",
+      "exercise_prompt": "Light of wavelength $250\\text{ nm}$ strikes a metal with work function $3.20\\text{ eV}$ ($h=6.63\\times 10^{-34}\\text{ J s}$, $c=3.00\\times 10^8\\text{ m s}^{-1}$, $1\\text{ eV}=1.60\\times 10^{-19}\\text{ J}$). Find (a) photon energy in $\\text{J}$ and $\\text{eV}$, (b) $K_{\\max}$ in $\\text{eV}$, and (c) stopping potential $V_0$.",
+      "exercise_solution": "(a) $\\lambda = 250\\times 10^{-9}\\text{ m}$; $E = \\frac{hc}{\\lambda} = \\frac{(6.63\\times 10^{-34})(3.00\\times 10^8)}{2.50\\times 10^{-7}} = 7.96 \\times 10^{-19}\\text{ J} = \\frac{7.956\\times 10^{-19}}{1.60\\times 10^{-19}} \\approx 4.97\\text{ eV}$. (b) $K_{\\max} = E - \\phi = 4.97 - 3.20 = 1.77\\text{ eV}$. (c) Since $K_{\\max} = eV_0$, stopping potential is $V_0 = 1.77\\text{ V}$.",
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-REV-01",
+      "intent_id": "INT-MOD-REVISION-PLAN",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "revision plan for phy122",
+        "how should i revise phy122",
+        "study plan phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Use this 10-day PHY122 pre-exam revision plan aligned to the 14-week UB outline (confirm exact final exam scope on Moodle):\n\n- **Days 1–2 (Electrostatics):** 2D Coulomb force & $\\vec{E}$ superposition, null points, hanging-sphere FBDs, scalar $V$ and pair assembly energy $U$, and parallel-plate proton/electron deflection.\n- **Days 3–4 (Capacitors & Resistivity):** series/parallel capacitors + dielectric constant-$V$ vs constant-$Q$ energy, wire stretching ($k^2 R_0$), drift velocity, and temperature coefficient $\\alpha$.\n- **Days 5–6 (Circuits & Meters):** battery internal resistance, multi-loop Kirchhoff rules, balanced Wheatstone bridge, potentiometer EMF, and galvanometer shunt/multiplier range calculations.\n- **Days 7–8 (Magnetism, CRO & Modern Physics):** $\\vec{F}=q\\vec{v}\\times\\vec{B}$, wire/coil/solenoid fields, CRO, Wien/Stefan laws, photoelectric effect, Bohr levels, and de Broglie waves.\n- **Days 9–10 (Timed Mocks):** two 2-hour mixed problem sittings with strict SI prefix checks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-008",
+        "FND-UB-PHY122-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-REV-02",
+      "intent_id": "INT-MOD-REVISION-PLAN",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "best way to revise phy122",
+        "how to study for phy122",
+        "study strategy for phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "PHY122 shifts gears sharply three times across the semester (fields $\\to$ circuits $\\to$ quantum physics). Keep a **Two-Column Contrast Sheet** updated weekly instead of passively rereading slides:\n\n- **Left column (Formula & Scope):** e.g., $U = \\sum_{i<j}\\frac{kq_iq_j}{r_{ij}}$ (scalar assembly energy), $R_s = \\frac{I_g R_g}{I - I_g}$ (parallel ammeter shunt), $K_{\\max} = hf - \\phi$ (photoelectric).\n- **Right column (Trap & Unit Guard):** e.g., *\"count unique pairs once, keep charge signs\"*, *\"parallel shunt, NOT series\"*, *\"convert $\\text{nm}\\to\\text{m}$ and $\\text{J}\\to\\text{eV}$.\"*\n\nPair every weekly tutorial sheet (such as EM5) with 3 Giancoli problems covering the exact current week so you build stamina across both E&M and Weeks 11–14 Modern Physics.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-007",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-REV-03",
+      "intent_id": "INT-MOD-REVISION-PLAN",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "revision strategy phy122",
+        "help me revise phy122",
+        "effective study method phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Because our historical UB PHY122 archive covers Test 1 electrostatics and EM5 circuits deeply while Weeks 4, 8–14 past exams are sparse, use **blank-paper template drills** to make sure zero syllabus topics catch you cold:\n\n1. **Electrostatics drill:** sketch a 3-charge triangle and compute $\\vec{F}$ (vector), $\\vec{E}$ (vector), and $U$ (scalar) on the same diagram without checking notes.\n2. **Circuit drill:** draw a 2-loop Kirchhoff circuit and a balanced Wheatstone bridge, write junction and loop equations with clear current arrows, and derive shunt $R_s$ and multiplier $R_m$ from Ohm's law.\n3. **Quantum drill:** start from $E = hf = hc/\\lambda$ and $E_n = -13.6\\text{ eV}/n^2$ and solve one photoelectric + one Bohr photon-wavelength transition completely in SI and $\\text{eV}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-001",
+        "FND-UB-PHY122-007",
+        "FND-UB-PHY122-008",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "798040b2bb0b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "EM1 Quiz, Q1-Q4"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-ANS-01",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how to write a strong answer phy122",
+        "how do i get full marks phy122",
+        "how to answer phy122 exam questions"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Historical UB PHY122 Test 1 instructions explicitly state *\"you must clearly show your working\"* on $10$- and $30$-mark questions. Protect every method mark with four visible habits:\n\n- **Sketch first when asked:** null points, 4-charge squares, parallel-plate trajectories, and hanging spheres carry dedicated sketch marks—label charges, field arrows, angles, and coordinate axes cleanly.\n- **Show SI conversions explicitly:** write $Q_1 = 4\\,\\mu\\text{C} = 4 \\times 10^{-6}\\text{ C}$ and $r = 6\\text{ cm} = 0.06\\text{ m}$ on line 1 before substituting.\n- **Keep vector answers complete:** finish force and field calculations with **both** magnitude (with units $\\text{N}$ or $\\text{N C}^{-1}$) **and** direction (e.g., $\\hat{i},\\hat{j}$ form or angle with quadrant).\n- **Justify yes/no prompts numerically:** e.g., compare $y$ against plate gap $d$ before stating whether the proton hits the plate.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-ANS-02",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how to structure kirchhoff and circuit answers phy122",
+        "how to answer problem questions phy122",
+        "presentation of working phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Clean layout turns multi-loop DC circuits and capacitor networks into easy partial-credit wins in PHY122:\n\n1. **Redraw & label the circuit:** assign every branch a named current ($I_1, I_2, I_3$) with an explicit arrow and mark battery $+$ / $-$ terminals.\n2. **State each law before algebra:** write *\"Junction A: $I_1 = I_2 + I_3$\"* and *\"Loop 1 (clockwise): $+\\mathcal{E}_1 - I_1 R_1 - I_2 R_2 = 0$\"* so any sign error is isolated to one line rather than cascading mysteriously.\n3. **For equivalent networks:** show each series/parallel reduction step separately ($C_{12}$, then $C_{\\text{eq}}$) before backtracking to individual charges $Q_i$ and voltages $V_i$.\n4. **Interpret negative currents cleanly:** if $I_2$ comes out negative, state *\"magnitude $|I_2|$ opposite to the drawn arrow\"*—do not erase and redo the whole diagram!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "9413cba7c3cd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "Test II Prep Sheet, Q1-Q5"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-ANS-03",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how to explain concepts in phy122 exams",
+        "answer structure phy122",
+        "how to score high in phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "argument_construction",
+      "student_response": "Short explanation prompts appear alongside calculations across UB PHY122 (e.g., *\"Comment on $V_B - V_A$\"* on equipotentials in 2019 Test 1 B3, *\"Which point A or B is at a higher potential?\"* in 2021 Q9, *\"State one application of temperature dependence of resistance\"* in 2023 EM5, or wave-particle duality evidence in Weeks 11–14).\n\nAnswer every conceptual sub-part in two tight sentences: **Claim + Physical Law**:\n- *Equipotentials:* \"$V_B - V_A = 0$ because points $A$ and $B$ lie on the same equipotential surface perpendicular to $\\vec{E}$, so zero work is done moving a charge between them.\"\n- *Higher potential for a slowing electron:* \"Because an electron carries negative charge and slows down from $A$ to $B$, electric force opposes motion, meaning point $A$ is at higher potential than $B$.\"\n- *Photoelectric threshold:* \"Below $f_0$, individual photon energy $hf$ is less than work function $\\phi$, so no intensity can eject electrons.\"",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-004",
+        "FND-UB-PHY122-006",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "f35192db1ba7",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Assignment EM5, Q1-Q5"
+        },
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 course outline, tests, quizzes, and tutorial assignments (2010-2023)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-NULL-APP-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "null_point_electrostatics",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how to find null point phy122",
+        "how do i solve null point electrostatics phy122",
+        "steps to locate null point phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "null point",
+          "zero electric field",
+          "zero field",
+          "electric field zero",
+          "neutral point",
+          "opposite charges null point",
+          "locate null point"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Locate the electrostatic null point cleanly on any UB PHY122 Test 1 paper (2019 B2d, 2021 Q4) in four steps:\n\n1. **Draw the line and test all 3 regions:** place a positive test charge $+q_0$ left of $q_1$, between $q_1$ and $q_2$, and right of $q_2$. Remember $\\vec{E}$ points **away from $+$** and **toward $-$**.\n2. **Pick the valid region:**\n   - *Opposite signs ($+$ and $-$):* fields oppose only **outside**, closer to the charge of smaller magnitude $|q_{\\text{small}}|$.\n   - *Same signs ($+,+$ or $-,-$):* fields oppose only **between** them, closer to $|q_{\\text{small}}|$.\n3. **Equate magnitudes:** let $x > 0$ be distance from $|q_{\\text{small}}|$ (separation $d$ between charges). For opposite signs:\n   $$\\frac{k|q_{\\text{small}}|}{x^2} = \\frac{k|q_{\\text{large}}|}{(x + d)^2}.$$\n4. **Take the positive square root directly:** cancel $k$ and common prefixes ($\\mu\\text{C}$), take $\\sqrt{\\cdot}$ of both sides to get a linear equation for $x$, and state the coordinate relative to the origin.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        },
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-NULL-APP-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "null_point_electrostatics",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "worked example null point phy122",
+        "how to calculate null point opposite charges phy122",
+        "null point method phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "null point",
+          "zero electric field",
+          "zero field",
+          "electric field zero",
+          "neutral point",
+          "opposite charges null point",
+          "locate null point"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Watch how taking the square root beats the quadratic formula on UB's opposite-unequal-charge null-point archetype (original numbers modeled on 2019/2021 Test 1):\n\nSuppose $Q_1 = -4\\,\\mu\\text{C}$ sits at $x = 0\\text{ cm}$ and $Q_2 = +16\\,\\mu\\text{C}$ sits at $x = 60\\text{ cm}$:\n1. **Region check:** opposite signs $\\Rightarrow$ fields between them both point left (cannot cancel). Outside, the null point lies closer to the smaller magnitude $|Q_1| = 4\\,\\mu\\text{C}$, i.e., at distance $r$ to the **left** of $Q_1$ ($x = -r$, distance $r + 60\\text{ cm}$ from $Q_2$).\n2. **Cancel & root:**\n   $$\\frac{k(4)}{r^2} = \\frac{k(16)}{(r + 60)^2} \\implies \\frac{2}{r} = \\frac{4}{r + 60} \\implies 2(r + 60) = 4r \\implies r = 60\\text{ cm}.$$\n3. **Final position:** $60\\text{ cm}$ to the left of $Q_1$, i.e., at $x = -60\\text{ cm}$ (avoiding the spurious negative-root trap between the charges!).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-NULL-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "null_point_electrostatics",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "what is a null point phy122",
+        "explain null point electrostatics phy122",
+        "define null point electric field phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "null point",
+          "zero electric field",
+          "zero field",
+          "electric field zero",
+          "neutral point",
+          "opposite charges null point",
+          "locate null point"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "A **null point** (neutral point) in electrostatics is a location in space where the **net electric field vector equals zero** ($\\vec{E}_{\\text{net}} = \\vec{E}_1 + \\vec{E}_2 = \\vec{0}$), meaning any test charge placed there experiences zero electrostatic force ($\\vec{F} = q_0\\vec{E}_{\\text{net}} = \\vec{0}$).\n\nFor two point charges to cancel at a point, two conditions must hold simultaneously:\n1. **Opposite directions:** $\\vec{E}_1$ and $\\vec{E}_2$ must point strictly $180^\\circ$ apart, which forces the point to lie on the straight line passing through both charges.\n2. **Equal magnitudes:** $\\frac{k|q_1|}{r_1^2} = \\frac{k|q_2|}{r_2^2}$, which means the null point is always closer to the charge with the **smaller magnitude** $|q|$ (so smaller $|q|$ divided by smaller $r^2$ matches larger $|q|$ divided by larger $r^2$).\n\nNote: electric *potential* $V$ is generally **not** zero at the electric-field null point!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-NULL-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "null_point_electrostatics",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "why is null point outside opposite charges phy122",
+        "equal opposite charges null point phy122",
+        "null point misconceptions phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "null point",
+          "zero electric field",
+          "zero field",
+          "electric field zero",
+          "neutral point",
+          "opposite charges null point",
+          "locate null point"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Three quick rules clear up every null-point confusion in UB PHY122:\n\n1. **Why opposite charges never cancel between them:** place a positive test charge between $+q_1$ and $-q_2$. It is pushed *away* from $+q_1$ and pulled *toward* $-q_2$—both arrows point the **same** way, so the fields add instead of cancelling!\n2. **Why equal opposite charges ($+q$ and $-q$) have NO finite null point:** outside, the closer charge has equal $|q|$ and smaller $r$, so its field is always strictly stronger ($\\frac{k|q|}{r^2} > \\frac{k|q|}{(r+d)^2}$)—cancellation occurs only at infinity.\n3. **Why expanding the quadratic produces a fake root:** squaring $\\frac{\\sqrt{|q_1|}}{x} = \\pm\\frac{\\sqrt{|q_2|}}{x+d}$ introduces the minus-sign root that sits *between* the charges where fields actually point in the same direction. Always verify directions on your sketch!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB PHY122 Test 1 papers and quizzes (2019-2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-CAP-CMP-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "capacitors_series_parallel",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "capacitors vs resistors series and parallel phy122",
+        "difference between capacitors and resistors in series and parallel phy122",
+        "compare capacitors and resistors phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "capacitor",
+          "capacitors",
+          "capacitance",
+          "dielectric",
+          "dielectrics",
+          "series and parallel capacitors",
+          "capacitors vs resistors",
+          "energy stored in a capacitor"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Capacitor combination formulas in PHY122 (Week 4 of the UB outline) are the exact algebraic **reverse** of resistor formulas (Week 7). Never mix them:\n\n| Connection | Capacitors ($C = Q/V$) | Resistors ($R = V/I$) |\n|---|---|---|\n| **Series** | Same charge $Q$; voltages add ($V = V_1 + V_2$) $\\Rightarrow \\frac{1}{C_{\\text{eq}}} = \\frac{1}{C_1} + \\frac{1}{C_2}$ ($C_{\\text{eq}}$ **shrinks**) | Same current $I$; voltages add $\\Rightarrow R_{\\text{eq}} = R_1 + R_2$ ($R_{\\text{eq}}$ **grows**) |\n| **Parallel** | Same voltage $V$; charges add ($Q = Q_1 + Q_2$) $\\Rightarrow C_{\\text{eq}} = C_1 + C_2$ ($C_{\\text{eq}}$ **grows**) | Same voltage $V$; currents add $\\Rightarrow \\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1} + \\frac{1}{R_2}$ ($R_{\\text{eq}}$ **shrinks**) |\n\nPhysical intuition: wiring capacitors in **parallel** widens effective plate area ($C = \\frac{\\varepsilon_0 A}{d}$ increases), while wiring them in **series** increases effective plate separation ($C$ decreases).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005",
+        "FND-UB-PHY122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-CAP-CMP-02",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "capacitors_series_parallel",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "dielectric battery connected vs disconnected phy122",
+        "compare dielectric inserted connected vs isolated capacitor phy122",
+        "effect of dielectric on capacitor energy phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "capacitor",
+          "capacitors",
+          "capacitance",
+          "dielectric",
+          "dielectrics",
+          "series and parallel capacitors",
+          "capacitors vs resistors",
+          "energy stored in a capacitor"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Week 4 of the UB PHY122 outline specifically pairs capacitance with **effects of a dielectric on capacitance and stored energy**. Inserting a dielectric of constant $\\kappa > 1$ always raises capacitance to $C = \\kappa C_0$, **but** the energy change flips depending on whether the battery stays attached:\n\n- **Battery stays CONNECTED ($V$ fixed):** extra charge flows onto the plates ($Q = \\kappa Q_0$), electric field $E = V/d$ stays unchanged, and stored energy **increases** by $\\kappa$:\n  $$U = \\tfrac{1}{2}CV^2 = \\kappa U_0.$$\n- **Battery DISCONNECTED / isolated ($Q$ fixed):** trapped charge cannot change, so voltage drops ($V = V_0/\\kappa$), electric field drops ($E = E_0/\\kappa$), and stored energy **decreases** by $1/\\kappa$:\n  $$U = \\frac{Q^2}{2C} = \\frac{U_0}{\\kappa}.$$\n\nAlways identify which variable ($V$ or $Q$) stays constant before picking an energy formula!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-CAP-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "capacitors_series_parallel",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "explain capacitors in series and parallel phy122",
+        "what is capacitance phy122",
+        "capacitor energy formula phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "capacitor",
+          "capacitors",
+          "capacitance",
+          "dielectric",
+          "dielectrics",
+          "series and parallel capacitors",
+          "capacitors vs resistors",
+          "energy stored in a capacitor"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Capacitance measures how much charge a conductor pair stores per volt of potential difference:\n$$C = \\frac{Q}{V} \\quad (\\text{units: } 1\\text{ F} = 1\\text{ C V}^{-1}), \\qquad C_{\\text{parallel-plate}} = \\frac{\\kappa\\varepsilon_0 A}{d}.$$\n\nNotice $C$ depends strictly on geometry ($A, d$) and the insulating dielectric $\\kappa$, **not** on $Q$ or $V$—doubling $V$ simply doubles $Q$ so $C$ stays constant. Stored electrostatic potential energy has three equivalent forms:\n$$U = \\tfrac{1}{2}QV = \\tfrac{1}{2}CV^2 = \\frac{Q^2}{2C}.$$\n\nWhen simplifying circuits (Week 4 of the UB PHY122 outline), remember: **parallel** branches share $V$ and sum $C_{\\text{eq}} = \\sum C_i$; **series** branches share $Q$ and sum reciprocally $\\frac{1}{C_{\\text{eq}}} = \\sum \\frac{1}{C_i}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-CAP-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "capacitors_series_parallel",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "worked example capacitors series and parallel phy122",
+        "how do series capacitors share voltage phy122",
+        "capacitor calculation phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "capacitor",
+          "capacitors",
+          "capacitance",
+          "dielectric",
+          "dielectrics",
+          "series and parallel capacitors",
+          "capacitors vs resistors",
+          "energy stored in a capacitor"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Watch how **series capacitors** share charge equally while dividing voltage inversely to capacitance—a great sanity check for PHY122 problems:\n\nConnect $C_1 = 6.0\\,\\mu\\text{F}$ and $C_2 = 3.0\\,\\mu\\text{F}$ in **series** across $V = 12\\text{ V}$:\n1. **Equivalent capacitance:** $\\frac{1}{C_{\\text{eq}}} = \\frac{1}{6.0} + \\frac{1}{3.0} = \\frac{3}{6.0} \\implies C_{\\text{eq}} = 2.0\\,\\mu\\text{F}$ (smaller than the smallest capacitor!).\n2. **Common charge on each capacitor:** $Q = C_{\\text{eq}}V = (2.0\\,\\mu\\text{F})(12\\text{ V}) = 24\\,\\mu\\text{C}$ (so $Q_1 = Q_2 = 24\\,\\mu\\text{C}$, NOT $12\\,\\mu\\text{C}$ each!).\n3. **Individual voltages:** $V_1 = \\frac{24}{6.0} = 4.0\\text{ V}$ and $V_2 = \\frac{24}{3.0} = 8.0\\text{ V}$ (check: $4.0 + 8.0 = 12\\text{ V}$, and the smaller capacitor takes the larger voltage!).\n4. **Total stored energy:** $U = \\tfrac{1}{2}(2.0 \\times 10^{-6})(12)^2 = 1.44 \\times 10^{-4}\\text{ J}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PHOTO-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "photoelectric_effect",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "explain photoelectric effect phy122",
+        "what is the photoelectric effect phy122",
+        "einstein photoelectric equation phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "photoelectric",
+          "photoelectric effect",
+          "work function",
+          "threshold frequency",
+          "stopping potential",
+          "photoelectrons",
+          "einstein photoelectric",
+          "photon energy"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "In the **photoelectric effect** (Week 11 of the UB PHY122 outline), light strikes a metal surface as discrete energy packets (**photons**), each carrying energy $E = hf = \\frac{hc}{\\lambda}$. One photon transfers its entire energy to one surface electron in an all-or-nothing collision:\n\n- To escape the metal, the electron must pay a minimum binding energy called the **work function** $\\phi = hf_0 = \\frac{hc}{\\lambda_0}$ (defining threshold frequency $f_0$ and cutoff wavelength $\\lambda_0$).\n- Any leftover photon energy becomes the emitted electron's maximum kinetic energy:\n  $$K_{\\max} = hf - \\phi = \\frac{hc}{\\lambda} - \\phi = eV_0,$$\n  where $V_0$ is the reverse **stopping potential** needed to halt the fastest photoelectrons.\n\nBecause light acts in localized energy quanta here, the photoelectric effect directly demonstrates the **particle nature** of light.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PHOTO-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "photoelectric_effect",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "intensity vs frequency photoelectric effect phy122",
+        "why classical wave theory fails photoelectric phy122",
+        "work function and stopping potential phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "photoelectric",
+          "photoelectric effect",
+          "work function",
+          "threshold frequency",
+          "stopping potential",
+          "photoelectrons",
+          "einstein photoelectric",
+          "photon energy"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Three crisp distinctions explain why classical wave theory failed to predict the photoelectric effect (a staple conceptual check in Modern Physics):\n\n1. **Frequency $f$ sets energy; intensity sets count:** doubling light *intensity* (at fixed $f > f_0$) sends twice as many photons per second, doubling the **photocurrent**, while $K_{\\max}$ and stopping potential $V_0$ stay **completely unchanged**. Raising *frequency* increases $K_{\\max}$ and $V_0$.\n2. **Sharp threshold $f_0$:** if $f < f_0$ (equivalently $\\lambda > \\lambda_0$), *zero* electrons escape no matter how blindingly bright the beam is—electrons cannot slowly save up energy from weak classical waves.\n3. **Instantaneous emission:** even dim light above $f_0$ ejects electrons immediately with no warm-up lag.\n\nOn a graph of $K_{\\max}$ versus $f$, the slope is always Planck's constant $h$ and the vertical intercept is $-\\phi$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PHOTO-APP-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "photoelectric_effect",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "how to solve photoelectric effect problems phy122",
+        "steps for photoelectric effect phy122",
+        "how to find stopping potential and work function phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "photoelectric",
+          "photoelectric effect",
+          "work function",
+          "threshold frequency",
+          "stopping potential",
+          "photoelectrons",
+          "einstein photoelectric",
+          "photon energy"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Follow this clean 4-step workflow on any PHY122 photoelectric calculation so unit errors never sneak in:\n\n1. **Convert wavelength to metres immediately:** $\\text{nm} \\to 10^{-9}\\text{ m}$ (e.g., $400\\text{ nm} = 4.00 \\times 10^{-7}\\text{ m}$).\n2. **Compute single-photon energy $E$:** use $E = hf$ or $E = \\frac{hc}{\\lambda}$ (in Joules, using $h = 6.63 \\times 10^{-34}\\text{ J s}$ and $c = 3.00 \\times 10^8\\text{ m s}^{-1}$). Convert to $\\text{eV}$ by dividing by $1.60 \\times 10^{-19}\\text{ J/eV}$.\n3. **Check emission threshold first:** compare $E$ with work function $\\phi$ (in matching units!). If $E < \\phi$, stop and state **no photoelectrons are emitted**.\n4. **Extract targets:**\n   - $K_{\\max} = E - \\phi$\n   - Stopping potential: if $K_{\\max}$ is in $\\text{eV}$, $V_0$ has the exact same numerical value in Volts!\n   - Maximum speed: convert $K_{\\max}$ back to **Joules**, then $v_{\\max} = \\sqrt{\\frac{2K_{\\max}}{m_e}}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-PHY122-PHOTO-APP-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "PHY122",
+      "topic_scope": "photoelectric_effect",
+      "applicable_period": "Historical UB evidence (2010-2023); verify current semester dates and test format on Moodle",
+      "supported_phrases": [
+        "worked example photoelectric effect phy122",
+        "how to calculate maximum speed of photoelectrons phy122",
+        "cutoff wavelength photoelectric phy122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "photoelectric",
+          "photoelectric effect",
+          "work function",
+          "threshold frequency",
+          "stopping potential",
+          "photoelectrons",
+          "einstein photoelectric",
+          "photon energy"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true,
+        "reject_if_numbers": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Watch how cleanly $\\text{J} \\leftrightarrow \\text{eV}$ conversions work in a full photoelectric & cutoff-wavelength problem (using $h = 6.63\\times 10^{-34}\\text{ J s}$, $c = 3.00\\times 10^8\\text{ m s}^{-1}$, $m_e = 9.11\\times 10^{-31}\\text{ kg}$, $1\\text{ eV} = 1.60\\times 10^{-19}\\text{ J}$):\n\nSuppose a sodium surface has work function $\\phi = 2.30\\text{ eV}$ and is lit by $\\lambda = 400\\text{ nm}$ light:\n1. **Cutoff wavelength $\\lambda_0$:** convert $\\phi = 2.30(1.60\\times 10^{-19}) = 3.68\\times 10^{-19}\\text{ J}$, so $\\lambda_0 = \\frac{hc}{\\phi} = \\frac{1.989\\times 10^{-25}}{3.68\\times 10^{-19}} \\approx 540\\text{ nm}$. Since $400\\text{ nm} < 540\\text{ nm}$, emission occurs!\n2. **Photon energy:** $E = \\frac{1.989\\times 10^{-25}}{4.00\\times 10^{-7}} = 4.97\\times 10^{-19}\\text{ J} = 3.11\\text{ eV}$.\n3. **$K_{\\max}$, $V_0$, and $v_{\\max}$:** $K_{\\max} = 3.11 - 2.30 = 0.81\\text{ eV} = 1.30\\times 10^{-19}\\text{ J} \\Rightarrow V_0 = 0.81\\text{ V}$ and $v_{\\max} = \\sqrt{\\frac{2(1.30\\times 10^{-19})}{9.11\\times 10^{-31}}} \\approx 5.34\\times 10^5\\text{ m s}^{-1}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-PHY122-003",
+        "FND-UB-PHY122-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b9af18ab1918",
+          "material_type": "course_outline",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Course Outline & 14-Week Teaching Plan (pp. 1-2)"
+        },
+        {
+          "source_hash": "c92d4227e534",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019",
+          "locator": "Assessment Test 1, Constants, Sections A & B"
+        },
+        {
+          "source_hash": "5d64133063b2",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021",
+          "locator": "Assessment Test 1, Q1-Q10"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical UB PHY122 14-week course outline and assessment materials (2010-2023)",
+      "evidence_strength": "medium",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "Only 6 non-duplicate PHY122 documents were extracted in the corpus (1 course outline from 2010/11, Test 1 papers from 2019 and 2021, 1 undated EM1 quiz, 2023 Assignment EM5, and 1 undated Test II prep sheet).",
+    "No historical UB PHY122 Test 2 or Final Exam papers were present in the extracted archive; guidance on capacitors/dielectrics, Kirchhoff multi-loop circuits, Wheatstone bridge/potentiometer, galvanometer conversions, magnetism/CRO, and Modern Physics relies on the 14-week UB course outline and standard physics principles rather than verified past-exam scripts.",
+    "No PHY122 laboratory manuals, practical schedules, or continuous-assessment vs final-exam percentage weightings were present in the corpus; students must confirm current assessment weights and practical requirements on Moodle.",
+    "Exact formula-sheet constants provided on Test 2 and Final Exams (such as permeability mu_0, Planck constant h, and Wien/Stefan constants) could not be verified from historical cover sheets (only Test 1 cover sheets were extracted).",
+    "Several historical PHY122 test scans had heavy OCR noise or tutor watermarks; numerical problem archetypes were verified carefully against readable equations, while raw source documents and personal contacts were strictly excluded."
+  ]
+}

@@ -1,0 +1,2495 @@
+{
+  "module_code": "COM141",
+  "module_title": "Communication and Academic Literacy for Science",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "BSc",
+  "discipline": "Communication & Study Skills",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "COM141",
+    "COM 141",
+    "COMMUNICATION AND ACADEMIC LITERACY FOR SCIENCE"
+  ],
+  "topic_keywords": {
+    "paragraph_structure": [
+      "paragraph",
+      "paragraph structure",
+      "development paragraph",
+      "topic sentence",
+      "signposting",
+      "signalling phrase",
+      "synthesis",
+      "synthesize",
+      "thesis statement",
+      "introduction",
+      "conclusion",
+      "essay structure"
+    ],
+    "apa_referencing_plagiarism": [
+      "apa",
+      "referencing",
+      "citation",
+      "in-text citation",
+      "reference list",
+      "bibliography",
+      "plagiarism",
+      "patchwriting",
+      "self-plagiarism",
+      "paraphrasing",
+      "collusion",
+      "secondary citation"
+    ],
+    "communication_barriers": [
+      "communication barrier",
+      "barriers",
+      "communication process",
+      "non-verbal",
+      "nonverbal",
+      "7 cs",
+      "active listening",
+      "noise",
+      "prejudice",
+      "feedback"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-COM141-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "academic_period": "2011-2023",
+      "finding_type": "course_structure",
+      "research_question": "What core literacy pillars constitute UB's CSSU COM141 syllabus for Faculty of Science students?",
+      "conclusion": "COM141 (Communication and Academic Literacy for Science), taught by UB's Communication and Study Skills Unit (CSSU), develops autonomous science learners across five integrated units: Human Communication Theory (process, modes, 7 Cs, barriers), Active Listening & Note-Making, Academic Reading in the Sciences, Scientific Academic Writing (introductions, development paragraphs synthesizing sources, signposting, APA referencing), and UB Library Information Literacy plus Oral Presentations.",
+      "supporting_evidence": "UB CSSU Session 1 slides (`4ebe9b39570f`), communication/listening/speaking decks (`bcdb52710e11`, `21ceb44d8e19`, `ad3c63df27df`), academic reading/writing handouts, and Library Module 4 outline (`6470791a9f53`) span all five pillars consistently.",
+      "counterevidence": "No official COM141 assessment weighting sheet or final exam paper exists in this corpus, so exact CA/exam percentages must be confirmed from the student's semester outline.",
+      "uncertainties": "Topic sequencing across Weeks 1-14 may vary slightly by lecturer group, though the core competencies remain standardized across CSSU sections.",
+      "alternative_interpretations": "Science students often assume COM141 is generic English grammar, overlooking that marks reward structured academic synthesis, critical source evaluation, and analytical communication frameworks.",
+      "proposed_student_explanation": "COM141 trains five academic science skills: communication theory/barriers, active listening & notes, strategic science reading, source-synthesized APA writing, and UB Library research.",
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 2-3, 11-12 — Course Description & Objectives"
+        },
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Module 4 Information Literacy"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "communication_barriers",
+      "academic_period": "2023",
+      "finding_type": "assessment_insight",
+      "research_question": "How are human communication processes, 7 Cs, barriers, and non-verbal cues assessed in COM141?",
+      "conclusion": "COM141 defines communication as sharing meaning across verbal (oral/written), non-verbal (facial expressions, eye contact, posture, gestures, paralinguistics, artefacts), and visual modes, guided by the 7 Cs (Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous). Assessed scenario tasks (such as the 30-mark Class Exercise Task 1) test applying theory to live cases: naming the communication form, diagnosing two specific barriers (noise, language, emotions/attitudes, prejudice, cultural/physical distractions), proposing concrete fixes, explaining how two non-verbal cues construct meaning, and writing a tight two-paragraph discussion of communication in science.",
+      "supporting_evidence": "COM141 Session 1 slides (`4ebe9b39570f` slides 4-10), Communication notes (`bcdb52710e11`), Scenario Class Exercise (`5a3f99da5045`), and 30-mark Task 1 (`1aa4da901063`) explicitly verify the 7 Cs, non-verbal inventory, barrier list, and scenario-based mark breakdown.",
+      "counterevidence": "Students who memorize generic definitions without tying barriers and non-verbal cues directly to evidence in the prompt lose application marks.",
+      "uncertainties": "Whether video/text scenario exercises appear on written final exams in addition to CA tasks varies by cohort.",
+      "alternative_interpretations": "Pairing every identified barrier immediately with its matching remedy and linking every non-verbal cue to the meaning it conveys mirrors the exact rubric sequence.",
+      "proposed_student_explanation": "In communication scenarios, name the mode, diagnose specific barriers with matching remedies, explain how concrete non-verbal cues shape meaning, and apply the 7 Cs.",
+      "source_refs": [
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Class Exercise Task 1 (30 marks)"
+        },
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 7-10 — Modes, 7 Cs & Barriers"
+        },
+        {
+          "source_hash": "bcdb52710e11",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 5-7 — Verbal & Non-verbal Cues"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "communication_barriers",
+      "academic_period": "2023",
+      "finding_type": "teaching_strategy",
+      "research_question": "What listening categories and active-listening habits are taught in COM141?",
+      "conclusion": "COM141 defines listening as receiving, constructing meaning from, and responding to spoken and non-verbal messages—distinct from passive hearing. Students must distinguish foundational types (Discriminative vs Comprehensive listening) and purpose-driven types: Informational (learning with structured note-taking), Critical (scrutinizing arguments and evidence), and Therapeutic/Empathic (connecting with feelings). Active listening demands eye contact, open-mindedness, zero interrupting, tracking non-verbal cues, pausing before asking clarifying questions, giving feedback, and summarizing key points.",
+      "supporting_evidence": "Listening and Note-Taking lecture slides (`21ceb44d8e19` slides 1-5) explicitly classify all five listening types and enumerate the ten active-listening behaviors.",
+      "counterevidence": "Students often equate listening in lectures with verbatim dictation, missing the active selection, questioning, and summarizing stages.",
+      "uncertainties": "Specific note-taking formats emphasized alongside listening (Cornell notes, mind maps, outlines) overlap with the reading module.",
+      "alternative_interpretations": "Applying Informational Listening during BSc lectures and Critical Listening during seminar debates turns this COM141 unit into a GPA multiplier across all science modules.",
+      "proposed_student_explanation": "Separate passive hearing from active listening, distinguish Informational, Critical, and Empathic listening, and practice Cornell-style summaries instead of copying slides word-for-word.",
+      "source_refs": [
+        {
+          "source_hash": "21ceb44d8e19",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 1-5 — Listening Types & Active Listening Steps"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "academic_period": "2019-2023",
+      "finding_type": "teaching_strategy",
+      "research_question": "What academic reading strategies are prescribed for difficult science textbooks and articles in COM141?",
+      "conclusion": "COM141 stresses that academic science texts are dense, vocabulary-heavy, and graphic-rich, demanding active recursive strategies matched to purpose: Previewing (inspecting title, abstract, headings, visuals, bold terms, chapter summaries, and first sentences without reading the full body), Skimming (sweeping paragraph text quickly for main ideas), Scanning (hunting exact facts/figures), and three-stage SQ3R study reading (Before: predict, establish intent, activate schema; During: question, monitor comprehension, annotate selectively, build Cornell notes/concept cards; After: recall, review, reflect/relate).",
+      "supporting_evidence": "Strategies for Academic Reading in the Sciences (`3e089453e095` slides 3-17), Reading Strategies handout (`395f54d61f64`), Effective Reading Skills (`1c7af53b7b2c`), and Taking Notes From Your Reading (`a5aafc635570`) detail Previewing, Skimming, Scanning, SQ3R, and Cornell recall.",
+      "counterevidence": "Highlighting whole paragraphs without margin notes or post-reading recall creates an illusion of comprehension warned against in the note-making handout.",
+      "uncertainties": "Whether comprehension tests directly name SQ3R steps or test unseen scientific passages varies by assessment task.",
+      "alternative_interpretations": "Matching strategy to goal—Preview to filter sources, Skim for gist, Scan for numbers/dates, SQ3R for exam chapters—cuts science reading time dramatically.",
+      "proposed_student_explanation": "Match your reading mode to purpose: Preview headings/abstracts first, Skim for main ideas, Scan for specific facts, and use SQ3R + Cornell recall on dense science chapters.",
+      "source_refs": [
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 3-17 — Active Reading & SQ3R"
+        },
+        {
+          "source_hash": "395f54d61f64",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2019",
+          "locator": "page 1 — Previewing & Skimming"
+        },
+        {
+          "source_hash": "a5aafc635570",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Active Note-Making"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "paragraph_structure",
+      "academic_period": "2013-2023",
+      "finding_type": "worked_example",
+      "research_question": "What exact body-paragraph blueprint is taught in COM141 for synthesizing academic sources?",
+      "conclusion": "COM141's Development Paragraph Structure worksheet mandates synthesizing at least two cited sources inside a single coherent body paragraph through a strict sequence: (1) Topic Sentence stating the paragraph claim; (2) writer's own words explaining/developing the argument; (3) signalling phrase introducing Evidence 1 (quote or paraphrase with APA citation); (4) writer's own analysis/interpretation of Evidence 1; (5) transition/signposting word introducing Evidence 2 (with citation) + writer's interpretation linking both sources; and (6) Concluding sentence tying the synthesis back to the essay's main thesis.",
+      "supporting_evidence": "Development Paragraph Structure worksheet (`c8cd1cb413a8`) lays out this exact 8-slot blueprint requiring 2+ synthesized sources, signalling phrases, citations, reader interpretation, and transitions; Guide to Signposts (`379c0df55179`) reinforces inter- and intra-paragraph signposting.",
+      "counterevidence": "Students frequently drop standalone quotes without signalling phrases or stop immediately after a citation without analyzing what the source proves—known as 'quote dumping.'",
+      "uncertainties": "Short timed exam paragraphs may allow one strong piece of evidence when sources are closed-book, whereas researched essays explicitly require multi-source synthesis.",
+      "alternative_interpretations": "Your own voice must bookend and interpret every source—the sources support your topic sentence rather than replacing your argument.",
+      "proposed_student_explanation": "Follow COM141's Development Paragraph blueprint: Topic Sentence -> your explanation -> Signalling phrase + Source 1 + your analysis -> Transition + Source 2 + your analysis -> Concluding tie-back.",
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Development Paragraph Structure Worksheet"
+        },
+        {
+          "source_hash": "379c0df55179",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 2-3 — Signposting in Essays"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "paragraph_structure",
+      "academic_period": "2013-2023",
+      "finding_type": "worked_example",
+      "research_question": "How should COM141 essays structure Introductions, Signposting, and Conclusions?",
+      "conclusion": "COM141 teaches a funnel (general-to-specific) Introduction combining Subject, Topic focus, Key Definitions, Rationale, an explicit Thesis Statement (main argument), and Organization signposting (often best refined after drafting body paragraphs). Introductions must NOT jump prematurely into detailed body-paragraph citation debates before establishing context and a visible thesis. Conclusions paraphrase—never copy—the thesis and key points and state wider implications without introducing brand-new arguments.",
+      "supporting_evidence": "Paragraph Structure (`2147a8668476`), Writing Introductions (`81b9dc63113b`), Purpose of an Introductory Paragraph (`63f85f36ec0d`), and Signposting Guide (`379c0df55179`) explicitly contrast a weak draft introduction that dives straight into one author's detailed claims against a structured funnel introduction with a clear thesis and roadmap.",
+      "counterevidence": "Students often write vague background openings with no arguable thesis or forget to signpost how the essay unfolds.",
+      "uncertainties": "Word-length targets differ between short 2-paragraph class exercises and full research essays, so scale introduction length proportionally (~10% of essay).",
+      "alternative_interpretations": "Drafting the thesis and roadmap provisionally, writing body paragraphs, then polishing the introduction ensures the roadmap matches the finished essay.",
+      "proposed_student_explanation": "Build a funnel Introduction (context -> key terms -> rationale -> sharp Thesis Statement -> essay roadmap), keep detailed source debates for body paragraphs, and paraphrase your thesis in the Conclusion.",
+      "source_refs": [
+        {
+          "source_hash": "2147a8668476",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Introduction & Conclusion Structure"
+        },
+        {
+          "source_hash": "81b9dc63113b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Comparing Draft Introductions"
+        },
+        {
+          "source_hash": "63f85f36ec0d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Purpose of Introductory Paragraph"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "apa_referencing_plagiarism",
+      "academic_period": "2017-2023",
+      "finding_type": "marking_mistake",
+      "research_question": "What APA referencing rules and plagiarism traps are tested most strictly in COM141?",
+      "conclusion": "COM141 enforces two-part APA referencing: brief In-Text Citations (narrative `Surname (Year)` or parenthetical `(Surname, Year)`, `et al.` for multi-author sources, page numbers for direct quotes, and `A (Year) cited in B (Year)` for secondary citations) strictly paired with a complete alphabetical **Reference List** containing ONLY sources actually cited in the text (distinct from a **Bibliography** of broader background reading). Plagiarism encompasses six distinct offenses: Complete/Direct verbatim copying, **Inappropriate Paraphrasing / Patchwriting** (swapping a few words while retaining original structure without credit), **Mosaic/Patchwork plagiarism** (stitching multiple uncited sources), **Source-based plagiarism** (fabricated sources or hiding a secondary source), **Collusion**, and **Self-plagiarism** (reusing your own previous work without citing).",
+      "supporting_evidence": "Referencing and Plagiarism slides (`f8151d4a3677` slides 4-22), Examples of Plagiarism (`f45d4fc46e42`), and APA Style Guides (`c2895ba015f1`, `41fff39752cf`, `24df29421d75`) explicitly codify Reference List vs Bibliography, narrative/parenthetical/secondary APA citations, and all six plagiarism forms.",
+      "counterevidence": "Archived COM141 handouts reference APA 6th edition (including place of publication before publisher and `et al.` differences), whereas APA 7th dropped publisher city—students should confirm whether their lecturer grades strictly on APA 6th or 7th.",
+      "uncertainties": "Minor punctuation conventions between APA 6th (e.g., publisher location, `et al.` threshold) and APA 7th should be checked against the current semester rubric, though the core Author-Year pairing and anti-plagiarism rules are identical.",
+      "alternative_interpretations": "Paraphrasing properly means closing the source, rebuilding the idea in your own sentence architecture, AND still adding the APA citation.",
+      "proposed_student_explanation": "Match every APA in-text citation 1-to-1 with an alphabetical Reference List (not a Bibliography), rebuild ideas structurally when paraphrasing, and avoid patchwriting, collusion, and self-plagiarism.",
+      "source_refs": [
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 8-22 — APA Citations, Reference List vs Bibliography & Plagiarism Types"
+        },
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 1-2 — Copying, Inappropriate Paraphrasing & Collusion"
+        },
+        {
+          "source_hash": "41fff39752cf",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2018",
+          "locator": "page 1 — APA Referencing Style Guide"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-COM141-008",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "academic_period": "2023",
+      "finding_type": "course_structure",
+      "research_question": "What scientific information-literacy skills are taught through UB Library Module 4 in COM141?",
+      "conclusion": "COM141 Module 4 trains science students to navigate UB Library resources (print, electronic databases, reference works, UB Library Catalogue, EBSCOhost, and Google Scholar versus general Google) using structured keyword/synonym search strategies, distinguish primary from secondary scientific sources, and critically evaluate every source by authority, publication date/timeliness, domain type (educational/institutional vs commercial), accuracy, validity, and bias before citing it ethically.",
+      "supporting_evidence": "COM141 Library Module outline (`6470791a9f53`) and UB Library Brochure (`f5e2de0d7b52`) specify the three library sessions (orientation + keyword/synonym search -> UB Catalogue & EBSCOhost -> Google Scholar) and six source-evaluation criteria.",
+      "counterevidence": "Relying solely on top general Google blog results undermines scientific credibility and triggers evaluation penalties on COM141 research tasks.",
+      "uncertainties": "Specific database interfaces update over time, though keyword/synonym searching and credibility criteria stay unchanged.",
+      "alternative_interpretations": "Using UB Library's EBSCOhost and Google Scholar directly supplies clean citation metadata that cuts APA referencing errors in half.",
+      "proposed_student_explanation": "Search UB Library Catalogue, EBSCOhost, and Google Scholar with keyword synonyms, separate primary from secondary science sources, and vet authority, date, domain, and bias before citing.",
+      "source_refs": [
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Library Module 4 Outline & Sessions 1-3"
+        },
+        {
+          "source_hash": "f5e2de0d7b52",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — UB Library Resources"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-COM141-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how do i pass com141",
+        "help me pass com 141",
+        "struggling with com141",
+        "com141 is finishing me"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "UB's CSSU COM141 module grades applied academic skills—not casual opinion writing—so passing cleanly hinges on four recurring assessment pillars. First, in communication exercises (such as 30-mark scenario tasks), tie theory straight to evidence: name the communication mode, diagnose two exact barriers with matching remedies, and explain how specific non-verbal cues create meaning. Second, use active science reading techniques (Previewing, Skimming, Scanning, and SQ3R with Cornell notes) instead of passive highlighting. Third, build every essay body paragraph using COM141's Development Paragraph blueprint—synthesizing at least two cited sources framed by your own topic sentence, signalling phrases, and interpretation. Fourth, audit APA referencing relentlessly: every in-text citation must match your alphabetical Reference List, and never patchwrite or reuse old work without citing. Confirm your exact CA/exam split on your current semester outline.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-001",
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 8-22"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "im failing com141",
+        "how can i pass com 141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Many BSc first-years stumble in COM141 because they treat it like high-school English composition instead of structured scientific literacy. Drop four grade-draining myths right now. Myth 1: 'Changing three words in a textbook sentence avoids plagiarism.' That is **inappropriate paraphrasing (patchwriting)**—you must rebuild the idea in fresh structure AND still cite the author and year. Myth 2: 'Reference List and Bibliography mean the same thing.' A Reference List includes strictly sources cited in your essay; a Bibliography includes broader unread or uncited reading. Myth 3: 'Strong essays pile up long quotes.' CSSU markers expect your own voice introducing, interpreting, and connecting at least two cited sources per development paragraph. Myth 4: 'General Google blogs are fine.' Use UB Library Catalogue, EBSCOhost, and Google Scholar vetted for authority, date, and bias.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slide 14"
+        },
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "step by step guide to pass com141",
+        "how to survive com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Follow a five-step execution system across COM141's modules to turn every assignment into reliable marks. Step 1 (Communication Foundations): memorize the 7 Cs (Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous), verbal/non-verbal/visual modes, and barrier categories so scenario exercises take minutes. Step 2 (Listening & Science Reading): swap verbatim transcription for Informational/Critical Listening and apply Preview -> Skim -> Scan -> SQ3R on dense passages. Step 3 (UB Library Research): pull peer-reviewed sources from UB Library Catalogue, EBSCOhost, and Google Scholar using keyword synonyms, recording full author/year/title/publisher details immediately. Step 4 (Structured Drafting): write a funnel Introduction ending in a crisp Thesis Statement + roadmap, then construct body paragraphs synthesizing 2+ cited sources with explicit signposting. Step 5 (APA & Integrity Check): verify 1-to-1 citation matching and remove patchwriting before submitting.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 7-9"
+        },
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 12-17"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "what makes a strong com141 grade",
+        "weak vs strong com141 habits"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Notice the sharp divide between borderline and high-scoring COM141 submissions. Borderline work opens with vague textbook padding, lacks an explicit thesis statement, drops unintroduced quotes from random commercial websites, paraphrases by swapping synonyms while copying original phrasing, and pastes a mismatched Bibliography at the bottom. High-scoring work follows CSSU conventions visibly: the Introduction funnels from broad science context to key definitions, rationale, a bold Thesis Statement, and an essay roadmap; every body paragraph opens with a crisp Topic Sentence, introduces two academic sources via signalling phrases (`As X (2021) demonstrates...`), interprets each source in the writer's own voice, links them with clear transitions (`Similarly`, `However`), and ends with an alphabetical Reference List matching every in-text citation identically. Adopting those visible structural signals transforms marks immediately.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "81b9dc63113b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "com141 exam and assessment tips",
+        "how to score high in com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Score cleanly on COM141 written tasks and tests by matching your output directly to command verbs and mark allocations. When a prompt asks for 'two barriers [4 marks]' followed by 'how each can be overcome [4 marks]', write two distinct labelled barriers—such as semantic language jargon and emotional defensiveness—and pair each one with its concrete remedy so markers award every point without hunting. When asked to answer 'in not more than two paragraphs [10 marks]', obey the exact paragraph cap strictly while embedding a tight topic sentence, scientific examples, and signposting. For reading comprehension tasks, Preview headings and Scan for target terms first before deep reading. Finally, reserve five minutes to proofread against the 7 Cs—Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Task 1 Mark Breakdown"
+        },
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slide 8 — 7 Cs"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "practical way to pass com141",
+        "how does com141 help my bsc"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "real_world_application",
+      "student_response": "You master COM141 effortlessly when you practice its frameworks inside your actual UB Biology, Chemistry, and Physics workload. Before reading a dense BIO111 or CHE101 chapter, run COM141's Preview + SQ3R routine—inspect headings, diagrams, and chapter summaries first, take Cornell notes during reading, and test recall afterward. During lectures, switch from passive copying to Informational and Critical Listening, tracking non-verbal emphasis cues and summarizing sections in your own words. When researching any science topic, skip casual blogs and practice UB Library Module 4 searches in EBSCOhost and Google Scholar using keyword synonyms, evaluating publication date, authority, and domain credibility. Applying COM141 skills weekly across your BSc modules makes COM141 exercises second nature.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-001",
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 8-17"
+        },
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-07",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "am i ready to pass com141",
+        "quick diagnostic for com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Test which COM141 unit needs your attention first with four quick checks. (1) Can you distinguish **Previewing**, **Skimming**, and **Scanning** by telling when to read headings vs paragraph text vs hunting one figure? (2) Can you list the core sequence of COM141's **Development Paragraph** synthesizing two cited sources? (3) Can you explain why swapping a few synonyms in a copied sentence without citing still counts as plagiarism, and name that exact plagiarism type? (4) Can you name four of the 7 Cs of effective communication and distinguish a **Reference List** from a **Bibliography**? Whichever item slowed you down reveals your highest-leverage revision unit tonight.",
+      "exercise_prompt": "Answer all four COM141 readiness checks: (1) Preview vs Skim vs Scan, (2) Development Paragraph steps, (3) synonym-swapping plagiarism name, (4) Reference List vs Bibliography.",
+      "exercise_solution": "(1) Preview = titles/headings/visuals without reading body; Skim = rapid scan of paragraph text for main gist; Scan = locating specific facts/numbers. (2) Topic sentence -> own explanation -> signalling phrase + Source 1 + analysis -> transition + Source 2 + analysis -> concluding tie-back. (3) Inappropriate paraphrasing / patchwriting (or mosaic plagiarism if stitched from multiple uncited texts). (4) Reference List = only sources cited in-text; Bibliography = all consulted sources including uncited background reading.",
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "395f54d61f64",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2019",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 14, 20-21"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-08",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "why do people lose marks in com141",
+        "avoid failing com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Most COM141 mark deductions come from five avoidable structural and citation faults rather than weak ideas. Fault 1: writing an Introduction that dives straight into summarizing one author's views instead of establishing general context, defining terms, stating a sharp Thesis Statement, and signposting essay sections. Fault 2: 'single-source' or quote-dumped paragraphs that omit signalling phrases, a second synthesized source, or your own analytical commentary. Fault 3: APA mismatches—citing `(Smith, 2019)` in text while omitting it from the Reference List, or misformatting secondary citations (`A cited in B`). Fault 4: patchwriting, self-plagiarism, or collusion on individual tasks. Fault 5: giving generic barrier labels without proposing concrete solutions in communication scenarios. Audit every submission against these five traps before uploading.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "81b9dc63113b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 1-2"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-09",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "break down com141 to pass",
+        "com141 feels overwhelming"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Divide COM141 into three compact skill buckets so nothing feels scattered. **Bucket 1 — Human Communication & Listening**: communication modes (verbal, non-verbal, visual), 7 Cs, barriers + remedies, and listening types (discriminative, comprehensive, informational, critical, empathic) plus active-listening steps. **Bucket 2 — Scientific Reading & Information Literacy**: Previewing, Skimming, Scanning, SQ3R, selective Cornell notes, UB Library Catalogue/EBSCOhost/Google Scholar searches with keyword synonyms, and vetting source authority, timeliness, and bias. **Bucket 3 — Academic Writing & APA Integrity**: funnel Introductions with explicit thesis statements, signposted Development Paragraphs synthesizing 2+ cited sources, paraphrased Conclusions, exact APA in-text/Reference List pairing, and avoiding patchwriting, mosaic plagiarism, collusion, and self-plagiarism. Master one bucket per week and every assessment format aligns naturally.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-001",
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 2-12"
+        },
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PASS-10",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "weekly study routine for com141",
+        "action plan to pass com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Adopt a tight 60-minute weekly COM141 workflow that produces visible grading improvements without draining your BSc lab hours. Every week, pick one short peer-reviewed article via UB Library EBSCOhost or Google Scholar: spend fifteen minutes Previewing and taking selective Cornell notes, twenty-five minutes writing one single Development Paragraph that synthesizes that article with a second source using signalling phrases and your own interpretation, and ten minutes writing both the APA in-text citations and alphabetical Reference List entries cleanly. Spend the final ten minutes quizzing yourself on one theory set (7 Cs, communication barriers, listening types, or plagiarism types). Weekly micro-practice builds fluent academic writing and error-free APA formatting long before deadlines hit.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 16-17"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-ANS-01",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how do i structure a paragraph in com141",
+        "how to write a strong essay in com141",
+        "com141 paragraph structure"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Build every body paragraph in COM141 using the CSSU Development Paragraph Structure so you synthesize at least two cited sources cleanly. Step 1: Write a sharp **Topic Sentence** naming the paragraph's single claim. Step 2: Add one or two sentences in **your own words** unpacking that claim. Step 3: Introduce **Source 1** with a signalling phrase (`According to...`, `Research by... demonstrates`), include the APA citation, and immediately **interpret** what that evidence proves for your reader. Step 4: Use a transition signpost (`Similarly`, `Furthermore`, `By contrast`) to introduce **Source 2** with its APA citation, then **analyze** how both sources reinforce or qualify each other. Step 5: Close with a **Concluding Sentence** tying the combined insight back to your essay's thesis.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Development Paragraph Structure"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-ANS-02",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how to write a good introduction in com141",
+        "com141 thesis statement and essay structure"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "COM141's Writing Introductions exercises highlight why many first-year essays stumble on page one. A **weak introduction** drops into detailed citations of one theorist immediately, rambles through body-paragraph debates, and hides the writer's own stance until an abrupt closing line. A **strong funnel introduction** moves smoothly from general to specific across six moves: (1) establish the broad scientific **Subject**, (2) narrow to the specific **Topic/issue**, (3) briefly **define** key terms if needed, (4) explain the **Rationale** (why it matters), (5) state an unmistakable **Thesis Statement** declaring your core argument, and (6) **signpost** the essay's order of sections. Pro tip from CSSU notes: finalize your introduction AFTER drafting body paragraphs so your thesis and roadmap match what you actually argued.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "2147a8668476",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "page 1 — Introduction Structure"
+        },
+        {
+          "source_hash": "81b9dc63113b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-ANS-03",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how to use signposting in com141 essays",
+        "improve essay flow com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "argument_construction",
+      "student_response": "Academic writing in COM141 is explicitly **writer-responsible**—you guide the reader step by step through your reasoning rather than making them guess how paragraphs connect. Use **signposting** at three levels. First, in your Introduction, signpost your aim and exact sequence (`This essay first evaluates..., before examining..., and finally argues...`). Second, open each body paragraph with a bridging signpost linking the previous point to the next (`Having established..., another critical factor is...` or `In contrast to this mechanism...`). Third, inside paragraphs, use signalling verbs and logical transitions (`consequently`, `nevertheless`, `corroborating this finding`) to show whether Source 2 confirms, extends, or challenges Source 1. Visible signposting signals structural control and earns strong coherence marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "379c0df55179",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 2-3 — Guide to Signposting"
+        },
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slide 5 — Writer-Responsible Academic Writing"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-ANS-04",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "example of a com141 body paragraph",
+        "show me how to synthesize two sources com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Study this compact model demonstrating COM141's multi-source Development Paragraph pattern (using illustrative author placeholders):\n- **Topic Sentence**: Active reading strategies dramatically improve first-year science comprehension.\n- **Your Explanation**: Dense textbooks pack technical terminology and graphs tightly, so passive linear reading quickly fails.\n- **Signalling + Source 1 + Analysis**: As Mensah (2021) demonstrates, students who preview headings, diagrams, and chapter summaries before deep reading locate core concepts significantly faster; this overview builds a mental scaffold before complex detail arrives.\n- **Transition + Source 2 + Analysis**: Similarly, Modise (2023) reports that pairing SQ3R with closed-book Cornell recall doubles concept retention compared with highlighting alone, confirming that active retrieval beats passive rereading.\n- **Concluding Tie-Back**: Combining previewing with structured recall therefore turns intimidating scientific chapters into manageable study tools.\nNotice how your analytical voice frames every single citation.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Development Paragraph Structure"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-ANS-05",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how to answer com141 scenario questions",
+        "how to answer communication exercise questions com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "When COM141 gives you a communication scenario or video clip (like Task 1), score full marks with the **Label -> Evidence -> Effect** rule on every sub-question. If asked for two communication barriers, name each precise barrier from syllabus terminology (e.g., *emotional defensiveness* or *environmental noise*), quote the exact behavior from the scenario showing it, and explain how it blocked shared meaning. On the follow-up remedy question, match each remedy one-to-one to the specific barrier you just named (e.g., pausing and using calm, courteous feedback to lower defensiveness). For non-verbal cues, cite exact physical signals (averted eye contact, mumbling, crossed posture) and explain what attitude or message they communicated. Finally, respect any paragraph limit strictly on closing science-application questions.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Class Exercise Task 1"
+        },
+        {
+          "source_hash": "5a3f99da5045",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Scenario Exercise"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-ANS-06",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how to write a conclusion in com141",
+        "how to finish a com141 essay cleanly"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Close any COM141 essay with a disciplined three-move **Conclusion** followed by a verified **Reference List**. Move 1: **Paraphrase** your thesis statement in fresh wording—never copy-paste sentences from your Introduction. Move 2: **Synthesize** your main body points concisely to show how the combined evidence answers the prompt. Move 3: State a brief scientific **implication** for practice, policy, or further research—and introduce ZERO brand-new citations or unargued claims in the final paragraph. Immediately afterward, start a new page titled **References** (alphabetized by first author surname with hanging indents), confirming every in-text `(Author, Year)` appears there and deleting any uncited background readings so it stays a true Reference List rather than a Bibliography.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-006",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "2147a8668476",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "page 2 — Conclusion Structure"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 13-14"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "where do i start with com141",
+        "im lost in com141",
+        "what is com141 about"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "COM141 (Communication and Academic Literacy for Science), run by UB's CSSU, trains BSc students to read, research, listen, speak, and write like university scientists. Begin with the exact sequence the syllabus follows: first, **Human Communication** (defining communication as shared meaning, verbal/non-verbal/visual modes, the 7 Cs, and barriers); second, **Active Listening & Note-Making** (informational, critical, and empathic listening plus Cornell notes); third, **Academic Reading for Science** (Previewing, Skimming, Scanning, SQ3R); fourth, **Academic Writing** (funnel Introductions, thesis statements, Development Paragraphs synthesizing 2+ sources, and signposting); and fifth, **APA Referencing, Plagiarism Prevention, and UB Library Information Literacy**. Start today by reading your Week 1 Communication slides alongside the APA & Development Paragraph handouts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-001",
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 2-3, 11-12"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "i dont understand com141",
+        "starting com141 from zero"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "If COM141 feels vague compared with formula-driven science modules, ground yourself in four concrete starter tasks over two days. Task 1: Learn the 7 Cs (Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous), six common communication barriers (noise, language, emotions, prejudice, culture, physical distractions), and non-verbal cues—these directly unlock Class Exercise Task 1. Task 2: Practice the three reading speeds—Preview headings/diagrams first, Skim paragraphs for gist, Scan for exact dates/values—then test SQ3R on one science chapter. Task 3: Print or sketch the Development Paragraph blueprint (Topic Sentence -> your point -> Source 1 + analysis -> transition -> Source 2 + analysis -> tie-back). Task 4: Check your lecturer's APA edition (6th vs 7th) and build a one-page APA template for books and journal articles.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 8-9"
+        },
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "overview of com141",
+        "what skills are tested in com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "COM141 splits cleanly into **receptive skills** (how you take scientific knowledge in) and **productive skills** (how you communicate it back accurately). On the receptive side, you practice Active Listening (informational, critical, and empathic listening rather than passive hearing), Academic Reading (Previewing, Skimming, Scanning, SQ3R, and Cornell notes), and UB Library Information Literacy (searching UB Catalogue, EBSCOhost, and Google Scholar while vetting primary vs secondary sources for authority, date, and bias). On the productive side, you practice oral presentations and writer-responsible scientific essays—clear funnel Introductions, signposted Development Paragraphs synthesizing 2+ cited sources, and strict APA referencing free of patchwriting or self-plagiarism. Knowing which half an assignment tests immediately tells you which CSSU toolkit to pull out.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-001",
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slide 6 — Productive & Receptive Skills"
+        },
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-START-04",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "first week checklist for com141",
+        "beginners guide to com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Set yourself up to cruise through COM141 with three practical Week 1 actions on campus. First, visit the UB Main Library orientation (or explore the UB Library Catalogue and EBSCOhost portal online) so you know how to pull peer-reviewed science articles instead of scrambling on general Google the night an essay is due. Second, download your CSSU handouts—especially the Development Paragraph Structure sheet, Signposting guide, and APA Referencing guide—and verify whether your lecturer uses APA 6th or 7th edition. Third, treat your first communication class exercise seriously: practice spotting verbal, non-verbal, and visual cues plus barriers and fixes on real everyday interactions. Early setup prevents the last-minute rush that causes accidental plagiarism.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-007",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Library Sessions 1-3"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slide 16 — Last-Minute Plagiarism Risk"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-MIST-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "common mistakes in com141",
+        "what mistakes should i avoid in com141",
+        "why do students lose marks in com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Six recurring errors cost BSc students easy marks in COM141. First, **patchwriting** (inappropriate paraphrasing): replacing a few words with synonyms while keeping the original sentence order—and forgetting the APA citation. Second, **quote dumping**: dropping a citation into a paragraph without a signalling phrase or your own analytical explanation linking it to a second source. Third, **weak Introductions** that launch directly into citing one author's detailed views before defining context, stating a thesis, and signposting structure. Fourth, mixing up a **Reference List** (cited sources only) with a **Bibliography** (uncited background reading), or omitting cited entries at the end. Fifth, **self-plagiarism** (reusing an earlier assignment without citing) and **collusion**. Sixth, citing unvetted commercial websites instead of UB Library databases or Google Scholar.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006",
+        "FND-UB-COM141-007",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 1-2"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 14-21"
+        },
+        {
+          "source_hash": "81b9dc63113b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-MIST-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "apa referencing mistakes com141",
+        "plagiarism traps in com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Avoid four high-penalty APA and plagiarism misconceptions emphasized in COM141 lectures. Misconception 1: 'Paraphrased ideas do not need an in-text citation.' False—paraphrasing without credit is **paraphrasing plagiarism**; always cite Surname and Year. Misconception 2: 'If Author B quotes Author A inside B's book, I can cite Author A directly as if I read A.' False—that counts as **source-based plagiarism**; use secondary referencing (`Author A (Year) cited in Author B (Year)`) and list the source you actually consulted. Misconception 3: 'Copying my own essay from last semester is safe.' False—that is **self-plagiarism**. Misconception 4: 'Sharing my completed draft before deadline is harmless collaboration.' False—providing your file to another student to copy is **collusion** under academic honesty rules.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 12, 18-21"
+        },
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 1-2"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-MIST-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "reading and listening mistakes com141",
+        "why am i failing com141 exercises"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "If you struggle on COM141 reading, listening, or scenario tasks, check three root errors. First, **one-speed reading**: grinding word-by-word through a 25-page science paper instead of Previewing titles/abstracts/graphs first, Skimming for main ideas, and applying SQ3R selectively wastes hours and misses the central thesis. Second, **passive highlighting**: coloring half a page yellow without margin questions or closed-book Cornell recall creates false confidence. Third, **surface scenario answers**: listing 'non-verbal cue: facial expression' without explaining *which* expression occurred and *what meaning* it added to the exchange loses half the allocated marks. Diagnose which habit is showing up in your feedback and swap it for the structured CSSU technique immediately.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 14-17"
+        },
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Q4-Q5"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-MIST-04",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "essay writing pitfalls com141",
+        "common paragraph mistakes com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Spot four paragraph-level mistakes that drag COM141 essays down from distinction to pass. Weak drafts (1) cram three unrelated ideas into one rambling paragraph without a clear topic sentence, (2) open body paragraphs with a citation (`Smith (2020) says...`) instead of the writer's own claim, (3) copy-paste the introduction's thesis verbatim into the conclusion, and (4) omit signposting phrases between paragraphs so the essay reads like disconnected notes. Strong drafts enforce **one claim per paragraph**, keep your voice first and last in every paragraph, synthesize two complementary or contrasting cited sources in the middle with explicit analysis, signpost every major shift, and paraphrase the thesis freshly in the conclusion.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "2147a8668476",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2"
+        },
+        {
+          "source_hash": "379c0df55179",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 2-3"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-REV-01",
+      "intent_id": "INT-MOD-REVISION-PLAN",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "best way to revise com141",
+        "revision plan for com141",
+        "how should i study for com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Revise COM141 across five focused 45-minute sprints—active production beats passive rereading every time. **Sprint 1 (Communication & Barriers)**: recall the 7 Cs, verbal/non-verbal/visual modes, and practice diagnosing two barriers + two fixes + two non-verbal cues on a short workplace or lab dialogue. **Sprint 2 (Active Listening & Reading)**: map Discriminative/Comprehensive/Informational/Critical/Empathic listening and apply Preview -> Skim -> Scan -> SQ3R to one scientific passage. **Sprint 3 (Essay & Paragraph Architecture)**: drill drafting one funnel Introduction (with clear thesis + roadmap) and one two-source Development Paragraph with signposting. **Sprint 4 (APA & Plagiarism)**: format narrative, parenthetical, `et al.`, and secondary citations, plus Reference List entries, and distinguish all six plagiarism forms. **Sprint 5 (Information Literacy)**: review UB Library databases, keyword synonyms, primary vs secondary sources, and credibility criteria.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 2-12"
+        },
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 8-22"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-REV-02",
+      "intent_id": "INT-MOD-REVISION-PLAN",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how to revise com141 fast before test",
+        "active recall for com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Use timed production drills to revise COM141 fast instead of staring at slides. Set three 15-minute timers: during Timer 1, list from memory the 7 Cs, six communication barriers, four non-verbal cue types, and the five listening categories—then check your slides and highlight missed items. During Timer 2, pick two short paragraphs from any science textbook, close the book, and draft one Development Paragraph synthesizing both ideas with signalling phrases, APA citations, and your own concluding link. During Timer 3, take three raw source details (author, year, title, publisher/journal) and write both narrative/parenthetical in-text citations and an alphabetical Reference List from scratch. Active writing drills expose exact punctuation and structural slips immediately.",
+      "exercise_prompt": "Closed-book drill: list all 7 Cs of effective communication and state the exact difference between a Reference List and a Bibliography.",
+      "exercise_solution": "7 Cs: Clear, Concise, Concrete, Correct, Coherent, Complete, Courteous. Reference List contains strictly sources actually cited in your text; Bibliography includes broader sources consulted during reading even if not cited in the text.",
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slide 8"
+        },
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slide 14"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-REV-03",
+      "intent_id": "INT-MOD-REVISION-PLAN",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how to revise com141 with a friend",
+        "alternative study strategy for com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "alternative_technique",
+      "student_response": "Peer-auditing with one study partner is one of the fastest ways to sharpen COM141 writing and listening without risking collusion on graded assignments. Pick a neutral practice topic (like renewable energy or water conservation in Botswana), each write one funnel Introduction and one two-source Development Paragraph independently, then swap drafts and grade each other with a four-color highlighter: green for the Thesis Statement and Topic Sentences, yellow for signalling phrases and transitions, blue for APA in-text citations, and pink for your own analytical interpretation. Any paragraph missing pink (your own analysis) or yellow (signposting) jumps off the page instantly. Finally, practice two-minute oral mini-presentations while your partner checks eye contact, posture, clarity, and active-listening summaries.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-003",
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006",
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "21ceb44d8e19",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slide 5"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "give me a com141 practice question",
+        "quiz me on com141",
+        "com141 sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this original COM141 Communication Scenario mini-task modeled on CSSU assessments:\nDuring a busy chemistry pre-lab briefing beside a loud extractor fan, a demonstrator speaks rapidly using heavy specialist jargon while staring down at their clipboard. A first-year student frowns, crosses their arms, and avoids eye contact instead of asking questions.\n1. Identify **two distinct barriers** to effective communication in this scenario [2 marks].\n2. Propose **one concrete way to overcome each barrier** you identified [2 marks].\n3. Name **two non-verbal cues** shown and explain the meaning each cue conveys [4 marks].\nDraft crisp, evidence-linked answers before checking the model solution.",
+      "exercise_prompt": "Analyze the pre-lab scenario: (1) 2 barriers, (2) 2 matching remedies, (3) 2 non-verbal cues + the meaning each creates.",
+      "exercise_solution": "1: Physical/environmental noise (loud extractor fan) and language/semantic barrier (rapid unexplained specialist jargon). 2: Move away from or pause the noisy fan before briefing; slow delivery and define technical terms clearly using concrete examples (7 Cs: Clear & Concrete). 3: (a) Demonstrator staring down at clipboard signals disengagement and blocks visual feedback; (b) student's frown, crossed arms, and averted eye contact communicate confusion, discomfort, and defensive withdrawal.",
+      "finding_ids": [
+        "FND-UB-COM141-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1 — Class Exercise Task 1"
+        },
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 7-9"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "quiz me on com141 apa and plagiarism",
+        "com141 referencing practice question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Test your COM141 APA Referencing & Plagiarism accuracy on three quick cases:\n1. A student copies a paragraph from a 2022 journal article, swaps four adjectives for synonyms, keeps the same sentence sequence, and adds no citation. Name the exact plagiarism type.\n2. You read a 2021 book by K. Phiri which quotes a 2015 study by M. Tau, and you have NOT read Tau's original paper. How do you cite Tau's idea in text, and which author goes into your Reference List?\n3. A student submits their own graded BIO111 literature review unchanged for a COM141 essay without disclosing or citing it. What offense is this?\nLock in all three answers before inspecting the solution.",
+      "exercise_prompt": "Diagnose (1) synonym-swapping without citation, (2) secondary citation format + Reference List entry, and (3) reusing one's own prior paper.",
+      "exercise_solution": "1: Inappropriate paraphrasing / patchwriting (and paraphrasing plagiarism). 2: Use secondary referencing—e.g., `Tau (2015, cited in Phiri, 2021)`—and list ONLY Phiri (2021) in the Reference List because that is the source directly consulted. 3: Self-plagiarism (auto-plagiarism).",
+      "finding_ids": [
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 12, 18-21"
+        },
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "com141 reading and library practice question",
+        "another com141 sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Try this three-part COM141 Science Reading & UB Library Information Literacy check:\n1. You have twenty journal articles returned by EBSCOhost and only ten minutes to decide which three are relevant to your topic. Which reading strategy—Previewing, Skimming, or Scanning—should you apply first, and which exact text elements do you inspect?\n2. List the three stages of active textbook study reading (Before, During, After) connected to SQ3R.\n3. You find two articles on solar-cell efficiency: one is an undated commercial blog selling panels; the other is a 2024 peer-reviewed experimental paper found via UB Library's EBSCOhost. Using Module 4 criteria, identify which is a primary scientific source and cite three evaluation criteria separating them.",
+      "exercise_prompt": "Answer Q1 (best rapid screening strategy + elements), Q2 (3 stages of active science reading), and Q3 (primary source + 3 evaluation criteria).",
+      "exercise_solution": "1: Previewing—inspect titles, authors, abstracts, headings/subheadings, tables/graphs/captions, and chapter/article summaries without reading the full body. 2: Before reading (predict, set purpose, activate schema) -> During reading (question, monitor understanding, annotate/Cornell notes) -> After reading (recall, review, reflect/relate). 3: The 2024 peer-reviewed experimental paper is the primary source; separating criteria include authority/peer review, timeliness/publication date, institutional vs commercial domain/bias, and validity/accuracy.",
+      "finding_ids": [
+        "FND-UB-COM141-004",
+        "FND-UB-COM141-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "395f54d61f64",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2019",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "3e089453e095",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 14-17"
+        },
+        {
+          "source_hash": "6470791a9f53",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-TOP-PARA-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "paragraph_structure",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "explain development paragraph structure com141",
+        "what is a topic sentence and signposting com141",
+        "paragraph structure in com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "paragraph",
+          "development paragraph",
+          "topic sentence",
+          "signposting",
+          "synthesis"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "In COM141, an academic essay uses three specialized paragraph types—Introduction, Development (Body) Paragraphs, and Conclusion—connected by explicit **signposting**. A **Development Paragraph** is never a single summarized textbook quote; UB's CSSU worksheet requires synthesizing **at least two cited sources** in support of one clear claim. Its anatomy follows a fixed arc: (1) **Topic Sentence** asserting your main point; (2) **your own explanation** expanding the idea; (3) a **signalling phrase** introducing Source 1 (paraphrase or quote + APA citation) followed by **your interpretation**; (4) a **transition word** (`similarly`, `furthermore`, `conversely`) introducing Source 2 + citation followed by **your analysis** showing how both sources interact; and (5) a **Concluding Sentence** tying everything back to your essay's thesis.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "379c0df55179",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 2-3"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-TOP-PARA-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "paragraph_structure",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how do i write a development paragraph com141",
+        "steps to synthesize two sources in a paragraph com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "paragraph",
+          "synthesize",
+          "synthesis",
+          "topic sentence",
+          "signposting",
+          "thesis"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Draft a high-scoring COM141 Development Paragraph in five practical steps before editing sentences for polish. Step 1: Write your claim first as a one-sentence **Topic Sentence** (never open with an author's name). Step 2: Select two peer-reviewed sources from your notes that either reinforce or qualify that claim, and decide the exact relationship between them (`agrees with`, `extends`, or `contrasts with`). Step 3: Explain the claim in one sentence of your own, then introduce Source 1 with a signalling phrase (`Author A (Year) establishes that...`) and add one sentence explaining why it matters. Step 4: Bridge with a logical signpost (`Corroborating this finding`, `However`) into Source 2 (`Author B, Year`) and analyze what both sources prove together. Step 5: Finish with a concluding sentence linking directly back to your Introduction's thesis statement.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-005",
+        "FND-UB-COM141-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c8cd1cb413a8",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-TOP-APA-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "apa_referencing_plagiarism",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "explain apa referencing and plagiarism com141",
+        "how does apa citation work in com141",
+        "what is patchwriting and self plagiarism com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "apa",
+          "referencing",
+          "citation",
+          "plagiarism",
+          "patchwriting",
+          "self-plagiarism"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "APA referencing in COM141 always pairs two linked elements: **In-Text Citations** inside your paragraphs—either narrative (`Brandon (2010) asserts...`) or parenthetical (`...(Brandon, 2010)`), adding page numbers for direct quotes and `A (Year) cited in B (Year)` for secondary sources—and an alphabetical **Reference List** at the end containing full details (Surname, Initials, Year, Title, Publisher/Journal/URL) for every source cited in-text. Confirm with your lecturer whether your section grades APA 6th (which includes publisher city) or APA 7th (which omits city). To avoid plagiarism—whether direct copying, **inappropriate paraphrasing/patchwriting** (swapping a few words while preserving original structure), mosaic stitching, source fabrication, collusion, or **self-plagiarism** (reusing prior work uncited)—close the source, rebuild ideas in fresh syntax, and cite every borrowed fact or concept.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 6-22"
+        },
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 1-2"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-TOP-APA-02",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "apa_referencing_plagiarism",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "difference between reference list and bibliography com141",
+        "in text citation vs reference list com141",
+        "paraphrasing vs patchwriting com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "reference list",
+          "bibliography",
+          "in-text citation",
+          "paraphrasing",
+          "patchwriting",
+          "apa"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "COM141 directly examines three referencing contrasts. First, **In-Text Citation vs Reference List**: an in-text citation gives brief signposted pointers inside your essay (`Smith et al., 2020`), while the Reference List at the end provides complete publication details so readers can locate every cited work. Second, **Reference List vs Bibliography**: never use them interchangeably—a Reference List contains **only** sources actually cited in your essay, whereas a Bibliography includes wider background readings consulted even if uncited; APA papers use a Reference List. Third, **Ethical Paraphrasing vs Patchwriting**: ethical paraphrasing transforms both wording AND sentence structure from scratch and still adds an APA citation; patchwriting merely substitutes a few synonyms while leaving original syntax intact (and counts as plagiarism).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f8151d4a3677",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 8-14"
+        },
+        {
+          "source_hash": "f45d4fc46e42",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-TOP-BAR-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "communication_barriers",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "explain communication barriers com141",
+        "what are barriers to effective communication com141",
+        "non verbal cues and 7 cs com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "barrier",
+          "barriers",
+          "communication process",
+          "non-verbal",
+          "7 cs"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "In COM141, effective communication occurs when sender and receiver achieve **shared understanding** across verbal (spoken/written), non-verbal (facial expression, eye contact, posture, gestures, tone/paralinguistics, clothing/artefacts), and visual modes. A **barrier to communication** is anything that blocks, distorts, or restricts that shared meaning. Core barriers highlighted in CSSU lectures include **language/jargon**, **environmental noise and physical distractions**, **emotions and defensive attitudes**, **prejudice**, **cultural differences**, **lack of interest or discomfort with the topic**, **past experience**, **disability**, and **time/space constraints**. Effective communicators counter these barriers using **active listening** (seeking clarification, avoiding interruption, monitoring non-verbal cues) and the **7 Cs**: making messages Clear, Concise, Concrete, Correct, Coherent, Complete, and Courteous.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4ebe9b39570f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "slides 7-10"
+        },
+        {
+          "source_hash": "bcdb52710e11",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slides 5-7"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-COM141-TOP-BAR-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "COM141",
+      "topic_scope": "communication_barriers",
+      "applicable_period": "Academic Year 2023-2026",
+      "supported_phrases": [
+        "how do i identify communication barriers in a scenario com141",
+        "how to overcome communication barriers com141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "barrier",
+          "barriers",
+          "overcome",
+          "non-verbal",
+          "communication"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Use a clean four-step method on any COM141 communication-barrier case study. Step 1: Identify the **mode** first (interpersonal oral, written, non-verbal, or combined). Step 2: Pinpoint **where shared meaning broke down** and attach an exact syllabus category—e.g., *environmental noise*, *language/jargon*, *emotions/defensiveness*, *prejudice*, or *cultural assumption*—citing the specific line or behavior from the text/video. Step 3: Pair each barrier with a **targeted remedy** grounded in active listening or the 7 Cs (for jargon -> use Concrete, plain language and check understanding; for defensiveness -> stay Courteous, avoid interrupting, listen empathically). Step 4: Spot **non-verbal cues** (tone, mumbling, posture, facial expression) and explicitly explain what unspoken meaning they reinforced or contradicted.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-COM141-002",
+        "FND-UB-COM141-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1aa4da901063",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2023",
+          "locator": "page 1"
+        },
+        {
+          "source_hash": "21ceb44d8e19",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "slide 5"
+        }
+      ],
+      "student_provenance_label": "UB COM141 (BSc) · Based on archived CSSU lectures, reading guides & class exercises",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No official UB COM141 course outline, semester CA-versus-Final-Exam weighting table, or archived final exam paper is present in the corpus; all guidance derives from CSSU lecture decks, reading/writing/APA guides, UB Library Module 4 outline, and 2023 class exercises.",
+    "Archived APA handouts primarily reflect APA 6th edition (including place of publication and earlier multi-author rules); students should confirm whether their current CSSU section grades APA 6th or APA 7th conventions.",
+    "Oral presentation grading rubrics are not archived beyond general speaking-skills lecture slides."
+  ]
+}

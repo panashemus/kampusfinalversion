@@ -1,0 +1,2823 @@
+{
+  "module_code": "ICT121",
+  "module_title": "Computing Skills Fundamentals I",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "ALL",
+  "discipline": "Computing & ICT",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "ICT121",
+    "ICT 121",
+    "COMPUTING SKILLS FUNDAMENTALS I"
+  ],
+  "topic_keywords": {
+    "hardware_vs_software": [
+      "hardware",
+      "software",
+      "system software",
+      "application software",
+      "operating system",
+      "cpu",
+      "ram",
+      "memory",
+      "storage",
+      "input device",
+      "output device"
+    ],
+    "internet_vs_www": [
+      "internet",
+      "www",
+      "world wide web",
+      "browser",
+      "url",
+      "http",
+      "tcp/ip",
+      "ip address",
+      "intranet",
+      "search engine"
+    ],
+    "word_mail_merge": [
+      "mail merge",
+      "microsoft word",
+      "ms word",
+      "word processing",
+      "main document",
+      "data source",
+      "merge field",
+      "form letter",
+      "word table"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-ICT121-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "academic_period": "2015/16-2021/22",
+      "finding_type": "course_structure",
+      "research_question": "How is UB ICT121 structured in terms of credits, contact hours, and core thematic units?",
+      "conclusion": "ICT121 is a 2-credit General Education core module offered in Semester 1 with no prerequisites, delivered through 1 hour of lecture and 2 hours of hands-on laboratory sessions per week across seven units: Basic IT Concepts, Windows & File Management, Internet & Email, MS Word Processing, Hardware & Storage, Software & Networks, and IT & Society.",
+      "supporting_evidence": "Archived 2021/22, 2017/18, and 2015/16 UB Computer Science course outlines and calendars consistently specify 2 credits, 1h lecture + 2h lab weekly, blended online/practical delivery, and the same progression from OS/file operations and Word labs to hardware, software, networks, and legal/security issues.",
+      "counterevidence": "Exact weekly sequencing shifted slightly during shortened post-2020 calendars (10-11 teaching weeks instead of 14 weeks), compressing later IT theory units into double-topic weeks.",
+      "uncertainties": "Whether current-semester cohorts use Moodle exclusively rather than legacy Blackboard references appearing in older calendars.",
+      "alternative_interpretations": "Students sometimes assume a 2-credit GenEd requires minimal effort, overlooking that two-thirds of scheduled contact time is practical lab execution.",
+      "proposed_student_explanation": "Treat ICT121 as a lab-first 2-credit core module: one lecture introduces concepts, while your weekly two-hour lab cements file management, MS Word skills, and Moodle quizzes.",
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 1-2, 4-5 — Course Synopsis & Calendar"
+        },
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 2, 4-6 — Course Overview"
+        },
+        {
+          "source_hash": "1dc8650a6fbc",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 1 — Weekly Schedule"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "academic_period": "2015/16-2021/22",
+      "finding_type": "assessment_insight",
+      "research_question": "What assessment weightings and exam formats recur across UB ICT121 offerings?",
+      "conclusion": "ICT121 historically weights Continuous Assessment at 30%-40% (two tests plus Moodle lab quizzes/discussions, or an individual assignment) and the Final Examination at 60%-70% (commonly 100 multiple-choice questions covering both theory and practical tool knowledge), with a 50% overall pass threshold.",
+      "supporting_evidence": "The 2021/22 Science outline and 2017 Health Science lecture slides specify CA 40% (two tests + online lab quizzes) and Final 60% with a 50% pass mark; the 2015/16 Engineering slides specify 30% assignment and 70% final of 100 MCQs.",
+      "counterevidence": "Some pandemic-era cohorts replaced a hall-based 100-MCQ paper with a lab-based Test 3 exam during Week 10 lab slots.",
+      "uncertainties": "Exact CA/Exam ratio (30/70 vs 40/60) varies slightly across faculties and semesters, so students must confirm their own semester outline.",
+      "alternative_interpretations": "High-volume MCQ exams reward breadth across all seven units rather than deep rote memorization of a single chapter.",
+      "proposed_student_explanation": "Bank every CA mark from Tests 1-2 and Moodle quizzes (30-40%), then train for speed and broad recall across all units for a heavily weighted MCQ final (60-70%).",
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2, 5 — Assessment Scheme"
+        },
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slide 3 — Assessment"
+        },
+        {
+          "source_hash": "44d736632f82",
+          "material_type": "past_test",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "page 5 — Assessment"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "academic_period": "2017-2021/22",
+      "finding_type": "marking_mistake",
+      "research_question": "What administrative registration pitfalls cause students to lose ICT121 marks before content is even tested?",
+      "conclusion": "Registering under the wrong faculty section code on ASAS (e.g., FoS, FoB, FoE, FET, FoH, FoHS, FoSS) or selecting the wrong 2-hour Moodle lab slot prevents test grades from syncing to the right gradebook and can block access to online tests.",
+      "supporting_evidence": "Both the 2021/22 outline and 2017 Health Science slides explicitly warn students to verify their exact faculty ASAS section code immediately with faculty admin, keep track of their Moodle lab slot for online tests, and carry their UB student ID to every session and test.",
+      "counterevidence": "Faculty admin can correct wrong section codes early in the semester, so the pitfall is avoidable if checked in Weeks 1-2.",
+      "uncertainties": "Specific numeric ASAS group suffixes change each academic year, though faculty suffixes remain standardized.",
+      "alternative_interpretations": "Students who pass tests in another faculty section still face delayed or missing ASAS grades until manually reconciled.",
+      "proposed_student_explanation": "Check your ASAS faculty code (FoS, FoB, FET, FoH, FoHS, FoE, or FoSS) and your booked Moodle lab slot in Week 1—wrong codes silently break test mark recording.",
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-3 — ASAS Faculty Codes & Moodle Lab Slot"
+        },
+        {
+          "source_hash": "44d736632f82",
+          "material_type": "past_test",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "page 4 — ASAS Registration"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "academic_period": "2021/22",
+      "finding_type": "course_structure",
+      "research_question": "Who qualifies for ICT121/ICT122 exemption and what deadline applies?",
+      "conclusion": "Students with >=70% in BGCSE/GCSE/GCE Computer Studies or ICT, full 7-module ICDL certification (excluding AutoCAD), returning UB students within 5 years who passed ICT121/122, or approved university transfers may apply for exemption by submitting a request letter and certified documents to the Computer Science HOD strictly during the registration window.",
+      "supporting_evidence": "Page 3 of the 2021/22 UB Computer Science outline lists all five eligibility criteria, required certified attachments (certificate, transcript/outline, UB ID, admission letter), and stresses that no requests are accepted after registration closes.",
+      "counterevidence": "Online uncertified result downloads are explicitly rejected, and partial ICDL or AutoCAD-only certificates do not qualify.",
+      "uncertainties": "Office room numbers or online submission portals may update between academic years; students should verify current HOD submission instructions during registration week.",
+      "alternative_interpretations": "Eligible students who miss the registration deadline must complete the full course assessments rather than assuming exemption applies automatically.",
+      "proposed_student_explanation": "If you scored 70%+ in BGCSE/IGCSE Computer Studies or hold full 7-module ICDL, submit certified copies and a formal letter to the Computer Science HOD before registration closes.",
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 3 — Exemptions & Application Procedure"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "hardware_vs_software",
+      "academic_period": "2009-2021/22",
+      "finding_type": "concept_relationship",
+      "research_question": "How does ICT121 classify computer hardware components and software categories?",
+      "conclusion": "ICT121 distinguishes physical hardware (CPU, volatile main memory/RAM, input/output peripherals, and non-volatile secondary storage) from software instructions, which split into System Software (operating systems like Windows that manage hardware and provide a usable interface) and Application Software (task-specific programs like MS Word or web browsers).",
+      "supporting_evidence": "Unit 1.2 Hardware and Unit 1.3 Software notes define the five-component computer model and software hierarchy; archived MCQ items directly test identifying Windows as an OS (versus Word, Google, or a browser) and explaining that an OS makes bare hardware usable.",
+      "counterevidence": "Touchscreens and multifunction printers serve both input and output roles, tripping up students who memorize rigid single-role lists.",
+      "uncertainties": "Modern operating systems bundle basic utilities and browsers, blurring boundaries unless students use the syllabus's core control-vs-user-task criterion.",
+      "alternative_interpretations": "Thinking of the OS as 'the software that runs the machine' and applications as 'the tools you use for documents, web, or spreadsheets' cleanly resolves almost every MCQ distractor.",
+      "proposed_student_explanation": "Separate physical parts (hardware: CPU, RAM, storage, I/O) from instructions (software), then split software into OS/system tools that run the machine versus applications like Word built for user tasks.",
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2 — Hardware Concepts"
+        },
+        {
+          "source_hash": "f20acbf1271e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.3 — Computer Software Concepts"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-63"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "internet_vs_www",
+      "academic_period": "2009-2021/22",
+      "finding_type": "misconception",
+      "research_question": "What key distinction between the Internet, the World Wide Web, browsers, URLs, and protocols is tested in ICT121?",
+      "conclusion": "The Internet is the global physical and wireless infrastructure of interconnected networks communicating via TCP/IP and unique IP addresses, whereas the World Wide Web (WWW) is just one multimedia application running on top of the Internet using browsers, URLs (protocol + domain name), hyperlinks, and HTTP.",
+      "supporting_evidence": "ICT121 Internet lecture slides explicitly include a dedicated section contrasting WWW vs Internet, listing email, chat, and WWW as separate Internet applications; archived MCQ Q64 directly tests HTTP as a set of rules between web clients and servers.",
+      "counterevidence": "Everyday speech uses 'Internet' and 'Web' interchangeably, which reinforces the exam error of picking WWW as the network infrastructure itself.",
+      "uncertainties": "Modern webmail runs inside browsers, causing some students to forget that email itself is an Internet service distinct from the WWW.",
+      "alternative_interpretations": "Comparing the Internet to the national road network and the WWW to one delivery service (alongside email and messaging) riding on those roads makes the distinction memorable.",
+      "proposed_student_explanation": "The Internet is the global network of networks using TCP/IP; the World Wide Web is one service on it (hyperlinked web pages fetched by browsers via URLs and HTTP).",
+      "source_refs": [
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 3, 12-21 — Internet, TCP/IP, URLs & WWW"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 64-65"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "word_mail_merge",
+      "academic_period": "2015/16-2021/22",
+      "finding_type": "worked_example",
+      "research_question": "Which Microsoft Word features and Mail Merge components carry the highest practical and exam weight in ICT121?",
+      "conclusion": "Word processing spans five consecutive lab sessions covering WYSIWYG formatting, alignment and keyboard shortcuts (Ctrl+B, Ctrl+U, Ctrl+E, Ctrl+R, Ctrl+A), cut vs copy, proofing wavy underlines (red spelling, blue grammar), tables, templates, and Mail Merge—which joins a static Main Document with a variable Data Source via merge fields.",
+      "supporting_evidence": "ICT121 calendars allocate Labs I-V to Word Processing, and UB's compiled MS Word notes cover formatting shortcuts, Cut vs Copy, red/blue proofing lines, and Mail Merge as a dedicated advanced topic.",
+      "counterevidence": "Students with prior casual typing experience often assume they know Word, yet lose marks on Mail Merge workflow steps, table formatting, and shortcut-key MCQs.",
+      "uncertainties": "Menu tab names differ slightly across MS Office versions (2013/2016/365), though Mailings, Insert, Home, and Review tab logic stays consistent.",
+      "alternative_interpretations": "Practicing every ribbon feature hands-on during the five Word labs builds both practical speed and visual recall for MCQ questions.",
+      "proposed_student_explanation": "Master Word's five lab pillars—formatting shortcuts, cut vs copy, proofing indicators, tables, and the Main Document + Data Source Mail Merge workflow.",
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 2-3, 15-21 — Word Basics, Shortcuts & Mail Merge"
+        },
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 4-5 — Word Processing Labs I-V"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-008",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "academic_period": "2017-2021/22",
+      "finding_type": "concept_relationship",
+      "research_question": "What networking principles are core to ICT121 Information Networks lectures?",
+      "conclusion": "ICT121 tests the five components of a data communication system (message, sender, receiver, transmission medium, protocol), digital binary transmission over physical or wireless channels, connection devices (NIC, modem converting digital/analog signals, router), network scopes (LAN, MAN, WAN, intranet), and physical/logical topologies (star, bus, ring, mesh).",
+      "supporting_evidence": "Unit 1.4 Information Communication and Networks and the 2017/18 and 2021/22 schedules dedicate dedicated lectures to communication components, channels, network types, and topologies.",
+      "counterevidence": "Students frequently confuse a modem (modulator-demodulator bridging digital and analog/ISP lines) with a NIC (network interface card attaching a device to a network) or router.",
+      "uncertainties": "Depth of bandwidth/OSI terminology varies slightly across instructors, though the five components, LAN/WAN, and star/bus/ring topologies recur consistently.",
+      "alternative_interpretations": "Mapping each device to its single core job (NIC connects host, modem modulates signal, router directs traffic across networks) prevents MCQ confusion.",
+      "proposed_student_explanation": "Know the 5 data-communication parts (message, sender, receiver, medium, protocol), distinguish NIC vs modem vs router, and compare LAN/WAN plus star, bus, and ring topologies.",
+      "source_refs": [
+        {
+          "source_hash": "c7ccadb379ba",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.4 — Data Communications & Topologies"
+        },
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 12, 19 — NICs, Modems & Routers"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT121-009",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "academic_period": "2017-2021/22",
+      "finding_type": "assessment_insight",
+      "research_question": "Why do late-semester IT & Society and Security units matter disproportionately in the ICT121 final exam?",
+      "conclusion": "Although taught in the final teaching week (Health & Safety/ergonomics, security threats, viruses, backups, strong passwords, privacy, copyright, software licensing, and computers in everyday life), these units supply fast, definition-based MCQ marks on the 100-question final that students often forfeit by stopping revision after Word labs.",
+      "supporting_evidence": "Units 1.5, 1.6, and 1.7 lecture notes and Week 9/13 calendar entries explicitly assign Health & Safety, Backups, Passwords, Viruses, Copyright, and Everyday Computing immediately before final exams.",
+      "counterevidence": "Because they appear after Test 2, students rarely get formative test practice on them before encountering them in the final exam.",
+      "uncertainties": "Exact MCQ count per unit is not published in outlines, though syllabus objectives explicitly require explaining social issues and everyday computer applications.",
+      "alternative_interpretations": "Spending one focused evening summarizing Units 1.5-1.7 yields one of the highest marks-per-hour returns in ICT121.",
+      "proposed_student_explanation": "Do not ignore Week 9-13 topics: ergonomics, backups, malware, passwords, copyright, and everyday IT applications are easy late-semester MCQ marks.",
+      "source_refs": [
+        {
+          "source_hash": "0297a7d4e7f9",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.6 — IT and Society"
+        },
+        {
+          "source_hash": "765980a9b167",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.7 — Security and Legal Issues"
+        },
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 5 — Week 9 Schedule"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-ICT121-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "how do i pass ict121",
+        "help me pass ict 121",
+        "struggling with ict121",
+        "ict121 is finishing me",
+        "how to pass computing skills fundamentals 1"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Past UB ICT121 outlines split marks 30-40% Continuous Assessment (two tests plus Moodle lab quizzes or a take-home task) and 60-70% Final Exam (often 100 multiple-choice questions), with 50% required to pass. Because the exam spans all seven units quickly, your biggest lever is locking in high CA marks early while keeping broad recall across every lecture. First, confirm on ASAS that you are enrolled under your exact faculty code (FoS, FoB, FET, FoH, FoHS, FoE, or FoSS) and booked into the matching two-hour Moodle lab slot where online tests run. Second, attend all five MS Word labs—hands-on tasks like tables and Mail Merge double as exam items. Third, do not skip late-semester IT & Society, security, and copyright slides; they provide fast MCQ wins after Test 2.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-5"
+        },
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slide 3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "im failing ict121",
+        "how can i pass ict121",
+        "ict121 pass tips"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Many first-years assume ICT121 is effortless because they already type documents or browse phones daily, then drop marks on precise terminology and lab rules. Casual computer use will not rescue you when a question asks whether HTTP is a protocol or a browser, or asks you to separate system software from application tools. Another costly myth is thinking any ICT121 lecture group counts on ASAS; enrolling outside your faculty section (such as FoS or FoB) can leave your test scores unrecorded. Also watch the misconception that only early units matter—Test 1 and Test 2 finish before Security, Copyright, and Everyday IT are taught, yet those final chapters reliably populate the end-of-semester exam. Fix definitions cleanly and treat every two-hour practical lab as exam training.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-3, 5"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-64"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "survive ict121",
+        "ict121 help",
+        "how to get through ict 121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Picture a typical UB fresher arriving at the campus computer labs in Week 5 for Test 1 without checking their Moodle lab slot or student ID—they spend fifteen anxious minutes sorting access instead of answering questions. Avoid that scramble by verifying three practical habits right now. First, bring your UB ID card to every class and test, and keep your phone switched off during labs because exam regulations apply inside lab tests too. Second, practice each MS Word exercise twice: build a folder tree in Windows, format a formal letter with shortcuts (`Ctrl+B`, `Ctrl+E`, `Ctrl+R`), insert a structured table, and run a Mail Merge linking a main letter to a recipient list. Third, if you hold 70%+ in BGCSE Computer Studies or full 7-module ICDL, submit certified exemption paperwork to the Computer Science HOD before registration closes.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-004",
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 3 — Regulations & Exemptions"
+        },
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 15-21"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "step by step how to pass ict121",
+        "guide to pass ict 121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Follow a four-stage workflow to clear ICT121 above the 50% threshold comfortably. Step 1: Audit administration in Week 1—confirm your faculty code on ASAS and register one weekly two-hour lab period on Moodle (or lodge certified BGCSE >=70% / 7-module ICDL exemption papers before registration ends). Step 2: Master core computer fluency during Weeks 1-4—directory paths, desktop management, URLs, web browsers, email etiquette, and Moodle navigation. Step 3: Execute every Word Processing lab task in Weeks 5-7—character styling, alignment, cut-and-paste editing, proofing lines, tables, templates, and Mail Merge. Step 4: Condense the late theory block into one-page tables—CPU/RAM/storage hardware, system versus application software, network topologies and hardware (NIC, modem, router), plus security, backups, and copyright law—then quiz yourself under strict timing.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-004",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 3-5 — Weekly Plan"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "why do people pass ict121",
+        "how to score high in ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Weak preparation in ICT121 looks like skimming PowerPoint slides the night before finals, skipping weekly labs because you own a laptop, and vaguely guessing differences between RAM, ROM, and hard drives. Strong preparation looks completely different: you finish each weekly lab sheet inside your booked Moodle slot, verify your ASAS faculty listing immediately, and drill exact technical distinctions. For instance, instead of loosely calling 'Google' an operating system or 'the Web' a network of cables, strong candidates immediately classify Windows as system software, Chrome as an application browser, TCP/IP as Internet transmission rules, and HTTP as the web client-server protocol. They also distinguish Mail Merge's unchanging Main Document from its variable Data Source, converting practical Word muscle memory directly into effortless exam marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-64"
+        },
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 2 — Word Topics"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "test if im ready for ict121",
+        "am i going to pass ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Before planning revision hours, run a quick four-point readiness check across ICT121's core syllabus pillars. Can you answer all four without peeking at notes? (1) Which two items are required to run a Word Mail Merge, and which one holds the fixed letter template? (2) Is Mozilla Firefox system software, an operating system, or an application program? (3) What exact job does a modem perform between your computer and telecommunication lines? (4) What separates the Internet from the World Wide Web? Any blank or hesitation pinpoints the exact unit where you will drop MCQ marks. Prioritize the shaky unit first—Word practicals, Software classification, Networks, or Internet basics—then rebuild speed with timed practice questions.",
+      "exercise_prompt": "Answer all four ICT121 readiness checks: (1) Mail Merge components, (2) software category of Firefox, (3) role of a modem, (4) Internet vs WWW.",
+      "exercise_solution": "(1) Main Document (fixed template text) + Data Source (variable recipient records). (2) Application software (web browser). (3) Modulator-demodulator converting digital computer signals to analog signals and back over telecom links. (4) Internet = global network of networks (TCP/IP); WWW = multimedia web-page service running on top of it via HTTP/browsers.",
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 12-13, 21"
+        },
+        {
+          "source_hash": "f20acbf1271e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-07",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 exam strategy",
+        "how to pass ict121 exam"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Facing a 100-item multiple-choice ICT121 paper rewards disciplined pacing and distractor elimination rather than overthinking. Aim for roughly forty-five seconds per stem on your first sweep: bank rapid definition marks (CPU roles, volatile RAM, WYSIWYG, email syntax `@` validity, LAN vs WAN) and flag tricky network or Word-ribbon items for a second pass. Read qualifier words sharply—distractors frequently claim an operating system 'controls only the CPU' or requires users to program it manually, both false once you spot the extreme restriction. For shortcut or formatting prompts, mentally trace the Word ribbon tabs (Home for fonts/alignment, Insert for tables/pictures, Mailings for Mail Merge, Review for spelling/grammar). Never leave any bubble blank; eliminating two clearly wrong categories doubles your odds immediately.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slide 3 — 100 MCQs"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-65"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-08",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 study roadmap",
+        "how to organize ict121 to pass"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Divide ICT121 across five compact revision sprints matching UB's actual semester flow. Sprint 1 (Environment & Files): desktop icons, Recycle Bin rules, hierarchical folders, file extensions, and backups. Sprint 2 (Connectivity & Web): browsers, URL structure (protocol plus domain), search strategies, email components, intranet vs Internet, and WWW versus Internet. Sprint 3 (Word Practical): shortcuts, paragraph alignment, cut vs copy, proofing underlines, tables, templates, and Mail Merge. Sprint 4 (Hardware, Software & Networks): CPU/memory/secondary storage, OS versus application packages, five data-communication elements, NIC/modem/router roles, and bus/star/ring topologies. Sprint 5 (Society & Security): ergonomics, malware, strong authentication, data privacy, software copyright, and ethical computing. Finish every sprint with twenty self-timed recall questions.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 4-5 — Course Calendar"
+        },
+        {
+          "source_hash": "1dc8650a6fbc",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-09",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "show me how ict121 works",
+        "example of passing ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "See how real ICT121 concepts turn into points using one classic syllabus task: preparing a formal notice to forty recipients. First, you open MS Word (application software running atop Windows system software). You type the unchanging body text—your Main Document—apply Arial 12 via `Ctrl+A`, center the heading (`Ctrl+E`), right-align the address (`Ctrl+R`), and fix any red spelling or blue grammar squiggles. Next, you attach a table holding recipient names and addresses—your Data Source—insert merge fields, and finish the Mail Merge so every letter personalizes automatically. Finally, you save a backup copy off the primary drive before emailing it over the Internet. Mastering one end-to-end workflow like this simultaneously prepares you for Word lab grading and theory MCQs.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 15-21"
+        },
+        {
+          "source_hash": "f20acbf1271e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-10",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "core ideas to pass ict121",
+        "basics of passing ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Every topic in ICT121 anchors to one unifying architecture: input-process-output-storage (IPOS) coordinated by software and connected through communication protocols. Once you internalize IPOS, memorizing lists becomes unnecessary. Keyboards and scanners enter raw data (input); the CPU executes arithmetic and logical steps alongside temporary main memory (processing); monitors and printers display human-readable results (output); hard drives, flash drives, and optical media preserve files permanently (secondary storage). Wrap that hardware core inside an Operating System that manages resources, layer productivity software like MS Word on top, link machines through five-part data networks governed by TCP/IP and HTTP, and guard everything with backups, passwords, and copyright ethics. Anchor your revision to this framework and unfamiliar MCQs become logical deductions.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-008",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2 — Introduction"
+        },
+        {
+          "source_hash": "c7ccadb379ba",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.4 — Data Communication Systems"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-11",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 practical tips to pass",
+        "how does ict121 apply to my studies"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "real_world_application",
+      "student_response": "You pass ICT121 faster when you practice its syllabus on your actual university coursework instead of isolated dummy files. Organize your UB semester folders by module code and keep an external or cloud backup—that directly applies file management and Unit 1.7 backup rules. Format your essays or lab write-ups in MS Word using real tables, consistent typography, and automated spelling/grammar review rather than hitting spaces manually. Notice how campus portals work: Moodle runs inside a browser via a URL over campus LAN switches and wireless access points, while email routes through separate Internet protocols. Finally, observe ergonomic posture, malware hygiene, and licensing rules when installing tools on your laptop. Connecting syllabus definitions to daily campus computing locks recall effortlessly.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 2 — Aim & Learning Objectives"
+        },
+        {
+          "source_hash": "765980a9b167",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.7"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-12",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "key differences to know for ict121",
+        "confusing terms in ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Half the marks in ICT121 turn on clean contrasts between closely paired terms. Build a two-column contrast sheet covering seven recurring pairs: (1) Hardware (touchable machinery) vs Software (executable instructions); (2) System Software (OS managing hardware) vs Application Software (user task tools); (3) Primary Memory/RAM (fast, temporary workspace) vs Secondary Storage (permanent disk/flash retention); (4) Internet (interconnected physical networks) vs World Wide Web (hyperlinked multimedia service); (5) Cut & Paste (moves text, deleting original) vs Copy & Paste (duplicates text); (6) LAN (local building/campus network) vs WAN (wide geographical network); and (7) Intranet (private organizational network) vs public Internet. Drilling sharp distinctions stops you from falling for near-miss MCQ distractors under time pressure.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2"
+        },
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 3, 21"
+        },
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 19 — Cut vs Copy"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-13",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "explain ict121 simply so i pass",
+        "easy way to understand ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "original_analogy",
+      "student_response": "Think of a computer system in ICT121 like a busy Gaborone restaurant kitchen. The physical stoves, knives, and counters are hardware; the chef's head running calculations is the CPU; the prep counter holding active dishes right now is volatile RAM (cleared when the kitchen closes); and the storeroom shelves keeping ingredients overnight are secondary storage. The kitchen manager assigning counters and timers is the Operating System (system software), while specific recipe books for baking or grilling are application software like MS Word. Outside the kitchen, the national highway network is the Internet, traffic rules are TCP/IP protocols, and one courier fleet delivering visual menus is the World Wide Web. Keep this mental map handy when scanning MCQs and component functions click immediately.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2"
+        },
+        {
+          "source_hash": "f20acbf1271e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-14",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "break down ict121 so i can pass",
+        "ict121 feels like too much"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Stop viewing ICT121 as one giant textbook and split it into three manageable scoring buckets. Bucket A—Administrative & CA Security (30-40% of final grade): confirm your ASAS faculty group, lock your weekly Moodle lab slot, attend both tests, and finish every online lab quiz cleanly. Bucket B—Hands-On Desktop & Word Fluency: Windows folder trees, file attributes, formatting commands, tables, templates, and Mail Merge. Bucket C—Conceptual Theory Recall: hardware/storage definitions, system vs application software, Internet/WWW/email protocols, five communication components, LAN/WAN topologies, security threats, backups, and copyright. Tackle Bucket A first during registration week, build Bucket B inside lab hours so it takes zero extra evenings, and review Bucket C via short flashcard blocks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-5"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-15",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "what makes students fail ict121",
+        "how not to fail ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Students rarely fail ICT121 because the ideas are mathematically hard; they fail through four preventable traps documented across UB outlines. Trap 1: registering under the wrong faculty code (such as signing up for FoH while in FoS), which breaks mark posting on ASAS. Trap 2: missing your assigned two-hour Moodle lab slot on test weeks or forgetting your student ID. Trap 3: trying to apply for a BGCSE >=70% or ICDL exemption after registration closes—late requests are rejected outright, leaving students behind on missed CA tests. Trap 4: skipping late-semester Security, Backups, and Copyright notes while assuming Word basics alone will carry a 100-question final. Eliminate those four pitfalls and passing becomes straightforward.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-004",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-3 — Registration & Exemptions"
+        },
+        {
+          "source_hash": "44d736632f82",
+          "material_type": "past_test",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "page 4"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-16",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "why is ict121 graded this way",
+        "convince me how to pass ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "argument_construction",
+      "student_response": "To pass ICT121 reliably, align your effort with where marks are mathematically concentrated rather than what feels comfortable. First, CA contributes 30-40% of your final mark, meaning weak performance on Tests 1-2 forces you to chase over 60% on a rapid-fire final exam just to scrape 50% overall. Second, practical labs occupy two of your three weekly contact hours because Word operations, file management, and Moodle familiarity directly underpin both lab tests and screenshot/menu MCQs. Third, theory breadth beats single-unit depth: a 100-question exam samples Hardware, Software, Networks, Internet/WWW, Security, and Everyday IT evenly. Therefore, attending every lab, verifying your ASAS section early, and covering every unit lightly beats cramming two chapters overnight.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 2 — Assessment & Duration"
+        },
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slide 3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-17",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "how to remember ict121 facts",
+        "memorizing ict121 to pass"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Passive rereading fails in ICT121 because MCQ distractors look plausible until you pull exact definitions from memory. Switch completely to closed-book recall drills after every lecture. Close your slides and write out: the five parts of a data communication system (message, sender, receiver, medium, protocol), four hardware categories, two software classes, three network topologies, and both components of a Mail Merge. Next, test yourself on Word shortcuts (`Ctrl+A`, `Ctrl+B`, `Ctrl+U`, `Ctrl+E`, `Ctrl+R`) and proofing colors (red for spelling, blue for grammar) without opening Microsoft Word. Score yourself immediately and repeat only the missed cards two days later. Ten minutes of active retrieval beats two hours of highlighting notes.",
+      "exercise_prompt": "Close your notes and list: (a) the 5 data communication components, (b) what red vs blue wavy lines mean in MS Word, and (c) the two parts of every URL.",
+      "exercise_solution": "(a) Message, sender, receiver, transmission medium, protocol. (b) Red wavy line = spelling error; blue wavy line = grammar or misused-word error. (c) Protocol (e.g., http/https) and domain name (e.g., www.ub.bw).",
+      "finding_ids": [
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c7ccadb379ba",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.4.2"
+        },
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 21 — Proofing"
+        },
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "page 16 — URLs"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-18",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "why am i struggling in ict121",
+        "im cooked in ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "Pinpoint which of three distinct bottlenecks is dragging down your ICT121 performance so you fix the right cause. Bottleneck 1—Administrative mismatch: your grades look missing or Moodle quizzes will not open because your ASAS faculty section or lab slot is wrong; visit faculty admin immediately. Bottleneck 2—Practical slowness: you understand lecture definitions yet run out of time formatting Word tables or Mail Merge documents; spend two extra hours replicating lab sheets on campus PCs without looking at notes. Bottleneck 3—Vocabulary blur: you mix up similar acronyms (HTTP vs TCP/IP, RAM vs secondary storage, NIC vs modem, LAN vs WAN); build a 25-term glossary defining each acronym in one crisp sentence and drill until automatic.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-3"
+        },
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 12-18"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-19",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "different way to study ict121",
+        "cant focus on ict121 notes"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "alternative_technique",
+      "student_response": "If reading long computing handouts puts you to sleep, flip to a visual-and-hands-on method tailored for ICT121. Open Microsoft Word and build your own one-page 'ICT121 Cheat Poster' using the exact skills the module assesses: create a four-column Word table summarizing Hardware, Software, Networks, and Security; style headings with keyboard shortcuts; and draw quick labelled diagrams of Star, Bus, and Ring topologies on paper beside your desk. Pair up with a classmate for ten-minute rapid-fire rounds where one person names a tool or acronym (WYSIWYG, HTTP, ROM, NIC, Mail Merge, copyright) and the other defines it in under ten seconds. Producing visual artifacts and teaching terms aloud forces active encoding without grinding through pages of prose.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 3, 15-17"
+        },
+        {
+          "source_hash": "c7ccadb379ba",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.4.5 — Network Topology"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PASS-20",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "weekly routine to pass ict121",
+        "quick action plan for ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Adopt a lightweight 90-minute weekly routine outside class so ICT121 never snowballs near finals. Immediately after your one-hour lecture, spend twenty minutes writing ten bullet definitions from that day's unit (such as CPU components, OS tasks, URL parts, or malware types) into a dedicated notebook. During your two-hour lab, finish every worksheet task without copying neighbors and save clean copies for later review. On Sunday evening, spend forty minutes redoing one practical skill (file paths, Word tables, or Mail Merge) plus thirty minutes drilling past MCQ questions from Moodle and earlier units. Keep this cadence across all weeks—including late IT & Society lectures—and you will walk into the final exam well above the 50% bar.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2, 4-5"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "where do i start with ict121",
+        "im lost in ict121",
+        "what is ict121 about"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Start ICT121 with setup, then follow its exact three-block progression. Step 1 (Admin check): confirm your ASAS registration matches your faculty code (`FoS`, `FoB`, `FET`, `FoH`, `FoHS`, `FoE`, or `FoSS`) and pick one two-hour lab slot in Moodle—or submit certified BGCSE >=70% / 7-module ICDL exemption papers before registration closes. Step 2 (Core desktop & web skills): learn Windows desktop management, folders, file paths, web browsers, URLs, search engines, and email. Step 3 (Word & IT theory): complete all five MS Word labs (formatting, tables, Mail Merge) before tackling Hardware, Software, Information Networks, and IT & Society. Starting with file management and Word builds immediate lab confidence before theory units speed up.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 1-5"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "overview of ict121",
+        "beginners guide to ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "ICT121 is UB's 2-credit introductory computing module designed to build practical academic literacy from scratch—no prior programming or computer-studies background is required. Its syllabus balances two complementary halves: hands-on digital tools (Windows file management, email/Moodle, Internet searching, and MS Word up to tables and Mail Merge) and foundational IT concepts (hardware components, volatile memory vs permanent storage, operating systems vs applications, networks, and cybersecurity/copyright). Weekly teaching consists of one lecture hour and two lab hours, assessed via 30-40% coursework and a 60-70% exam. Begin by opening the Basic Concepts of IT slides alongside your first Windows File Management lab sheet so theory and practice reinforce each other immediately.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 1-2"
+        },
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 2-4"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "i dont understand ict121",
+        "starting ict121 late"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "If you are jumping into ICT121 behind schedule, catch up in strict priority order rather than reading random slides. Day 1: check your ASAS faculty section, Moodle lab enrollment, and any upcoming test dates. Day 2: review Unit 1.2 Hardware (CPU, input, output, RAM vs secondary storage) and Unit 1.3 Software (OS vs applications)—these vocabulary roots appear everywhere. Day 3: drill Internet & Communication basics (URLs, HTTP, TCP/IP, browsers, Internet vs WWW, valid email format). Day 4: practice MS Word hands-on (shortcuts, tables, Mail Merge main document + data source). Day 5: summarize Information Networks (five components, LAN/WAN, topologies) and IT & Society (backups, malware, ergonomics, copyright). Five focused sessions bring you fully up to speed.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dc8650a6fbc",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 1 — Course Calendar"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-START-04",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "never used a computer before ict121",
+        "clueless about ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "If you have limited computer experience, UB's ICT121 calendar deliberately starts gently in Weeks 1-3 with keyboard efficiency, mouse clicking/dragging, and desktop navigation before grading complex documents. Sit down in a campus lab during your first week and rehearse five basic actions until comfortable: (1) create a new folder named `ICT121` and two subfolders inside it; (2) open MS Word, type three short lines, save the file inside your folder, close it, and reopen it via File -> Recent; (3) highlight one line and test Cut (`Ctrl+X`) versus Copy (`Ctrl+C`) with Paste (`Ctrl+V`); (4) log into Moodle using your UB credentials; and (5) read Unit 1.1 Basic Concepts of IT. Ask lab demonstrators early—they are there specifically for hands-on guidance.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-001",
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 4 — Weeks 1-2 Labs"
+        },
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 18-20"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-EXAM-01",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "what should i focus on for ict121 exam",
+        "ict121 exam format",
+        "what comes in ict121 exam"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Across archived UB ICT121 offerings, the final exam carries 60-70% of your course grade (historically 100 multiple-choice questions, or a comprehensive lab-based Moodle exam covering theory and practical skills). Six topic zones consistently carry heavy MCQ representation: (1) Hardware & Storage (CPU functions, input/output devices, volatile RAM vs permanent secondary storage); (2) Software & Operating Systems (OS role versus applications like Word or browsers); (3) Internet, WWW & Email (TCP/IP, HTTP, URL structure, valid email syntax, intranets); (4) MS Word Operations (formatting shortcuts, WYSIWYG, tables, templates, Mail Merge); (5) Information Networks (five communication components, NIC/modem/router, LAN/WAN, star/bus/ring topologies); and (6) IT & Society (malware, backups, passwords, ergonomics, copyright). Confirm your exact semester CA/exam split on your official course outline.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2, 4-5"
+        },
+        {
+          "source_hash": "05b64532d937",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 3-4"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-EXAM-02",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 test 1 and test 2 scope",
+        "what to focus on for ict121 test"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Historically, ICT121 schedules two continuous-assessment tests aligned cleanly with the semester calendar. Test 1 (around Week 5-6) concentrates on early units: Basic Concepts of IT, computer types, Windows desktop and file management, websites/browsers, URLs, search engines, email syntax, and Moodle/intranet fundamentals. Test 2 (around Week 8-12) shifts heavily onto MS Word (editing, formatting, tables, templates, Mail Merge) plus mid-semester Hardware, Memory/Storage, and Software concepts. When preparing for either test, verify your exact syllabus cutoff date on Moodle, bring your UB student ID, sit in your registered lab slot if testing online, and focus on precise definitions rather than broad essays—almost every item rewards crisp recognition of functions, acronyms, and Word commands.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-002",
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 4-5 — Test 1 & Test 2 Weeks"
+        },
+        {
+          "source_hash": "1dc8650a6fbc",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-EXAM-03",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "high yield topics ict121",
+        "most tested ict121 topics"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "If revision time is tight before an ICT121 final, prioritize the specific distinctions examiners repeatedly turn into trap options. First, Operating Systems: know that Windows/Linux/macOS are OS examples (never Google or Internet Explorer) and that an OS provides a usable environment over bare hardware. Second, Protocols & Addresses: HTTP governs web client-server communication, TCP/IP governs Internet packetization/identification, and valid emails require `localpart@domain`. Third, Memory vs Storage: RAM is fast volatile primary memory, while SSDs, HDDs, and flash drives are non-volatile secondary storage. Fourth, Networks: know NIC, modem, router, plus bus, star, and ring topologies. Fifth, IT & Society: ergonomics, virus protection, off-site backups, and software copyright. Securing these five high-yield blocks protects dozens of MCQ marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-008",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-65"
+        },
+        {
+          "source_hash": "765980a9b167",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.7"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-EXAM-04",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "exam checklist for ict121",
+        "last minute ict121 exam focus"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Run this closed-book final-exam checklist across all seven ICT121 units; any item you cannot explain in fifteen seconds needs immediate review. Unit 1: define data vs information and list the five basic computer components. Unit 2: explain file paths, extensions, and Recycle Bin behavior. Unit 3: separate Internet from WWW, name both parts of a URL, and explain HTTP vs TCP/IP. Unit 4: recall Word shortcuts (`Ctrl+B`, `Ctrl+U`, `Ctrl+E`, `Ctrl+R`, `Ctrl+A`), red vs blue proofing underlines, and Mail Merge's Main Document + Data Source. Unit 5: distinguish CPU, RAM, and secondary storage. Unit 6: define OS vs application software and list five data-communication elements plus star/bus/ring topologies. Unit 7: define backups, malware, ergonomics, and copyright.",
+      "exercise_prompt": "Test yourself: what does WYSIWYG stand for in MS Word, and which two parts make up every URL?",
+      "exercise_solution": "WYSIWYG = 'What You See Is What You Get' (your screen previews how the printed document will look). Every URL has at least a protocol (e.g., https://) and a domain name (e.g., www.ub.bw).",
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-008",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 3 — WYSIWYG"
+        },
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "page 16 — URLs"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-MIST-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "common mistakes in ict121",
+        "what mistakes should i avoid in ict121",
+        "why do students lose marks in ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Five recurring mistakes cost UB students easy marks in ICT121. First, enrolling under the wrong faculty section code on ASAS (`FoS`, `FoB`, `FET`, `FoH`, `FoHS`, `FoE`, `FoSS`) or attending an unregistered Moodle lab slot—test marks can fail to sync to your transcript. Second, waiting past registration closure to submit BGCSE >=70% or 7-module ICDL exemption requests; late submissions are denied. Third, treating a web browser (Chrome/Edge) or search engine (Google) as an operating system on MCQs. Fourth, confusing the Internet (interconnected physical networks) with the World Wide Web (hyperlinked web pages). Fifth, skipping Week 9-13 Security, Backups, and Copyright slides because they fall after Test 2, leaving easy final-exam points behind.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-003",
+        "FND-UB-ICT121-004",
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "pages 2-3, 5"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-64"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-MIST-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 misconceptions",
+        "traps in ict121 mcqs"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Four technical misconceptions trigger wrong answers across ICT121 quizzes. Misconception 1: 'RAM stores my saved essays permanently.' Reality: RAM is volatile primary memory cleared on shutdown; permanent files live on secondary storage (HDD/SSD/flash). Misconception 2: 'HTTP is hardware or an operating system.' Reality: HTTP (Hypertext Transfer Protocol) is a rule set governing web client-server communication. Misconception 3: 'Copying a file to another folder on the same hard drive is a safe backup.' Reality: true backups sit away from the original storage device so drive failure, theft, or corruption does not destroy both copies. Misconception 4: 'Mail Merge means manually editing names on ten copies of a letter.' Reality: Word merges one fixed Main Document with a structured Data Source automatically.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-007",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQ 64"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-MIST-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "word processing mistakes ict121",
+        "lab mistakes in ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "In ICT121 Word labs and assignments, weak habits immediately expose gaps. Weak execution uses repeated Spacebar taps to center headings, types recipient details manually instead of linking a Mail Merge data source, forgets to select text before clicking Bold or Font Size, and ignores wavy red (spelling) or blue (grammar) indicators. Strong execution uses `Ctrl+E` to center, `Ctrl+R` to right-align, `Ctrl+A` for uniform font formatting, Cut (`Ctrl+X`) when moving items rather than Copy (`Ctrl+C`), native Insert -> Table grids for aligned data, and true Mail Merge fields previewed before Finish & Merge. Practising clean ribbon commands also helps on theory MCQs that ask which shortcut or tab achieves a specific formatting effect.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 15-21"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-MIST-04",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "networking and security mistakes ict121",
+        "silly mistakes in ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "When students miss networking and communication questions in ICT121, the error almost always traces to mixing up hardware roles or address syntax. Check three quick fault lines: (1) NIC vs Modem vs Router—a NIC connects a computer to a local network, a modem modulates/demodulates digital and analog signals over telecom lines, and a router directs traffic between separate networks. (2) Email vs URL syntax—a valid email needs `username@domain` (trailing `@` or missing username fails), whereas a URL uses `protocol://domain`. (3) Intranet vs Internet—an intranet is private to one organization using web technologies, not open globally. Fix these three confusions and network MCQs stop feeling like coin flips.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 12, 16, 19"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQ 65"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "give me an ict121 practice question",
+        "quiz me on ict121",
+        "ict121 sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this original three-question ICT121 MCQ mini-drill without looking at your notes:\n1. Which of the following is an example of system software rather than application software?\nA) Microsoft Word  B) Google Chrome  C) Windows 11  D) Adobe Reader\n2. What does HTTP represent in web communication?\nA) A browser plugin  B) Rules governing communication between web clients and servers  C) A physical cable standard  D) An operating system utility\n3. Which email format is syntactically valid?\nA) `campus.example@`  B) `learner.example.edu`  C) `learner [at] example.edu` with a single `@` separator (`localpart` before `@`, domain after `@`)  D) `@learner.example.edu`\nCommit to all three letters first, then verify your reasoning: distinguish OS control software from user apps, protocols from hardware, and proper address structure.",
+      "exercise_prompt": "Answer Q1 (system software), Q2 (HTTP), and Q3 (valid email syntax) with a one-line justification for each.",
+      "exercise_solution": "1: C (Windows 11 is an operating system managing hardware; Word, Chrome, and Reader are application programs). 2: B (Hypertext Transfer Protocol defines communication rules between web clients/browsers and web servers). 3: C (Requires both a recipient identifier before `@` and a valid domain name after `@`).",
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 62-65"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "test me on ict121 word processing",
+        "ict121 word practice question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Test your MS Word and Mail Merge accuracy with this rapid three-part ICT121 scenario:\nA student committee must send individualized orientation invitations to 120 incoming science students using one shared letter body.\n1. Which MS Word feature automates this task, and what are its two required input files?\n2. Inside the letter, the heading must be centered and bolded using keyboard shortcuts—which two shortcuts do you press after selecting the heading?\n3. You notice a red wavy underline under one word and a blue wavy underline under a phrase—what does each color signal?\nWrite out your exact answers before peeking at the solution so you catch genuine recall gaps.",
+      "exercise_prompt": "Solve all three parts of the MS Word orientation-letter scenario (Mail Merge inputs, shortcuts for center + bold, red vs blue wavy lines).",
+      "exercise_solution": "1: Mail Merge, combining a Main Document (shared letter wording) and a Data Source (table/list of recipient fields like Name and Address). 2: `Ctrl+E` (center align) and `Ctrl+B` (bold). 3: Red wavy line indicates a possible spelling error; blue wavy line indicates a grammar or contextual word-usage error.",
+      "finding_ids": [
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "pages 15-16, 21"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 networks practice question",
+        "drill me on ict121 hardware and networks"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Check your ICT121 Hardware and Networks mastery with three quick diagnostic items:\n1. A laptop loses power suddenly while you are editing an unsaved report. Which component held the unsaved edits that just vanished—the CPU, RAM, or secondary SSD—and why?\n2. List all five components required in any data communication system.\n3. Match each device to its job: (i) Network Interface Card, (ii) Modem, (iii) Router -> connects separate networks / converts digital to analog signals and back / interfaces a host computer to a network.\nWork through each part systematically before checking the answer key; any hesitation here points directly to Units 1.2 and 1.4.",
+      "exercise_prompt": "Answer the power-loss memory question, name all 5 data communication components, and match NIC, Modem, and Router to their functions.",
+      "exercise_solution": "1: RAM (main memory), because RAM is volatile and loses its contents when electrical power is cut; secondary storage (SSD/HDD) retains saved files permanently. 2: Message, sender, receiver, transmission medium, protocol. 3: (i) NIC -> interfaces host computer to a network; (ii) Modem -> converts digital/analog signals; (iii) Router -> connects and routes packets between separate networks.",
+      "finding_ids": [
+        "FND-UB-ICT121-005",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2"
+        },
+        {
+          "source_hash": "c7ccadb379ba",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.4.2"
+        },
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 12, 19"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-PRAC-04",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "ict121 security and society question",
+        "another ict121 quiz question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Try this late-semester IT & Society and Administrative check—both areas surprise unprepared students:\n1. A student saves a copy of their final project inside a second folder on the same laptop hard drive and calls it a backup. Why does this fail the ICT121 backup standard?\n2. Installing one single-user commercial software license onto ten lab computers without permission violates which legal concept?\n3. A first-year student scored 76% in BGCSE Computer Studies and wants an ICT121 exemption in Week 4 after registration closed. Will the application succeed?\nAnswer all three concisely, paying attention to off-site storage, intellectual property law, and UB's strict registration-window rule.",
+      "exercise_prompt": "Evaluate the same-drive backup claim, identify the legal violation for unauthorized multi-PC copying, and rule on a Week 4 exemption request.",
+      "exercise_solution": "1: A true backup must be stored away from the original drive (external disk/cloud) so hardware failure, theft, or malware does not wipe both copies. 2: Software copyright / software piracy (license infringement). 3: No—although >=70% BGCSE Computer Studies meets the academic threshold, UB requires certified exemption applications to be submitted strictly during registration before it closes.",
+      "finding_ids": [
+        "FND-UB-ICT121-004",
+        "FND-UB-ICT121-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 3 — Exemption Deadline"
+        },
+        {
+          "source_hash": "765980a9b167",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.7 — Security & Legal Issues"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-TOP-HWSW-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "hardware_vs_software",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "difference between hardware and software ict121",
+        "hardware vs software ict121",
+        "compare system software and application software ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "hardware",
+          "software"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "In ICT121, **hardware** means the tangible, physical parts of a computer system—four core groups: the CPU (processor), main memory (RAM), input/output devices (keyboard, mouse, monitor, printer), and secondary storage (HDD, SSD, flash drive). **Software** means step-by-step electronic instructions (programs) stored in memory telling hardware what to do; neither works usefully without the other. ICT121 then divides software into two exam-critical branches: **System Software** (especially Operating Systems like Windows, Linux, or macOS, plus device drivers/utilities) manages bare hardware and creates a usable computing environment, whereas **Application Software** (MS Word, Excel, web browsers) helps users perform specific real-world tasks. On MCQs, never pick a search engine or browser as an operating system.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2"
+        },
+        {
+          "source_hash": "f20acbf1271e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-TOP-HWSW-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "hardware_vs_software",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "explain hardware and software ict121",
+        "what is system software ict121",
+        "what does an operating system do ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "hardware",
+          "software",
+          "operating system",
+          "system software",
+          "application software"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "A computer turns raw data into meaningful information by pairing physical **hardware** with logical **software**. Hardware supplies the body: input units capture data, the CPU runs arithmetic and logical operations, volatile RAM holds active programs and working data temporarily, secondary storage keeps files permanently after power-off, and output devices display results. Software supplies the instructions fetched and executed one by one. At the base sits **system software**, led by the Operating System (like Windows), which coordinates memory, files, peripherals, and user interfaces so you do not have to control bare circuits directly. Above it runs **application software**—Word, browsers, and email clients—built for everyday academic and workplace tasks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b7eab4884499",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.2"
+        },
+        {
+          "source_hash": "f20acbf1271e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "Unit 1.3"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-TOP-WWW-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "internet_vs_www",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "difference between internet and www ict121",
+        "internet vs world wide web ict121",
+        "compare internet and web ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "internet",
+          "www",
+          "world wide web"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "The **Internet** and the **World Wide Web (WWW)** are not synonyms—and ICT121 explicitly tests their difference. The **Internet** is the global network of interconnected computer networks (LANs, WANs, routers, fiber optics, satellite and wireless links) that moves packets worldwide using **TCP/IP** and unique **IP addresses**. The **World Wide Web** is only one multimedia application running on top of that Internet infrastructure (alongside other services such as email, chat, and file transfer). The Web consists of hyperlinked pages holding text, images, audio, and video, accessed through a **web browser** (application software) by typing a **URL** (protocol + domain name) and exchanging requests via **HTTP**. Remember: the Internet is the highway network; the Web is one service traveling on it.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 3, 16-21"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQ 64"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-TOP-WWW-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "internet_vs_www",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "explain internet and www ict121",
+        "what is http and url ict121",
+        "how does the internet work ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "internet",
+          "www",
+          "world wide web",
+          "http",
+          "url",
+          "tcp/ip",
+          "browser"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Trace what happens when you open a UB webpage to see how every ICT121 Internet concept connects. Step 1: Your computer connects through hardware—a Network Interface Card (NIC), modem (converting digital/analog signals), cabling or Wi-Fi, and routers—joining the **Internet**, a worldwide network of networks. Step 2: Every connected host holds an **IP address**, and **TCP/IP** splits and routes data packets across links. Step 3: You open a **web browser** (application software) and enter a **URL** containing a protocol (`https://`) and domain name (`www.ub.bw`). Step 4: **HTTP/HTTPS** (the web communication protocol) fetches hyperlinked pages belonging to the **World Wide Web**, the multimedia service riding atop the Internet.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-006",
+        "FND-UB-ICT121-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "73314b164f81",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2017",
+          "locator": "pages 12-21"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-TOP-MERGE-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "word_mail_merge",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "how do i do mail merge in word ict121",
+        "steps for word mail merge ict121",
+        "how to approach mail merge ict121"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "mail merge",
+          "word",
+          "main document",
+          "data source"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Execute MS Word Mail Merge in five clean lab steps without losing formatting. Step 1: Draft your **Main Document** (the standard letter, notice, or label text that stays identical for every recipient) and save it. Step 2: Prepare or select your **Data Source** (a Word table, Excel sheet, or recipient list where each row is one recipient and each column header is a field like `Title`, `Name`, `Address`). Step 3: Open the **Mailings** tab -> **Start Mail Merge** -> choose Letters -> **Select Recipients** to link your Data Source. Step 4: Place your cursor where variable details belong and click **Insert Merge Field** (keeping spaces between `«Title» «Name»`). Step 5: Click **Preview Results** to spot missing spaces, then click **Finish & Merge** -> **Edit Individual Documents** to produce the merged output file.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 2 — Mail Merge"
+        },
+        {
+          "source_hash": "1dec07157527",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2021/22",
+          "locator": "page 4 — Word Processing II"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT121-TOP-MERGE-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT121",
+      "topic_scope": "word_mail_merge",
+      "applicable_period": "Semester 1 (historical 2015-2024)",
+      "supported_phrases": [
+        "what is mail merge in ict121",
+        "explain word mail merge ict121",
+        "main document vs data source mail merge"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "mail merge",
+          "main document",
+          "data source",
+          "merge field",
+          "form letter"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "**Mail Merge** in Microsoft Word automatically generates personalized copies of a form letter, certificate, envelope, or mailing label for many recipients at once. It always combines two distinct pieces: (1) the **Main Document**, which stores the static wording, layout, and placeholders (**merge fields** like `«Surname»` or `«Program»`) shared across everyone; and (2) the **Data Source**, a structured table holding each recipient's variable details in rows and columns. When you finish the merge, Word pulls one row at a time from the Data Source and populates the placeholders inside a fresh output document. In ICT121 practicals and MCQs, always verify that the Data Source uses clean column headers and check spacing around merge fields with **Preview Results** before finalizing.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT121-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "49a2b2265e5f",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2017/18",
+          "locator": "page 2 — Mail Merge"
+        }
+      ],
+      "student_provenance_label": "UB ICT121 · Based on archived course outlines, lab guides & historical assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No full official 2024-2026 100-MCQ final exam paper or answer key is present in the corpus; exam topic emphasis is triangulated from 2015-2022 outlines, calendars, lecture modules, and partial archived MCQ sheets.",
+    "Current-semester Moodle test dates, exact CA/Exam ratio (30/70 vs 40/60), and faculty ASAS numeric group codes vary by year and must be verified on the student's live UB outline.",
+    "Exact current room location or online workflow for Computer Science HOD exemption submissions should be confirmed during UB registration week."
+  ]
+}

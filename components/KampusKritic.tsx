@@ -23,6 +23,8 @@ import {
   Search,
   ChevronRight,
   FileText,
+  ThumbsUp,
+  ThumbsDown,
 } from 'lucide-react';
 import { supabase,authHeaders } from '@/lib/supabase';
 import KriticExamIntake from '@/components/KriticExamIntake';
@@ -42,6 +44,11 @@ type KriticMessage = {
   content: string;
   images: string[];
   benchmark_used?: string;
+  routing_path?: string;
+  curated_response_id?: string;
+  curated_content_version?: string;
+  teaching_approach?: string;
+  feedback_rating?: 1 | -1;
   created_at: string;
 };
 
@@ -115,6 +122,7 @@ export default function KampusKritic({
   const [uploadingImage, setUploadingImage] = useState(false);
   const [sending, setSending] = useState(false);
   const [unlimitedOwnerId, setUnlimitedOwnerId] = useState<string | null>(null);
+  const pendingIdempotencyRef = useRef<{ fingerprint: string; key: string } | null>(null);
   useEffect(() => {
     if (!profile?.id || !profile.is_admin) return;
     let active = true;
@@ -179,6 +187,11 @@ export default function KampusKritic({
                 content: m.content,
                 images: m.images || [],
                 benchmark_used: m.benchmark_used,
+                routing_path: m.routing_path,
+                curated_response_id: m.curated_response_id,
+                curated_content_version: m.curated_content_version,
+                teaching_approach: m.teaching_approach,
+                feedback_rating: m.feedback_rating === 1 || m.feedback_rating === -1 ? m.feedback_rating : undefined,
                 created_at: m.created_at,
               })),
           }));
@@ -399,6 +412,13 @@ export default function KampusKritic({
         if (uploadError) throw new Error('Your attachment could not be uploaded privately. Please retry.');
         uploadedPaths.push(path);
       }
+      const fingerprint = `${currentSessionId || 'new'}:${messages.length}:${mode}:${textToSend}:${attachedNames.join(',')}`;
+      const idempotencyKey =
+        pendingIdempotencyRef.current?.fingerprint === fingerprint
+          ? pendingIdempotencyRef.current.key
+          : (crypto.randomUUID ? crypto.randomUUID() : `req-${Date.now()}-${Math.random().toString(36).slice(2, 10)}`);
+      pendingIdempotencyRef.current = { fingerprint, key: idempotencyKey };
+
       const res = await fetch('/api/kritic-audit', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json',...await authHeaders() },
@@ -413,19 +433,27 @@ export default function KampusKritic({
           })),
           sourcePostId,
           courseCode: profile?.course_code || '',
+          idempotencyKey,
+          chatId: currentSessionId && /^[0-9a-f-]{36}$/i.test(currentSessionId) ? currentSessionId : undefined,
         }),
       });
 
       const data = await res.json();
       if(!res.ok)throw new Error(data.error || "Kritic could not complete this request.");
       if (!data.reply?.trim()) throw new Error('Kritic returned an empty reply. Please retry.');
+      pendingIdempotencyRef.current = null;
+      const assistantUuid = crypto.randomUUID ? crypto.randomUUID() : `assistant-${Date.now()}`;
       const assistantMsg: KriticMessage = {
-        id: `assistant-${Date.now()}`,
+        id: assistantUuid,
         role: 'assistant',
         content:
           data.reply,
         images: [],
         benchmark_used: data.benchmark_used,
+        routing_path: data.routing_path,
+        curated_response_id: data.curated_response_id,
+        curated_content_version: data.curated_content_version,
+        teaching_approach: data.teaching_approach,
         created_at: new Date().toISOString(),
       };
 
@@ -466,13 +494,28 @@ export default function KampusKritic({
             content: userMsg.content,
             images: userMsg.images,
           });
-          await supabase.from('kritic_messages').insert({
+          const { error: richInsertErr } = await supabase.from('kritic_messages').insert({
+            id: /^[0-9a-f-]{36}$/i.test(assistantMsg.id) ? assistantMsg.id : undefined,
             chat_id: currentSessionId,
             user_id: profile.id,
             role: 'assistant',
             content: assistantMsg.content,
             benchmark_used: assistantMsg.benchmark_used,
+            routing_path: assistantMsg.routing_path ?? null,
+            curated_response_id: assistantMsg.curated_response_id ?? null,
+            curated_content_version: assistantMsg.curated_content_version ?? null,
+            teaching_approach: assistantMsg.teaching_approach ?? null,
+            request_idempotency_key: idempotencyKey,
           });
+          if (richInsertErr) {
+            await supabase.from('kritic_messages').insert({
+              chat_id: currentSessionId,
+              user_id: profile.id,
+              role: 'assistant',
+              content: assistantMsg.content,
+              benchmark_used: assistantMsg.benchmark_used,
+            });
+          }
         } catch {
           // Local storage updated
         }
@@ -740,10 +783,38 @@ export default function KampusKritic({
 
                 {isUser ? <p className="whitespace-pre-wrap">{m.content}</p> : <KriticAnswer text={m.content}/>}
               </div>
-              <span className="text-sage text-[10px] px-1">
-                {isUser ? displayUsername : 'Kampus Kritic'} ·{' '}
-                {timeAgo(m.created_at)}
-              </span>
+              <div className="flex items-center gap-2 px-1">
+                <span className="text-sage text-[10px]">
+                  {isUser ? displayUsername : 'Kampus Kritic'} ·{' '}
+                  {timeAgo(m.created_at)}
+                </span>
+                {!isUser && /^[0-9a-f-]{36}$/i.test(m.id) && (
+                  <div className="flex items-center gap-1 ml-1">
+                    <button
+                      type="button"
+                      aria-label="Helpful response"
+                      onClick={async () => {
+                        setMessages((prev) => prev.map((item) => item.id === m.id ? { ...item, feedback_rating: 1 } : item));
+                        try { await supabase.rpc('submit_kritic_message_feedback', { p_message_id: m.id, p_rating: 1 }); } catch {}
+                      }}
+                      className={`p-1 rounded hover:text-pine transition-colors ${m.feedback_rating === 1 ? 'text-pine' : 'text-sage/60'}`}
+                    >
+                      <ThumbsUp className="w-3 h-3" />
+                    </button>
+                    <button
+                      type="button"
+                      aria-label="Needs improvement"
+                      onClick={async () => {
+                        setMessages((prev) => prev.map((item) => item.id === m.id ? { ...item, feedback_rating: -1 } : item));
+                        try { await supabase.rpc('submit_kritic_message_feedback', { p_message_id: m.id, p_rating: -1 }); } catch {}
+                      }}
+                      className={`p-1 rounded hover:text-red-400 transition-colors ${m.feedback_rating === -1 ? 'text-red-400' : 'text-sage/60'}`}
+                    >
+                      <ThumbsDown className="w-3 h-3" />
+                    </button>
+                  </div>
+                )}
+              </div>
             </div>
           );
         })}

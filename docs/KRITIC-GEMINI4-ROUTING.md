@@ -14,7 +14,15 @@ The trial defaults off. Only an atomic final reservation, eligible input, availa
 
 ## Knowledge release
 
-The private pack repository contains original teaching activities. The server reads its compact JSON from the sensitive production setting KRITIC_ACADEMIC_PACKS. Ordinary previews run on test fixtures or general subject guidance. The public repository contains retrieval code and synthetic fixtures. Keep original documents, private submissions and identity-bearing manifests outside both repositories. Current institutional coverage is narrow. Historical UB outlines must never be presented as a current syllabus or official rubric.
+The private pack repository contains original teaching activities. The server reads its compact JSON from the sensitive production setting KRITIC_ACADEMIC_PACKS. Ordinary previews run on test fixtures or general subject guidance. The public repository contains retrieval code, synthetic fixtures, and the partitioned Precomputed Academic Intelligence Library (`data/kritic-intelligence/`), which stores only privacy-safe, original, evidence-grounded findings and curated response variants (zero raw Drive URLs, zero student submissions, zero copyrighted verbatim excerpts). Keep original documents, private submissions and identity-bearing manifests outside both repositories. Historical UB outlines must never be presented as a current syllabus or official rubric.
+
+## Precomputed Academic Intelligence (v1)
+
+Before reserving live AI quota or calling Gemini, `app/api/kritic-audit/route.ts` runs the zero-inference conservative resolver (`lib/kritic-intelligence-router.ts`) over the lazy-loaded partitioned library (`lib/kritic-intelligence-store.ts`):
+- **Path A (Direct Curated Intelligence):** Eligible, verified, non-expired variants answer clear academic intents immediately with zero Gemini calls, zero student/global AI quota deductions, separate anti-abuse rate limiting (`reserve_kritic_curated_interaction`), idempotent request replay, and per-user variant non-repetition.
+- **Path B (Curated Knowledge + Live Personalisation):** Nuanced questions, follow-ups, personal grades, numerical calculations, and challenges receive up to three compact validated research findings injected into Gemini 3.5 Flash-Lite alongside full conversation history.
+- **Path C (Substantial Live Reasoning):** Attachments, Exam Rescue, discussion sources, complex proofs, and eligible final-turn requests preserve existing Flash and conditional Hydrogen routing unchanged.
+- **Feature switch & rollback:** Controlled by `KRITIC_CURATED_MODE` (`off` | `allowlist` | `shadow` | `on`, defaulting to `allowlist` restricted to the verified owner/test allowlist) and `public.kritic_runtime_config`. Set `KRITIC_CURATED_MODE=off` or toggle `off` in `AdminDashboard` to restore pure live routing immediately without deleting research assets.
 
 ## Operations
 

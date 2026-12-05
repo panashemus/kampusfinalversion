@@ -1,9 +1,10 @@
 import {UUID} from './interconnect';
-import {KRITIC_MAX_FILES,KRITIC_MAX_TOTAL_BYTES,validateKriticPrompt, type KriticMode,type KriticFileKind} from './kritic-intake';
+import {KRITIC_MAX_FILES,validateKriticPrompt, type KriticMode,type KriticFileKind} from './kritic-intake';
 export type KriticInput = {
   promptText:string; images:string[]; filePaths:string[]; fileKinds:KriticFileKind[];
   mode:KriticMode; examDate?:string; examTopic?:string;
   history:{role:'user'|'assistant';content:string}[];sourcePostId?:string;
+  idempotencyKey?:string; chatId?:string;
 };
 export function validateKriticInput(raw:unknown):KriticInput {
   if(!raw || typeof raw!=='object' || Array.isArray(raw))throw new Error('Invalid request.');
@@ -31,7 +32,17 @@ export function validateKriticInput(raw:unknown):KriticInput {
     return {role:m.role as 'user'|'assistant',content:m.content.slice(0,index < turns.length-12 ? 400 : 3200)};
   });
   if(b.sourcePostId!==undefined&&(typeof b.sourcePostId!=='string'||!UUID.test(b.sourcePostId)))throw new Error('Invalid discussion reference.');
+  let idempotencyKey:string|undefined;
+  if(b.idempotencyKey!==undefined && b.idempotencyKey!==''){
+    if(typeof b.idempotencyKey!=='string'||!/^[a-zA-Z0-9_-]{8,64}$/.test(b.idempotencyKey))throw new Error('Invalid request idempotency key.');
+    idempotencyKey=b.idempotencyKey;
+  }
+  let chatId:string|undefined;
+  if(b.chatId!==undefined && b.chatId!==null && b.chatId!==''){
+    if(typeof b.chatId!=='string'||!UUID.test(b.chatId))throw new Error('Invalid conversation reference.');
+    chatId=b.chatId;
+  }
   const promptError=validateKriticPrompt(b.promptText,images.length+filePaths.length>0||!!b.sourcePostId,!!examTopic.trim() || history.some(m=>m.role==="assistant"), history.some(m=>m.role==="assistant"));
   if(promptError)throw new Error(promptError);
-  return {promptText:b.promptText.trim(),images,filePaths,fileKinds:kinds as KriticFileKind[],mode,examTopic:examTopic.trim(),examDate,history,sourcePostId:b.sourcePostId as string|undefined};
+  return {promptText:b.promptText.trim(),images,filePaths,fileKinds:kinds as KriticFileKind[],mode,examTopic:examTopic.trim(),examDate,history,sourcePostId:b.sourcePostId as string|undefined,idempotencyKey,chatId};
 }

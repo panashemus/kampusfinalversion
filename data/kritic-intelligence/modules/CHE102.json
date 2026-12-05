@@ -1,0 +1,3461 @@
+{
+  "module_code": "CHE102",
+  "module_title": "General Chemistry II",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "BSc",
+  "discipline": "Chemistry",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "CHE102",
+    "CHEM102",
+    "CHE 102",
+    "CHEM 102",
+    "GENERAL CHEMISTRY II"
+  ],
+  "topic_keywords": {
+    "ice_tables_equilibrium": [
+      "ice table",
+      "equilibrium constant",
+      "kc",
+      "kp",
+      "reaction quotient",
+      "square root",
+      "quadratic",
+      "heterogeneous equilibrium",
+      "equilibrium concentration"
+    ],
+    "le_chatelier": [
+      "le chatelier",
+      "equilibrium shift",
+      "shift equilibrium",
+      "pressure change",
+      "catalyst equilibrium",
+      "endothermic temperature",
+      "exothermic temperature",
+      "disturbance"
+    ],
+    "molarity_vs_molality": [
+      "molarity",
+      "molality",
+      "mole fraction",
+      "temperature dependence",
+      "colligative",
+      "concentration units",
+      "vapor pressure",
+      "osmotic pressure"
+    ],
+    "hess_law_thermochemistry": [
+      "hess",
+      "hess law",
+      "enthalpy of formation",
+      "calorimetry",
+      "thermochemistry",
+      "combustion enthalpy",
+      "heating curve",
+      "bomb calorimeter",
+      "endothermic",
+      "exothermic"
+    ],
+    "chemical_kinetics_half_life": [
+      "kinetics",
+      "half life",
+      "half-life",
+      "first order",
+      "rate law",
+      "rate constant",
+      "arrhenius",
+      "activation energy",
+      "catalyst",
+      "integrated rate"
+    ],
+    "organic_isomerism": [
+      "isomer",
+      "isomerism",
+      "structural isomer",
+      "geometric isomer",
+      "cis trans",
+      "hybridization",
+      "functional group",
+      "alkane",
+      "alkene",
+      "alkyne",
+      "catenation",
+      "unsaturation",
+      "monochlorination"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-CHE102-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "academic_period": "2019-2022",
+      "finding_type": "course_structure",
+      "research_question": "How are lectures, units, and overall assessment weights structured in UB CHE 102?",
+      "conclusion": "The official 2019-2020 UB CHE 102 outline (4 credits, Semester 2 core, prerequisite CHE 101) weights Continuous Assessment at 50% and the Final Examination at 50%, organizing 40 lectures into five core units—Introduction to Organic Chemistry (12L), Thermochemistry (7L), Chemical Kinetics (7L), Chemical Equilibrium (7L), and Acid-Base Equilibria (7L)—plus Properties of Solutions and Colligative Properties listed in the Course Synopsis and tested in historical Test 2 papers.",
+      "supporting_evidence": "Source ea61b7e87653 explicitly specifies 50% CA / 50% Final, lists CHE 101 prerequisite topics before each unit (covalent/VSEPR for Organic, dimensional analysis/Lewis structures for Thermochemistry, R in J/(K.mol) and logarithms for Kinetics, quadratics for Equilibrium, strong acids/bases and ICE for Acid-Base), and includes Properties of Solutions (solubility, colligative properties) in the synopsis and learning outcomes, matching historical Test 2 questions on Raoult's law, osmosis, and molality (ca7b9c8f934f, 54360703b121, e9f2e45a7da0).",
+      "counterevidence": "Properties of Solutions / Colligative Properties appears in the Course Synopsis and 2007-2018 Test 2 papers, yet has no standalone lecture-count line in the numbered 1-5 unit breakdown of the 2019-2020 outline.",
+      "uncertainties": "Whether Colligative Properties is currently folded into Thermochemistry/Equilibrium or tested separately varies slightly across cohorts; students should verify the active semester's Moodle schedule.",
+      "alternative_interpretations": "Organic Chemistry carries 30% of formal lecture time (12 of 40 lectures), making early Semester 2 mastery critical before quantitative physical-chemistry units accelerate.",
+      "proposed_student_explanation": "Historically at UB, CHE 102 splits 50% Continuous Assessment and 50% Final Exam across five core units—Organic Chemistry (12 lectures), Thermochemistry (7), Kinetics (7), Chemical Equilibrium (7), and Acid-Base Equilibria (7)—alongside Solutions/Colligative Properties in several archived Test 2 papers.",
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, Assessment, Synopsis, & Units 1-5"
+        },
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Page 1, Test 2 title (Thermochemistry, Solutions & Kinetics)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "academic_period": "2006-2022",
+      "finding_type": "assessment_insight",
+      "research_question": "What exam structure, timing, and provided constants recur across historical UB CHE 102 tests and final exams?",
+      "conclusion": "Historical UB CHE 102 exams and major tests consistently allocate 60% to Section A (20 multiple-choice questions at 3 marks each) and 40% to Section B (3-4 structured calculation/written questions), written directly on the question paper over 2 hours (3 hours in older 2006 finals), with a standard constant block printed on the front page.",
+      "supporting_evidence": "May 2022 Final Exam (c1048ed997bf) runs 2 hours with 20 MCQs (60 marks) + 4 Section B questions (10+8+10+12 = 40 marks: Organic, Thermochemistry, Kinetics, Equilibrium/Acid-Base). Test 2 in 2018 (e9f2e45a7da0) and April 2022 (d5af39f2df21) similarly run 2 hours with 20 MCQs (60) + 3 Section B questions (40). Test 3 May 2022 (01e2eea26c5f) runs 1 hour (36 marks). Front pages consistently provide $c_{\\text{H}_2\\text{O}} = 4.184\\text{ J/(}^\\circ\\text{C}\\cdot\\text{g)}$, $1\\text{ atm} = 760\\text{ Torr}$, $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$, $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1} = 0.08206\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$, and $1\\text{ L}\\cdot\\text{atm} = 101.33\\text{ J}$.",
+      "counterevidence": "The 2021 pandemic-era Test 2 (7f6ae9a7a895) was delivered online via Moodle over 1 hour (40 marks), and May 2006 Final allowed 3 hours rather than 2 hours.",
+      "uncertainties": "Exact test count per semester (2 vs. 3 tests) and whether final duration remains 2 hours should be checked in the active semester notice.",
+      "alternative_interpretations": "Because every single MCQ carries 3 marks (3% of the entire paper), rushing Section A to reach Section B is statistically costly—accuracy on those 20 MCQs drives the majority of the grade.",
+      "proposed_student_explanation": "Past UB CHE 102 finals and major tests run 2 hours with a 60/40 split: 20 MCQs at 3 marks each (60%) plus 3–4 structured Section B problems (40%), with $R$ ($8.314$ and $0.08206$), $c_{\\text{H}_2\\text{O}} = 4.184$, and $1\\text{ L}\\cdot\\text{atm} = 101.33\\text{ J}$ printed on the cover sheet.",
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Pages 1 & 7-9, May 2022 Final Exam"
+        },
+        {
+          "source_hash": "d5af39f2df21",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 1, Test 2 April 2022 cover"
+        },
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Page 1, Test 2 2018 cover"
+        },
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 1, Test 3 May 2022 cover"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "le_chatelier",
+      "academic_period": "2011-2022",
+      "finding_type": "marking_mistake",
+      "research_question": "How are Le Chatelier's Principle equilibrium-shift answers scored in historical UB CHE 102 marking schemes?",
+      "conclusion": "Historical UB CHE 102 marking guidance explicitly splits each 3-mark Le Chatelier item into 1 mark for the correct verdict ('effective / not effective' or shift direction) and 2 marks for the mechanistic justification (moles of gas comparison, catalyst irrelevance to position, endothermic/exothermic $K_c(T)$ dependence, or product removal).",
+      "supporting_evidence": "In the 2011 Test 2 Marking Scheme (ca7b9c8f934f, Section B Q4), four equilibrium disturbances carry '[3 marks each: 1 for the correct choice of Effective or not effective, 2 for the correct reason]': (i) pressure/volume change ineffective when reactant and product gas moles are equal; (ii) catalyst ineffective because it does not alter equilibrium position; (iii) heating effective because $K_c$ increases with $T$ for endothermic reactions; (iv) removing product NO effective because equilibrium shifts right. The 2019-2020 outline (ea61b7e87653, 4.2) also stresses using $Q$ vs. $K$ and temperature dependence of $K_c$.",
+      "counterevidence": "Students who guess the direction right without writing the quantitative mole-count or $K_c(T)$ reason cap out at 1/3 (33%) on that question.",
+      "uncertainties": "While exact point allocations can shift slightly across papers, the verdict + mechanistic-reason structure is standard across UB equilibrium marking.",
+      "alternative_interpretations": "Framing every disturbance around $Q$ vs. $K_c$—noting that ONLY temperature changes $K_c$ itself—prevents the most common MCQ errors (such as claiming catalysts or concentration changes alter $K_c$, tested in ca7b9c8f934f MCQ 20).",
+      "proposed_student_explanation": "In UB CHE 102 Le Chatelier questions, state BOTH the verdict (1 mark) and the exact chemical mechanism (2 marks): compare gaseous moles for pressure/volume, note catalysts change speed without shifting position or $K_c$, link temperature shifts to $\\Delta H$ changing $K_c$, and state concentration/removal shifts via $Q$ vs. $K_c$.",
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q4 (1+2 mark rubric) & MCQ 20"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Section 4.2 Response of equilibrium to change"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "ice_tables_equilibrium",
+      "academic_period": "2007-2022",
+      "finding_type": "worked_example",
+      "research_question": "How are ICE tables, heterogeneous $K_c$ expressions, and $K_p$ conversions tested and simplified in UB CHE 102?",
+      "conclusion": "UB CHE 102 awards dedicated rubric marks for setting up the Initial-Change-Equilibrium (ICE) table, rewards spotting the perfect-square root trick ($\\frac{(2x)^2}{(C_0 - x)^2} = K_c$) to bypass messy quadratics, excludes pure solids and liquids from $K_c$/$K_p$, and tests $K_p = K_c(RT)^{\\Delta n_g}$ with $R = 0.08206$ and Kelvin temperature.",
+      "supporting_evidence": "In the 2011 Test 2 Key (ca7b9c8f934f, Section B Q2), building the ICE table for $\\text{Br}_2(g) + \\text{Cl}_2(g) \\rightleftharpoons 2\\text{BrCl}(g)$ earns 3 marks immediately, and taking the square root of both sides solves $\\frac{(2x)^2}{(0.25-x)^2} = 7.01$ linearly ($x = 0.1423$). Test 3 May 2022 (01e2eea26c5f, Q1-Q4) tests writing $K_c$ with fractional coefficients, omitting $\\text{CuO}(s)$ and $\\text{Cu}(s)$ in heterogeneous equilibrium, converting $K_c \\to K_p$, and finding $K_p$ from total and partial pressures (also tested in 7f6ae9a7a895 Q1 and 54360703b121).",
+      "counterevidence": "The 2011 marking key (ca7b9c8f934f, Q2) contains a minor line typo writing '0.25 - 0.18 = 0.11 M' instead of '0.25 - 0.142 = 0.108 ≈ 0.11 M' right after correctly finding x = 0.1423; students should verify arithmetic cleanly.",
+      "uncertainties": "When initial concentrations of reactants are unequal, the expression is not a perfect square and students must use either the quadratic formula or the small-$x$ approximation (when $K_c$ is very small, verified by the 5% rule) as listed in the 2019-2020 outline (ea61b7e87653).",
+      "alternative_interpretations": "Checking whether both numerator and denominator are exact squares BEFORE expanding brackets saves 5+ minutes of error-prone quadratic algebra in a 2-hour paper.",
+      "proposed_student_explanation": "Write out your I-C-E rows cleanly (they earn standalone marks in past UB rubrics), omit pure solids/liquids from $K_c$, check whether both sides of $K_c$ are perfect squares so you can take square roots directly instead of expanding a quadratic, and use $R = 0.08206$ with $T$ in Kelvin for $K_p = K_c(RT)^{\\Delta n_g}$.",
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2 ICE table & square-root method"
+        },
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Pages 2-3, Q1-Q4 Kc/Kp & solids exclusion"
+        },
+        {
+          "source_hash": "7f6ae9a7a895",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2021",
+          "locator": "Page 1, Q1 Kp from Kc"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "chemical_kinetics_half_life",
+      "academic_period": "2008-2022",
+      "finding_type": "misconception",
+      "research_question": "What first-order kinetics, half-life, and rate-law unit traps recur in UB CHE 102 tests?",
+      "conclusion": "UB CHE 102 repeatedly tests that first-order half-life ($t_{1/2} = \\frac{\\ln 2}{k}$) is strictly independent of initial concentration $[A]_0$, that '% decayed' must be converted to '% remaining' ($100\\% - \\%\\text{ decayed}$) before applying $\\ln([A]_0/[A]_t) = kt$, and that units of $k$ diagnose overall reaction order ($\\text{M}^{1-n}\\text{s}^{-1}$).",
+      "supporting_evidence": "Test 1 2014 (5f1aa182ce31) tests first-order half-life independence of $[A]_0$, zero-order constant-rate graphs (also in 93df2c38cf5a), and computing $k$ from rate laws. Test 2 2011 Key (ca7b9c8f934f, Section B Q3) awards 2 marks for $t_{1/2} = \\ln 2 / k$, 1 standalone mark for converting '90% decays' into '10% remains', and 3 marks for $t = \\frac{1}{k}\\ln(100/10)$, plus MCQ 6/13 on $k$ units ($\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{s}^{-1}$ for 2nd order, echoed in 4235881a5fb9).",
+      "counterevidence": "Unlike first-order reactions, zero-order ($t_{1/2} = [A]_0/(2k)$) and second-order ($t_{1/2} = 1/(k[A]_0)$) half-lives DO depend on $[A]_0$—students must confirm order before claiming independence.",
+      "uncertainties": "None—integrated rate laws and half-life dependencies are fixed analytical identities.",
+      "alternative_interpretations": "Plugging '90' directly into $[A]_t$ when a question says '90% has reacted/decayed' yields the time for 10% decay instead of 90% decay—a huge factor-of-22 error.",
+      "proposed_student_explanation": "For any first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k}$ never changes with $[A]_0$; when asked how long it takes for $X\\%$ to decay, ALWAYS plug the **remaining** fraction $(100 - X)\\%$ into $\\ln\\!\\left(\\frac{[A]_0}{[A]_t}\\right) = kt$, and verify overall order from the units of $k$ ($\\text{M}^{1-n}\\text{s}^{-1}$).",
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q3 & MCQs 6, 13"
+        },
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "Test 1 half-life, rate constant & zero-order MCQs"
+        },
+        {
+          "source_hash": "4235881a5fb9",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2008",
+          "locator": "Units of k for 2nd order & 1st order half-life"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "chemical_kinetics_half_life",
+      "academic_period": "2011-2022",
+      "finding_type": "misconception",
+      "research_question": "How are catalysis and the Arrhenius equation tested across UB CHE 102 kinetics assessments?",
+      "conclusion": "UB CHE 102 consistently tests that a catalyst provides an alternate pathway with a lower activation energy ($E_a$) without changing reaction enthalpy ($\\Delta H$) or equilibrium constant ($K_c$), and tests extracting $E_a$ and frequency factor $A$ from linear Arrhenius plots ($\\ln k = -\\frac{E_a}{R}\\frac{1}{T} + \\ln A$) using $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$.",
+      "supporting_evidence": "Test 1 2014 (5f1aa182ce31, Q17) specifically tests 'The catalysed reaction has lower activation energy but the same $\\Delta H$ as the uncatalysed one.' Test 2 2011 (ca7b9c8f934f, Q4(ii) & MCQ 20) verifies that catalysts do not alter equilibrium position or $K_c$. May 2022 Final Exam Section B Q3 (c1048ed997bf, 10 marks) gives the slope ($-1.10 \\times 10^4\\text{ K}$) and y-intercept ($33.5$) of a $\\ln k$ vs. $1/T$ plot to calculate $E_a$ (3 marks), $A = e^{33.5}$ (1 mark), and $k$. The 2019-2020 outline (ea61b7e87653) explicitly warns students to revise '$R$ in units of $\\text{J/K}\\cdot\\text{mol}$' and logarithms before Kinetics.",
+      "counterevidence": "Using $R = 0.08206$ instead of $8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$ or forgetting to convert $E_a$ from $\\text{kJ/mol}$ to $\\text{J/mol}$ breaks every Arrhenius calculation.",
+      "uncertainties": "None—both the catalysis invariant ($E_a$ drops, $\\Delta H$ and $K_c$ stay fixed) and the Arrhenius $R = 8.314$ rule are core UB standards.",
+      "alternative_interpretations": "Because a catalyst lowers both forward and reverse activation barriers by the exact same amount, both forward and reverse rate constants increase equally, leaving $K_c = k_f/k_r$ untouched.",
+      "proposed_student_explanation": "A catalyst lowers activation energy ($E_a$) equally for forward and reverse steps—speeding up arrival at equilibrium while leaving $\\Delta H$ and $K_c$ completely unchanged; for Arrhenius plots ($\\ln k$ vs. $1/T$), always extract $E_a = -(\\text{slope})\\times R$ with $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$ and $A = e^{\\text{intercept}}$.",
+      "source_refs": [
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "MCQ 17 catalysis vs delta H"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 9, Section B Q3 Arrhenius plot"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Unit 3 R-value & logs reminder"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "molarity_vs_molality",
+      "academic_period": "2007-2020",
+      "finding_type": "concept_relationship",
+      "research_question": "Why does UB CHE 102 emphasize molarity vs. molality temperature dependence alongside colligative properties?",
+      "conclusion": "Molarity ($M = n_{\\text{solute}} / V_{\\text{solution, L}}$) changes with temperature because liquid volume expands or contracts, whereas molality ($m = n_{\\text{solute}} / m_{\\text{solvent, kg}}$) and mole fraction ($\\chi$) depend purely on mass/moles and remain temperature-invariant—making them essential for colligative boiling/freezing calculations.",
+      "supporting_evidence": "Test 2 2011 Marking Scheme (ca7b9c8f934f, MCQs 7-11) explicitly tests: MCQ 8 ('Molality and mole fraction of NaCl do not change with temperature, but molarity changes'), MCQ 7 (higher concentration yields lower vapor pressure and higher osmotic pressure), and MCQ 9 (Raoult's law depends on mole fraction of solvent). Test 2 2007 (54360703b121) tests Raoult's law vapor pressure lowering, freezing-point depression, and cell osmosis in seawater; the 2019-2020 outline (ea61b7e87653) includes interconverting concentration units and molar mass from colligative properties in Intended Learning Outcomes.",
+      "counterevidence": "Students frequently divide by total *solution* mass instead of *solvent* mass in kg when calculating molality, or confuse $\\chi_{\\text{solvent}}$ (for $P_{\\text{soln}} = \\chi_{\\text{solvent}} P^\\circ$) with $\\chi_{\\text{solute}}$ (for $\\Delta P = \\chi_{\\text{solute}} P^\\circ$).",
+      "uncertainties": "While colligative properties appeared prominently in 2007-2018 UB tests, the 2022 Test 2/3 archive focused mainly on Thermochemistry, Kinetics, and Equilibrium.",
+      "alternative_interpretations": "Density ($d = m_{\\text{soln}} / V_{\\text{soln}}$) is always the exact bridge needed to convert between molarity (volume-based) and molality or mass percent (mass-based).",
+      "proposed_student_explanation": "Molarity ($\\text{mol solute / L solution}$) varies with temperature because volume expands on heating; molality ($\\text{mol solute / kg solvent}$) and mole fraction depend strictly on mass and moles, so they stay constant across temperature changes—which is why boiling-point elevation and freezing-point depression use molality.",
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, MCQs 7-11"
+        },
+        {
+          "source_hash": "54360703b121",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2007",
+          "locator": "Q7-Q9 Raoult's law & osmosis"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 1, Intended Learning Outcomes & Synopsis"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-008",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "hess_law_thermochemistry",
+      "academic_period": "2007-2022",
+      "finding_type": "misconception",
+      "research_question": "What exact criteria define a standard enthalpy of formation ($\\Delta H^\\circ_f$) equation in UB CHE 102?",
+      "conclusion": "A reaction's $\\Delta H^\\circ_{\\text{rxn}}$ equals the standard enthalpy of formation ($\\Delta H^\\circ_f$) of the product ONLY when exactly **1 mole** of that substance is formed from its constituent **elements** in their **most stable standard reference states** (e.g., $\\text{C}(s,\\text{ graphite})$, $\\text{H}_2(g)$, $\\text{O}_2(g)$), where $\\Delta H^\\circ_f = 0$ for any standard-state element.",
+      "supporting_evidence": "This exact MCQ recurs across at least four UB CHE 102 papers: 2007 Test 2 (54360703b121: $2\\text{C}(s,\\text{ graphite}) + 2\\text{H}_2(g) \\to \\text{C}_2\\text{H}_4(g)$), 2008 Test 2 (4235881a5fb9: $\\text{C}(s,\\text{ graphite}) + \\text{O}_2(g) \\to \\text{CO}_2(g)$, rejecting $2\\text{C} + \\text{O}_2 \\to 2\\text{CO}$), 2014 Test 1 (5f1aa182ce31, Q9 & NH3 formation requiring division by 2 from $2\\text{NH}_3$), and 2018 Test 2 (e9f2e45a7da0, Q2: $\\text{C}(s,\\text{ graphite}) + \\text{H}_2(g) + \\text{O}_2(g) \\to \\text{HCOOH}(l)$, rejecting atomic $\\text{H}(g)/\\text{O}(g)$, gaseous $\\text{C}(g)$, or compound $\\text{CO}_2$). Test 2 2021 (7f6ae9a7a895, Q2B) directly verifies $\\Delta H^\\circ_f(\\text{O}_2(g)) = 0$.",
+      "counterevidence": "Fractional coefficients on the reactant side (like $\\frac{1}{2}\\text{O}_2(g)$) are completely valid and often required so that the product coefficient stays strictly 1.",
+      "uncertainties": "None—the 1-mole product and standard-element-state rule is an IUPAC and UB core definition.",
+      "alternative_interpretations": "Four quick elimination checks crack this MCQ every time: (1) product coefficient = 1? (2) only elements on the left? (3) standard physical states (graphite, diatomic gases)? (4) balanced?",
+      "proposed_student_explanation": "For $\\Delta H^\\circ_{\\text{rxn}}$ to equal $\\Delta H^\\circ_f$, three strict conditions must ALL hold: (1) exactly **1 mole** of one product on the right, (2) **only free elements** on the left (no compounds like $\\text{CO}_2$), and (3) every element in its **standard reference state** (e.g., $\\text{C}(s,\\text{ graphite})$, $\\text{H}_2(g)$, $\\text{O}_2(g)$, never monatomic $\\text{H}(g)$ or $\\text{C}(g)$).",
+      "source_refs": [
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Page 1, Section A Q2 HCOOH formation"
+        },
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "MCQs 2 & 9 standard formation"
+        },
+        {
+          "source_hash": "4235881a5fb9",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2008",
+          "locator": "2CO trap vs 1CO2"
+        },
+        {
+          "source_hash": "7f6ae9a7a895",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2021",
+          "locator": "Page 1, Q2B O2 formation = 0"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-009",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "hess_law_thermochemistry",
+      "academic_period": "2011-2022",
+      "finding_type": "worked_example",
+      "research_question": "Where do students win or lose Section B marks in UB CHE 102 Hess's Law, calorimetry, and PV-work calculations?",
+      "conclusion": "UB Section B thermochemistry keys award 2-3 marks per scaled/reversed Hess's Law equation, award explicit marks for the calorimetry sign flip ($q_{\\text{rxn}} = -q_{\\text{cal}}$) and molar division, and expose J-vs-kJ mixing traps on heating curves and $1\\text{ L}\\cdot\\text{atm} = 101.33\\text{ J}$ omissions on $PV$-work problems.",
+      "supporting_evidence": "Test 2 2018 Key (e9f2e45a7da0, Section B Q1, 17 marks) breaks bomb calorimetry into 4 marks ($q_{\\text{cal}} = C_{\\text{cal}}\\Delta T$, $q_{\\text{rxn}} = -q_{\\text{cal}}$, moles, and $\\text{kJ/mol}$) and Hess's Law into 8 marks (3+2+2 per manipulated equation + 1 for sum). Test 2 2011 Key (ca7b9c8f934f, Section B Q1) sums liquid heating ($\\text{J} \\to \\text{kJ}$), vaporization ($n\\Delta H_{\\text{vap}}$ in $\\text{kJ}$), and steam heating. Test 2 2021 (7f6ae9a7a895, Q4) shows a student losing full marks by computing $w = -P\\Delta V = -589.04\\text{ L}\\cdot\\text{atm}$ and labeling it $\\text{J}$ instead of multiplying by $101.33\\text{ J/(L}\\cdot\\text{atm)}$ to get $-59{,}688\\text{ J}$. May 2022 Final (c1048ed997bf, Q2) similarly tests combustion thermochemical equations and Hess's Law.",
+      "counterevidence": "Tutorial 6 (93a07c56b67a, Q1) contains a stoichiometric-scaling slip where $2\\text{C}_2\\text{H}_2$ combustion is written with $\\Delta H = -1299.4\\text{ kJ/mol}$ instead of $-2598.8\\text{ kJ}$ for 2 mol; accurately, $\\Delta H$ MUST scale by the equation coefficient (verified by e9f2e45a7da0 Q3 where $2\\text{C}_2\\text{H}_2$ corresponds to $2599.0\\text{ kJ}$, i.e., $1299.5\\text{ kJ/mol}$).",
+      "uncertainties": "Always check whether a coffee-cup calorimetry problem asks for heat absorbed by the solution ($+$) vs. enthalpy change of the reaction ($-$ when solution warms; $+$ when solution cools, d5af39f2df21 Q2).",
+      "alternative_interpretations": "Writing explicit sign and unit tags on every Hess or calorimetry step eliminates 80% of thermochemistry errors.",
+      "proposed_student_explanation": "In Hess's Law, flipping an equation flips $\\Delta H$'s sign and scaling coefficients scales $\\Delta H$ identically; in calorimetry, remember $q_{\\text{rxn}} = -q_{\\text{cal/soln}}$ (warming solution means exothermic, $\\Delta H < 0$); on heating curves convert $mc\\Delta T$ from $\\text{J}$ to $\\text{kJ}$ before adding $n\\Delta H_{\\text{phase}}$; and convert $w = -P\\Delta V$ from $\\text{L}\\cdot\\text{atm}$ to $\\text{J}$ using $101.33\\text{ J/(L}\\cdot\\text{atm)}$.",
+      "source_refs": [
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section B Q1 calorimetry & Hess's law rubric"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q1 heating curve"
+        },
+        {
+          "source_hash": "7f6ae9a7a895",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2021",
+          "locator": "Page 2, Q4 PV-work unit conversion"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 8, Section B Q2"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-010",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "organic_isomerism",
+      "academic_period": "2006-2022",
+      "finding_type": "course_structure",
+      "research_question": "Which Organic Chemistry fundamentals dominate UB CHE 102 Test 1 and Final Exam Section A/B?",
+      "conclusion": "As the largest unit in UB CHE 102 (12 lectures), Introduction to Organic Chemistry consistently opens final exams and Test 1 with carbon hybridization ($sp^3/sp^2/sp$) and bond angles ($109.5^\\circ/120^\\circ/180^\\circ$), $\\sigma$/$\\pi$ bond counting, functional-group recognition, IUPAC nomenclature of branched/cyclic hydrocarbons, and degree of unsaturation (DBE).",
+      "supporting_evidence": "Course Outline (ea61b7e87653) dedicates 12 lectures to Organic Chemistry (catenation, hybridization, alkanes, alkenes, alkynes, functional groups). May 2006 Final (de61e796ec16, Q1-Q8), Test 1 (023b0cd0bc7c, Q1-Q10), May 2022 Final (c1048ed997bf, Q1-Q5 & Section B Q1 [10 marks]), and Tutorial 1 (492baa45b1b4) repeatedly test counting $sp^3/sp^2/sp$ carbons, naming cycloalkenes/cycloalkanes, distinguishing aldehyde ($\\text{R-CHO}$), ketone ($\\text{R-CO-R}'$), ester ($\\text{R-COOR}'$), and carboxylic acid ($\\text{R-COOH}$), classifying $1^\\circ/2^\\circ/3^\\circ/4^\\circ$ carbons, and applying $\\text{DBE} = C - \\frac{H}{2} + 1$.",
+      "counterevidence": "Students who memorize alkane prefixes without practicing bond-line skeletal structures miscount implicit hydrogens and carbon hybridizations on exam diagrams.",
+      "uncertainties": "Organic questions frequently use drawn skeletal/ChemDraw structures whose exact bond connectivity must be read carefully (including implicit H atoms to satisfy carbon's valency of 4).",
+      "alternative_interpretations": "Counting domains around each carbon instantly gives hybridization: 4 single bonds $\\to sp^3$ ($109.5^\\circ$), 1 double + 2 single $\\to sp^2$ ($120^\\circ$), 1 triple + 1 single (or two double) $\\to sp$ ($180^\\circ$).",
+      "proposed_student_explanation": "Because Organic Chemistry carries 12 lectures in UB CHE 102, drill five visual skills early: carbon hybridization ($sp^3/sp^2/sp$) from bond multiplicity, functional-group templates (especially aldehyde vs. ketone vs. ester vs. acid), IUPAC longest-chain/lowest-locant numbering, $1^\\circ/2^\\circ/3^\\circ/4^\\circ$ carbons, and degree of unsaturation ($\\text{DBE} = C - H/2 + 1$).",
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 1, Unit 1 (12 lectures)"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Pages 2 & 7, Q1-Q5 & Section B Q1"
+        },
+        {
+          "source_hash": "de61e796ec16",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2006",
+          "locator": "Pages 1-2, Q1-Q8"
+        },
+        {
+          "source_hash": "023b0cd0bc7c",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-4, Q1-Q10"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-011",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "organic_isomerism",
+      "academic_period": "2006-2022",
+      "finding_type": "concept_relationship",
+      "research_question": "How are structural isomerism, cis/trans geometric isomerism, and hydrocarbon reactions assessed in UB CHE 102?",
+      "conclusion": "UB CHE 102 tests systematic enumeration of structural isomers (chain, positional, cycloalkane), the exact structural criterion for *cis/trans* geometric isomerism (restricted rotation + two different groups on EACH doubly bonded or ring carbon), free-radical halogenation steps (alkyl halide in propagation, coupled alkane dimer like butane in termination, plus unique monochlorination counts), and Markovnikov/bromine additions to alkenes and alkynes.",
+      "supporting_evidence": "May 2022 Final (c1048ed997bf, Q1-Q5) tests formula feasibility ($\\text{C}_5\\text{H}_8$), structural isomers of hexane, termination dimer (butane from ethane chlorination), and counting unique monochlorination products. May 2006 Final (de61e796ec16, Q3-Q7) tests chlorination propagation vs. termination, $2\\text{ mol HBr}$ addition to propyne ($\\to 2,2$-dibromopropane via Markovnikov), geometric isomerism recognition, alkyne hydration ($\\text{H}_2\\text{O}/\\text{H}_2\\text{SO}_4/\\text{Hg}^{2+} \\to$ ketone via enol tautomerism), and $\\text{Br}_2/\\text{CCl}_4$ decolorization of 2-butene ($\\to 2,3$-dibromobutane). Test 1 (023b0cd0bc7c, Q2, Q6, Q8, Q10) mirrors monochlorination counting, keto-enol tautomerism, cycloalkane $\\text{C}_5\\text{H}_{10}$ isomers, and geometric isomerism.",
+      "counterevidence": "Students frequently think any alkene with a $\\text{C=C}$ bond has *cis/trans* isomers, forgetting that terminal alkenes ($\\text{=CH}_2$) or symmetrically disubstituted carbons ($\\text{=C(CH}_3)_2$) cannot show geometric isomerism.",
+      "uncertainties": "Counting structural isomers without double-counting rotated copies requires naming every drawn candidate by IUPAC rules.",
+      "alternative_interpretations": "In radical chlorination, count sets of *chemically equivalent* hydrogens by symmetry to get the exact number of unique monochlorination products.",
+      "proposed_student_explanation": "Distinguish structural isomers (different bond connectivity—verify uniqueness by IUPAC naming) from geometric (*cis/trans*) isomers (same connectivity, restricted $\\text{C=C}$ or ring rotation, AND two *different* groups on each of the two carbon atoms); for reactions, link radical chlorination to unique H-environments and termination dimers, and alkene/alkyne $\\text{HX}$ or hydration to Markovnikov addition.",
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q1-Q5 isomerism & chlorination"
+        },
+        {
+          "source_hash": "de61e796ec16",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2006",
+          "locator": "Pages 1-2, Q3-Q7 geometric isomers & additions"
+        },
+        {
+          "source_hash": "023b0cd0bc7c",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-4, Q2, Q6, Q8, Q10"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-CHE102-012",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "academic_period": "2019-2022",
+      "finding_type": "unresolved_uncertainty",
+      "research_question": "Why is Acid-Base Equilibria lightly represented in archived UB CHE 102 tests despite carrying 7 official lectures?",
+      "conclusion": "Although Unit 5 (Acid-Base Equilibria: Brønsted-Lowry conjugates, $K_w$/pH, salt hydrolysis, titrations, buffers) carries 7 full lectures in UB's official CHE 102 outline (equal to Thermochemistry, Kinetics, and Equilibrium), the archived corpus consists mainly of mid-semester Test 1/Test 2/Test 3 papers plus truncated final-exam extracts—so students must NOT neglect Unit 5 when preparing for the Final Examination.",
+      "supporting_evidence": "Source ea61b7e87653 explicitly schedules 7 lectures for Unit 5 (5.1 Brønsted-Lowry acids/bases, conjugates, water autoionization, pH calculations; 5.2 pH of salt solutions, titrations, buffer pH) and explicitly directs students to revise strong acids/bases and the ICE method beforehand. Meanwhile, archived Test 1 focuses on Organic, Test 2 focuses on Thermochemistry/Solutions/Kinetics, and Test 3 focuses on Equilibrium, leaving Acid-Base concentrated at the end of Semester 2 for the Final Exam.",
+      "counterevidence": "Final exam Section B Question 4 (12 marks in May 2022, c1048ed997bf) sits directly after Organic (Q1), Thermochemistry (Q2), and Kinetics (Q3), aligning structurally with Equilibrium and/or Acid-Base Equilibria.",
+      "uncertainties": "Detailed marking schemes for Acid-Base buffer and titration Section B questions are not present in the current archived corpus.",
+      "alternative_interpretations": "Because Acid-Base Equilibria is taught last and builds directly on Unit 4 ICE tables, mastering weak-acid/weak-base ICE setups and Henderson-Hasselbalch buffer calculations ($\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{A}^-]}{[\\text{HA}]}$) directly protects late-semester final exam marks.",
+      "proposed_student_explanation": "Do not let older mid-semester Test 1/Test 2 papers fool you into skipping Acid-Base Equilibria: UB's official CHE 102 outline gives it 7 full lectures at the end of Semester 2 (pH, conjugate pairs, salt hydrolysis, titrations, and buffers via ICE tables), making it prime Final Exam material.",
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Unit 5 Acid-Base Equilibria (7 lectures)"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 1, Section B mark distribution (10+8+10+12)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-CHE102-001",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how do i pass che102",
+        "failing che 102",
+        "che102 is finishing me",
+        "how to survive general chemistry 2"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Historically at UB, CHE 102 splits **50% Continuous Assessment and 50% Final Examination**, and major papers follow a crisp 60/40 blueprint: 20 MCQs worth 3 marks each (60%) plus 3–4 structured Section B problems (40%) in 2 hours. Passing comfortably starts with respecting the lecture weight: Organic Chemistry takes 12 of 40 lectures right at the start of Semester 2, followed by four 7-lecture quantitative blocks (Thermochemistry, Kinetics, Chemical Equilibrium, Acid-Base Equilibria) plus Colligative Properties in several archived cohorts. Protect your 50% CA through strong early Organic and Test 2 physical-chemistry scores, and never neglect Unit 5 Acid-Base Equilibria before the final.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-002",
+        "FND-UB-CHE102-012"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, 50/50 weighting & 5 units"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 1, 60 MCQ + 40 Section B"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 course outline and exam papers (2006–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-002",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "struggling with che102",
+        "i keep failing che102",
+        "help me pass che 102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Four recurring myths cause most preventable failures in UB CHE 102—kill all four today:\n1. **'Catalysts shift equilibrium or change $\\Delta H$'**: False—catalysts only lower $E_a$ equally forward and backward, leaving $\\Delta H$ and $K_c$ unchanged.\n2. **'First-order half-life depends on starting concentration'**: False—$t_{1/2} = \\frac{\\ln 2}{k}$ is independent of $[A]_0$.\n3. **'Molarity stays constant when heated'**: False—volume expands, so molarity changes while molality and mole fraction stay constant.\n4. **'Any formation equation gives $\\Delta H^\\circ_f$'**: False—it MUST produce **1 mole** from elements in their **standard states** (e.g., $\\text{C}(s,\\text{ graphite})$, never $2\\text{CO}$ or atomic $\\text{H}(g)$).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-006",
+        "FND-UB-CHE102-007",
+        "FND-UB-CHE102-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "Test 1 half-life, catalysis & formation MCQs"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, MCQs 8 & 20"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 marking keys (2011–2018)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-003",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "che102 is killing me",
+        "im cooked in che102",
+        "how to score high in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Historical UB CHE 102 marking keys show exact rubric points students routinely throw away:\n- **Le Chatelier 1 + 2 rule**: Each 3-mark disturbance awards **1 mark** for 'effective/not effective' (or shift direction) and **2 marks** for the exact reason—never leave out the explanation.\n- **ICE table setup**: Writing the three I-C-E rows earns standalone marks (3 marks in 2011 Test 2) before you even solve for $x$.\n- **Calorimetry sign flip**: Writing $q_{\\text{rxn}} = -q_{\\text{cal}}$ carries its own explicit mark.\n- **Decayed vs. remaining**: When 90% decays, stating $100\\% - 90\\% = 10\\%$ remaining earns a dedicated step mark before $\\ln([A]_0/[A]_t) = kt$.\n- **PV-work units**: Always multiply $\\text{L}\\cdot\\text{atm}$ by $101.33\\text{ J/(L}\\cdot\\text{atm)}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2-Q4"
+        },
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section B Q1 bomb calorimetry"
+        },
+        {
+          "source_hash": "7f6ae9a7a895",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2021",
+          "locator": "Page 2, Q4 PV work"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Section B marking schemes (2011–2021)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-004",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "exam strategy to pass che102",
+        "how to pass che102 exam",
+        "che 102 exam technique"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "A 2-hour UB CHE 102 paper demands ruthless time and constant management. With 20 MCQs carrying 60% (3 marks each), spend **60–65 minutes** executing Section A cleanly—never rush through 3-mark MCQs just to reach Section B. Use the cover sheet's exact constants without guessing: pick $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$ for Arrhenius activation energies, and $R = 0.08206\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$ for $K_p = K_c(RT)^{\\Delta n_g}$ and gas/osmotic calculations. In the remaining **55 minutes** on Section B, grab the fast structured marks first—ICE tables, Hess's Law equation flips, Arrhenius slope multiplication, and 1+2 Le Chatelier reasons—then double-check signs and J-to-kJ conversions.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-002",
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Pages 1 & 7-9, May 2022 Final"
+        },
+        {
+          "source_hash": "d5af39f2df21",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 1, Test 2 cover constants"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 test and final exam structures (2018–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-005",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "roadmap to pass che102",
+        "how can i pass che102",
+        "recover in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Sequence your CHE 102 recovery around the exact five-unit arc of UB's official Semester 2 syllabus:\n1. **Organic Chemistry (12L)**: Nail carbon hybridization ($sp^3/sp^2/sp$), IUPAC naming, functional groups, DBE, structural vs. *cis/trans* isomers, radical halogenation, and alkene/alkyne additions.\n2. **Thermochemistry & Solutions (7L+)**: Master $\\Delta H^\\circ_f$ criteria, Hess's Law, coffee-cup/bomb calorimetry, heating curves, and molarity vs. molality/colligative shifts.\n3. **Chemical Kinetics (7L)**: Practice initial-rates orders, $k$ units, first-order half-life ($t_{1/2} = \\ln 2 / k$), decay fractions, catalysis, and Arrhenius plots.\n4. **Chemical Equilibrium (7L)**: Drill heterogeneous $K_c$, $K_p$ conversions, ICE tables, and 1+2 Le Chatelier explanations.\n5. **Acid-Base Equilibria (7L)**: Extend ICE tables to weak acids/bases, salt pH, titrations, and buffers.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-010",
+        "FND-UB-CHE102-012"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, Units 1-5"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 official Semester 2 course outline (2019–2020)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-006",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "che102 shortcuts to pass",
+        "easier way to pass che102",
+        "pass che 102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "alternative_technique",
+      "student_response": "Use four high-leverage mathematical shortcuts that directly mirror historical UB CHE 102 solutions:\n- **Perfect-square ICE shortcut**: Whenever both reactants start equal and form $2\\text{C}$ (e.g., $\\frac{(2x)^2}{(C_0 - x)^2} = K_c$), take square roots on both sides immediately—no quadratic formula needed.\n- **Hydrocarbon DBE check**: Count rings + $\\pi$ bonds instantly via $\\text{DBE} = C - \\frac{H}{2} + 1$ to eliminate impossible organic formulas in seconds.\n- **Order-from-$k$-units check**: Units $\\text{M}^{1-n}\\text{s}^{-1}$ reveal overall order $n$ immediately ($\\text{s}^{-1} \\Rightarrow 1\\text{st}$, $\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{s}^{-1} \\Rightarrow 2\\text{nd}$).\n- **Solids/liquids strike-out**: Cross out every $(s)$ and $(l)$ species on the paper before writing $K_c$ or $K_p$ so they never sneak into your fraction.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2 square-root trick & MCQ 6"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 7, Section B Q1(b) DBE"
+        },
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q2 solids exclusion"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 marking keys and 2022 exams",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-007",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "why am i failing che102",
+        "drowning in che102",
+        "ke a feila che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "Notice a unique feature of UB's official CHE 102 outline: every single unit begins with a list of **CHE 101 & math prerequisites** you are expected to already command. If CHE 102 feels like hitting a wall, check which prerequisite gap is quietly tripping you:\n- Struggling in **Organic**? Revisit VSEPR bond angles and covalent valence (4 bonds on C).\n- Struggling in **Kinetics**? Refresh natural logs ($\\ln$, $e^x$) and using $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$.\n- Struggling in **Equilibrium / Acid-Base**? Refresh solving quadratics, distinguishing strong vs. weak acids, and writing mole ratios.\nPatch the specific prerequisite in 45 minutes first—the CHE 102 problems open up dramatically afterward.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-012"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, CHE 101 prerequisites per unit"
+        }
+      ],
+      "student_provenance_label": "Based on prerequisite revision blocks in UB's official CHE 102 outline",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-008",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "pass che102 big ideas",
+        "understand che102 to pass",
+        "how do i pass general chemistry 2"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "CHE 102 is much easier to hold in your head once you separate its **four physical questions** cleanly:\n- **Structure (Organic)**: How does carbon's bonding ($sp^3/sp^2/sp$, catenation, functional groups) dictate isomers and reactivity?\n- **Energy (Thermochemistry)**: Does a reaction absorb or release heat ($\\Delta H$), and how do state functions sum via Hess's Law?\n- **Speed (Kinetics)**: How fast does a reaction travel (rate law, $k$, half-life, $E_a$, catalysis)?\n- **Extent (Equilibrium & Acid-Base)**: Where does a reversible system settle ($K_c$, $K_p$, $K_a$, $K_b$, buffers), and how does it resist disturbances ($Q$ vs. $K$)?\nNever mix **Speed** ($E_a$, catalyst) with **Energy** ($\\Delta H$) or **Extent** ($K_c$)—keeping those lanes separate saves dozens of MCQ marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-006",
+        "FND-UB-CHE102-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, Aims & 5 units"
+        },
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "MCQ 17 kinetics vs thermodynamics"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 syllabus framework and kinetics/thermochemistry tests",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-009",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how to write good answers in che102",
+        "pass che102 section b",
+        "e a mpolaya che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Compare weak vs. full-mark Section B habits on a classic UB CHE 102 Le Chatelier prompt (*Effect of adding a catalyst and raising temperature on an endothermic equilibrium with equal gas moles*):\n- **Weak script**: 'Catalyst: helps forward reaction. Raising $T$: shifts right.' (Scores at most 1/6—wrong on catalyst, zero justification on temperature.)\n- **Strong script**: 'Catalyst: **Not effective** (1 mark)—a catalyst speeds up forward and reverse rates equally without shifting equilibrium position or changing $K_c$ (2 marks). Raising $T$: **Effective** (1 mark)—for an endothermic reaction ($\\Delta H > 0$), higher temperature increases $K_c$ and shifts equilibrium toward products (2 marks).'\nWrite verdict + mechanism every time.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q4 1+2 rubric"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Section B marking rubric (2011 Test 2)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-010",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "weekly plan to pass che102",
+        "how do i study to pass che102",
+        "nthusa go pasa che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Run a two-track weekly routine because CHE 102 demands two completely different mental muscles:\n- **Visual-pattern track (Organic — 20 min, 3x/week)**: Redraw bond-line structures from memory, tag every carbon $sp^3/sp^2/sp$, circle functional groups, and test one reagent summary sheet ($\\text{Cl}_2/h\\nu$, $\\text{Br}_2/\\text{CCl}_4$, $\\text{HX}$, $\\text{H}_2\\text{O}/\\text{H}^+$).\n- **Quantitative drill track (Physical Chemistry — two 90-min blocks/week)**: Solve cold problems on Hess's Law, bomb calorimetry, first-order decay, Arrhenius plots, and ICE tables without looking at solutions, auditing every sign ($\\pm$), unit ($\\text{J}$ vs. $\\text{kJ}$, $\\text{K}$), and $R$ choice ($8.314$ vs. $0.08206$).\n- **Lab consistency**: Prepare pre-labs cleanly—labs contribute directly to your 50% CA.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-009",
+        "FND-UB-CHE102-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, lab manual & unit balance"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 official syllabus balance and assessment structure",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-011",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "quick check to pass che102",
+        "am i ready for che102",
+        "bro how do i pass che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Diagnose your weakest CHE 102 unit in 60 seconds with four rapid self-checks:\n1. **Organic**: Why can 2-butene form *cis/trans* isomers while 1-butene cannot?\n2. **Thermochemistry**: Why does $2\\text{C}(s,\\text{ graphite}) + \\text{O}_2(g) \\to 2\\text{CO}(g)$ NOT equal $\\Delta H^\\circ_f(\\text{CO})$?\n3. **Kinetics**: A first-order reaction has $k = 0.0347\\text{ min}^{-1}$. How long until **75% decays**?\n4. **Equilibrium**: Why are $\\text{CuO}(s)$ and $\\text{Cu}(s)$ omitted from $K_c$?\nAny check that slows you down marks your exact highest-return study target tonight.",
+      "exercise_prompt": "A first-order reaction has rate constant $k = 0.0347\\text{ min}^{-1}$. Calculate (a) its half-life $t_{1/2}$ and (b) the time required for $75\\%$ of the reactant to decay.",
+      "exercise_solution": "(a) $t_{1/2} = \\frac{\\ln 2}{0.0347\\text{ min}^{-1}} = 20.0\\text{ min}$ (independent of $[A]_0$). (b) When $75\\%$ decays, $100\\% - 75\\% = 25\\%$ remains, so $t = \\frac{1}{0.0347}\\ln\\!\\left(\\frac{100}{25}\\right) = \\frac{1.3863}{0.0347} = 40.0\\text{ min}$ (equivalently $2$ half-lives).",
+      "finding_ids": [
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-008",
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q3"
+        },
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q2"
+        }
+      ],
+      "student_provenance_label": "Original diagnostic checks grounded in UB CHE 102 past papers",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-012",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "worked model to pass che102",
+        "che102 calculations killing me",
+        "how tf do i pass che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Mastering Section B equilibrium math alone rescues huge marks in CHE 102. Watch UB's perfect-square ICE pattern on $\\text{H}_2(g) + \\text{I}_2(g) \\rightleftharpoons 2\\text{HI}(g)$ ($K_c = 49.0$) starting from $0.400\\text{ M}$ each of $\\text{H}_2$ and $\\text{I}_2$:\n- **I**: $0.400$, $0.400$, $0$\n- **C**: $-x$, $-x$, $+2x$\n- **E**: $0.400 - x$, $0.400 - x$, $2x$\nSet $K_c = \\frac{(2x)^2}{(0.400 - x)^2} = 49.0$. Take square roots cleanly: $\\frac{2x}{0.400 - x} = 7.00 \\Rightarrow 2x = 2.80 - 7.00x \\Rightarrow 9.00x = 2.80 \\Rightarrow x = 0.311\\text{ M}$. Thus $[\\text{H}_2] = [\\text{I}_2] = 0.089\\text{ M}$ and $[\\text{HI}] = 0.622\\text{ M}$. That exact template repeats across Equilibrium and Acid-Base!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2 square-root ICE"
+        }
+      ],
+      "student_provenance_label": "Original worked model aligned to historical UB CHE 102 equilibrium rubrics",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-013",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "where do i start in che102",
+        "idk where to start che102",
+        "ke simolole fa kae che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Start directly with **Unit 1: Introduction to Organic Chemistry**, because it occupies the first 12 lectures (nearly one-third of the official UB CHE 102 syllabus) and drives Test 1:\n1. Refresh CHE 101 covalent bonding and VSEPR bond angles ($109.5^\\circ$, $120^\\circ$, $180^\\circ$).\n2. Learn carbon catenation, $sp^3/sp^2/sp$ hybridization, and $\\sigma$/$\\pi$ bond counting.\n3. Master IUPAC naming, structural isomers, and *cis/trans* geometric isomerism for alkanes, alkenes, and alkynes, plus common functional groups (alcohol, aldehyde, ketone, carboxylic acid, ester, ether, amine, amide).\nOnly once Organic is steady should you shift into the four quantitative physical-chemistry blocks: Thermochemistry $\\to$ Kinetics $\\to$ Equilibrium $\\to$ Acid-Base.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-010",
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 1, Unit 1 Organic Chemistry"
+        },
+        {
+          "source_hash": "492baa45b1b4",
+          "material_type": "tutorial_sheet",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1, Tutorial 1 Organic basics"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 official Semester 2 course outline and Tutorial 1",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-014",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "what is che102 about",
+        "overview of che102",
+        "i dont understand che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "CHE 102 (General Chemistry II) moves beyond CHE 101's static formulas into **organic molecular architecture** and **how chemical systems evolve in energy, speed, and equilibrium**. Officially weighted 50% CA / 50% Final at UB, the 40-lecture syllabus spans five core units: Organic Chemistry (12L: carbon hybridization, hydrocarbons, isomerism, functional groups), Thermochemistry (7L: first law, calorimetry, Hess's Law, $\\Delta H^\\circ_f$), Chemical Kinetics (7L: rate laws, half-lives, Arrhenius, catalysis), Chemical Equilibrium (7L: $K_c$/$K_p$, ICE tables, Le Chatelier), and Acid-Base Equilibria (7L: pH, salts, titrations, buffers)—with Solution Colligative Properties also featured in the synopsis and archived Test 2 papers.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-007",
+        "FND-UB-CHE102-012"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, Synopsis & 5 units"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 official course outline (2019–2020)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-015",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "starting from zero in che102",
+        "lost in che102",
+        "ga ke tlhaloganye che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Use a 3-day launch pad to catch up cleanly in CHE 102 without drowning in textbook chapters:\n- **Day 1 (CHE 101 bridges)**: Refresh dimensional analysis, balancing equations, logarithms ($\\ln$, $\\log_{10}$), solving quadratics, and listing strong acids/bases—the exact prerequisites listed in UB's outline.\n- **Day 2 (Organic visual core)**: Practice counting $sp^3/sp^2/sp$ carbons on skeletal drawings, naming 6-to-9-carbon branched alkanes/alkenes, identifying aldehyde/ketone/ester/acid groups, and spotting *cis/trans* candidates.\n- **Day 3 (Physical-chem starter)**: Solve two Hess's Law puzzles and two calorimetry problems ($q_{\\text{rxn}} = -mc\\Delta T$).\nWith those anchors in place, Kinetics, Equilibrium, and Acid-Base lectures will click much faster.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-009",
+        "FND-UB-CHE102-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, CHE 101 prerequisites & Units 1-2"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 official prerequisite guidance and Units 1–2",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-016",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "where should i start studying che102",
+        "confused by che102",
+        "am lost in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Pick your exact CHE 102 starting block by where you are in Semester 2:\n- **Before Test 1?** Focus 100% on Organic Chemistry: hybridization, IUPAC nomenclature, DBE, structural/geometric isomers, radical chlorination, and alkene/alkyne addition products.\n- **Before Test 2?** Prioritize Thermochemistry ($\\Delta H^\\circ_f$, Hess's Law, calorimetry, heating curves), Solutions (molarity vs. molality, Raoult's law, osmotic pressure if covered), and Kinetics (rate laws, first-order half-life, Arrhenius).\n- **Before Test 3 / Final?** Master Chemical Equilibrium ($K_c$/$K_p$, ICE tables, 1+2 Le Chatelier) and Acid-Base Equilibria (weak acid/base pH, salt hydrolysis, buffers)—don't skip Unit 5!",
+      "exercise_prompt": "A hydrocarbon has formula $\\text{C}_{10}\\text{H}_{14}$. Calculate (a) its degree of unsaturation (DBE) and (b) how many hydrogens a saturated acyclic alkane with $10$ carbons would have.",
+      "exercise_solution": "(a) $\\text{DBE} = C - \\frac{H}{2} + 1 = 10 - \\frac{14}{2} + 1 = 4$ units of unsaturation. (b) A saturated acyclic alkane follows $\\text{C}_n\\text{H}_{2n+2}$, giving $2(10) + 2 = 22$ hydrogens.",
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-010",
+        "FND-UB-CHE102-012"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 7, Section B Q1(b) DBE"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-2, Units 1-5"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 test windows and 2022 Final Exam",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-017",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "what should i focus on for che102 exams",
+        "che102 exam format",
+        "what comes in che102 final"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Historical UB CHE 102 final exams (e.g., May 2022: 2 hours, 100 marks) pair **Section A: 20 MCQs $\\times$ 3 marks = 60%** with **Section B: 4 structured questions = 40%** (10 + 8 + 10 + 12 marks in May 2022). Each Section B question maps cleanly onto a core syllabus block: Organic structure/DBE/reactions (~10 marks), Thermochemistry combustion & Hess's Law (~8 marks), Chemical Kinetics rate laws & Arrhenius plot (~10 marks), and Equilibrium/Acid-Base (~12 marks). Note that archived mid-semester tests rarely reach Acid-Base Equilibria, yet Unit 5 holds 7 official lectures—making weak-acid/base pH, salt hydrolysis, and buffers high-priority final prep.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-001",
+        "FND-UB-CHE102-002",
+        "FND-UB-CHE102-012"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Pages 1 & 7-9, May 2022 Final layout"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Unit 5 Acid-Base"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Final Exam (May 2022) and official outline",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-018",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "high yield topics che102",
+        "what do they usually ask in che102",
+        "important topics for che102 test"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Across archived UB CHE 102 tests and finals (2006–2022), six question archetypes recur relentlessly:\n1. **Organic MCQs + drawing**: Counting $sp^3/sp^2/sp$ carbons, functional groups, IUPAC cycloalkenes, DBE, *cis/trans* checks, monochlorination counts, and Markovnikov/$\\text{Br}_2$ additions.\n2. **Standard enthalpy of formation**: Identifying the exact 1-mole standard-element reaction.\n3. **Hess's Law & calorimetry**: Multi-equation $\\Delta H$ assembly, bomb calorimetry ($q_{\\text{rxn}} = -C_{\\text{cal}}\\Delta T$), and heating curves.\n4. **Kinetics**: Rate-constant units, first-order $t_{1/2}$ & % decayed $\\to$ remaining, catalysis ($E_a$ vs. $\\Delta H$), and Arrhenius $\\ln k$ vs. $1/T$ slope.\n5. **Equilibrium**: Heterogeneous $K_c$ (no solids), $K_p = K_c(RT)^{\\Delta n_g}$, ICE tables, and 1+2 Le Chatelier.\n6. **Solutions & Acid-Base**: Molarity vs. molality, Raoult's law, pH, salts, and buffers.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-008",
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Pages 2-9, recurring question types"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Test 2 key"
+        },
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A & B"
+        }
+      ],
+      "student_provenance_label": "Based on recurring patterns in historical UB CHE 102 papers (2006–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-019",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "che102 exam tips",
+        "how to score high on che102 exam",
+        "exam prep che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Treat the UB CHE 102 cover sheet's constant block as a unit-selection map during the exam:\n- **$R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$**: Use for Arrhenius activation energy ($\\text{slope} = -E_a/R$) and energy equations—never plug $0.08206$ here.\n- **$R = 0.08206\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$**: Use for $K_p = K_c(RT)^{\\Delta n_g}$, osmotic pressure ($\\Pi = MRT$), and gas volumes.\n- **$1\\text{ L}\\cdot\\text{atm} = 101.33\\text{ J}$**: Mandatory for $PV$-work ($w = -P\\Delta V$) when asked in Joules.\n- **$c_{\\text{H}_2\\text{O}} = 4.184\\text{ J/(}^\\circ\\text{C}\\cdot\\text{g)}$**: Returns Joules, so divide by $1000$ before adding to $\\Delta H$ in $\\text{kJ}$.\nWrite in ink and show every step on Section B.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-002",
+        "FND-UB-CHE102-006",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 1, cover sheet constants"
+        },
+        {
+          "source_hash": "7f6ae9a7a895",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2021",
+          "locator": "Page 2, Q4 L.atm to J conversion"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 exam cover sheets and test keys (2018–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-020",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how is che102 assessed",
+        "assessment breakdown che102",
+        "focus on for test che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Know where Section B points actually live in past UB CHE 102 marking keys so you protect partial credit under time pressure:\n- **Hess's Law**: 2–3 marks are awarded for *each* correctly flipped/scaled intermediate equation before the final sum (1 mark).\n- **Bomb calorimetry**: Separate 1-mark steps for $q_{\\text{cal}} = C_{\\text{cal}}\\Delta T$, $q_{\\text{rxn}} = -q_{\\text{cal}}$, moles, and $\\text{kJ/mol}$.\n- **ICE tables**: 3 marks just for accurate Initial, Change, and Equilibrium expressions.\n- **Le Chatelier**: 1 mark for verdict + 2 marks for chemical reason per item.\n- **Arrhenius plots**: 3 marks for $E_a = -\\text{slope} \\times 8.314$, 1 mark for $A = e^{\\text{intercept}}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-006",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section B Q1 step marks"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2-Q4 marks"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 9, Section B Q3 marks"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Section B marking breakdowns (2011–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-021",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "common mistakes in che102",
+        "what mistakes should i avoid in che102",
+        "misconceptions in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Five classic misconceptions wipe out easy 3-mark MCQs in historical UB CHE 102 papers:\n1. **Including pure solids or liquids in $K_c$**: Cross out $(s)$ and $(l)$ immediately (e.g., $\\text{CuO}(s)$ and $\\text{Cu}(s)$ never enter $K_c$).\n2. **Claiming a catalyst changes $\\Delta H$ or $K_c$**: A catalyst ONLY lowers $E_a$ and speeds both directions equally.\n3. **Using 'percent decayed' instead of 'percent remaining'**: If 90% decays, $[A]_t / [A]_0 = 0.10$, NOT $0.90$.\n4. **Calling $2\\text{C}(s) + \\text{O}_2(g) \\to 2\\text{CO}(g)$ a $\\Delta H^\\circ_f$ equation**: Formation must yield exactly **1 mole** from standard-state elements.\n5. **Thinking molarity is temperature-independent**: Volume expands on heating, so molarity shifts while molality stays constant.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-004",
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-006",
+        "FND-UB-CHE102-007",
+        "FND-UB-CHE102-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q2 heterogeneous Kc"
+        },
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "MCQs 9 & 17"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, MCQ 8 & Section B Q3"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 past tests and marking schemes (2011–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-022",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "why do students lose marks in che102",
+        "what costs marks in che102",
+        "traps in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Four silent arithmetic and formatting slips drain Section B scores in UB CHE 102 even when students know the right formula:\n- **Adding Joules straight to kilojoules**: On heating curves, $q = mc\\Delta T$ gives $\\text{J}$ while $n\\Delta H_{\\text{vap}}$ gives $\\text{kJ}$—convert $mc\\Delta T$ to $\\text{kJ}$ before summing.\n- **Dropping $101.33\\text{ J/(L}\\cdot\\text{atm)}$**: In $w = -P\\Delta V$, forgetting this conversion makes your Joule answer off by a factor of 101 (documented in 2021 UB Moodle attempts).\n- **Mixing the two $R$ constants**: Using $0.08206$ in Arrhenius plots instead of $8.314$, or $8.314$ in $K_p = K_c(RT)^{\\Delta n_g}$ instead of $0.08206$.\n- **Bare Le Chatelier answers**: Omitting the 2-mark reason throws away two-thirds of the question.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-006",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7f6ae9a7a895",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2021",
+          "locator": "Page 2, Q4 PV work unit error"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Q1 & Q4"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 marking keys and Test 2 attempts",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-023",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "organic chemistry mistakes in che102",
+        "where do people mess up in che102",
+        "silly mistakes in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "Organic Chemistry accounts for 12 lectures in CHE 102, and four visual traps catch students repeatedly:\n- **False *cis/trans* calls**: Checking only for a $\\text{C=C}$ bond while ignoring that one carbon carries two identical groups (e.g., $\\text{=CH}_2$ or $\\text{=C(CH}_3)_2$ kills geometric isomerism).\n- **Double-counting structural isomers**: Drawing the same branched alkane upside-down and counting it twice—always assign the IUPAC name to confirm uniqueness.\n- **Mixing up aldehydes, ketones, esters, and carboxylic acids**: Remember $\\text{R-CHO}$ (aldehyde), $\\text{R-CO-R}'$ (ketone), $\\text{R-COOR}'$ (ester), $\\text{R-COOH}$ (acid).\n- **Chlorination mechanism mix-up**: Chloroethane forms mainly in *propagation*; trace butane forms in *termination* when two ethyl radicals couple.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-010",
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q2 & Q4"
+        },
+        {
+          "source_hash": "de61e796ec16",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2006",
+          "locator": "Pages 1-2, Q3, Q5, Q8"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Organic exam questions (2006–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-024",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "thermochemistry mistakes che102",
+        "calorimetry traps che102",
+        "how not to lose marks in che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Watch how sign and unit traps ruin a classic CHE 102 calorimetry & heating-curve problem:\n- **Coffee-cup sign trap**: When mixing two solutions makes thermometer temperature **drop**, the solution *lost* heat, which means the chemical system *absorbed* heat (**endothermic**, $\\Delta H > 0$). Conversely, a temperature rise means **exothermic** ($q_{\\text{rxn}} = -q_{\\text{soln}} < 0$).\n- **Heating-curve unit trap**: Heating $50.0\\text{ g}$ liquid water from $40.0^\\circ\\text{C}$ to $100.0^\\circ\\text{C}$ takes $q_1 = (50.0)(4.184)(60.0) = 12{,}552\\text{ J} = 12.55\\text{ kJ}$, while vaporizing $2.775\\text{ mol}$ takes $q_2 = 2.775(40.7) = 112.9\\text{ kJ}$. Total $= 125.5\\text{ kJ}$—never add $12{,}552 + 112.9$!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "d5af39f2df21",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q2 coffee-cup temperature drop"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q1 heating curve"
+        }
+      ],
+      "student_provenance_label": "Original error-walkthrough aligned to UB CHE 102 Thermochemistry tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-025",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "give me a practice question for che102",
+        "quiz me on che102",
+        "che102 sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this UB Section B–style **Chemical Equilibrium** problem (3+3 marks):\n\n**Question**: Consider $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$ with $K_c = 2.50 \\times 10^2$ at $1000\\text{ K}$ ($\\Delta H^\\circ = -198\\text{ kJ}$).\n(a) Calculate $K_p$ at $1000\\text{ K}$ using $R = 0.08206\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$.\n(b) State whether each change is **effective or not effective** for increasing $\\text{SO}_3$ yield AND give your 2-mark reason: (i) adding a $\\text{V}_2\\text{O}_5$ catalyst; (ii) compressing the container to half its volume.\n\nReply with your calculation and 1+2 explanations!",
+      "exercise_prompt": "For $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$ ($K_c = 250$ at $1000\\text{ K}$, $\\Delta H^\\circ = -198\\text{ kJ}$): (a) find $K_p$; (b) state effective/not effective + reason for (i) adding a catalyst and (ii) halving container volume.",
+      "exercise_solution": "(a) $\\Delta n_g = 2 - (2+1) = -1$; $K_p = K_c(RT)^{\\Delta n_g} = 250 \\times (0.08206 \\times 1000)^{-1} = 3.05$. (b)(i) **Not effective** (1 mark): a catalyst lowers $E_a$ for both directions equally and does not alter equilibrium position or $K_c$ (2 marks). (b)(ii) **Effective** (1 mark): compressing increases pressure, shifting equilibrium toward the side with fewer moles of gas ($3\\text{ mol} \\to 2\\text{ mol}$, forming more $\\text{SO}_3$) (2 marks).",
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q3 Kp from Kc"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q4"
+        }
+      ],
+      "student_provenance_label": "Original diagnostic problem modeled on UB CHE 102 Test 2/Test 3 equilibrium items",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-026",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "test me on che102",
+        "drill me che102",
+        "mphe potso che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Try this UB May 2022 Final–style **Kinetics** drill (no notes!):\n\n**Question**: A first-order decomposition has $k = 0.0347\\text{ min}^{-1}$ at $298\\text{ K}$. Separately, plotting $\\ln k$ against $1/T$ across temperatures produces a straight line of slope $-9.50 \\times 10^3\\text{ K}$.\n(a) Calculate the half-life $t_{1/2}$ at $298\\text{ K}$—and state how $t_{1/2}$ changes if initial concentration doubles.\n(b) How many minutes are required for **$80\\%$** of the reactant to decay at $298\\text{ K}$?\n(c) Calculate the activation energy $E_a$ in $\\text{kJ mol}^{-1}$ using $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$.",
+      "exercise_prompt": "For a first-order reaction with $k = 0.0347\\text{ min}^{-1}$ and Arrhenius plot slope $-9.50 \\times 10^3\\text{ K}$: (a) find $t_{1/2}$ and effect of doubling $[A]_0$; (b) time for $80\\%$ decay; (c) $E_a$ in $\\text{kJ mol}^{-1}$.",
+      "exercise_solution": "(a) $t_{1/2} = \\frac{\\ln 2}{0.0347} = 20.0\\text{ min}$; it does **not** change when $[A]_0$ doubles (first-order half-life is independent of $[A]_0$). (b) $80\\%$ decay means $20\\%$ remains: $t = \\frac{1}{0.0347}\\ln\\!\\left(\\frac{100}{20}\\right) = \\frac{1.6094}{0.0347} = 46.4\\text{ min}$. (c) $E_a = -(\\text{slope})R = (9.50 \\times 10^3)(8.314) = 7.90 \\times 10^4\\text{ J mol}^{-1} = 79.0\\text{ kJ mol}^{-1}$.",
+      "finding_ids": [
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 9, Section B Q3 Arrhenius"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q3 half-life & decay"
+        }
+      ],
+      "student_provenance_label": "Original diagnostic drill modeled on UB CHE 102 Kinetics exams (2011 & 2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-027",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "give me a problem to try in che102",
+        "hit me with a che102 question",
+        "che102 thermochemistry practice"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Test your **Thermochemistry** sign discipline on this 2-part UB Test 2–style challenge:\n\n**Question**:\n(a) Which ONE of these equations has $\\Delta H^\\circ_{\\text{rxn}} = \\Delta H^\\circ_f$ of its product?\n  (i) $2\\text{C}(s,\\text{ graphite}) + \\text{O}_2(g) \\to 2\\text{CO}(g)$\n  (ii) $\\text{C}(s,\\text{ graphite}) + 2\\text{H}_2(g) + \\frac{1}{2}\\text{O}_2(g) \\to \\text{CH}_3\\text{OH}(l)$\n  (iii) $\\text{CO}(g) + 2\\text{H}_2(g) \\to \\text{CH}_3\\text{OH}(l)$\n(b) Burning $0.250\\text{ mol}$ of a fuel in a bomb calorimeter ($C_{\\text{cal}} = 4.20\\text{ kJ}/^\\circ\\text{C}$) raises the temperature by $5.00^\\circ\\text{C}$. Calculate the molar enthalpy of combustion in $\\text{kJ mol}^{-1}$ (watch the sign!).",
+      "exercise_prompt": "(a) Select the true $\\Delta H^\\circ_f$ equation among (i) $2\\text{C}+\\text{O}_2\\to 2\\text{CO}$, (ii) $\\text{C}(s,\\text{gr})+2\\text{H}_2+\\frac{1}{2}\\text{O}_2\\to\\text{CH}_3\\text{OH}(l)$, (iii) $\\text{CO}+2\\text{H}_2\\to\\text{CH}_3\\text{OH}(l)$. (b) $0.250\\text{ mol}$ fuel heats a bomb calorimeter ($C_{\\text{cal}}=4.20\\text{ kJ}/^\\circ\\text{C}$) by $+5.00^\\circ\\text{C}$; find molar $\\Delta H_{\\text{comb}}$.",
+      "exercise_solution": "(a) **(ii)**—it forms exactly **1 mole** of $\\text{CH}_3\\text{OH}(l)$ solely from elements in their standard states; (i) makes 2 moles, and (iii) uses compound $\\text{CO}$. (b) $q_{\\text{cal}} = C_{\\text{cal}}\\Delta T = (4.20)(5.00) = +21.0\\text{ kJ}$; $q_{\\text{rxn}} = -q_{\\text{cal}} = -21.0\\text{ kJ}$; molar $\\Delta H_{\\text{comb}} = \\frac{-21.0\\text{ kJ}}{0.250\\text{ mol}} = -84.0\\text{ kJ mol}^{-1}$.",
+      "finding_ids": [
+        "FND-UB-CHE102-008",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q2 & Section B Q1"
+        }
+      ],
+      "student_provenance_label": "Original diagnostic problem modeled on UB CHE 102 Test 2 Thermochemistry",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-028",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "organic chemistry practice question che102",
+        "drop a question che102",
+        "che102 warm up question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "Try this 3-part **Organic Chemistry** diagnostic modeled on UB Test 1 and Final Exam Q1–Q5:\n1. In $\\text{CH}_2\\text{=CH}-\\text{C}\\equiv\\text{N}$, state the hybridization of each carbon from left to right.\n2. Among 1-butene, 2-butene, and 2-methylpropene, which ONE exhibits *cis/trans* geometric isomerism—and why do the other two fail?\n3. What is the major organic product when 2-butene decolorizes orange $\\text{Br}_2/\\text{CCl}_4$, and what trace alkane forms in the **termination** step of ethane chlorination?\n\nShare your answers to see if any organic traps caught you!",
+      "exercise_prompt": "(1) Carbon hybridizations left to right in $\\text{CH}_2\\text{=CH}-\\text{C}\\equiv\\text{N}$. (2) Which of 1-butene, 2-butene, 2-methylpropene shows *cis/trans* isomerism? (3) Major product of 2-butene + $\\text{Br}_2/\\text{CCl}_4$ and termination alkane in ethane chlorination.",
+      "exercise_solution": "(1) $sp^2, sp^2, sp$ (double-bonded carbons have 3 domains; triple-bonded nitrile carbon has 2 domains). (2) Only **2-butene**—each doubly bonded carbon carries two different groups ($-\\text{H}$ and $-\\text{CH}_3$); 1-butene has $\\text{=CH}_2$ and 2-methylpropene has both $\\text{=CH}_2$ and $\\text{=C(CH}_3)_2$. (3) **2,3-dibromobutane**; **butane** ($2\\cdot\\text{CH}_2\\text{CH}_3 \\to \\text{C}_4\\text{H}_{10}$).",
+      "finding_ids": [
+        "FND-UB-CHE102-010",
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "023b0cd0bc7c",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1, Q3 hybridization"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q4 chlorination termination"
+        },
+        {
+          "source_hash": "de61e796ec16",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2006",
+          "locator": "Page 2, Q7 2-butene + Br2"
+        }
+      ],
+      "student_provenance_label": "Original diagnostic problem modeled on UB CHE 102 Organic exams (2006–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-029",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "ice_tables_equilibrium",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how do i solve ice table problems che102",
+        "steps for ice tables che102",
+        "how to find equilibrium concentrations che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "ice table",
+          "equilibrium constant",
+          "kc",
+          "equilibrium concentration",
+          "quadratic"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Follow this exact five-step ICE workflow to maximize method marks on UB CHE 102 equilibrium problems:\n1. **Write the balanced equation and $K_c$ expression**, omitting pure solids $(s)$ and pure liquids $(l)$.\n2. **Convert all starting amounts to molarity** ($\\text{mol/L}$) or partial pressure ($\\text{atm}$) for the **Initial (I)** row.\n3. **Determine shift direction** (check $Q$ vs. $K$ if all species are present) and fill the **Change (C)** row using exact stoichiometric multiples ($-ax, +bx$).\n4. **Sum to the Equilibrium (E) row** (past UB keys award 3 standalone marks just for getting I-C-E right!) and substitute into $K_c$.\n5. **Choose the cleanest solver**: take square roots if both sides are perfect squares, test the small-$x$ approximation if $K_c \\ll 10^{-4}$ (verify $x/C_0 < 5\\%$), or apply the quadratic formula.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2 ICE rubric"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Unit 4 Equilibrium"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 equilibrium marking scheme and course outline",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-030",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "ice_tables_equilibrium",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "square root trick ice table che102",
+        "how to avoid quadratic in equilibrium che102",
+        "worked example ice table che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "ice table",
+          "square root",
+          "kc",
+          "equilibrium concentration",
+          "quadratic"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "alternative_technique",
+      "student_response": "Before grinding through $ax^2 + bx + c = 0$, inspect your substituted $K_c$ fraction for UB's favorite time-saving pattern: **the perfect square**. Whenever $A(g) + B(g) \\rightleftharpoons 2C(g)$ starts with identical initial concentrations $[A]_0 = [B]_0 = C_0$ (and $[C]_0 = 0$), the equilibrium expression collapses to $K_c = \\frac{(2x)^2}{(C_0 - x)^2}$. Take the positive square root of both sides immediately: $\\frac{2x}{C_0 - x} = \\sqrt{K_c}$, turning a quadratic into a two-line linear equation! For instance, if $C_0 = 0.400\\text{ M}$ and $K_c = 49.0$, then $\\frac{2x}{0.400 - x} = 7.00 \\Rightarrow 9x = 2.80 \\Rightarrow x = 0.311\\text{ M}$. Always plug your equilibrium values back into $K_c$ to verify.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q2 square-root shortcut"
+        }
+      ],
+      "student_provenance_label": "Based on the square-root ICE technique used in historical UB CHE 102 keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-031",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "ice_tables_equilibrium",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain kc kp and heterogeneous equilibrium che102",
+        "what is reaction quotient q vs kc che102",
+        "why are solids omitted from kc"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "equilibrium constant",
+          "kc",
+          "kp",
+          "reaction quotient",
+          "heterogeneous equilibrium"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "At dynamic equilibrium, forward and reverse rates match, so product-to-reactant ratios lock onto a temperature-dependent constant $K_c$ (molarities) or $K_p$ (partial pressures). Three rules recur constantly in UB CHE 102:\n- **Omit pure solids $(s)$ and pure liquids $(l)$**: Their molar concentrations stay constant (activity $= 1$), so for $4\\text{CuO}(s) + \\text{CH}_4(g) \\rightleftharpoons \\text{CO}_2(g) + 4\\text{Cu}(s) + 2\\text{H}_2\\text{O}(g)$, $K_c = \\frac{[\\text{CO}_2][\\text{H}_2\\text{O}]^2}{[\\text{CH}_4]}$.\n- **Convert via $K_p = K_c(RT)^{\\Delta n_g}$**: Count ONLY gaseous moles ($\\Delta n_g = n_{\\text{gas, prod}} - n_{\\text{gas, react}}$) using $R = 0.08206$ and $T$ in Kelvin.\n- **Compare $Q$ against $K$**: $Q < K$ shifts right; $Q > K$ shifts left; $Q = K$ is at equilibrium.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "01e2eea26c5f",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q1-Q3 Kc & Kp"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Section 4.1"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 Test 3 (May 2022) and official course outline",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-032",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "le_chatelier",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain le chateliers principle che102",
+        "what is le chatelier principle che102",
+        "how does equilibrium respond to change che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "le chatelier",
+          "equilibrium shift",
+          "shift equilibrium",
+          "disturbance"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Le Chatelier's Principle states that when an external stress disturbs a system at equilibrium, the reaction shifts to partially counteract that stress and restore equilibrium. Anchor every prediction in four precise rules tested in UB CHE 102:\n- **Concentration**: Adding a reactant or removing a product makes $Q < K_c$, shifting **forward** (toward products); adding a product shifts **reverse**.\n- **Pressure/volume (gases)**: Compressing shifts toward the side with **fewer moles of gas**; if $\\Delta n_g = 0$, pressure changes have **no effect**.\n- **Temperature (the ONLY factor that alters $K_c$)**: Heating shifts **endothermic** ($\\Delta H > 0$) reactions right ($K_c$ increases) and **exothermic** ($\\Delta H < 0$) reactions left ($K_c$ decreases).\n- **Catalyst**: Speeds both rates equally—**zero shift**, **no change in $K_c$**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q4 & MCQ 20"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 2, Section 4.2"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 official syllabus (4.2) and Test 2 marking key",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-033",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "le_chatelier",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "does catalyst shift equilibrium che102",
+        "pressure change le chatelier che102",
+        "temperature effect on kc endothermic exothermic"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "le chatelier",
+          "catalyst equilibrium",
+          "pressure change",
+          "endothermic temperature",
+          "exothermic temperature"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Clear out three high-frequency Le Chatelier myths that trap students in UB CHE 102 MCQs:\n1. **'Adding a catalyst increases product yield'**: False—a catalyst only lowers activation energy so equilibrium is reached *sooner*, with identical equilibrium composition and identical $K_c$.\n2. **'Adding more solid reactant shifts equilibrium right'**: False—pure solids do not appear in $Q$ or $K_c$, so adding extra solid leaves the gas/aqueous equilibrium undisturbed.\n3. **'Changing concentration or pressure changes $K_c$'**: False—concentration and pressure only disturb $Q$, which then relaxes back to the **same** $K_c$. **Temperature alone** changes the numerical value of $K_c$ (higher $T$ raises $K_c$ for endothermic reactions and lowers $K_c$ for exothermic ones).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003",
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, MCQ 20 & Section B Q4"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 equilibrium MCQs and marking rubric",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-034",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "le_chatelier",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how to answer le chatelier questions che102",
+        "how to get full marks on le chatelier che102",
+        "how to approach equilibrium shift questions"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "le chatelier",
+          "equilibrium shift",
+          "shift equilibrium",
+          "disturbance"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "argument_construction",
+      "student_response": "Structure every UB CHE 102 Le Chatelier sub-part to directly match the historical **1 + 2 marking split** (1 mark verdict, 2 marks chemical proof):\n1. **Open with the crisp verdict**: 'Effective (shifts right)' or 'Not effective (no shift)'.\n2. **Deliver the quantitative/mechanistic trigger**:\n   - *Pressure/volume*: Explicitly count gas moles on both sides (e.g., '$2\\text{ mol gas} \\to 2\\text{ mol gas}$, so $\\Delta n_g = 0$; compression has no effect').\n   - *Temperature*: Cite the sign of $\\Delta H$ and how $K_c$ responds (e.g., 'endothermic $\\Delta H > 0$, so higher $T$ increases $K_c$ and favors products').\n   - *Reagent change*: Note $Q < K_c$ (or $Q > K_c$) after adding/removing an aqueous or gaseous species.\n   - *Catalyst*: State it affects rate only, not equilibrium position.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q4 (1 mark choice + 2 marks reason)"
+        }
+      ],
+      "student_provenance_label": "Based on the 1+2 mark rubric in historical UB CHE 102 Test 2 key",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-035",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "molarity_vs_molality",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "difference between molarity and molality che102",
+        "molarity vs molality che102",
+        "why does molarity change with temperature"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "molarity",
+          "molality",
+          "mole fraction",
+          "temperature dependence",
+          "colligative"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Historical UB CHE 102 tests probe two exact distinctions between **molarity ($M$)** and **molality ($m$)**:\n- **Denominator**: Molarity divides solute moles by **liters of total solution** ($M = \\frac{n_{\\text{solute}}}{V_{\\text{solution, L}}}$); molality divides solute moles by **kilograms of pure solvent alone** ($m = \\frac{n_{\\text{solute}}}{m_{\\text{solvent, kg}}}$)—never total solution mass.\n- **Temperature dependence**: Heating expands liquid volume, so **molarity decreases as temperature rises**. Because mass and moles do not expand with temperature, **molality and mole fraction ($\\chi$) are temperature-independent**.\n- **Colligative use**: Use molality for $\\Delta T_b = iK_bm$ and $\\Delta T_f = iK_fm$ (where temperature is changing!), mole fraction for Raoult's law ($P = \\chi_{\\text{solvent}}P^\\circ$), and molarity for osmotic pressure ($\\Pi = iMRT$).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, MCQs 7-9"
+        },
+        {
+          "source_hash": "ea61b7e87653",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020",
+          "locator": "Page 1, Intended Learning Outcomes"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Test 2 solutions MCQs and syllabus outcomes",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-036",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "molarity_vs_molality",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how to convert molarity and molality che102",
+        "molarity vs molality example che102",
+        "compare concentration units che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "molarity",
+          "molality",
+          "concentration units",
+          "mole fraction"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "See how **solution density** bridges molarity and molality cleanly on $0.500\\text{ mol NaCl}$ ($29.22\\text{ g}$) dissolved in $500.0\\text{ g}$ water ($0.5000\\text{ kg}$), giving a total solution mass of $529.22\\text{ g}$ and solution volume $510.0\\text{ mL}$ ($0.5100\\text{ L}$) at $25^\\circ\\text{C}$:\n- **Molality**: $m = \\frac{0.500\\text{ mol}}{0.5000\\text{ kg water}} = 1.00\\text{ m}$. Notice we used *only* the solvent mass ($0.5000\\text{ kg}$), NOT $0.5292\\text{ kg}$.\n- **Molarity**: $M = \\frac{0.500\\text{ mol}}{0.5100\\text{ L solution}} = 0.980\\text{ M}$.\nIf you warm this beaker to $60^\\circ\\text{C}$, the volume swells past $0.5100\\text{ L}$ so $M$ dips slightly, while $m$ remains locked at $1.00\\text{ m}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, MCQ 8 temperature invariance"
+        }
+      ],
+      "student_provenance_label": "Original worked comparison aligned to UB CHE 102 concentration-unit objectives",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-037",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "hess_law_thermochemistry",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how do i solve hess law problems che102",
+        "steps for hess law che102",
+        "how to calculate delta h using hess law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "hess",
+          "hess law",
+          "thermochemistry",
+          "enthalpy of formation",
+          "combustion enthalpy"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Use a deterministic four-step algorithm so Hess's Law earns full step-by-step marks (2–3 marks per manipulated equation in historical UB CHE 102 keys):\n1. **Anchor unique species first**: Pick a substance in the target equation that appears in only ONE given equation.\n2. **Match side and coefficient**: If it's on the wrong side, **reverse** the equation and flip the sign of $\\Delta H$; if its coefficient differs, **multiply or divide** every species and $\\Delta H$ by the exact same factor.\n3. **Rewrite each adjusted equation neatly** on its own line with its updated $\\Delta H$—never do flips in your head.\n4. **Add all adjusted equations and cancel intermediates** (like $\\text{O}_2$ or $\\text{CO}_2$); verify the surviving equation matches the target identically before summing $\\Delta H$ values.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section B Q1 Hess's law 8-mark rubric"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 8, Section B Q2B"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Test 2 (2018) and Final Exam (2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-038",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "hess_law_thermochemistry",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "worked example hess law che102",
+        "how to find enthalpy of formation from combustion che102",
+        "hess law example"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "hess",
+          "hess law",
+          "enthalpy of formation",
+          "thermochemistry"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Walk through finding $\\Delta H^\\circ_f$ for $\\text{CO}(g)$—target: $\\text{C}(s,\\text{ graphite}) + \\frac{1}{2}\\text{O}_2(g) \\to \\text{CO}(g)$—from two combustion reactions:\n- Eqn (1): $\\text{C}(s,\\text{ graphite}) + \\text{O}_2(g) \\to \\text{CO}_2(g)$, $\\Delta H^\\circ = -393.5\\text{ kJ}$\n- Eqn (2): $2\\text{CO}(g) + \\text{O}_2(g) \\to 2\\text{CO}_2(g)$, $\\Delta H^\\circ = -566.0\\text{ kJ}$\n\n**Manipulation**:\n- Keep Eqn (1) unchanged ($1\\text{ mol C}$ on left): $\\Delta H_1 = -393.5\\text{ kJ}$.\n- **Reverse AND divide Eqn (2) by $2$** (puts $1\\text{ mol CO}$ on right): $\\text{CO}_2(g) \\to \\text{CO}(g) + \\frac{1}{2}\\text{O}_2(g)$, $\\Delta H_2 = -\\frac{1}{2}(-566.0) = +283.0\\text{ kJ}$.\n- **Sum & cancel** $\\text{CO}_2$ and $\\frac{1}{2}\\text{O}_2$: $\\Delta H^\\circ_f(\\text{CO}) = -393.5 + 283.0 = -110.5\\text{ kJ mol}^{-1}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-008",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q4 CO formation data"
+        }
+      ],
+      "student_provenance_label": "Worked Hess's Law solution grounded in UB CHE 102 Test 2 thermochemistry",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-039",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "hess_law_thermochemistry",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain standard enthalpy of formation che102",
+        "what is delta hf che102",
+        "explain hess law che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "enthalpy of formation",
+          "hess",
+          "hess law",
+          "thermochemistry",
+          "endothermic",
+          "exothermic"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Enthalpy ($H$) is a **state function**, meaning $\\Delta H_{\\text{rxn}}$ depends solely on starting reactants and final products, never on the pathway—which is **Hess's Law**. That lets you compute any reaction enthalpy directly from tabulated **standard enthalpies of formation** via $\\Delta H^\\circ_{\\text{rxn}} = \\sum n\\Delta H^\\circ_f(\\text{products}) - \\sum m\\Delta H^\\circ_f(\\text{reactants})$. Remember the three strict UB MCQ rules for $\\Delta H^\\circ_f$: (1) form **exactly 1 mole** of one product, (2) start strictly from **elements** in their **most stable standard states** (e.g., $\\text{C}(s,\\text{ graphite})$, $\\text{H}_2(g)$, $\\text{O}_2(g)$, never $\\text{C}(g)$ or $\\text{CO}_2$), and (3) every element in its standard state has $\\Delta H^\\circ_f = 0\\text{ kJ mol}^{-1}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-008",
+        "FND-UB-CHE102-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "d5af39f2df21",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q1 Hess's Law definition"
+        },
+        {
+          "source_hash": "e9f2e45a7da0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q2 standard formation"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Thermochemistry tests (2007–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-040",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "chemical_kinetics_half_life",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain first order half life che102",
+        "what is half life in chemical kinetics che102",
+        "explain integrated rate laws che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "kinetics",
+          "half life",
+          "half-life",
+          "first order",
+          "integrated rate",
+          "rate law"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Half-life ($t_{1/2}$) is the time needed for reactant concentration $[A]$ to drop to half its starting value ($[A]_0/2$). In UB CHE 102 Kinetics, compare how reaction order transforms $t_{1/2}$:\n- **First-order** ($\\ln\\frac{[A]_0}{[A]_t} = kt$): $t_{1/2} = \\frac{\\ln 2}{k} \\approx \\frac{0.693}{k}$. Notice $[A]_0$ **cancels out completely**—every successive halving takes the exact same time regardless of starting concentration.\n- **Zero-order** ($[A]_t = [A]_0 - kt$): Rate stays flat regardless of $[A]$, so $t_{1/2} = \\frac{[A]_0}{2k}$ (shrinks as concentration drops).\n- **Second-order** ($\\frac{1}{[A]_t} = \\frac{1}{[A]_0} + kt$): $t_{1/2} = \\frac{1}{k[A]_0}$ (lengthens as concentration drops).\nAlways check the units of $k$ ($\\text{M}^{1-n}\\text{s}^{-1}$) to identify order fast.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "First-order half-life & zero-order rate graph"
+        },
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q3"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Kinetics tests and marking schemes",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-041",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "chemical_kinetics_half_life",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain catalyst and activation energy che102",
+        "how does a catalyst affect delta h and ea che102",
+        "explain arrhenius equation che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "catalyst",
+          "activation energy",
+          "arrhenius",
+          "rate constant",
+          "kinetics"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Visualize an energy-profile hill between reactants and products: the **height of the hill** is activation energy ($E_a$, kinetics), while the **elevation difference** between start and finish is $\\Delta H$ (thermodynamics). A **catalyst** carves a lower tunnel through the hill—lowering $E_a$ for BOTH forward and reverse directions by the exact same amount. Consequently, the reaction runs faster without altering start/finish elevations ($\\Delta H$ stays identical) and without favoring products over reactants ($K_c$ stays identical). Quantitatively, temperature and $E_a$ govern rate constant $k$ through the Arrhenius equation: $k = Ae^{-E_a/(RT)}$, or linearly $\\ln k = -\\frac{E_a}{R}\\left(\\frac{1}{T}\\right) + \\ln A$ with $R = 8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5f1aa182ce31",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2014",
+          "locator": "MCQ 17 catalysis"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 9, Section B Q3 Arrhenius"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 Test 1 (2014) and Final Exam (May 2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-042",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "chemical_kinetics_half_life",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "how do i solve first order decay and arrhenius problems che102",
+        "how to solve half life kinetics problems che102",
+        "steps to find ea from arrhenius plot"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "kinetics",
+          "half life",
+          "half-life",
+          "first order",
+          "arrhenius",
+          "activation energy"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Tackle the two staple Section B Kinetics problems at UB cleanly:\n- **First-order decay & half-life**:\n  1. Convert between $k$ and $t_{1/2}$ via $t_{1/2} = \\frac{\\ln 2}{k}$ (check matching time units!).\n  2. If told '$P\\%$ decays/reacts', ALWAYS write **remaining** $= 100 - P\\%$ explicitly (earns a dedicated step mark in UB keys).\n  3. Plug into $\\ln\\!\\left(\\frac{[A]_0}{[A]_t}\\right) = kt$ and solve for $t$ or $[A]_t$.\n- **Arrhenius $\\ln k$ vs. $1/T$ graph**:\n  1. Set $\\text{slope} = -\\frac{E_a}{R} \\Rightarrow E_a = -(\\text{slope})(8.314\\text{ J}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1})$, then divide by $1000$ for $\\text{kJ mol}^{-1}$.\n  2. Recover frequency factor via $A = e^{\\text{y-intercept}}$ (keep the units of $k$).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-005",
+        "FND-UB-CHE102-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ca7b9c8f934f",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "2011",
+          "locator": "Page 1, Section B Q3"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 9, Section B Q3"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Section B Kinetics keys (2011 & 2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-043",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "organic_isomerism",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain geometric cis trans isomerism che102",
+        "when does an alkene show geometric isomerism che102",
+        "explain organic isomerism che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "isomer",
+          "isomerism",
+          "geometric isomer",
+          "cis trans",
+          "alkene"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Organic isomers share the **same molecular formula** yet represent different compounds. In UB CHE 102, **geometric (*cis/trans*) isomerism** requires **two simultaneous conditions**:\n1. **Restricted rotation** around a bond—either a $\\text{C=C}$ double bond ($\\pi$ bond locks rotation) or a cycloalkane ring.\n2. **Two different substituents on EACH** of the two doubly bonded (or disubstituted ring) carbon atoms: $a \\neq b$ on $C_1$ AND $c \\neq d$ on $C_2$.\nIf either carbon holds two identical groups (such as $\\text{=CH}_2$ in 1-butene, or $\\text{=C(CH}_3)_2$ in 2-methylpropene), flipping that side produces the exact same molecule—so *cis/trans* isomerism is impossible. When valid, matching groups on the same side give *cis*; opposite sides give *trans*.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "de61e796ec16",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2006",
+          "locator": "Page 1, Q5 geometric isomerism"
+        },
+        {
+          "source_hash": "023b0cd0bc7c",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 4, Q10 geometric isomerism"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Organic exam questions (2006–2022)",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-044",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "organic_isomerism",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "explain carbon hybridization and unsaturation che102",
+        "what is catenation and hybridization che102",
+        "how to count sp3 sp2 sp carbons che102"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "hybridization",
+          "catenation",
+          "unsaturation",
+          "functional group",
+          "alkane",
+          "alkene",
+          "alkyne"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Carbon's ability to form strong covalent chains and rings with itself (**catenation**) plus four stable bonds creates organic diversity. Decode any drawn CHE 102 structure in three rapid steps:\n1. **Tag every carbon's hybridization** from its bond pattern: $4$ single bonds $\\to sp^3$ (tetrahedral, $109.5^\\circ$); $1$ double + $2$ single $\\to sp^2$ (trigonal planar, $120^\\circ$); $1$ triple + $1$ single (or $2$ double) $\\to sp$ (linear, $180^\\circ$).\n2. **Count $\\sigma$ and $\\pi$ bonds**: Every single bond $= 1\\sigma$; double $= 1\\sigma + 1\\pi$; triple $= 1\\sigma + 2\\pi$ (don't forget implicit $\\text{C}-\\text{H}$ bonds!).\n3. **Compute unsaturation (DBE)** for hydrocarbons: $\\text{DBE} = C - \\frac{H}{2} + 1$, where each ring or $\\pi$ bond adds $1$ unit.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "492baa45b1b4",
+          "material_type": "tutorial_sheet",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1, Tutorial 1 hybridization, sigma/pi & catenation"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 7, Section B Q1(b) DBE"
+        }
+      ],
+      "student_provenance_label": "Based on UB CHE 102 Tutorial 1 and May 2022 Final Exam",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-CHE102-045",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "CHE102",
+      "topic_scope": "organic_isomerism",
+      "applicable_period": "Semester 2",
+      "supported_phrases": [
+        "difference between structural and geometric isomers che102",
+        "structural vs cis trans isomerism che102",
+        "compare structural isomers and geometric isomers"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": [
+          "UB"
+        ],
+        "requires_topic_keywords": [
+          "isomer",
+          "isomerism",
+          "structural isomer",
+          "geometric isomer",
+          "cis trans"
+        ],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Compare **structural (constitutional) isomers** and **geometric (*cis/trans*) isomers** on $\\text{C}_4\\text{H}_8$ alkenes so you never miscount in UB CHE 102:\n- **Structural isomers** have **different atom-to-atom connectivity** (different carbon skeletons or different double-bond positions), so they get completely different base IUPAC names: *1-butene*, *2-butene*, and *2-methylpropene* (plus cyclic *cyclobutane* and *methylcyclopropane*). To count them without duplicates, shorten the longest chain one carbon at a time and verify unique IUPAC names.\n- **Geometric (*cis/trans*) isomers** have **identical connectivity** and the exact same IUPAC base name, differing ONLY in 3D arrangement across a rigid $\\text{C=C}$ bond or ring: *cis*-2-butene vs. *trans*-2-butene. Note that UB cycloalkane prompts (e.g., $\\text{C}_5\\text{H}_{10}$) often state 'excluding geometric isomers'—read that qualifier carefully!",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-CHE102-011"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "023b0cd0bc7c",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 3-4, Q8 & Q10"
+        },
+        {
+          "source_hash": "c1048ed997bf",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2022",
+          "locator": "Page 2, Q2 structural isomers"
+        }
+      ],
+      "student_provenance_label": "Based on historical UB CHE 102 Test 1 and May 2022 Final isomer questions",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "Acid-Base Equilibria (Unit 5: 7 lectures covering Brønsted-Lowry conjugates, pH, salt hydrolysis, titrations, and buffers) is confirmed in the official 2019-2020 UB course outline, but detailed past exam questions and marking schemes for Unit 5 are sparsely represented in the archived corpus.",
+    "Properties of Solutions and Colligative Properties appear in the 2019-2020 Course Synopsis and in 2007-2018 Test 2 papers, yet have no dedicated lecture-count line in the numbered Units 1-5 table; current-semester inclusion and depth should be verified on UB Moodle.",
+    "No CHE 102 laboratory manual or lab-assessment rubric is present in the corpus (only a reference to the 2018-2019 CHE 102 Laboratory Manual in the course outline), so lab weighting within the 50% Continuous Assessment is not directly documented.",
+    "One older test file (2008 Test 2 v4) suffered binary extraction corruption and contributed no usable evidence; a minor stoichiometric typo in Tutorial 6 (2C2H2 combustion labeled -1299.4 kJ/mol) and a minor subtraction slip in the 2011 Test 2 key Q2 (writing 0.25 - 0.18 while obtaining 0.11 M from x = 0.1423) were corrected in all student-facing teaching content."
+  ]
+}
