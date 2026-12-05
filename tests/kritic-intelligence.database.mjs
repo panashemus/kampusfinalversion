@@ -5,6 +5,17 @@ const { db, ids } = await fixtureDatabase();
 const query = (role, uid, sql, args = []) => asRole(db, role, uid, sql, args);
 
 try {
+  const leaseA = '00000000-0000-4000-8000-000000000001';
+  const leaseB = '00000000-0000-4000-8000-000000000002';
+  const claim = async (token) => (await query('service_role', null,
+    'SELECT public.claim_kritic_delivery($1,$2) AS ok', [ids.a, token]))[0].ok;
+  assert.equal(await claim(leaseA), true);
+  assert.equal(await claim(leaseB), false);
+  await query('service_role', null, 'SELECT public.release_kritic_delivery($1,$2)', [ids.a, leaseB]);
+  assert.equal(await claim(leaseB), false);
+  await query('service_role', null, 'SELECT public.release_kritic_delivery($1,$2)', [ids.a, leaseA]);
+  assert.equal(await claim(leaseB), true);
+  await assert.rejects(query('authenticated', ids.a, 'SELECT public.claim_kritic_delivery($1,$2)', [ids.a, leaseA]));
   // 1. Strict RLS lockdown on all 9 new server-side intelligence & telemetry tables
   const privateTables = [
     'kritic_runtime_config',
@@ -70,11 +81,15 @@ try {
   assert.equal(peerFb, false);
 
   // Owner (ids.a) CAN submit valid feedback (-1 queues research review)
+  await db.query(`INSERT INTO public.kritic_variant_history(id,user_id,response_id,intent_id,module_code,teaching_approach,content_version)
+    VALUES ($1,$2,'RSP-UB-MAT111-PASS-01','pass','MAT111','historical_assessment_insight','2026-12-05.1')`, [msgId, ids.a]);
   const [{ ok: ownFb }] = await query('authenticated', ids.a, 'SELECT public.submit_kritic_message_feedback($1, -1::smallint) AS ok', [msgId]);
   assert.equal(ownFb, true);
   const qRows = (await db.query("SELECT id, gap_reason, occurrence_count FROM public.kritic_research_queue WHERE id = 'fb:RSP-UB-MAT111-PASS-01'")).rows;
   assert.equal(qRows.length, 1);
   assert.equal(qRows[0].gap_reason, 'poor_feedback');
+  await query('authenticated', ids.a, 'SELECT public.submit_kritic_message_feedback($1,-1::smallint)', [msgId]);
+  assert.equal((await db.query("SELECT occurrence_count FROM public.kritic_research_queue WHERE id = 'fb:RSP-UB-MAT111-PASS-01'")).rows[0].occurrence_count, 1);
 
   // Invalid rating rejected
   const [{ ok: badRating }] = await query('authenticated', ids.a, 'SELECT public.submit_kritic_message_feedback($1, 5::smallint) AS ok', [msgId]);

@@ -220,12 +220,12 @@
       "academic_period": "2003-2018 (historical UB marking schemes & exams)",
       "finding_type": "misconception",
       "research_question": "Which misconceptions about plant alternation of generations are directly targeted in UB BIO112 marking schemes?",
-      "conclusion": "UB BIO112 papers relentlessly test three non-negotiable rules of land-plant alternation of generations: (1) ALL land plants alternate between a multicellular haploid (n) gametophyte and a multicellular diploid (2n) sporophyte (heteromorphic, NOT isomorphic, and genetically distinct); (2) land plants produce GAMETES by MITOSIS (in antheridia and archegonia on the gametophyte) and SPORES by MEIOSIS (inside sporangia on the sporophyte)—the opposite of animal gamete meiosis; and (3) across plant evolution, the dominant generation shifts from the haploid gametophyte in non-vascular bryophytes (whose sporophyte depends on the gametophyte) to an increasingly large, independent diploid sporophyte in vascular plants.",
+      "conclusion": "UB BIO112 papers relentlessly test three non-negotiable rules of land-plant alternation of generations: (1) ALL land plants alternate between a multicellular haploid (n) gametophyte and a multicellular diploid (2n) sporophyte (heteromorphic, NOT isomorphic, and genetically distinct); (2) land plants produce GAMETES by MITOSIS (in gametophytes; antheridia and archegonia occur in groups such as bryophytes) and SPORES by MEIOSIS (inside sporangia on the sporophyte)—the opposite of animal gamete meiosis; and (3) across plant evolution, the dominant generation shifts from the haploid gametophyte in non-vascular bryophytes (whose sporophyte depends on the gametophyte) to an increasingly large, independent diploid sporophyte in vascular plants.",
       "supporting_evidence": "The 2018 Plant Diversity Marking Scheme devotes eight separate items to this framework: Sec A Q5 (universal alternation between haploid gametophyte & diploid sporophyte), Q7 (dominant stage: sporophyte in vascular vs gametophyte in non-vascular), Q8 (gametes by mitosis, spores by meiosis), Q12 (moss dominant = haploid gametophyte), Q13 (evolutionary trend toward larger, less dependent sporophyte), Q14 (moss sporophyte depends on gametophyte for nutrients), Q20 (NOT isomorphic; zygote is first cell of sporophyte), Q22 (meiosis occurs in sporophyte), plus Sec B Q3, Q7, Q10–Q11. The 2003 exam Q18a (11-mark liverwort life cycle flow diagram marking n vs 2n) and Q19 (15-mark sporophyte comparison essay) confirm its central exam weight.",
       "counterevidence": "None; alternation of generations is the single highest-density Plant Diversity theme in the UB archive.",
       "uncertainties": "Detailed double-fertilization endosperm ploidy in angiosperms appears only briefly (2003 Exam Q18b female gametophyte diagram) and warrants checking current lecture slides.",
       "alternative_interpretations": "Students carrying animal-biology habits from BIO111 routinely claim plant gametes are produced by meiosis—directly triggering UB's Sec A Q8 trap.",
-      "proposed_student_explanation": "Break the animal-biology habit in BIO112: in land plants, the haploid (n) gametophyte ALREADY has one chromosome set, so it makes gametes by MITOSIS (sperm in antheridia, eggs in archegonia). Fertilization makes the diploid (2n) zygote—first cell of the sporophyte—which then runs MEIOSIS in sporangia to produce haploid spores. In bryophytes the gametophyte dominates; in vascular plants the sporophyte dominates.",
+      "proposed_student_explanation": "Break the animal-biology habit in BIO112: in land plants, the haploid (n) gametophyte ALREADY has one chromosome set, so it makes gametes by MITOSIS (sperm in antheridia, eggs in archegonia). Fertilization makes the diploid (2n) zygote—first cell of the sporophyte—which then runs MEIOSIS in sporangia to produce haploid spores. In bryophytes the gametophyte dominates; in vascular plants the sporophyte dominates. Flowering plants have reduced gametophytes within pollen and ovules.",
       "source_refs": [
         {
           "source_hash": "7c0bb4560ac2",
@@ -262,7 +262,7 @@
       "conclusion": "Historical UB marking keys require exact Latin-to-common matching and diagnostic anatomy across the three non-vascular phyla (all lacking true vascular xylem/phloem, true roots/stems/leaves, and relying on small size, dense mats, and capillary action): Bryophyta = mosses (leafy caulidia with spirally arranged phyllidia, protonema juvenile stage, hydroids in large mosses, perigonia/perichaetia/paraphyses, operculum and peristome teeth); Hepatophyta (Marchantiophyta) = liverworts (most ancient/primitive land-plant lineage, thalloid or leafy, unicellular rhizoids, dioecious Marchantia vs monoecious Riccia); Anthocerophyta = hornworts (simplest always-thalloid gametophyte, a SINGLE chloroplast per cell, lacks protonema, unique horn-like needle-shaped sporangium).",
       "supporting_evidence": "The BIO112 Test 2 Marking Key (5edd9a9e1e6a & 3ca3cf15d287) directly matches Bryophyta -> Mosses, Hepatophyta -> Liverworts, Anthocerophyta -> Hornworts, tests three full fill-in paragraphs covering caulidia, phyllidia, hydroids, protonema, perigonia, perichaetia, paraphyses, operculum, peristome teeth, single chloroplast per cell, and horn-like/needle-shaped sporangium, and closes with three differentiating features (body type thalloid vs leafy, phyllidia type, juvenile phase presence). The 2018 Marking Scheme confirms liverworts as most ancient (Q11), hornworts' single chloroplast (Q15), moss hydroids (Q16), protonema (Q18), capillary growth in dense masses (Q6, Q19, Q21), and peristome teeth (Sec B Q8).",
       "counterevidence": "Notice a subtle phrasing slip inside an explanatory note in 7c0bb4560ac2 Q11 that loosely says 'non-seed vascular' while immediately contrasting true non-vascular mosses/hornworts against vascular ferns; elsewhere (Q6, Q19, Q21) the scheme explicitly confirms bryophytes lack xylem/phloem.",
-      "uncertainties": "Whether newer editions use Marchantiophyta exclusively or still pair Hepatophyta on matching sheets varies, so students should recognize both names for liverworts.",
+      "uncertainties": "The universal single-chloroplast claim and the designation of living liverworts as the most primitive land plants conflict with modern evidence. See Li et al., Nature Plants (2020), DOI 10.1038/s41477-020-0618-2.",
       "alternative_interpretations": "Calling moss structures 'true stems and leaves' loses marks—UB keys explicitly require 'caulidia', 'phyllidia', and 'rhizoids'.",
       "proposed_student_explanation": "Never confuse the three non-vascular phyla or call their parts true roots/stems/leaves: **Bryophyta (mosses)** = leafy caulidia + spirally arranged phyllidia + protonema + hydroids + peristome teeth; **Hepatophyta / Marchantiophyta (liverworts)** = most ancient lineage, thalloid or leafy, unicellular rhizoids, elaters; **Anthocerophyta (hornworts)** = always thalloid, ONE single chloroplast per cell, no protonema, needle-shaped horn-like sporangium.",
       "source_refs": [
@@ -289,11 +289,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "disputed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "disputed"
     },
     {
       "id": "FND-UB-BIO112-006",
@@ -1374,7 +1375,7 @@
       "student_provenance_label": "Grounded in historical UB BIO112 exam discriminators",
       "evidence_strength": "high",
       "academic_review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "independent_review_status": "disputed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
@@ -1766,7 +1767,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "step_by_step_explanation",
-      "student_response": "Alternation of generations is the universal life cycle of all land plants, cycling between two **multicellular** generations that differ genetically (n vs 2n) and morphologically (heteromorphic). Trace the loop in four steps tested directly in historical UB BIO112 marking schemes:\n1. **Haploid (n) Gametophyte:** Produces haploid gametes by **MITOSIS**—sperm inside **antheridia** and eggs inside **archegonia**.\n2. **Fertilization:** Sperm reaches the egg (by swimming via chemotaxis in bryophytes), fusing to form the **diploid (2n) zygote**—the first cell of the sporophyte generation.\n3. **Diploid (2n) Sporophyte:** The zygote divides by mitosis into the multicellular sporophyte.\n4. **Meiosis in sporangia:** Specialized cells inside the sporophyte's sporangia undergo **MEIOSIS** to generate **haploid (n) spores**, which germinate by mitosis into the next haploid gametophyte.\nKeep ploidy (n vs 2n) labeled on every arrow in exam diagrams.",
+      "student_response": "Alternation of generations is the universal life cycle of all land plants, cycling between two **multicellular** generations that differ genetically (n vs 2n) and morphologically (heteromorphic). Trace the loop in four steps tested directly in historical UB BIO112 marking schemes:\n1. **Haploid (n) Gametophyte:** Produces haploid gametes by **MITOSIS**—in bryophytes, sperm develop inside **antheridia** and eggs inside **archegonia**.\n2. **Fertilization:** Sperm reaches the egg (by swimming via chemotaxis in bryophytes), fusing to form the **diploid (2n) zygote**—the first cell of the sporophyte generation.\n3. **Diploid (2n) Sporophyte:** The zygote divides by mitosis into the multicellular sporophyte.\n4. **Meiosis in sporangia:** Specialized cells inside the sporophyte's sporangia undergo **MEIOSIS** to generate **haploid (n) spores**, which germinate by mitosis into the next haploid gametophyte.\nKeep ploidy (n vs 2n) labeled on every arrow in exam diagrams.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [

@@ -88,6 +88,8 @@ let totalPublished = 0;
 let singleModelReviewed = 0;
 let evidenceVerified = 0;
 let independentlyReviewed = 0;
+let disputed = 0;
+let rejected = 0;
 
 for (const file of files) {
   const full = path.join(MODULES_DIR, file);
@@ -116,6 +118,8 @@ for (const file of files) {
     if (f.review_status === 'independently_reviewed') independentlyReviewed++;
     else if (f.review_status === 'evidence_verified') evidenceVerified++;
     else if (f.review_status === 'single_model_reviewed') singleModelReviewed++;
+    else if (f.review_status === 'disputed') disputed++;
+    else if (f.review_status === 'rejected') rejected++;
     for (const pat of LEAK_PATTERNS) {
       if (pat.test(f.proposed_student_explanation || '') || pat.test(f.conclusion || '')) {
         errors.push(`${file}/${f.id}: leak/policy violation matching ${pat}`);
@@ -211,6 +215,8 @@ const manifest = {
       evidence_verified: evidenceVerified,
       single_model_reviewed: singleModelReviewed,
       independently_reviewed: independentlyReviewed,
+      disputed,
+      rejected,
     },
   },
   modules: manifestModules,

@@ -234,12 +234,12 @@
       "academic_period": "2012-2024",
       "finding_type": "unresolved_uncertainty",
       "research_question": "Why does an erroneous value for Avogadro's number appear in historical UB CHE 101 course outlines?",
-      "conclusion": "Both the 2019-2020 and 2023-2024 CHE 101 course outlines contain a carried-over typographical error printing Avogadro's number as 1.622 x 10^23, whereas all official UB test cover sheets and worked marking keys correctly state Avogadro's constant as 6.022 x 10^23 mol^-1.",
-      "supporting_evidence": "Source dab9b8b6467d (L7) and source 941beaac7fd8 (L8) both print '1.622 x 1023' verbatim, indicating template reuse across years. By contrast, official UB exam front pages from 2012 (b8816a9f0268), 2017 (c43a8c6bba96), 2018 (f03fbe680131, 4f8aa8d1305d), and 2019 (fa71df24e3a4) uniformly provide NA = 6.022 x 10^23 mol^-1.",
-      "counterevidence": "No UB exam, test, or marking key ever uses 1.622 x 10^23; every graded calculation uses 6.022 x 10^23 mol^-1.",
+      "conclusion": "Two archived CHE101 outline texts give 1.622 × 10^23 for the count per mole. The archived 2017 test gives the rounded value 6.022 × 10^23 mol⁻¹. The SI definition fixes the exact value at 6.02214076 × 10^23 mol⁻¹.",
+      "supporting_evidence": "Outline texts dab9b8b6467d and 941beaac7fd8 contain the discrepant digits. Compare the useful-data header of c43a8c6bba96 and NIST SP 330 section 2.",
+      "counterevidence": "The sampled test contradicts the two outlines. The sample cannot establish the contents of every exam or marking key.",
       "uncertainties": "It is unknown whether subsequent post-2023 outline revisions corrected the template typo, so students revising from older PDF outlines should be warned directly.",
-      "alternative_interpretations": "Likely a keystroke transposition ('6.022' mistyped as '1.622') preserved when rolling over the syllabus document across semesters.",
-      "proposed_student_explanation": "Always use Avogadro's true constant, $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$, as printed on UB test front pages—ignore the known '1.622' typo found in older CHE 101 syllabus PDFs.",
+      "alternative_interpretations": "The cause of the numerical discrepancy is unknown.",
+      "proposed_student_explanation": "One mole contains exactly 6.02214076 × 10^23 entities. Use the precision supplied in your question. Two archived outlines give an incorrect leading digit.",
       "source_refs": [
         {
           "source_hash": "dab9b8b6467d",
@@ -264,11 +264,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-CHE101-005",
@@ -424,13 +425,13 @@
       "topic_scope": "redox_half_reactions",
       "academic_period": "2017-2024",
       "finding_type": "teaching_strategy",
-      "research_question": "How are oxidation-reduction reactions and half-reaction balancing assessed in UB CHE 101?",
-      "conclusion": "UB CHE 101 dedicates two full lectures to balancing redox reactions via the half-reaction method in both acidic and basic media, alongside MCQ testing of oxidation states, oxidizing/reducing agent identification, and disproportionation reactions.",
-      "supporting_evidence": "Lectures 15-16 (7187ad9bb0c4, 872ea9ad542c) teach the canonical half-reaction workflow: split oxidation/reduction -> balance non-H/O atoms -> balance O with H2O -> balance H with H+ -> balance charge with e- -> equalize electrons and add -> cancel common species (and neutralize H+ with OH- in basic solution). Tutorial 5 Q2 (50e3a99ca57d) assesses basic-medium balancing and acidic disproportionation of Ru2+. Test 2 2017 (c43a8c6bba96 Q1-Q3) and Test 2 2018 (4f8aa8d1305d Q2-Q3) test oxidation numbers (e.g., Cr in K2Cr2O7, P in H3PO4), oxidizing vs. reducing agents, and disproportionation.",
+      "research_question": "Which redox labels in the archived lecture need correction?",
+      "conclusion": "An archived CHE101 redox lecture reverses the words describing two oxidation-state changes. Sulfur going from −2 to 0 is oxidized. Nitrogen going from +5 to +2 is reduced.",
+      "supporting_evidence": "Lecture 16 (872ea9ad542c) shows both changes and reverses the direction words. The final oxidation state minus the initial state is +2 for sulfur and −3 for nitrogen.",
       "counterevidence": "Lecture 16 (872ea9ad542c, p.1) contains a brief wording inversion stating 'OXS decreases from -2 to 0' for oxidation and 'OXN increases from +5 to +2' for reduction; chemically, oxidation always increases oxidation state (-2 -> 0) and reduction always decreases oxidation state (+5 -> +2).",
-      "uncertainties": "Students reviewing raw Lecture 16 notes without noticing that typographical inversion risk swapping oxidation and reduction labels.",
-      "alternative_interpretations": "Balancing in acidic medium first and then adding equal OH- to both sides to convert every H+ into H2O is more error-resistant for basic-medium questions than guessing OH-/H2O ratios directly.",
-      "proposed_student_explanation": "Split into oxidation (oxidation state rises, loses $e^-$) and reduction (oxidation state drops, gains $e^-$) half-reactions; balance non-O/H atoms, then O with $\\text{H}_2\\text{O}$, H with $\\text{H}^+$, and charge with $e^-$; equalize electrons and add—for basic media, add $\\text{OH}^-$ to both sides to neutralize every $\\text{H}^+$ into $\\text{H}_2\\text{O}$ and cancel excess water.",
+      "uncertainties": "This identifies the error in the archived lecture only.",
+      "alternative_interpretations": "The numerical changes and labels identify a wording error.",
+      "proposed_student_explanation": "Track the change in oxidation number. An increase indicates oxidation and a decrease indicates reduction.",
       "source_refs": [
         {
           "source_hash": "872ea9ad542c",
@@ -462,11 +463,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-CHE101-009",
@@ -877,7 +879,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "misconception_correction",
-      "student_response": "Most students stumble in CHE 101 not because chemistry is impossible, but because four persistent myths wreck their calculations. First, balanced equations relate *moles*, never grams—comparing starting masses directly breaks every limiting-reactant question. Second, boiling a covalent liquid breaks intermolecular attractions, not internal covalent bonds. Third, ionic salts like $\\text{NaCl}$ form giant crystal lattices rather than discrete molecules. Fourth, ignore the '1.622' Avogadro typo printed in some older UB syllabus PDFs; the true constant on exam front pages is always $6.022 \\times 10^{23}\\text{ mol}^{-1}$. Fix those four habits first, and your accuracy across Stoichiometry, Bonding, and Aqueous Reactions climbs immediately.",
+      "student_response": "Most students stumble in CHE 101 not because chemistry is impossible, but because four persistent myths wreck their calculations. First, balanced equations relate *moles*, never grams—comparing starting masses directly breaks every limiting-reactant question. Second, boiling a covalent liquid breaks intermolecular attractions, not internal covalent bonds. Third, ionic salts like $\\text{NaCl}$ form giant crystal lattices rather than discrete molecules. Fourth, ignore the '1.622' Avogadro typo printed in some older UB syllabus PDFs; the sampled test uses the rounded value $6.022 \\times 10^{23}\\text{ mol}^{-1}$. Fix those four habits first, and your accuracy across Stoichiometry, Bonding, and Aqueous Reactions climbs immediately.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -2716,7 +2718,7 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "misconception_correction",
-      "student_response": "Five high-frequency conceptual mistakes repeatedly cost CHE 101 students easy marks in historical UB tutorials and tests:\n1. **Picking the smaller reactant mass as limiting** instead of comparing moles divided by stoichiometric coefficients.\n2. **Treating mass percent as atom percent** (e.g., thinking 1 C in $\\text{CO}_2$ is one-third of the mass).\n3. **Claiming covalent liquids boil low because covalent bonds break**—boiling breaks intermolecular forces between discrete molecules.\n4. **Equating polar bonds with a polar molecule** while ignoring dipole cancellation in symmetric VSEPR shapes like $\\text{SO}_3$ or $\\text{CS}_2$.\n5. **Trusting the '1.622' syllabus typo** instead of Avogadro's true value, $6.022 \\times 10^{23}\\text{ mol}^{-1}$.",
+      "student_response": "Five high-frequency conceptual mistakes repeatedly cost CHE 101 students easy marks in historical UB tutorials and tests:\n1. **Picking the smaller reactant mass as limiting** instead of comparing moles divided by stoichiometric coefficients.\n2. **Treating mass percent as atom percent** (e.g., thinking 1 C in $\\text{CO}_2$ is one-third of the mass).\n3. **Claiming covalent liquids boil low because covalent bonds break**—boiling breaks intermolecular forces between discrete molecules.\n4. **Equating polar bonds with a polar molecule** while ignoring dipole cancellation in symmetric VSEPR shapes like $\\text{SO}_3$ or $\\text{CS}_2$.\n5. **Trusting the '1.622' syllabus typo** instead of the rounded value, $6.022 \\times 10^{23}\\text{ mol}^{-1}$.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
@@ -3336,9 +3338,9 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "active_recall",
-      "student_response": "Quick 3-part UB Test 2–style redox and aqueous sprint—answer without peeking at your notes:\n1. Determine the oxidation number of manganese in $\\text{KMnO}_4$ and sulfur in $\\text{S}_2\\text{O}_3^{2-}$.\n2. Balance the following redox equation in **acidic solution** via half-reactions: $\\text{MnO}_4^-(aq) + \\text{Fe}^{2+}(aq) \\to \\text{Mn}^{2+}(aq) + \\text{Fe}^{3+}(aq)$.\n3. Identify which reactant is the **oxidizing agent** and state whether electrons are gained or lost by it.\n\nWrite both half-reactions clearly and verify that total charge matches on both sides of your final balanced equation!",
-      "exercise_prompt": "(1) Find oxidation states of Mn in $\\text{KMnO}_4$ and S in $\\text{S}_2\\text{O}_3^{2-}$. (2) Balance $\\text{MnO}_4^- + \\text{Fe}^{2+} \\to \\text{Mn}^{2+} + \\text{Fe}^{3+}$ in acidic solution. (3) Name the oxidizing agent.",
-      "exercise_solution": "(1) Mn is $+7$ ($+1 + x + 4(-2) = 0$); S is $+2$ ($2x + 3(-2) = -2$). (2) Oxidation: $5(\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-)$; Reduction: $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$; Combined: $\\text{MnO}_4^-(aq) + 5\\text{Fe}^{2+}(aq) + 8\\text{H}^+(aq) \\to \\text{Mn}^{2+}(aq) + 5\\text{Fe}^{3+}(aq) + 4\\text{H}_2\\text{O}(l)$ (net charge $+17$ both sides). (3) $\\text{MnO}_4^-$ is the oxidizing agent because Mn is reduced ($+7 \\to +2$), gaining $5e^-$.",
+      "student_response": "Quick 3-part UB Test 2–style redox and aqueous sprint—answer without peeking at your notes:\n1. Determine the oxidation number of manganese in $\\text{KMnO}_4$ and the average oxidation number of sulfur in $\\text{S}_2\\text{O}_3^{2-}$.\n2. Balance the following redox equation in **acidic solution** via half-reactions: $\\text{MnO}_4^-(aq) + \\text{Fe}^{2+}(aq) \\to \\text{Mn}^{2+}(aq) + \\text{Fe}^{3+}(aq)$.\n3. Identify which reactant is the **oxidizing agent** and state whether electrons are gained or lost by it.\n\nWrite both half-reactions clearly and verify that total charge matches on both sides of your final balanced equation!",
+      "exercise_prompt": "(1) Find oxidation states of Mn in $\\text{KMnO}_4$ and the average for S in $\\text{S}_2\\text{O}_3^{2-}$. (2) Balance $\\text{MnO}_4^- + \\text{Fe}^{2+} \\to \\text{Mn}^{2+} + \\text{Fe}^{3+}$ in acidic solution. (3) Name the oxidizing agent.",
+      "exercise_solution": "(1) Mn is $+7$ ($+1 + x + 4(-2) = 0$); the two sulfur atoms average $+2$ (their sites are inequivalent) ($2x + 3(-2) = -2$). (2) Oxidation: $5(\\text{Fe}^{2+} \\to \\text{Fe}^{3+} + e^-)$; Reduction: $\\text{MnO}_4^- + 8\\text{H}^+ + 5e^- \\to \\text{Mn}^{2+} + 4\\text{H}_2\\text{O}$; Combined: $\\text{MnO}_4^-(aq) + 5\\text{Fe}^{2+}(aq) + 8\\text{H}^+(aq) \\to \\text{Mn}^{2+}(aq) + 5\\text{Fe}^{3+}(aq) + 4\\text{H}_2\\text{O}(l)$ (net charge $+17$ both sides). (3) $\\text{MnO}_4^-$ is the oxidizing agent because Mn is reduced ($+7 \\to +2$), gaining $5e^-$.",
       "finding_ids": [
         "FND-UB-CHE101-008"
       ],

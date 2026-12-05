@@ -128,10 +128,10 @@
       "academic_period": "General / Current",
       "finding_type": "concept_relationship",
       "research_question": "What exact validity tests separate Aquinas, Austin, Hart, and Fuller in foundational jurisprudence?",
-      "conclusion": "Core jurisprudence contrasts four distinct tests of legal validity around the Separation Thesis: Aquinas (classical natural law: human law derives validity from moral conformity with natural reason—*lex iniusta non est lex*); Austin (command theory: law is the general command of a sovereign backed by sanction and habitual obedience); H.L.A. Hart (*The Concept of Law*: separation thesis separating legal validity from moral merit, primary duty-imposing plus secondary power-conferring rules refuting Austin's gunman model, identified by the **Rule of Recognition**); and Lon Fuller (procedural/internal morality of law requiring eight principles of legality: generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, and congruence).",
+      "conclusion": "Core jurisprudence contrasts four distinct tests of legal validity around the Separation Thesis: Aquinas (classical natural law: unjust human laws can lack binding force in conscience, with qualifications for avoiding scandal or disturbance—*lex iniusta non est lex*); Austin (command theory: law is the general command of a sovereign backed by sanction and habitual obedience); H.L.A. Hart (*The Concept of Law*: separation thesis separating legal validity from moral merit, primary rules of obligation and secondary rules of recognition, change and adjudication; officials use recognised criteria to identify valid law); and Lon Fuller (procedural/internal morality of law requiring eight principles of legality: generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, and congruence).",
       "supporting_evidence": "Primary canonical jurisprudence texts—Aquinas (*Summa Theologiae*), Austin (*The Province of Jurisprudence Determined*), Hart (*The Concept of Law*), and Fuller (*The Morality of Law*)—establish these exact rival criteria for legal validity.",
       "counterevidence": "Caricaturing legal positivism as 'immoral' or 'obeying every unjust law' misstates Hart, who explicitly argued that recognizing an unjust statute as legally valid still leaves citizens morally free to criticize or disobey it.",
-      "uncertainties": "Different LLB Jurisprudence courses add later theorists (Dworkin, Raz, Kelsen, African jurisprudence/Ubuntu); students should check their course reading list before limiting essay scope.",
+      "uncertainties": "Different LLB Jurisprudence courses add later theorists (Dworkin, Raz, Kelsen, African jurisprudence/Ubuntu); students should check their course reading list before limiting essay scope. See Summa Theologiae I–II, q. 96, art. 4 for the qualification.",
       "alternative_interpretations": "Testing Aquinas, Austin, Hart, and Fuller against the exact same concrete scenario (such as an unjust validly enacted statute or a marriage/wills formality rule) reveals each theory's real explanatory bite.",
       "proposed_student_explanation": "State each theorist's validity test sharply—Aquinas (moral conformity), Austin (sovereign command + sanction), Hart (Rule of Recognition + primary/secondary rules), Fuller (8 procedural legality standards)—and apply them to one shared example.",
       "source_refs": [
@@ -190,11 +190,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "disputed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "disputed"
     },
     {
       "id": "FND-BW-LAW-004",
@@ -237,12 +238,12 @@
       "topic_scope": "conflict_of_laws_domicile",
       "academic_period": "General / Current",
       "finding_type": "marking_mistake",
-      "research_question": "Why must Botswana LLB students verify country jurisdiction before citing statutes in Roman-Dutch and Conflict of Laws answers?",
-      "conclusion": "Because Botswana and South Africa share a Roman-Dutch common-law heritage, students frequently misapply South African statutes directly to Botswana disputes or fabricate section numbers from memory. For example, Botswana's Wills Act is **Cap 31:04**, whereas the **Wills Act 7 of 1953** (s 4 setting testamentary capacity at age 16+ subject to mental capacity at execution) and the **Domicile Act 3 of 1992** (s 1(2) requiring lawful presence and intention to settle indefinitely) are **South African** Acts—applicable only when South African law is the governing law or cited explicitly for comparative contrast. Never invent a statutory section number; verify the country and exact text first.",
+      "research_question": "Which jurisdiction enacted each of these provisions?",
+      "conclusion": "Botswana’s Wills Act is Cap 31:04. South Africa’s Wills Act 7 of 1953 s 4 allows a person aged 16 or older to make a will if capable of appreciating the act at execution. A challenger bears the burden of proving incapacity. Under South Africa’s Domicile Act 3 of 1992 s 1(2), domicile of choice requires lawful presence and an intention to settle for an indefinite period. Identify the forum and governing law before applying either South African provision.",
       "supporting_evidence": "Verified statutory authorities confirm Botswana Laws Cap 31:04 (Wills Act) versus South Africa's Domicile Act 3 of 1992 s 1(2) and Wills Act 7 of 1953 s 4.",
-      "counterevidence": "South African common-law judgments carry strong persuasive weight in Botswana courts on uncodified Roman-Dutch principles, which is precisely why students must separate persuasive common-law reasoning from binding domestic statutes.",
+      "counterevidence": "Related legal traditions do not establish that one country enacted the other’s legislation.",
       "uncertainties": "Detailed statutory subsections inside Botswana's Cap 31:04 should always be verified directly from the official Laws of Botswana text rather than recalled loosely.",
-      "alternative_interpretations": "Checking the country label on every statute before writing it into an answer prevents one of the single costliest errors in Southern African LLB exams.",
+      "alternative_interpretations": "Distinguish a comparative illustration from an applicable statutory rule.",
       "proposed_student_explanation": "Check the country before citing any statute: Botswana's Wills Act is Cap 31:04, while Wills Act 7 of 1953 and Domicile Act 3 of 1992 are South African—never cross-cite them as domestic Botswana statutes or guess section numbers.",
       "source_refs": [
         {
@@ -268,11 +269,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-BW-LAW-006",
@@ -339,11 +341,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "disputed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "disputed"
     },
     {
       "id": "FND-BW-LAW-008",
@@ -2763,20 +2766,19 @@
         "reject_if_followup_reference": true
       },
       "teaching_approach": "foundational_principle",
-      "student_response": "**Legal positivism** holds two core claims: (1) a rule's legal validity depends on its **social source/pedigree**, not its moral merit (**Separation Thesis**—*lex lata*, law as it is, is conceptually distinct from *lex ferenda*, law as it ought to be). Early positivist **John Austin** defined law as a sovereign's general command backed by sanction and habitual obedience. **H.L.A. Hart** (*The Concept of Law*) refuted Austin's 'gunman' model by showing law combines **primary duty-imposing rules** with **secondary power-conferring rules** (like wills and contracts, where non-compliance causes nullity, not punishment), unified by a social **Rule of Recognition** accepted by officials to identify valid law. Avoid two classic errors: positivism does NOT require written codification (uncodified common/customary law still fits), and calling an unjust statute legally valid does NOT mean you are morally bound to approve or obey it.",
+      "student_response": "Legal positivism distinguishes two questions. What makes a rule part of a legal system? What reasons do people have to support, challenge or disobey it? For Hart, the first question turns on the criteria accepted by officials in that system. Imagine a statute enacted through the recognised procedure that imposes an unjust burden. A lawyer can identify the statute as legally valid and still argue that citizens have moral grounds to resist it. A court can also recognise a customary rule where the system accepts custom as a source. Writing a rule down and judging its fairness are therefore separate from identifying the criteria that give it legal force.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [
-        "FND-BW-LAW-002",
-        "FND-BW-LAW-003"
+        "FND-BW-LAW-002"
       ],
       "source_refs": [
         {
-          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "source_hash": "pub_hart_concept_of_law_01",
           "material_type": "public_authority",
           "authority": "public_authority",
           "academic_year": "current",
-          "locator": "Austin & Hart — The Concept of Law"
+          "locator": "H. L. A. Hart, Positivism and the Separation of Law and Morals (1958), 71 Harvard Law Review 593, especially pp. 615–621."
         }
       ],
       "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
@@ -2821,7 +2823,7 @@
         "reject_if_personal_grade": true
       },
       "teaching_approach": "concept_comparison",
-      "student_response": "**Legal positivism** and **natural law** clash directly over the **Separation Thesis**—whether moral merit is a necessary condition for legal validity. **Natural law** rejects separation: **Aquinas** holds that human law must conform to moral reason (*lex iniusta non est lex*—an unjust enactment is a perversion of law, not true law), while **Lon Fuller** advances a procedural 'internal morality of law,' arguing a system failing eight legality principles (generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, congruence) fails to make law at all. **Legal positivism** defends separation: **Austin** tests validity by sovereign command plus sanction, while **H.L.A. Hart** tests validity strictly by social pedigree under the **Rule of Recognition** (primary plus power-conferring secondary rules). On an unjust validly enacted statute, Hart says 'legally valid, yet morally open to disobedience,' whereas Aquinas and Fuller challenge its legal validity itself.",
+      "student_response": "Test the distinction with two examples. First, consider a public, prospective statute that burdens one group unfairly. Hart asks whether it meets the legal system’s accepted criteria of validity. Its injustice is a separate reason to criticise or resist it. Aquinas asks whether it binds in conscience, allowing that avoiding grave disturbance can matter. Fuller’s concerns about how officials govern through rules do not by themselves settle whether this unequal burden defeats legality. Second, suppose the government keeps its rules secret and applies them retrospectively. Explain why that frustrates the ability to guide conduct even before assessing the substance of a particular rule.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [

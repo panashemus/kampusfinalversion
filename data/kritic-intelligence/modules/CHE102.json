@@ -273,10 +273,10 @@
       "academic_period": "2008-2022",
       "finding_type": "misconception",
       "research_question": "What first-order kinetics, half-life, and rate-law unit traps recur in UB CHE 102 tests?",
-      "conclusion": "UB CHE 102 repeatedly tests that first-order half-life ($t_{1/2} = \\frac{\\ln 2}{k}$) is strictly independent of initial concentration $[A]_0$, that '% decayed' must be converted to '% remaining' ($100\\% - \\%\\text{ decayed}$) before applying $\\ln([A]_0/[A]_t) = kt$, and that units of $k$ diagnose overall reaction order ($\\text{M}^{1-n}\\text{s}^{-1}$).",
-      "supporting_evidence": "Test 1 2014 (5f1aa182ce31) tests first-order half-life independence of $[A]_0$, zero-order constant-rate graphs (also in 93df2c38cf5a), and computing $k$ from rate laws. Test 2 2011 Key (ca7b9c8f934f, Section B Q3) awards 2 marks for $t_{1/2} = \\ln 2 / k$, 1 standalone mark for converting '90% decays' into '10% remains', and 3 marks for $t = \\frac{1}{k}\\ln(100/10)$, plus MCQ 6/13 on $k$ units ($\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{s}^{-1}$ for 2nd order, echoed in 4235881a5fb9).",
+      "conclusion": "For a first-order decay with constant k, the half-life is ln(2)/k. The 2011 archived answer key converts 90% decayed to 10% remaining before using the logarithm.",
+      "supporting_evidence": "The conversion appears explicitly in ca7b9c8f934f. Integrating d[A]/dt = −k[A] gives t = ln([A]₀/[A])/k.",
       "counterevidence": "Unlike first-order reactions, zero-order ($t_{1/2} = [A]_0/(2k)$) and second-order ($t_{1/2} = 1/(k[A]_0)$) half-lives DO depend on $[A]_0$—students must confirm order before claiming independence.",
-      "uncertainties": "None—integrated rate laws and half-life dependencies are fixed analytical identities.",
+      "uncertainties": "The mark allocation in an individual key does not establish current marking practice.",
       "alternative_interpretations": "Plugging '90' directly into $[A]_t$ when a question says '90% has reacted/decayed' yields the time for 10% decay instead of 90% decay—a huge factor-of-22 error.",
       "proposed_student_explanation": "For any first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k}$ never changes with $[A]_0$; when asked how long it takes for $X\\%$ to decay, ALWAYS plug the **remaining** fraction $(100 - X)\\%$ into $\\ln\\!\\left(\\frac{[A]_0}{[A]_t}\\right) = kt$, and verify overall order from the units of $k$ ($\\text{M}^{1-n}\\text{s}^{-1}$).",
       "source_refs": [
@@ -303,11 +303,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-CHE102-006",
@@ -517,12 +518,12 @@
       "academic_period": "2006-2022",
       "finding_type": "course_structure",
       "research_question": "Which Organic Chemistry fundamentals dominate UB CHE 102 Test 1 and Final Exam Section A/B?",
-      "conclusion": "As the largest unit in UB CHE 102 (12 lectures), Introduction to Organic Chemistry consistently opens final exams and Test 1 with carbon hybridization ($sp^3/sp^2/sp$) and bond angles ($109.5^\\circ/120^\\circ/180^\\circ$), $\\sigma$/$\\pi$ bond counting, functional-group recognition, IUPAC nomenclature of branched/cyclic hydrocarbons, and degree of unsaturation (DBE).",
-      "supporting_evidence": "Course Outline (ea61b7e87653) dedicates 12 lectures to Organic Chemistry (catenation, hybridization, alkanes, alkenes, alkynes, functional groups). May 2006 Final (de61e796ec16, Q1-Q8), Test 1 (023b0cd0bc7c, Q1-Q10), May 2022 Final (c1048ed997bf, Q1-Q5 & Section B Q1 [10 marks]), and Tutorial 1 (492baa45b1b4) repeatedly test counting $sp^3/sp^2/sp$ carbons, naming cycloalkenes/cycloalkanes, distinguishing aldehyde ($\\text{R-CHO}$), ketone ($\\text{R-CO-R}'$), ester ($\\text{R-COOR}'$), and carboxylic acid ($\\text{R-COOH}$), classifying $1^\\circ/2^\\circ/3^\\circ/4^\\circ$ carbons, and applying $\\text{DBE} = C - \\frac{H}{2} + 1$.",
-      "counterevidence": "Students who memorize alkane prefixes without practicing bond-line skeletal structures miscount implicit hydrogens and carbon hybridizations on exam diagrams.",
-      "uncertainties": "Organic questions frequently use drawn skeletal/ChemDraw structures whose exact bond connectivity must be read carefully (including implicit H atoms to satisfy carbon's valency of 4).",
+      "conclusion": "An archived CHE102 outline assigns 12 lectures to introductory organic chemistry. The archived 2006 final and a Test 1 ask students to identify carbon hybridization.",
+      "supporting_evidence": "The 12-lecture heading appears in ea61b7e87653. Carbon hybridization questions appear in de61e796ec16 and 023b0cd0bc7c.",
+      "counterevidence": "A sampled outline and two papers cannot establish a permanent unit weighting or exam opening sequence.",
+      "uncertainties": "Current lecture allocation, topic order and assessment weights require the current course outline.",
       "alternative_interpretations": "Counting domains around each carbon instantly gives hybridization: 4 single bonds $\\to sp^3$ ($109.5^\\circ$), 1 double + 2 single $\\to sp^2$ ($120^\\circ$), 1 triple + 1 single (or two double) $\\to sp$ ($180^\\circ$).",
-      "proposed_student_explanation": "Because Organic Chemistry carries 12 lectures in UB CHE 102, drill five visual skills early: carbon hybridization ($sp^3/sp^2/sp$) from bond multiplicity, functional-group templates (especially aldehyde vs. ketone vs. ester vs. acid), IUPAC longest-chain/lowest-locant numbering, $1^\\circ/2^\\circ/3^\\circ/4^\\circ$ carbons, and degree of unsaturation ($\\text{DBE} = C - H/2 + 1$).",
+      "proposed_student_explanation": "Practise identifying carbon hybridization from bond patterns. This skill appears in two archived assessments. Check current course guidance for weighting.",
       "source_refs": [
         {
           "source_hash": "ea61b7e87653",
@@ -554,11 +555,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-CHE102-011",
@@ -2118,7 +2120,7 @@
       },
       "teaching_approach": "diagnostic_question",
       "student_response": "Try this UB Section B–style **Chemical Equilibrium** problem (3+3 marks):\n\n**Question**: Consider $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$ with $K_c = 2.50 \\times 10^2$ at $1000\\text{ K}$ ($\\Delta H^\\circ = -198\\text{ kJ}$).\n(a) Calculate $K_p$ at $1000\\text{ K}$ using $R = 0.08206\\text{ L}\\cdot\\text{atm}\\cdot\\text{K}^{-1}\\cdot\\text{mol}^{-1}$.\n(b) State whether each change is **effective or not effective** for increasing $\\text{SO}_3$ yield AND give your 2-mark reason: (i) adding a $\\text{V}_2\\text{O}_5$ catalyst; (ii) compressing the container to half its volume.\n\nReply with your calculation and 1+2 explanations!",
-      "exercise_prompt": "For $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$ ($K_c = 250$ at $1000\\text{ K}$, $\\Delta H^\\circ = -198\\text{ kJ}$): (a) find $K_p$; (b) state effective/not effective + reason for (i) adding a catalyst and (ii) halving container volume.",
+      "exercise_prompt": "For $2\\text{SO}_2(g) + \\text{O}_2(g) \\rightleftharpoons 2\\text{SO}_3(g)$ ($K_c = 250$ at $1000\\text{ K}$, $\\Delta H^\\circ = -198\\text{ kJ}$): (a) find $K_p$; (b) state whether each change increases the equilibrium yield of SO₃ at fixed temperature + reason for (i) adding a catalyst and (ii) halving container volume.",
       "exercise_solution": "(a) $\\Delta n_g = 2 - (2+1) = -1$; $K_p = K_c(RT)^{\\Delta n_g} = 250 \\times (0.08206 \\times 1000)^{-1} = 3.05$. (b)(i) **Not effective** (1 mark): a catalyst lowers $E_a$ for both directions equally and does not alter equilibrium position or $K_c$ (2 marks). (b)(ii) **Effective** (1 mark): compressing increases pressure, shifting equilibrium toward the side with fewer moles of gas ($3\\text{ mol} \\to 2\\text{ mol}$, forming more $\\text{SO}_3$) (2 marks).",
       "finding_ids": [
         "FND-UB-CHE102-003",
@@ -2235,9 +2237,9 @@
         "reject_if_other_institution": true
       },
       "teaching_approach": "worked_example",
-      "student_response": "Test your **Thermochemistry** sign discipline on this 2-part UB Test 2–style challenge:\n\n**Question**:\n(a) Which ONE of these equations has $\\Delta H^\\circ_{\\text{rxn}} = \\Delta H^\\circ_f$ of its product?\n  (i) $2\\text{C}(s,\\text{ graphite}) + \\text{O}_2(g) \\to 2\\text{CO}(g)$\n  (ii) $\\text{C}(s,\\text{ graphite}) + 2\\text{H}_2(g) + \\frac{1}{2}\\text{O}_2(g) \\to \\text{CH}_3\\text{OH}(l)$\n  (iii) $\\text{CO}(g) + 2\\text{H}_2(g) \\to \\text{CH}_3\\text{OH}(l)$\n(b) Burning $0.250\\text{ mol}$ of a fuel in a bomb calorimeter ($C_{\\text{cal}} = 4.20\\text{ kJ}/^\\circ\\text{C}$) raises the temperature by $5.00^\\circ\\text{C}$. Calculate the molar enthalpy of combustion in $\\text{kJ mol}^{-1}$ (watch the sign!).",
-      "exercise_prompt": "(a) Select the true $\\Delta H^\\circ_f$ equation among (i) $2\\text{C}+\\text{O}_2\\to 2\\text{CO}$, (ii) $\\text{C}(s,\\text{gr})+2\\text{H}_2+\\frac{1}{2}\\text{O}_2\\to\\text{CH}_3\\text{OH}(l)$, (iii) $\\text{CO}+2\\text{H}_2\\to\\text{CH}_3\\text{OH}(l)$. (b) $0.250\\text{ mol}$ fuel heats a bomb calorimeter ($C_{\\text{cal}}=4.20\\text{ kJ}/^\\circ\\text{C}$) by $+5.00^\\circ\\text{C}$; find molar $\\Delta H_{\\text{comb}}$.",
-      "exercise_solution": "(a) **(ii)**—it forms exactly **1 mole** of $\\text{CH}_3\\text{OH}(l)$ solely from elements in their standard states; (i) makes 2 moles, and (iii) uses compound $\\text{CO}$. (b) $q_{\\text{cal}} = C_{\\text{cal}}\\Delta T = (4.20)(5.00) = +21.0\\text{ kJ}$; $q_{\\text{rxn}} = -q_{\\text{cal}} = -21.0\\text{ kJ}$; molar $\\Delta H_{\\text{comb}} = \\frac{-21.0\\text{ kJ}}{0.250\\text{ mol}} = -84.0\\text{ kJ mol}^{-1}$.",
+      "student_response": "Test your **Thermochemistry** sign discipline on this 2-part UB Test 2–style challenge:\n\n**Question**:\n(a) Which ONE of these equations has $\\Delta H^\\circ_{\\text{rxn}} = \\Delta H^\\circ_f$ of its product?\n  (i) $2\\text{C}(s,\\text{ graphite}) + \\text{O}_2(g) \\to 2\\text{CO}(g)$\n  (ii) $\\text{C}(s,\\text{ graphite}) + 2\\text{H}_2(g) + \\frac{1}{2}\\text{O}_2(g) \\to \\text{CH}_3\\text{OH}(l)$\n  (iii) $\\text{CO}(g) + 2\\text{H}_2(g) \\to \\text{CH}_3\\text{OH}(l)$\n(b) Burning $0.250\\text{ mol}$ of a fuel in a bomb calorimeter ($C_{\\text{cal}} = 4.20\\text{ kJ}/^\\circ\\text{C}$) raises the temperature by $5.00^\\circ\\text{C}$. Calculate the molar internal-energy change of combustion in $\\text{kJ mol}^{-1}$ (watch the sign!).",
+      "exercise_prompt": "(a) Select the true $\\Delta H^\\circ_f$ equation among (i) $2\\text{C}+\\text{O}_2\\to 2\\text{CO}$, (ii) $\\text{C}(s,\\text{gr})+2\\text{H}_2+\\frac{1}{2}\\text{O}_2\\to\\text{CH}_3\\text{OH}(l)$, (iii) $\\text{CO}+2\\text{H}_2\\to\\text{CH}_3\\text{OH}(l)$. (b) $0.250\\text{ mol}$ fuel heats a bomb calorimeter ($C_{\\text{cal}}=4.20\\text{ kJ}/^\\circ\\text{C}$) by $+5.00^\\circ\\text{C}$; find molar $\\Delta U_{\\text{comb}}$.",
+      "exercise_solution": "(a) **(ii)**—it forms exactly **1 mole** of $\\text{CH}_3\\text{OH}(l)$ solely from elements in their standard states; (i) makes 2 moles, and (iii) uses compound $\\text{CO}$. (b) $q_{\\text{cal}} = C_{\\text{cal}}\\Delta T = (4.20)(5.00) = +21.0\\text{ kJ}$; $q_{\\text{rxn}} = -q_{\\text{cal}} = -21.0\\text{ kJ}$; molar $\\Delta U_{\\text{comb}} = \\frac{-21.0\\text{ kJ}}{0.250\\text{ mol}} = -84.0\\text{ kJ mol}^{-1}$. At constant volume with only pressure–volume work, the heat measures ΔU. To obtain ΔH at the same temperature under the ideal-gas approximation, add Δn(gas)RT using the balanced reaction per mole of fuel.",
       "finding_ids": [
         "FND-UB-CHE102-008",
         "FND-UB-CHE102-009"

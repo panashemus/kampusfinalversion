@@ -442,7 +442,7 @@ export default function KampusKritic({
       if(!res.ok)throw new Error(data.error || "Kritic could not complete this request.");
       if (!data.reply?.trim()) throw new Error('Kritic returned an empty reply. Please retry.');
       pendingIdempotencyRef.current = null;
-      const assistantUuid = crypto.randomUUID ? crypto.randomUUID() : `assistant-${Date.now()}`;
+      const assistantUuid = data.delivery_id || (crypto.randomUUID ? crypto.randomUUID() : `assistant-${Date.now()}`);
       const assistantMsg: KriticMessage = {
         id: assistantUuid,
         role: 'assistant',
@@ -507,7 +507,7 @@ export default function KampusKritic({
             teaching_approach: assistantMsg.teaching_approach ?? null,
             request_idempotency_key: idempotencyKey,
           });
-          if (richInsertErr) {
+          if (richInsertErr && richInsertErr.code !== '23505') {
             await supabase.from('kritic_messages').insert({
               chat_id: currentSessionId,
               user_id: profile.id,
