@@ -1,0 +1,1167 @@
+{
+  "module_code": "ICT141",
+  "module_title": "Computing Skills Fundamentals I (Faculty of Science)",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "BSc",
+  "discipline": "Computing & ICT",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "ICT141",
+    "ICT 141",
+    "COMPUTING SKILLS SCIENCE"
+  ],
+  "topic_keywords": {
+    "hardware_memory_storage": [
+      "hardware",
+      "motherboard",
+      "cpu",
+      "main memory",
+      "ram",
+      "storage",
+      "input device",
+      "output device",
+      "system unit",
+      "backup"
+    ],
+    "windows_files_word": [
+      "windows",
+      "desktop",
+      "file management",
+      "pathname",
+      "recycle bin",
+      "word",
+      "table",
+      "mail merge",
+      "main document",
+      "data source"
+    ],
+    "networks_internet": [
+      "network",
+      "topology",
+      "node",
+      "client server",
+      "nic",
+      "modem",
+      "internet",
+      "www",
+      "email"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-ICT141-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "academic_period": "2011-2023",
+      "finding_type": "course_structure",
+      "research_question": "What core syllabus units are taught in UB Faculty of Science ICT141?",
+      "conclusion": "ICT141 is the UB Faculty of Science Computing Skills Fundamentals I module covering eight structured lecture pillars: Basic Concepts of IT, Windows & File Management, Internet & Email, Word Processing (including Tables and Mail Merge), Computer Hardware & System Unit, System vs Application Software, Storage & Backups, and Information Communication Networks.",
+      "supporting_evidence": "Seven UB Faculty of Science branded lecture decks (`0ca78eb1445a`, `b805c57a474d`, `b0251117231c`, `38644742c3a5`, `34c6939d1dfd`, `1a8c2ab24ad8`, `7e691d4536ff`) explicitly carry 'ICT 141 — Computing Skills Fundamentals I — Faculty of Science' headers across Lectures 1 through 8.",
+      "counterevidence": "Several ICT141 Faculty of Science decks carry footers referencing `ICT121 – 2020/21`, confirming shared core content with UB's university-wide Computing Skills I syllabus.",
+      "uncertainties": "No formal ICT141 course outline, assessment percentage split, or past exam paper is archived in the corpus, so students must verify exact CA/exam weightings on their semester outline.",
+      "alternative_interpretations": "Because ICT141 blends desktop practical fluency (Windows, Word, Email) with core systems theory (Hardware, Software, Networks), revising both halves in parallel avoids late-semester overload.",
+      "proposed_student_explanation": "ICT141 builds BSc computing literacy across eight core units: Basic IT, Windows File Management, Internet/Email, MS Word Tables & Mail Merge, Hardware, Software, Backups, and Networks.",
+      "source_refs": [
+        {
+          "source_hash": "0ca78eb1445a",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 1 — Basic Concepts of IT"
+        },
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 2 — Windows & File Management"
+        },
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 8 — Information Communication Networks"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT141-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "hardware_memory_storage",
+      "academic_period": "2011-2023",
+      "finding_type": "concept_relationship",
+      "research_question": "How do ICT141 Faculty of Science slides separate Hardware subsystems, Main Memory, Storage, and Software?",
+      "conclusion": "ICT141 defines a computer system as interrelated hardware and software converting raw data into information. Physical hardware comprises the System Unit (case housing electronic components and motherboard), CPU (executes programs and controls main operations), Main Memory (temporary/volatile storage for active data and instructions), Storage Devices (permanent retention of files and programs), Input Devices, and Output Devices (translating results into human-readable form). Software splits into System Software (operating systems/utilities) and Application Software.",
+      "supporting_evidence": "ICT141 Lecture 6 Hardware (`34c6939d1dfd`), Lecture 7 Computer Software (`1a8c2ab24ad8`), and Basic Components slides (`86afb7a43705`) explicitly lay out the motherboard, binary data representation, CPU, temporary memory vs permanent storage, I/O devices, and system vs application software.",
+      "counterevidence": "Students routinely treat 'memory' and 'storage' as synonyms even though ICT141 slides define memory strictly as temporary working storage and storage devices as permanent retention.",
+      "uncertainties": "Depth of binary representation questions varies by lecturer; knowing bit/byte basics alongside CPU/RAM/storage roles covers the core slides.",
+      "alternative_interpretations": "Keeping a crisp distinction between temporary workspace (Main Memory/RAM) and permanent archive (Storage Devices) resolves most hardware MCQs.",
+      "proposed_student_explanation": "Separate the physical System Unit and Motherboard's CPU + temporary Main Memory (RAM) from permanent Secondary Storage, Input/Output devices, and System vs Application Software.",
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 2-5 — Hardware, Motherboard, CPU & Memory"
+        },
+        {
+          "source_hash": "1a8c2ab24ad8",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 2 — System vs Application Software"
+        },
+        {
+          "source_hash": "86afb7a43705",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "Basic Components of a Computer"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT141-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "windows_files_word",
+      "academic_period": "2011-2023",
+      "finding_type": "worked_example",
+      "research_question": "Which Windows file management skills and backup principles are highlighted in ICT141 notes?",
+      "conclusion": "Lecture 2 covers Windows desktop layout (desktop icons, Taskbar showing active windows, Notification Area clock/status icons, Recycle Bin), file attributes, hierarchical folders, pathnames, and file-organization hygiene. Companion storage notes define a Backup strictly as an extra copy stored away from the original files so data can be recovered after drive failure, fire/flood, accidental overwrite, or malware corruption, and contrast serial access (e.g., magnetic tape) with direct access.",
+      "supporting_evidence": "ICT141 Lecture 2 (`b805c57a474d`) enumerates desktop, icons, window controls, Recycle Bin, file attributes, folders, pathnames, and backups; Chapter 3 Storage notes (`d53a62f04ae1`) explicitly flag 'stored away from original files' as an exam-critical backup definition.",
+      "counterevidence": "Students often call a duplicate folder on the same hard drive a backup, failing the off-device recovery requirement tested in exams.",
+      "uncertainties": "Windows 10/11 desktop interfaces look cleaner than older Windows 7 diagrams shown on archived slides, though Taskbar, Notification Area, Recycle Bin, and folder pathnames behave identically.",
+      "alternative_interpretations": "Practicing exact pathnames (`C:\\BSc\\ICT141\\Lab2.docx`) and maintaining off-device backups links Lecture 2 directly to real science coursework.",
+      "proposed_student_explanation": "Know Windows desktop landmarks (Taskbar, Notification Area, Recycle Bin), hierarchical folders/pathnames, file attributes, and why a real backup must live away from original files.",
+      "source_refs": [
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 2-8 — Desktop, Icons, Folders & Pathnames"
+        },
+        {
+          "source_hash": "d53a62f04ae1",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "pages 2-3 — Backups & Serial Access"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT141-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "windows_files_word",
+      "academic_period": "2020/21-2023",
+      "finding_type": "worked_example",
+      "research_question": "What intermediate MS Word and Internet/Email concepts are emphasized in ICT141 Lectures 3 and 5?",
+      "conclusion": "Lecture 5 (Word Processing II) focuses on academic document tools: inserting and formatting tables (default left-margin alignment, dragging via table move handle, converting text to table and table to text) and executing a full Mail Merge by combining a static Main Document (unchanging wording) with a variable Data Source (recipient fields). Lecture 3 covers Internet fundamentals—distinguishing the global interconnected network (Internet) from the World Wide Web, web searching, bookmarks/favourites, and email.",
+      "supporting_evidence": "ICT141 Lecture 5 (`38644742c3a5`) details table alignment, text/table conversions, and Main Document vs Data Source Mail Merge; Lecture 3 (`b0251117231c`, `c2a153e9d0b2`) covers Internet definition, connection hardware/software, WWW vs Internet, web search, and email.",
+      "counterevidence": "Students familiar with basic typing overlook Word's Convert Text to Table command and confuse Main Document with Data Source on theory questions.",
+      "uncertainties": "Whether practical Word assessments require advanced academic features like Table of Contents or Citations depends on individual lab sheets not present in this corpus.",
+      "alternative_interpretations": "Building one science lab report with a clean converted table and practicing one Mail Merge letter covers almost all Lecture 5 objectives.",
+      "proposed_student_explanation": "Master Word tables (alignment, move handle, text <-> table conversion), Mail Merge (Main Document + Data Source), and Internet vs WWW plus email basics.",
+      "source_refs": [
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 2, 7, 10-12 — Tables & Mail Merge"
+        },
+        {
+          "source_hash": "b0251117231c",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 1-2 — Internet & Email"
+        },
+        {
+          "source_hash": "c2a153e9d0b2",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2011",
+          "locator": "slides 2-3 — Internet vs WWW"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT141-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "networks_internet",
+      "academic_period": "2020/21-2023",
+      "finding_type": "concept_relationship",
+      "research_question": "What networking principles, trade-offs, and architecture terms appear in ICT141 Lecture 8?",
+      "conclusion": "ICT141 defines a network as interconnected computers and communication devices sharing applications, peripherals, and data. Key advantages include peripheral/software/data sharing, centralized administration, and improved backups; disadvantages include setup cost, security exposure, reliability risks, and needing skilled staff. Students must identify network nodes (any attached device), communication devices (NICs, modems, servers), client-server architecture (host server managing shared resources), network types (LAN/MAN/WAN), and network topologies (star, bus, ring, mesh).",
+      "supporting_evidence": "ICT141 Lecture 8 Information Communication Networks (`7e691d4536ff`) explicitly enumerates advantages, disadvantages, nodes, NICs, modems, client-server host servers, network types, and network topologies.",
+      "counterevidence": "Students frequently forget disadvantages of networking (cost, security vulnerabilities, single-point reliability failures, skilled maintenance staff) when asked balanced comparison questions.",
+      "uncertainties": "Whether peer-to-peer vs client-server questions require diagram drawing or MCQ recognition varies by assessment format.",
+      "alternative_interpretations": "Learning networks as four tidy lists—benefits, drawbacks, hardware components (node/NIC/modem/server), and topology shapes—makes Lecture 8 fast to revise.",
+      "proposed_student_explanation": "Know what a network shares, both benefits and drawbacks (cost, security, reliability, skilled staff), node/NIC/modem/server roles, client-server architecture, LAN/WAN, and topologies.",
+      "source_refs": [
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 2-7 — Network Benefits, Drawbacks, Components & Architecture"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-ICT141-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "how do i pass ict141",
+        "help me pass ict 141",
+        "struggling with ict141",
+        "how to pass computing skills science"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Confirm your exact current-semester CA/exam weighting from your UB Faculty of Science outline first, then work systematically through ICT141's eight core lecture units. Step 1 (Foundations & Windows): nail Basic IT definitions, desktop landmarks (Taskbar, Notification Area, Recycle Bin), hierarchical folder pathnames, file attributes, and why real backups must sit off-device. Step 2 (Web & Word Practicals): master Internet vs WWW, email basics, Word tables (alignment, move handle, text-to-table conversion), and Mail Merge (static Main Document + variable Data Source). Step 3 (Systems Architecture): separate Motherboard/CPU and temporary Main Memory (RAM) from permanent Secondary Storage, plus System vs Application Software. Step 4 (Networks): summarize network pros/cons, nodes, NICs, modems, client-server hosts, and topologies. Pair weekly hands-on lab practice with closed-book term drills.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-001",
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "0ca78eb1445a",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 1"
+        },
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 6"
+        },
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 8"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "im failing ict141",
+        "how to survive ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Science students often underestimate ICT141 while pouring all their hours into CHE101, MAT111, and PHY112—then get caught by precise conceptual wording. Fix three high-frequency myths early. Myth 1: 'Main memory and storage mean the same thing.' In ICT141 slides, Main Memory (RAM) is temporary working storage for active data/instructions, whereas Storage Devices hold files permanently. Myth 2: 'Saving a duplicate copy in another folder on the same PC counts as a backup.' True backups sit away from the original device so crashes, fire, or malware do not destroy both. Myth 3: 'Only advantages of networks matter.' Lecture 8 equally tests disadvantages—cost, security threats, reliability bottlenecks, and skilled staffing. Treating definitions sharply stops avoidable mark leaks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 4 — Memory vs Storage"
+        },
+        {
+          "source_hash": "d53a62f04ae1",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 2 — Backup Definition"
+        },
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 5 — Disadvantages"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "how to revise ict141 efficiently",
+        "ict141 study roadmap"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Organize ICT141 revision into four tight one-hour blocks across the week so it fits smoothly alongside heavy BSc labs. Block 1 (Windows & Backups): review desktop elements, Recycle Bin, file attributes, folder trees, pathnames, off-site backups, and serial vs direct access. Block 2 (Word Processing II & Internet): practice inserting/formatting tables, converting text to tables, building a Mail Merge from Main Document + Data Source, and separating the Internet from the WWW. Block 3 (Hardware & Software): sketch the motherboard/system unit linking CPU, temporary Main Memory, permanent Storage, and I/O devices, then list System vs Application Software categories. Block 4 (Networks): tabulate network advantages, disadvantages, nodes, NIC/modem/server jobs, client-server architecture, LAN/WAN, and topologies. Check your live outline for exact test dates.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-001",
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 2"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 2"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "key contrasts to pass ict141",
+        "important differences in ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Mastering six sharp pairs unlocks most conceptual questions across UB's ICT141 slides. (1) **Main Memory vs Storage Devices**: Main Memory holds active programs/data temporarily; Storage Devices preserve them permanently. (2) **System vs Application Software**: System software controls hardware and runs the computer environment; Application software performs specific user tasks like lab reports. (3) **Internet vs WWW**: Internet is the global network of interconnected networks; WWW is the hyperlinked web-page service running over it. (4) **Main Document vs Data Source** in Mail Merge: fixed letter template vs variable recipient table. (5) **Serial vs Direct Access**: magnetic tape searches records sequentially from start to finish, taking longer than direct access. (6) **Node vs Server**: any device attached to a network vs the host computer managing shared client-server resources.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 4"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 12"
+        },
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 6-7"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "hands on tips to pass ict141",
+        "practical workflow for ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Use your actual BSc coursework to drill ICT141 practicals without wasting extra hours. Start by structuring a clean Windows folder tree for your science modules (`BSc_Sem1 -> ICT141, CHE101, BIO111`) and trace the exact pathname to a saved file; then back up that folder onto an external flash drive or OneDrive so you practice off-device backup hygiene. Next, take a lab-results table in MS Word: test default left alignment, center the table between margins, drag it using the table move handle, convert comma-separated text into a table and back, and run one five-person Mail Merge linking a Main Document to a Data Source. Practical execution cements button locations, menu logic, and technical terms simultaneously.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 2-3"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 7, 10-12"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "am i prepared for ict141",
+        "quick readiness check ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Test whether you truly own ICT141's lecture notes using a 60-second closed-book sprint. Close your PDFs and recall aloud: (1) What are the five hardware groups listed in Lecture 6? (2) What makes a copy of your data qualify as a true backup? (3) In MS Word Mail Merge, what distinguishes the Main Document from the Data Source? (4) What is a 'node' on a computer network, and name three disadvantages of networking? Every gap you uncover shows the exact slide deck to reopen tonight—far more effective than rereading familiar introductory slides while neglecting Hardware, Backups, or Networks.",
+      "exercise_prompt": "Closed-book ICT141 sprint: name (1) 5 hardware groups, (2) off-site backup rule, (3) Main Document vs Data Source, (4) network node + 3 network drawbacks.",
+      "exercise_solution": "(1) Input devices, CPU, Main Memory, Storage devices, Output devices. (2) Stored away from the original files/device to allow recovery after crashes, overwrite, disaster, or malware. (3) Main Document = fixed text shared by all recipients; Data Source = variable recipient list. (4) A node is any device attached to a network; drawbacks include cost, security risks, reliability issues, and needing skilled staff.",
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 4"
+        },
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 5-6"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "where do i start with ict141",
+        "im lost in ict141",
+        "what is ict141 about"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "ICT141 is UB's Faculty of Science introductory computing module—it equips BSc students with practical desktop literacy and core computer-system fundamentals. Begin with Lectures 1-3 in sequence: Lecture 1 defines computers and how components cooperate to turn raw data into information; Lecture 2 builds Windows navigation (desktop, Taskbar, Notification Area, Recycle Bin, folders, file attributes, pathnames, and backups); Lecture 3 covers the Internet, World Wide Web, search tools, and email. Once comfortable navigating files and web tools, tackle Lecture 5 (MS Word tables and Mail Merge), followed by Lectures 6-8 (Motherboard/CPU/RAM/Storage hardware, System vs Application Software, and Information Communication Networks). Confirm your exact semester test schedule and CA split on Moodle.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-001",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "0ca78eb1445a",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 1"
+        },
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 2"
+        },
+        {
+          "source_hash": "b0251117231c",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 3"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "overview of ict141",
+        "beginners guide to ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Break ICT141 cleanly into two parallel tracks so you never feel buried by slide decks. **Track 1 — Hands-On Desktop Skills**: Windows file management (creating nested folders, tracing pathnames, recovering from Recycle Bin, making off-device backups), Internet/email proficiency, and MS Word Processing II (inserting/aligning tables, converting text to tables, executing a full Mail Merge). **Track 2 — Systems & Networking Concepts**: physical hardware inside the system unit (motherboard, CPU, temporary Main Memory, permanent Storage, input/output devices), System Software vs Application Software, and Computer Networks (benefits, risks, nodes, NICs, modems, client-server hosts, LAN/WAN, topologies). Start by reading Track 2's Hardware slide deck alongside Track 1's Windows folder exercise on day one.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-001",
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 6"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "Lecture 5"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "i dont understand ict141",
+        "starting ict141 from scratch"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "original_analogy",
+      "student_response": "Picture your BSc lab bench to make every ICT141 unit click from scratch. The physical bench, microscope, and cabinet are **Hardware** (System Unit, Motherboard, CPU doing the thinking, volatile Main Memory acting as your workbench surface, and Storage Devices acting as locked storage drawers). Your lab manual's general safety system is **System Software** (Windows OS managing files, Recycle Bin, and pathnames), while specific experimental sheets are **Application Software** (like MS Word building tables and Mail Merge letters). Connecting benches across the department to share printers and central data creates a **Network** (nodes linked through NICs and a host server), and keeping a photocopy in another building is a true **Backup**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 3-4"
+        },
+        {
+          "source_hash": "d53a62f04ae1",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 2"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-MIST-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "common mistakes in ict141",
+        "what mistakes should i avoid in ict141",
+        "why do students lose marks in ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Five recurring slip-ups cost marks across ICT141's Faculty of Science lecture topics. First, omitting 'stored away from the original files' when defining a **backup**—saving a second copy on the exact same hard drive does not protect against hardware crashes or fire. Second, confusing temporary **Main Memory (RAM)** with permanent **Storage Devices** inside Hardware questions. Third, calling the **World Wide Web** the entire **Internet**, forgetting that email and other services also travel over the Internet. Fourth, mixing up Mail Merge's **Main Document** (fixed wording) with the **Data Source** (variable recipient table), or manually retyping lines instead of using Word's Convert Text to Table feature. Fifth, memorizing only network benefits while ignoring Lecture 8's four disadvantages (cost, security, reliability, skilled staff).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "d53a62f04ae1",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 2"
+        },
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 4"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 12"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-MIST-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "hardware and storage misconceptions ict141",
+        "traps in ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Check three persistent ICT141 hardware and storage misunderstandings before any test. First, the **System Unit** is NOT the monitor—it is the case housing the motherboard, CPU, memory, and internal electronics (separate on desktop PCs, attached as a clamshell base on laptops). Second, **Output Devices** do not 'process' data; they translate already-processed results into human-readable form (screens, printers, speakers), while processing belongs strictly to the CPU. Third, **Serial Access** (as on magnetic tape) is slow specifically because the system must read through every preceding record from the first record onward until it locates the target record—never confuse it with instant random/direct access. Precision on these definitions prevents easy losses.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 4-5 — Hardware & System Unit"
+        },
+        {
+          "source_hash": "d53a62f04ae1",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 2 — Serial Access"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-MIST-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "word and network mistakes ict141",
+        "where do people mess up in ict141"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Compare weak versus strong handling of ICT141 Word and Networking tasks. Weak approach: centering an inserted Word table by dragging random columns manually, leaving cluttered desktop files with vague names like `doc1`, and describing a network vaguely as 'Wi-Fi on campus.' Strong approach: knowing an inserted Word table defaults to the left margin and repositioning it cleanly with table alignment or the table move handle; using structured folder pathnames and knowing the Taskbar vs Notification Area (far right of taskbar holding clock and status icons); and defining a **node** accurately as any device attached to a network while separating send/receive hosts from communication devices (NICs, modems, servers) in a client-server architecture.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 3-7"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 7"
+        },
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 6-7"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "give me an ict141 practice question",
+        "quiz me on ict141",
+        "ict141 sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this three-part ICT141 Hardware & Storage diagnostic without checking your slides:\n1. Distinguish between **Main Memory** and **Storage Devices** using the exact temporary-versus-permanent rule from Lecture 6.\n2. Why does retrieving record #4,500 on a magnetic tape using **serial access** take noticeably longer than direct access?\n3. A student copies their BSc lab folder onto a second partition of the exact same laptop hard drive and claims it is backed up. State why this falls short of the syllabus backup definition and give two risks it fails to protect against.\nDraft short, sharp answers before checking the key.",
+      "exercise_prompt": "Answer ICT141 Q1 (Main Memory vs Storage), Q2 (why serial access is slow), and Q3 (why same-drive copying is not a complete backup + 2 risks).",
+      "exercise_solution": "1: Main Memory temporarily stores data and instructions awaiting or undergoing CPU processing, whereas Storage Devices store data and programs permanently until required. 2: Serial access must start at record #1 and read sequentially through every preceding record (#1, #2, #3...) until reaching #4,500. 3: A true backup is stored away from the original files/device; a same-drive copy still fails if the hard drive crashes, is damaged by fire/flood, is stolen, or is wiped by malware.",
+      "finding_ids": [
+        "FND-UB-ICT141-002",
+        "FND-UB-ICT141-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "34c6939d1dfd",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "page 4"
+        },
+        {
+          "source_hash": "d53a62f04ae1",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2023",
+          "locator": "page 2"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "test me on ict141 word and windows",
+        "ict141 practical quiz"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Check your ICT141 Windows & Word Processing II precision with three fast prompts:\n1. On a fresh Windows desktop, which single icon is guaranteed to appear by default, and where on the Taskbar do you find the system clock and status icons?\n2. When you insert a new table into Microsoft Word, which margin does it align to automatically, and which handle lets you drag the entire table elsewhere on the page?\n3. In a Mail Merge sending personalized lab safety notices to 80 BSc students, define the exact role of the **Main Document** versus the **Data Source**.\nWrite your answers down first, then verify every term.",
+      "exercise_prompt": "Answer Q1 (default desktop icon + clock location), Q2 (default Word table alignment + drag handle), and Q3 (Main Document vs Data Source).",
+      "exercise_solution": "1: Recycle Bin is the default desktop icon; the clock and status icons sit in the Notification Area at the far right of the Taskbar. 2: An inserted table aligns at the left margin by default; dragging the Table Move Handle repositions it anywhere in the document. 3: Main Document holds the unchanging wording common to all notices; Data Source holds the table of variable student details.",
+      "finding_ids": [
+        "FND-UB-ICT141-003",
+        "FND-UB-ICT141-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b805c57a474d",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 6-7"
+        },
+        {
+          "source_hash": "38644742c3a5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 7, 12"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT141-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "ICT141",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 1 (historical 2011-2023)",
+      "supported_phrases": [
+        "ict141 networks practice question",
+        "quiz me on ict141 internet and networks"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Evaluate your ICT141 Information Networks & Internet grasp with three targeted questions:\n1. Define a **network node**, and name two communication devices listed in Lecture 8 that help connect and run a network.\n2. Give two concrete advantages AND two disadvantages of connecting a science department's computers into a client-server network.\n3. Explain in two sentences why saying 'I opened the Internet' when you opened a webpage confuses two different ICT141 concepts.\nCommit to full answers before checking the model solution—balanced trade-offs and exact definitions are where marks separate.",
+      "exercise_prompt": "Answer Q1 (network node + 2 communication devices), Q2 (2 network advantages + 2 disadvantages), and Q3 (Internet vs WWW distinction).",
+      "exercise_solution": "1: A node is any device attached to a network; communication devices include Network Interface Cards (NICs), modems, and network servers. 2: Advantages include sharing peripherals (printers/scanners), sharing software/data, and centralized administration/backups; disadvantages include setup cost, security risks, reliability issues, and needing skilled staff. 3: The Internet is the global physical/wireless network of interconnected networks, whereas a webpage belongs to the World Wide Web—just one multimedia application running on top of the Internet.",
+      "finding_ids": [
+        "FND-UB-ICT141-004",
+        "FND-UB-ICT141-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7e691d4536ff",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020/21",
+          "locator": "pages 4-7"
+        },
+        {
+          "source_hash": "c2a153e9d0b2",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2011",
+          "locator": "slides 2-3"
+        }
+      ],
+      "student_provenance_label": "UB ICT141 (BSc) · Based on archived Faculty of Science lecture decks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No official UB ICT141 course outline, assessment weighting breakdown (CA vs Final Exam %), or past exam paper is present in the corpus; all guidance is grounded in 20 archived lecture decks including 7 UB Faculty of Science branded ICT141 slide decks.",
+    "Students must confirm exact current-semester assessment dates, CA/exam ratios, and lab slot registration procedures directly from their live UB Faculty of Science Moodle course."
+  ]
+}

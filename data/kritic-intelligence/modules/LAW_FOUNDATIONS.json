@@ -1,0 +1,3057 @@
+{
+  "module_code": "LAW_FOUNDATIONS",
+  "module_title": "Botswana LLB Legal Method & Foundational Principles",
+  "institution_scope": "ANY_BW",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "LLB",
+  "discipline": "Law",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "LAW",
+    "LLB",
+    "JURISPRUDENCE",
+    "CONFLICT OF LAWS",
+    "ROMAN LAW",
+    "LEGAL SYSTEM",
+    "LAW101",
+    "LAW131",
+    "LAW132"
+  ],
+  "topic_keywords": {
+    "legal_positivism": [
+      "legal positivism",
+      "positivism",
+      "hart",
+      "austin",
+      "rule of recognition",
+      "separation thesis",
+      "command theory",
+      "power-conferring",
+      "lex lata",
+      "lex ferenda",
+      "de facto",
+      "de jure",
+      "codification"
+    ],
+    "positivism_vs_natural_law": [
+      "positivism",
+      "natural law",
+      "aquinas",
+      "fuller",
+      "hart",
+      "austin",
+      "separation thesis",
+      "law and morality",
+      "inner morality",
+      "lex iniusta"
+    ],
+    "conflict_of_laws_domicile": [
+      "conflict of laws",
+      "private international law",
+      "domicile",
+      "lex situs",
+      "lex domicilii",
+      "characterization",
+      "connecting factor",
+      "governing law",
+      "forum",
+      "testamentary capacity",
+      "wills act"
+    ],
+    "twelve_tables_roman_law": [
+      "twelve tables",
+      "12 tables",
+      "roman law",
+      "decemvir",
+      "patria potestas",
+      "mancipatio",
+      "corpus juris civilis",
+      "reception",
+      "roman-dutch",
+      "delict",
+      "iniuria",
+      "talio"
+    ],
+    "botswana_dual_legal_system": [
+      "dual legal system",
+      "botswana legal system",
+      "customary law",
+      "roman-dutch",
+      "bechuanaland",
+      "proclamation of 1891",
+      "1891",
+      "unity dow",
+      "legal history",
+      "constitution of botswana"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-BW-LAW-001",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "academic_period": "General / Current",
+      "finding_type": "teaching_strategy",
+      "research_question": "How should LLB students structure problem-question answers to earn application marks and stay strictly on issue?",
+      "conclusion": "Legal problem questions require disciplined IRAC reasoning—Issue (pinpointing the exact legal dispute raised by the facts), Rule (stating the verified statutory, common-law, or case principle for the right jurisdiction), Application (matching each legal element systematically to proved facts while flagging missing facts and counterarguments), and Conclusion (answering the issue directly)—without reciting unasked textbook summaries or off-issue tangents.",
+      "supporting_evidence": "Standard Commonwealth and Roman-Dutch LLB problem-question pedagogy consistently allocates the highest mark band to accurate issue identification and fact-specific legal application rather than abstract rule dumps.",
+      "counterevidence": "Rigidly labeling 'I / R / A / C' headers works well for beginners, whereas advanced answers weave the same four logical steps fluidly across issue-specific subheadings.",
+      "uncertainties": "Individual lecturers may prefer slight variations such as IPAC (Issue, Principle, Application, Conclusion) or FILAC; the underlying analytical sequence remains identical.",
+      "alternative_interpretations": "Application is where marks live: stating a rule earns baseline credit, whereas proving why each statutory or common-law condition is met or unmet on the facts wins distinction bands.",
+      "proposed_student_explanation": "Use IRAC on every problem question—narrow the exact Issue, state the verified Rule, apply each element to proved facts (noting counterarguments and missing facts), and state a direct Conclusion.",
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Legal Problem-Question Assessment Standard"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-002",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "positivism_vs_natural_law",
+      "academic_period": "General / Current",
+      "finding_type": "concept_relationship",
+      "research_question": "What exact validity tests separate Aquinas, Austin, Hart, and Fuller in foundational jurisprudence?",
+      "conclusion": "Core jurisprudence contrasts four distinct tests of legal validity around the Separation Thesis: Aquinas (classical natural law: human law derives validity from moral conformity with natural reason—*lex iniusta non est lex*); Austin (command theory: law is the general command of a sovereign backed by sanction and habitual obedience); H.L.A. Hart (*The Concept of Law*: separation thesis separating legal validity from moral merit, primary duty-imposing plus secondary power-conferring rules refuting Austin's gunman model, identified by the **Rule of Recognition**); and Lon Fuller (procedural/internal morality of law requiring eight principles of legality: generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, and congruence).",
+      "supporting_evidence": "Primary canonical jurisprudence texts—Aquinas (*Summa Theologiae*), Austin (*The Province of Jurisprudence Determined*), Hart (*The Concept of Law*), and Fuller (*The Morality of Law*)—establish these exact rival criteria for legal validity.",
+      "counterevidence": "Caricaturing legal positivism as 'immoral' or 'obeying every unjust law' misstates Hart, who explicitly argued that recognizing an unjust statute as legally valid still leaves citizens morally free to criticize or disobey it.",
+      "uncertainties": "Different LLB Jurisprudence courses add later theorists (Dworkin, Raz, Kelsen, African jurisprudence/Ubuntu); students should check their course reading list before limiting essay scope.",
+      "alternative_interpretations": "Testing Aquinas, Austin, Hart, and Fuller against the exact same concrete scenario (such as an unjust validly enacted statute or a marriage/wills formality rule) reveals each theory's real explanatory bite.",
+      "proposed_student_explanation": "State each theorist's validity test sharply—Aquinas (moral conformity), Austin (sovereign command + sanction), Hart (Rule of Recognition + primary/secondary rules), Fuller (8 procedural legality standards)—and apply them to one shared example.",
+      "source_refs": [
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Aquinas, Austin, Hart (The Concept of Law), Fuller (The Morality of Law)"
+        },
+        {
+          "source_hash": "ped_bw_law_jurisprudence_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Jurisprudence Validity-Test Comparison Pattern"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-003",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "legal_positivism",
+      "academic_period": "General / Current",
+      "finding_type": "marking_mistake",
+      "research_question": "Which three conceptual confusions most frequently undermine jurisprudence essays?",
+      "conclusion": "Students repeatedly lose jurisprudence marks through three exact confusions: (1) swapping *de facto / de jure* (factual power vs lawful title) with *lex lata / lex ferenda* (the law as it is vs the law as it ought to be); (2) equating **codification** (writing law into a statute book) with **legal positivism** (a thesis that validity rests on social sources—meaning uncodified common law and customary law still satisfy a positivist Rule of Recognition); and (3) blurring **institutional disciplinary rules** (such as university exam regulations) with **state statutory law**, collapsing Hart's boundary between state legal obligation, institutional rules, and moral critique.",
+      "supporting_evidence": "Standard jurisprudence conceptual analysis and recurring LLB marking diagnostics identify these three terminology swaps as primary causes of doctrinal inaccuracy.",
+      "counterevidence": "Institutional regulations can sometimes derive delegated authority from an enabling Act (e.g., a University Act), so analysis must distinguish internal institutional discipline from general criminal/statutory liability rather than ignoring enabling statutes.",
+      "uncertainties": "Exact Latin terms emphasized vary across lectures, though *lex lata/lex ferenda* and *de facto/de jure* recur across Southern African LLB exams.",
+      "alternative_interpretations": "Checking all three boundaries before submitting a jurisprudence script immediately elevates doctrinal precision.",
+      "proposed_student_explanation": "Never swap *de facto/de jure* with *lex lata/lex ferenda*, never equate positivism with written codification alone, and keep university disciplinary rules distinct from state statutory obligations.",
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_jurisprudence_errors_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Recurring Jurisprudence Terminology & Category Errors"
+        },
+        {
+          "source_hash": "pub_hart_concept_of_law_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "H.L.A. Hart — Legal Obligation vs Institutional & Moral Rules"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-004",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "conflict_of_laws_domicile",
+      "academic_period": "General / Current",
+      "finding_type": "worked_example",
+      "research_question": "What four-step analytical sequence governs Conflict of Laws / Private International Law problem questions?",
+      "conclusion": "Cross-border private international law problems must proceed cleanly through four distinct stages: (1) **Forum jurisdiction** (confirming which court is seized and whether it has competence); (2) **Characterization** (classifying the exact legal sub-issue—separating jurisdiction, formal validity, testamentary/legal capacity, and substantive distribution); (3) **Connecting factor** (pinpointing *whose* domicile governs and *at what exact date*—e.g., execution vs death—for movables and status, contrasted with *lex situs* for immovable property); and (4) **Governing law** (*lex causae*), applying each statutory or common-law condition strictly to proved facts.",
+      "supporting_evidence": "Roman-Dutch and Commonwealth Private International Law methodology consistently requires separating forum competence, characterization, connecting factor (person + date + movable/immovable split), and substantive application of *lex causae*.",
+      "counterevidence": "Jumping straight to substantive succession or contract rules without characterizing the issue or pinning down the relevant date of domicile causes fatal cross-border errors.",
+      "uncertainties": "Specific connecting-factor refinements (such as *renvoi* or statutory formal-validity alternatives for wills) depend on the particular jurisdiction's legislation.",
+      "alternative_interpretations": "Treating Conflict of Laws as a four-gate checklist—Forum -> Issue -> Connecting Factor (who + when + movable/immovable) -> Governing Law—prevents collapsing separate questions together.",
+      "proposed_student_explanation": "Run every Conflict of Laws problem through four strict gates: Forum jurisdiction -> Characterization of the sub-issue -> Connecting factor (whose domicile at what date vs *lex situs* for immovables) -> Governing law applied to proved facts.",
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Private International Law 4-Stage Analytical Framework"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-005",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "conflict_of_laws_domicile",
+      "academic_period": "General / Current",
+      "finding_type": "marking_mistake",
+      "research_question": "Why must Botswana LLB students verify country jurisdiction before citing statutes in Roman-Dutch and Conflict of Laws answers?",
+      "conclusion": "Because Botswana and South Africa share a Roman-Dutch common-law heritage, students frequently misapply South African statutes directly to Botswana disputes or fabricate section numbers from memory. For example, Botswana's Wills Act is **Cap 31:04**, whereas the **Wills Act 7 of 1953** (s 4 setting testamentary capacity at age 16+ subject to mental capacity at execution) and the **Domicile Act 3 of 1992** (s 1(2) requiring lawful presence and intention to settle indefinitely) are **South African** Acts—applicable only when South African law is the governing law or cited explicitly for comparative contrast. Never invent a statutory section number; verify the country and exact text first.",
+      "supporting_evidence": "Verified statutory authorities confirm Botswana Laws Cap 31:04 (Wills Act) versus South Africa's Domicile Act 3 of 1992 s 1(2) and Wills Act 7 of 1953 s 4.",
+      "counterevidence": "South African common-law judgments carry strong persuasive weight in Botswana courts on uncodified Roman-Dutch principles, which is precisely why students must separate persuasive common-law reasoning from binding domestic statutes.",
+      "uncertainties": "Detailed statutory subsections inside Botswana's Cap 31:04 should always be verified directly from the official Laws of Botswana text rather than recalled loosely.",
+      "alternative_interpretations": "Checking the country label on every statute before writing it into an answer prevents one of the single costliest errors in Southern African LLB exams.",
+      "proposed_student_explanation": "Check the country before citing any statute: Botswana's Wills Act is Cap 31:04, while Wills Act 7 of 1953 and Domicile Act 3 of 1992 are South African—never cross-cite them as domestic Botswana statutes or guess section numbers.",
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Laws of Botswana — Wills Act (Cap 31:04)"
+        },
+        {
+          "source_hash": "pub_za_domicile_act_1992_contrast",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "South Africa — Domicile Act 3 of 1992 s 1(2) (jurisdictional contrast)"
+        },
+        {
+          "source_hash": "pub_za_wills_act_1953_contrast",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "South Africa — Wills Act 7 of 1953 s 4 (jurisdictional contrast)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-006",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "twelve_tables_roman_law",
+      "academic_period": "General / Current",
+      "finding_type": "concept_relationship",
+      "research_question": "How should LLB students analyze Tables IV-VIII of the Roman Twelve Tables rather than merely listing ancient rules?",
+      "conclusion": "High-scoring Roman Law analysis links each rule in the Twelve Tables (451-450 BCE, compiled by the Decemvirs) to its concrete practical consequence in early Republican society: Table IV (*patria potestas* giving the *paterfamilias* lifelong household control, checked by the three-sale emancipation rule); Table V (intestate succession via *agnati* and guardianship/tutelage protecting family estates); Table VI (formal property transfer via *mancipatio*, *usucapio* prescription, and harsh *nexum* debt bondage); Table VII (land boundaries, rights of way, and neighbour disputes over overhanging branches/water); and Table VIII (delicts—*iniuria*, retaliatory *talio* transitioning toward fixed monetary compensation, and *furtum*/theft).",
+      "supporting_evidence": "Standard Roman private law reconstructions of the *Lex Duodecim Tabularum* (Tables IV-VIII) document these exact family, succession, property, neighbour, and delictual institutions.",
+      "counterevidence": "Surviving text of the Twelve Tables comes through later Roman jurists and literary quotations rather than intact bronze tablets, so precise wording should not be overstated as verbatim original inscriptions.",
+      "uncertainties": "Individual course modules may highlight different Tables (e.g., Tables I-III on civil procedure); students should confirm which Tables their syllabus prioritizes.",
+      "alternative_interpretations": "Explaining *why* a rule mattered socially—such as how written publicity curbed arbitrary patrician interpretation—turns descriptive summaries into analytical essays.",
+      "proposed_student_explanation": "When discussing Twelve Tables IV-VIII, pair every institution (*patria potestas*, agnatic succession, *mancipatio*, neighbour rules, *iniuria*/*talio*) with its real social and legal consequence in Republican Rome.",
+      "source_refs": [
+        {
+          "source_hash": "pub_roman_twelve_tables_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Lex Duodecim Tabularum (451-450 BCE) — Tables IV-VIII"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-007",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "twelve_tables_roman_law",
+      "academic_period": "General / Current",
+      "finding_type": "misconception",
+      "research_question": "What historical chain is required to argue Roman-law reception into modern Botswana without falling into anachronism?",
+      "conclusion": "The Twelve Tables do NOT apply directly as binding law in modern Botswana, and a surface resemblance between an ancient Roman rule and a modern rule establishes only a **comparison**, never legal **reception**. To argue genuine reception into Botswana, students must trace the intervening chain of authority: Archaic/Classical Roman law -> Justinian's *Corpus Juris Civilis* (6th century CE) -> medieval European reception and 17th-century Dutch jurists fusing Roman doctrine with Germanic custom into **Roman-Dutch common law** -> Cape Colony law -> the **Bechuanaland Protectorate General Administration Proclamation of 10 June 1891**, as modified by Botswana statutes and judicial precedent.",
+      "supporting_evidence": "Verified Southern African legal history and the General Administration Proclamation of 10 June 1891 establish the exact institutional conduit through which Cape Roman-Dutch common law entered Botswana.",
+      "counterevidence": "Many archaic Twelve Tables rules (like *nexum* debt bondage or *talio* physical retaliation) were abolished even inside later Roman law centuries before Justinian and were never received into Roman-Dutch law at all.",
+      "uncertainties": "Whether a specific modern Roman-Dutch rule (e.g., *actio iniuriarum* or *acquisitive prescription*) survives unchanged in Botswana always depends on verifying whether a Botswana statute has superseded it.",
+      "alternative_interpretations": "Distinguishing 'resemblance/comparison' from 'traced institutional reception' instantly separates strong Roman Law essays from weak ones.",
+      "proposed_student_explanation": "Never claim the Twelve Tables apply directly in Botswana—a similarity proves only comparison; real reception runs via *Corpus Juris Civilis* -> Roman-Dutch common law -> Cape Colony -> 1891 Bechuanaland Proclamation.",
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Bechuanaland Protectorate General Administration Proclamation of 10 June 1891"
+        },
+        {
+          "source_hash": "ped_bw_law_roman_reception_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Comparison vs Verified Reception Standard"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-008",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "botswana_dual_legal_system",
+      "academic_period": "General / Current",
+      "finding_type": "concept_relationship",
+      "research_question": "What are the core pillars of Botswana's dual legal system and how should legal-history answers distinguish courts from Parliament?",
+      "conclusion": "Botswana operates a dual (plural) legal system anchored by the supreme **Constitution of Botswana** (1966) and **statutory legislation** enacted by Parliament, alongside two substantive law streams: **Roman-Dutch common law** (received via the 10 June 1891 Proclamation and developed by Botswana courts) and **Customary law** (administered through Customary Courts and regulated under the Customary Law Act Cap 16:01, valid where consistent with morality, humanity, natural justice, and written legislation). In legal-history analysis, organize chronologically by period, state who gained jurisdiction over which matters and what changed in practice, and strictly distinguish a **judicial holding** (e.g., *Attorney-General v Dow* [1992] BLR 119 (CA)) from a **subsequent legislative amendment** (e.g., Citizenship Amendment Act, 1995).",
+      "supporting_evidence": "Verified public constitutional, statutory, and appellate authorities—Constitution of Botswana, General Administration Proclamation of 10 June 1891, Customary Law Act (Cap 16:01), and *Attorney-General v Dow* [1992] BLR 119 (CA) followed by the 1995 statutory amendment—define Botswana's dual legal order.",
+      "counterevidence": "Treating Customary law and Roman-Dutch common law as totally sealed silos misses internal choice-of-law rules governing when customary or common law applies to a particular dispute.",
+      "uncertainties": "Detailed procedural rules of Customary Courts and statutory amendments must always be checked against current official Laws of Botswana consolidations.",
+      "alternative_interpretations": "Organizing legal history by institutional shift—pre-colonial customary governance -> 1885 Protectorate & 1891 Proclamation -> 1966 Independence Constitution -> post-independence constitutional litigation and statutory reform—gives crisp analytical clarity.",
+      "proposed_student_explanation": "Map Botswana's dual system clearly—Constitution & Statutes above received Roman-Dutch common law (1891 Proclamation) and Customary law (Cap 16:01)—and always separate court judgments (like *Dow* 1992) from later parliamentary amendments (1995).",
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_constitution_1966",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Constitution of Botswana (1966)"
+        },
+        {
+          "source_hash": "pub_bw_customary_law_act_cap_16_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Laws of Botswana — Customary Law Act (Cap 16:01)"
+        },
+        {
+          "source_hash": "pub_bw_ag_v_dow_1992",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Attorney-General v Dow [1992] BLR 119 (CA) & Citizenship Amendment Act 1995"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-009",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "academic_period": "General / Current",
+      "finding_type": "teaching_strategy",
+      "research_question": "How should LLB beginners read judicial decisions efficiently without drowning in long judgments?",
+      "conclusion": "Effective case briefing extracts four distinct elements from any judgment rather than copying long factual narratives: (1) **Material facts** (only facts legally decisive to the outcome); (2) **Legal issue(s)** framed by the court; (3) ***Ratio decidendi*** (the binding legal principle necessary to resolve the issue, strictly distinguished from ***obiter dicta***—persuasive side commentary); and (4) **Holding/Order** plus court hierarchy (Court of Appeal binding High Court and Magistrates' Courts under *stare decisis*).",
+      "supporting_evidence": "Foundational legal-method instruction across Commonwealth and Southern African law faculties universally trains structured case briefing around material facts, issues, *ratio decidendi* vs *obiter dicta*, and judicial hierarchy.",
+      "counterevidence": "Skipping the reasoning section and reading only the headnote risks missing key qualifications, dissents, or narrow factual limits that distinguish the precedent.",
+      "uncertainties": "Exact court citation conventions (e.g., `[Year] BLR Page (CA/HC)`) should follow your faculty's house style guide.",
+      "alternative_interpretations": "Reducing every prescribed case to a 6-line brief makes revision fast and enables direct fact-to-fact analogizing in exams.",
+      "proposed_student_explanation": "Brief every case in four tight layers—Material Facts, Legal Issue, *Ratio Decidendi* (separate from *obiter*), and Holding/Court Level—so you can apply the principle rapidly under exam timing.",
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_case_briefing_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Case Briefing & Stare Decisis Method"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-BW-LAW-010",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "academic_period": "General / Current",
+      "finding_type": "marking_mistake",
+      "research_question": "What separates an analytical, distinction-level law essay from a descriptive lecture-note summary?",
+      "conclusion": "Analytical law essays answer the exact prompt through a clear thesis, logically ordered paragraphs each advancing one legal point, verified primary authorities applied critically rather than name-dropped, deliberate engagement with **counterarguments and counterexamples**, and a decisive conclusion that resolves the question asked. Common failing habits include writing chronological summaries of notes, asserting unsupported opinions, ignoring missing facts or jurisdiction, and treating unverified citations as settled holdings.",
+      "supporting_evidence": "Academic legal-writing rubrics consistently assess six core dimensions: doctrinal accuracy, relevance to the issue, application of verified authority to facts, argument and counterargument, paragraph organization, and a conclusion answering the issue.",
+      "counterevidence": "Presenting a counterargument without rebutting or weighing it can leave an essay looking indecisive—always show why your thesis survives the strongest objection.",
+      "uncertainties": "Individual course assignments may carry specialized rubrics (moot memorials, case notes, legislative critiques); always prioritize the supplied assignment rubric when provided.",
+      "alternative_interpretations": "Stress-testing your own thesis with one strong counterexample before writing the conclusion is the single fastest upgrade in legal essays.",
+      "proposed_student_explanation": "Grade every law essay draft on six pillars: accuracy, relevance, verified authority applied to facts, counterargument tested by counterexample, clean paragraph order, and a decisive conclusion.",
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Six-Pillar Academic Law Essay Standard"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "single_model_reviewed",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-BW-LAW-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "i dont get law",
+        "i dont understand law",
+        "where do i start with law",
+        "how do i start studying law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Law feels overwhelming at first because students try to memorize whole chapters like history instead of learning **how legal reasoning works**. Start by anchoring yourself to three core foundations of Botswana LLB study. First, map **where law comes from**: Botswana's supreme Constitution, Acts of Parliament, received Roman-Dutch common law (1891 Proclamation), and Customary law (Cap 16:01). Second, learn **case reading**: pull only four layers from every judgment—Material Facts, Legal Issue, *Ratio Decidendi* (binding rule), and Holding. Third, master **IRAC** (Issue -> Rule -> Application -> Conclusion) so every answer applies verified authority directly to facts rather than summarizing notes. Check your exact faculty course outline to see which substantive modules come first, then apply those three tools to every lecture.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-008",
+        "FND-BW-LAW-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_constitution_1966",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Botswana Dual Legal System Foundations"
+        },
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "IRAC Method"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "step by step where to start law",
+        "beginners guide to law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Build momentum in law across four concrete steps during your first week. Step 1: Open your module reading list and sort topics into **legal method** (how to read statutes and cases) versus **substantive doctrine** (jurisprudence, legal system, Roman law, or private law). Step 2: Sketch Botswana's court hierarchy and sources of law on one sheet—Constitution, statutes, Roman-Dutch common law, and customary law—so you know which authority binds which court. Step 3: Practice briefing two prescribed judgments in six lines each (facts, issue, *ratio decidendi*, outcome) instead of highlighting fifty pages. Step 4: Write one short IRAC paragraph applying a single rule to a mini-scenario, checking every statutory name for the right country before citing it. Repeat that cycle weekly.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-008",
+        "FND-BW-LAW-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_case_briefing_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Case Briefing Method"
+        },
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "IRAC Method"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "why is law so confusing",
+        "lost in law school"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Almost everyone feels blank in law initially because of three widespread misconceptions. First, law is NOT memorizing every statute word-for-word; it is identifying the right legal issue, locating verified authority, and arguing how each condition fits proved facts. Second, sharing Roman-Dutch common law with South Africa does NOT mean South African statutes bind Botswana—never cite South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana Acts (Botswana's Wills Act is Cap 31:04). Third, studying ancient Roman law does NOT mean the Twelve Tables operate directly today; historical parallels require proving reception via Justinian's *Corpus Juris Civilis*, Dutch jurists, and the 1891 Proclamation. Clearing those three myths instantly brings the entire discipline into focus.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-007",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Wills Act Cap 31:04 vs SA contrast"
+        },
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "1891 Proclamation"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-04",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "explain law simply",
+        "analogy for understanding law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "original_analogy",
+      "student_response": "Imagine learning law like learning to referee a high-stakes tournament rather than memorizing sports trivia. The **rulebook** is your hierarchy of authorities—the Constitution sets supreme boundaries, Parliament's statutes establish detailed rules, and Roman-Dutch common law plus Customary law supply longstanding doctrine. Previous referee calls are **judicial precedents**, where the binding reason behind each call is the *ratio decidendi*. When a live foul occurs on the field (an exam problem question), nobody asks you to recite the whole rulebook; you blow the whistle on the exact **Issue**, cite the specific **Rule**, test whether the players' **proved actions** satisfy every condition (**Application**), consider any defense (**Counterargument**), and deliver your call (**Conclusion**). Study law like a referee, not a trivia contestant.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-008",
+        "FND-BW-LAW-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "IRAC Analytical Analogy"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-05",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how are law exams assessed",
+        "what do law markers actually look for"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Across LLB foundational courses, assessments split primarily into two genres—**problem questions** (hypothetical fact patterns) and **analytical essays**—graded across six durable criteria: doctrinal accuracy, strict relevance to the issue asked, applying verified authority directly to facts, weighing counterarguments or counterexamples, clear paragraph structure, and a decisive conclusion. Note a crucial grading reality: writing everything you know about a topic without answering the specific prompt earns low marks, and quoting unverified statutory sections or mixing up Botswana and South African Acts triggers heavy penalties. Start every study session by asking 'Could this principle appear in a hypothetical dispute or a theorist-comparison essay?' and organize your notes around testable rules, elements, and rival viewpoints rather than passive narration.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Six-Pillar Assessment Standard"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-06",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "show me a quick law example",
+        "practical example of thinking like a lawyer"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Watch legal method in action on one tiny scenario: suppose a university senate passes an internal disciplinary rule penalizing late library returns, and a student asks whether breaking it violates state law or moral duty. Instead of guessing emotionally, a trained law student immediately separates three spheres (following H.L.A. Hart): (1) **Institutional discipline** (binding under university regulations, backed by academic/administrative sanctions); (2) **State legal obligation** (valid only if traceable to Botswana's Constitution, statute, common law, or customary law via the Rule of Recognition); and (3) **Moral evaluation** (whether the rule is fair). Separating those three categories in ten seconds is what 'thinking like a lawyer' actually means—start practicing that kind of crisp classification on every fact pattern you read.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_hart_concept_of_law_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Hart — Legal, Institutional & Moral Distinction"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-07",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "what makes a weak vs strong law student",
+        "how do top law students study"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Compare how a struggling beginner versus a confident LLB student approaches a new topic like Botswana's dual legal system. The **weak approach** copies ten pages of textbook prose, blurs colonial proclamations with independence legislation, and writes 'the *Unity Dow* case changed the Citizenship Act' without distinguishing courts from Parliament. The **strong approach** organizes history cleanly by period (pre-colonial customary governance -> 1891 Proclamation receiving Cape Roman-Dutch law -> 1966 Constitution -> post-independence decisions), specifies exactly who gained jurisdiction over which matters, and notes sharply that *Attorney-General v Dow* [1992] BLR 119 (CA) struck down discriminatory provisions judicially while Parliament later enacted the Citizenship Amendment Act in 1995. Start organizing your own notes around sharp institutional distinctions like that.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-008",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_ag_v_dow_1992",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-08",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "figure out what i dont get in law",
+        "diagnose my law confusion"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Pinpoint exactly where your confusion sits by answering four rapid diagnostic questions—do not worry if some feel rusty. (1) In a court judgment, what separates the binding *ratio decidendi* from *obiter dicta*? (2) In Botswana's legal system, what did the Proclamation of 10 June 1891 introduce? (3) In Jurisprudence, what is H.L.A. Hart's test for legal validity, and how does it differ from Aquinas's natural law? (4) In Conflict of Laws, which connecting factor governs immovable property (land) versus movable property? Whichever prompt left you blank identifies the exact foundation to study tonight—method/cases (#1), Botswana legal history (#2), jurisprudence (#3), or private international law (#4).",
+      "exercise_prompt": "Answer all four baseline law checks: (1) ratio vs obiter, (2) 1891 Proclamation effect, (3) Hart vs Aquinas validity test, (4) immovables vs movables connecting factor.",
+      "exercise_solution": "(1) *Ratio decidendi* is the binding legal principle necessary to decide the issue; *obiter dicta* are non-binding side remarks. (2) Received Cape Colony Roman-Dutch common law as at 10 June 1891 into the Bechuanaland Protectorate. (3) Hart tests validity by social pedigree under the Rule of Recognition (independent of morality); Aquinas requires moral conformity with natural reason (*lex iniusta non est lex*). (4) Immovables = *lex situs* (law where land sits); movables/succession generally = *lex domicilii* (law of relevant domicile at the decisive date).",
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-008",
+        "FND-BW-LAW-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "1891 Proclamation"
+        },
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Hart vs Aquinas"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-09",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to tackle law exam questions from the start",
+        "exam habits for new law students"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Build exam-ready habits from day one so you never panic before finals. Whenever you read a practice question, spend five full minutes decoding it before writing a single sentence: underline the **jurisdiction** (Botswana vs South Africa vs foreign element), list every **date and person** (vital in Conflict of Laws where whose domicile at what date shifts the governing law), identify every distinct **sub-issue**, and note any **missing material facts** you must flag rather than invent. Map each issue to one verified rule and one counterargument. Practicing five-minute issue plans on two short questions a week teaches you far more law than passively rereading highlighted textbooks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Issue Spotting & Fact Verification"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-10",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "roadmap for starting law",
+        "study map for llb foundations"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Follow a four-stage foundation map tailored to Botswana LLB coursework (always checking your specific university syllabus for module codes and required readings). **Stage 1 — Legal Method**: master IRAC, statutory reading, and four-part case briefing (*ratio* vs *obiter*). **Stage 2 — Legal System & History**: chart Botswana's dual system—Constitution, statutes, 1891 reception of Roman-Dutch common law, and Customary law (Cap 16:01). **Stage 3 — Roman Law & Historical Foundations**: connect Twelve Tables IV-VIII to practical Roman consequences and trace reception accurately through *Corpus Juris Civilis* and Dutch jurists. **Stage 4 — Theoretical & Cross-Border Reasoning**: compare Aquinas, Austin, Hart, and Fuller in Jurisprudence, and practice the four-step Conflict of Laws framework. Move through one stage at a time so concepts interlock.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-006",
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "1891 Reception & Botswana Legal System"
+        },
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Foundational LLB Progression"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-11",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "walk me through a law problem from scratch",
+        "worked example for law beginners"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "See how a cross-border succession dispute becomes straightforward once structured cleanly. Suppose a testator dies leaving both a house in Gaborone and a bank account abroad, and you must decide which law governs distribution. Run the four Conflict of Laws steps: (1) **Forum**—confirm which court has jurisdiction to hear the estate claim; (2) **Characterization**—separate formal validity, testamentary capacity, and substantive distribution (each can trigger different rules); (3) **Connecting Factor**—the house is immovable property governed by *lex situs* (Botswana law where the land sits), whereas movable assets depend on *lex domicilii* (pinpointing the testator's exact domicile at the legally relevant date); (4) **Governing Law**—apply the verified statute for that exact country (e.g., Botswana's Wills Act Cap 31:04, never guessing foreign sections) strictly to proved facts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Conflict of Laws Worked Application"
+        },
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Wills Act Cap 31:04"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-12",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how does law connect to real life in botswana",
+        "real world view of botswana law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "real_world_application",
+      "student_response": "Ground abstract LLB readings in everyday Botswana legal realities so every concept sticks naturally. When a family settles a village land or estate dispute at the kgotla, you are watching Botswana's **Customary law** stream operating under the Customary Law Act (Cap 16:01). When a Gaborone commercial bank enforces a contract or mortgage in the High Court, you are watching received **Roman-Dutch common law** (entered via the 1891 Proclamation) alongside modern Botswana **statutes**. When a citizen challenges discriminatory legislation before the Court of Appeal—as occurred in *Attorney-General v Dow* [1992] BLR 119 (CA)—you are watching **constitutional supremacy** in action. Connecting lecture readings to real kgotla, High Court, and parliamentary processes turns dense terminology into lived intuition.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_customary_law_act_cap_16_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Customary Law Act Cap 16:01"
+        },
+        {
+          "source_hash": "pub_bw_ag_v_dow_1992",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Attorney-General v Dow [1992] BLR 119 (CA)"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-13",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "key legal terms to distinguish first",
+        "confusing concepts when starting law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Mastering six sharp conceptual boundaries early prevents 80% of beginner LLB confusion. (1) ***Lex lata* vs *lex ferenda***: law as it currently stands versus law as it ought to be reformed. (2) ***De facto* vs *de jure***: power exercised in fact versus authority recognized lawfully. (3) ***Ratio decidendi* vs *obiter dicta***: a court's binding core principle versus non-binding side remarks. (4) **Comparison vs Reception**: noticing that a Twelve Tables rule resembles a modern rule is comparison; proving reception requires tracing institutional transmission through *Corpus Juris Civilis*, Roman-Dutch jurists, and the 1891 Proclamation. (5) **Codification vs Positivism**: writing codes is a legislative form; positivism is a theory of social validity criteria. (6) **Court judgment vs Statutory amendment**: striking down a law judicially differs from Parliament amending the Act.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-003",
+        "FND-BW-LAW-007",
+        "FND-BW-LAW-008",
+        "FND-BW-LAW-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_jurisprudence_errors_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Core Legal Distinctions"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-14",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "law feels too huge break it down",
+        "how to split up studying law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Break 'Law' from one intimidating ocean into four bite-sized skill pillars you can build sequentially. **Pillar 1 — Reading Authorities**: learn to parse a statutory section word-by-word and extract *ratio decidendi* from cases in five minutes. **Pillar 2 — Mapping Jurisdiction**: know Botswana's dual system (Constitution, Acts, Roman-Dutch common law, Customary law) and never mix domestic statutes with South African legislation. **Pillar 3 — Problem Solving**: run IRAC on domestic disputes and the 4-step gate (Forum -> Characterization -> Connecting Factor -> Governing Law) on cross-border conflicts. **Pillar 4 — Theoretical & Historical Critique**: state rival jurisprudence validity tests cleanly (Aquinas, Austin, Hart, Fuller) and tie Roman Twelve Tables rules to social consequences and verified reception. Tackle Pillar 1 this week before worrying about the rest.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Four-Pillar LLB Decomposition"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-15",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "beginner mistakes to avoid when starting law",
+        "what ruins first year law answers"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Avoid five classic rookie errors right from your first LLB lecture. Error 1: writing long lecture summaries instead of spotting the exact legal issue asked. Error 2: guessing statutory section numbers or importing South African statutes (such as Wills Act 7 of 1953 or Domicile Act 3 of 1992) into Botswana domestic problems instead of verifying Botswana's own Acts (like Cap 31:04). Error 3: misusing Latin pairs—swapping *de facto/de jure* with *lex lata/lex ferenda*. Error 4: claiming the Roman Twelve Tables operate directly today rather than proving historical reception via *Corpus Juris Civilis* and the 1891 Proclamation. Error 5: ending an essay without testing your argument against one serious counterexample. Guarding against those five habits puts you ahead of most first-year cohorts immediately.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-003",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-007",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Statute Jurisdiction Verification"
+        },
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Common Legal Writing Deductions"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-16",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do lawyers build an argument",
+        "starting legal argumentation"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "argument_construction",
+      "student_response": "Law becomes dramatically clearer once you treat every answer as a disciplined courtroom argument rather than a neutral report. Start by taking an explicit stance answering the question asked. Back every single claim with a verified authority—a constitutional clause, a domestic statutory section, a binding *ratio decidendi*, or a named jurist's exact validity test (for instance, contrasting Hart's Rule of Recognition against Fuller's eight principles of legality). Then immediately stress-test your own position: state the strongest counterargument or counterexample an opposing counsel would raise, show why it either fails or narrows your rule, and land on a reasoned conclusion. Even when two answers reach opposite outcomes on grey facts, rigorous authority-plus-counterargument reasoning wins high marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Argument & Counterexample Standard"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-17",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to memorize law cases and rules",
+        "active recall for starting law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Stop rereading massive law textbooks cover-to-cover—passive reading evaporates within forty-eight hours. Start with active retrieval cards instead. On the front of each card, write a concrete trigger: 'What are the 4 Conflict of Laws steps?', 'How did Hart refute Austin's sovereign-command model?', 'What did Table IV *patria potestas* do in practice?', or 'Which 1891 instrument received Cape Roman-Dutch law into Botswana?' On the back, write three tight bullets—rule, verified authority, and one counterexample or pitfall. At the end of every week, test yourself aloud without peeking, then apply two recalled rules to a fresh hypothetical scenario. Short active bursts build recall speed far faster than marathon highlighting.",
+      "exercise_prompt": "Closed-book check: how did H.L.A. Hart use power-conferring rules (like making a will or contract) to refute John Austin's command theory?",
+      "exercise_solution": "Austin claimed every law is a sovereign command backed by a threat of punishment (duty-imposing). Hart showed that power-conferring rules (making a valid will, contract, or marriage) do not punish non-compliance—they merely render an improper act legally void/null, disproving the gunman-command model.",
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-006",
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_hart_concept_of_law_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Hart — Power-Conferring Rules Critique of Austin"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-18",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "i feel completely blank in law",
+        "why dont i get law lectures"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "When a law student says 'I don't get law,' one of three specific walls is usually blocking understanding—identify yours first. **Wall A — Unfamiliar Vocabulary**: Latin maxims (*lex situs*, *lex lata*, *ratio decidendi*, *patria potestas*) make lectures sound foreign; keep a personal 30-term glossary translating each phrase into ten plain words. **Wall B — Missing Structure**: you understand individual cases yet freeze when facing a blank page; adopt IRAC for problem questions and a thesis-authority-counterargument outline for essays. **Wall C — Reading Everything Equally**: trying to read every footnote word-for-word burns you out; skim headings first, extract the rule and elements, then read key case paragraphs only. Fix the specific wall holding you back and law opens up quickly.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-009",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_case_briefing_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Beginner LLB Bottleneck Diagnosis"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-19",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "creative way to start understanding law",
+        "visual way to learn law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "alternative_technique",
+      "student_response": "If walls of dense legal text numb your brain, flip immediately to **visual flowcharts and debate tables**. Draw three one-page maps before reading another textbook chapter. Map 1: a vertical **Botswana Sources Pyramid** showing the Constitution at the apex, Acts of Parliament beneath it, and parallel branches for Roman-Dutch common law (linked via 1891 Proclamation -> Cape -> Dutch jurists -> *Corpus Juris Civilis*) and Customary law (Cap 16:01). Map 2: a **Jurisprudence Matrix** comparing Aquinas, Austin, Hart, and Fuller across three columns—Validity Test, Role of Morality, and Classic Counterexample. Map 3: a **Conflict of Laws Decision Tree** branching Forum -> Characterization -> Immovable (*lex situs*) vs Movable (*lex domicilii* + date) -> Governing Law. Visual architecture turns wordy doctrine into instant clarity.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-007",
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Visual Mapping for Law Foundations"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-START-20",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "weekly routine for starting law",
+        "how should i spend my study hours in law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Adopt a sustainable weekly three-block routine so LLB reading never buries you. **Pre-Lecture (30 minutes)**: preview headings of your assigned topic and check the exact country and title of any statute listed on your outline so lectures make sense live. **Post-Lecture (45 minutes)**: compress each prescribed judgment into a crisp 6-line brief (Material Facts, Issue, *Ratio Decidendi*, Holding) and add any new Latin or doctrinal term to a contrast table. **Weekend Synthesis (60 minutes)**: answer one short problem question in strict IRAC or outline one essay prompt with thesis, verified authorities, and one counterexample—never guessing section numbers. Consistent weekly execution beats last-minute exam cramming every single semester.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-009",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_case_briefing_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Weekly LLB Study Cycle"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-01",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do i answer law problem questions",
+        "irac method for law",
+        "how to write a strong law answer"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Structure every LLB problem question cleanly with **IRAC** applied separately to each distinct sub-issue. **Issue**: state the narrow legal question in one crisp sentence tied to the parties' names (avoid dumping unasked background history). **Rule**: state the verified statutory provision or *ratio decidendi* governing that issue, checking the country jurisdiction before citing any Act and never guessing section numbers. **Application**: spend 60% of your word count here—walk through every legal requirement one by one, matching each condition against proved facts from the scenario, flagging any missing material facts (such as missing dates or mental-capacity proof), and addressing the opposing party's strongest counterargument. **Conclusion**: give a clear, practical bottom-line answer directly resolving the issue posed.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "IRAC Problem-Question Blueprint"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-02",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to write a strong law essay",
+        "improve my law essay structure"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "argument_construction",
+      "student_response": "Elevate a law essay from descriptive notes to distinction-level analysis by checking six grading pillars. First, open with a tight Introduction that frames the exact legal question, defines critical terms, states an unmistakable **thesis**, and signposts your essay's sections. Second, dedicate each body paragraph to **one clear analytical claim** backed by verified primary authority (statutes, binding cases, or named jurists)—never recite chapters chronologically. Third, actively apply authority rather than dropping bare names. Fourth, devote explicit space to the **strongest counterargument or counterexample** and explain rigorously why your thesis still holds or needs qualification. Fifth, maintain strict jurisdictional accuracy (never blending Botswana and South African statutes). Sixth, finish with a decisive Conclusion answering the prompt directly.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Six-Pillar Academic Law Essay Standard"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-03",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to write a jurisprudence essay",
+        "answering jurisprudence questions"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Score top marks on Jurisprudence essays by structuring around **rival validity tests applied to one shared example** instead of writing disconnected mini-biographies of thinkers. First, state each theorist's exact criterion for legal validity cleanly: Aquinas (conformity with moral reason), Austin (sovereign command backed by sanction and habitual obedience), Hart (social pedigree under the Rule of Recognition encompassing both duty-imposing and power-conferring rules), and Fuller (eight procedural principles of internal legality). Second, test all rival theories on the **same concrete example**—such as an unjust validly enacted statute or a marriage formality rule—showing exactly where their verdicts diverge. Third, keep legal obligation, institutional discipline (like university rules), and moral evaluation strictly separated, and stress-test your conclusion with a sharp counterexample.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_jurisprudence_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Jurisprudence Essay Method"
+        },
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Aquinas, Austin, Hart, Fuller"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-04",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to answer conflict of laws questions",
+        "structuring private international law answers"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Never mash cross-border succession, domicile, or contract questions into one paragraph—separate your Conflict of Laws answer explicitly into four numbered headings. **1. Forum & Jurisdiction**: identify which court is hearing the matter and confirm jurisdictional competence first. **2. Characterization**: classify each distinct legal sub-issue separately—never collapse jurisdiction, formal validity of a will, testamentary capacity, and substantive distribution into a single test. **3. Connecting Factor**: state *whose* domicile governs and *at what exact date* (execution vs death) for movables/status, while routing immovable property strictly to *lex situs*. **4. Governing Law Application**: verify the country before citing any statute (never applying South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as Botswana domestic law instead of Botswana Cap 31:04) and match every statutory element to proved facts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Conflict of Laws 4-Step Write-Up"
+        },
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Wills Act Cap 31:04 vs SA contrast"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-05",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to answer roman law and twelve tables essays",
+        "roman law essay technique"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Notice what separates a weak Roman Law script from a high-scoring one. A **weak answer** merely translates rules from Tables IV-VIII and asserts 'this rule from the Twelve Tables still applies in Botswana today because both punish theft or protect property.' A **strong answer** does two disciplined things. First, it ties every ancient rule to its concrete practical consequence in Republican Rome (e.g., how Table IV's three-sale emancipation tempered lifelong *patria potestas*, or how Table VIII's move from *talio* retaliation toward fixed fines institutionalized public order). Second, whenever linking Roman law to modern Botswana, it explicitly separates mere **comparison** (surface resemblance) from **traced reception** via intervening authorities: Justinian's *Corpus Juris Civilis* -> Dutch Roman-Dutch jurists -> Cape Colony -> Botswana's 10 June 1891 Proclamation.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-006",
+        "FND-BW-LAW-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_roman_twelve_tables_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Tables IV-VIII"
+        },
+        {
+          "source_hash": "ped_bw_law_roman_reception_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Reception vs Comparison"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-06",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to answer botswana legal history essays",
+        "structuring legal system essays"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Organize Botswana Legal System and Legal History essays strictly by **legal period**, answering three sharp questions for every instrument you cite: (1) **Who gained power?** (2) **Over which persons or matters?** (3) **What actually changed in practice?** Trace cleanly across pre-colonial customary tribunals -> the 1885 Protectorate and 10 June 1891 General Administration Proclamation (receiving Cape Roman-Dutch common law while leaving local customary courts operating alongside colonial administration) -> the 1966 Independence Constitution and Customary Law Act (Cap 16:01) -> post-independence constitutional review. Crucially, always distinguish a **court judgment** from a **later legislative amendment**: for example, *Attorney-General v Dow* [1992] BLR 119 (CA) invalidated discriminatory citizenship sections judicially, whereas Parliament formally amended the statute via the Citizenship Amendment Act of 1995.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "1891 Proclamation"
+        },
+        {
+          "source_hash": "pub_bw_ag_v_dow_1992",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-07",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to apply cases and statutes in law answers",
+        "using legal authority properly"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Avoid empty name-dropping ('See *Dow*') by using a tight **Rule -> Match -> Distinguish** move whenever citing authority. First, state the precise statutory condition or *ratio decidendi*—and verify the exact country (never citing South Africa's Domicile Act 3 of 1992 s 1(2) for a domestic Botswana dispute unless South African law governs or you explicitly label it comparative). Second, map every single legal requirement onto a proved fact in your prompt ('Here, lawful presence is established by..., and intention to settle indefinitely is evidenced by...'). Third, flag any missing material facts honestly ('Because the facts do not confirm whether the testator possessed mental capacity at execution, capacity remains contingent on medical proof'). Applying authority condition-by-condition turns bare knowledge into persuasive legal reasoning.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-009"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_za_domicile_act_1992_contrast",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Domicile Act 3 of 1992 s 1(2) (SA contrast)"
+        },
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Element-by-Element Application"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-ANS-08",
+      "intent_id": "INT-MOD-ANSWER-TECHNIQUE",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how to edit and self check my law assignment",
+        "law essay self review checklist"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Run a five-minute self-audit on every law draft before submission—choosing the single highest-impact fix first. Audit 1 (Issue check): does every paragraph directly advance the question asked, or did you drift into unasked background history? Audit 2 (Authority & Jurisdiction check): is every statute verified for the right country (Botswana vs South Africa), and did you avoid inventing section numbers or treating unverified leads as binding holdings? Audit 3 (Application check): did you match each element to proved facts and note material missing facts? Audit 4 (Counterargument check): did you test your conclusion against one serious counterexample? Audit 5 (Conclusion check): does your final paragraph actually answer the exact prompt cleanly? Fixing even the top flaw raises essay bands dramatically.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Pre-Submission Law Self-Check"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do i pass law",
+        "help me pass llb",
+        "struggling with law",
+        "law is finishing me"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Pass LLB modules consistently by replacing passive textbook rereading with four disciplined weekly habits. First, brief every prescribed case into four tight lines—Material Facts, Issue, *Ratio Decidendi*, and Holding—so you know what each authority actually decides. Second, write at least one timed IRAC problem answer or structured essay plan every week; markers award the biggest share of marks to fact-specific application and counterargument, not memorized summaries. Third, keep a strict **jurisdiction verification sheet** separating Botswana statutes (e.g., Wills Act Cap 31:04, Customary Law Act Cap 16:01) from South African Acts (e.g., Wills Act 7 of 1953, Domicile Act 3 of 1992). Fourth, check your exact university module outline and rubric early so your reading prioritizes assessed doctrines and authorities.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-009",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Weekly LLB Execution Strategy"
+        },
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Botswana Statutory Verification"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do i pass jurisprudence",
+        "struggling with jurisprudence"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "To pass Jurisprudence cleanly, stop summarizing thinkers in isolation and master **validity tests in direct head-to-head clash**. Build one crisp comparison chart across Aquinas (moral validity: *lex iniusta non est lex*), Austin (sovereign command + sanction + habitual obedience), Hart (Separation Thesis, Rule of Recognition, primary duty-imposing vs secondary power-conferring rules), and Fuller (eight procedural standards of inner morality). Next, rehearse applying all four lenses to one concrete dispute—like an unjust statute passed validly by Parliament—and watch how each theorist reaches a distinct verdict. Finally, protect against the three classic pitfalls: never swap *de facto/de jure* with *lex lata/lex ferenda*, never equate positivism with written codification, and never conflate university disciplinary codes with state statutory obligations.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Aquinas, Austin, Hart, Fuller"
+        },
+        {
+          "source_hash": "ped_bw_law_jurisprudence_errors_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Jurisprudence Pitfalls"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do i pass conflict of laws",
+        "private international law pass strategy"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Conflict of Laws becomes one of the most structured modules to pass once you enforce the **four-step funnel** on every scenario. Step 1 (**Forum**): establish whether the seized court has jurisdiction before touching foreign law. Step 2 (**Characterization**): classify each sub-issue cleanly—never mix up jurisdiction, formal validity, capacity, and substantive distribution. Step 3 (**Connecting Factor**): for immovable property apply *lex situs* (law of location); for movables and personal status pin down **whose domicile matters and at what exact date** (e.g., date of execution versus date of death). Step 4 (**Governing Law**): verify the exact country statute before citing (never cross-citing South African Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana law) and test each statutory element strictly against proved facts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Conflict of Laws 4-Step Funnel"
+        },
+        {
+          "source_hash": "pub_za_domicile_act_1992_contrast",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Domicile Act 3 of 1992 (SA contrast)"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do i pass roman law",
+        "how to pass botswana legal system"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Pass Roman Law and Botswana Legal System together by anchoring both to **institutional consequences and verified historical transmission**. In Roman Law, build a single table covering Twelve Tables IV-VIII (*patria potestas*, agnatic succession/tutelage, *mancipatio*/*usucapio*/*nexum*, neighbour land duties, *iniuria*/*talio*/theft), noting the exact practical Roman impact of each rule—and always trace modern links through *Corpus Juris Civilis* -> Dutch jurists -> Cape Colony -> the 10 June 1891 Proclamation rather than claiming Twelve Tables apply directly today. In Botswana Legal System, timeline pre-colonial customary governance -> 1891 reception -> 1966 Constitution & Customary Law Act (Cap 16:01) -> post-independence cases like *Attorney-General v Dow* [1992] BLR 119 (CA) versus Parliament's 1995 amendment. Precise periodization earns reliable upper-band marks.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-006",
+        "FND-BW-LAW-007",
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_roman_twelve_tables_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Twelve Tables IV-VIII"
+        },
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "1891 Proclamation"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "im failing law how do i recover",
+        "why am i getting low marks in law"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "Recovering from weak law marks starts by auditing your last script for the exact mark-bleed pattern. Check four usual culprits: (1) **Off-issue narration**—you summarized lecture notes instead of identifying the narrow legal issue and arguing it directly; (2) **Missing application**—you stated rules accurately yet barely linked each condition to the scenario's proved facts; (3) **Unverified or wrong-country authority**—you cited a South African statute for Botswana or guessed a section number; or (4) **One-sided advocacy**—you skipped counterarguments and counterexamples completely. Pick the single biggest flaw showing up across your feedback, rewrite one old question fixing ONLY that flaw until crisp, and carry that habit into your next test.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Highest-Impact Revision Diagnosis"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "exam technique to pass law",
+        "surviving timed law exams"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Timed law exams reward disciplined time allocation and clean structure over frantic handwriting. Divide exam time strictly proportional to marks per question—never burn 60% of the paper polishing Question 1 while leaving Question 3 half-empty, because the first 50% of marks on any fresh question are far easier to earn than squeezing the last 10% out of an already solid answer. Spend five minutes outlining before writing: list every sub-issue, pair each issue with one verified authority (omitting uncertain section numbers rather than inventing them), note one counterargument, and underline key dates and jurisdictions. Close every single question with a crisp concluding sentence answering the exact issue asked.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_irac_method_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Timed Law Exam Pacing"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-MIST-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "common mistakes in law",
+        "what mistakes should i avoid in law",
+        "why do law students lose marks"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Six recurring errors cost Botswana LLB students the heaviest marks. First, **cross-jurisdictional statute mixing**: citing South Africa's Wills Act 7 of 1953 or Domicile Act 3 of 1992 as domestic Botswana law instead of verifying Botswana statutes (like Wills Act Cap 31:04)—or inventing section numbers from memory. Second, **off-issue textbook dumps** instead of structured IRAC application to proved facts. Third, **Jurisprudence swaps**: confusing *de facto/de jure* with *lex lata/lex ferenda*, equating codification with positivism, or treating university disciplinary rules as state statutory law. Fourth, **Conflict of Laws shortcuts**: failing to identify *whose* domicile matters and *at what date*, or forgetting *lex situs* for immovables. Fifth, **Roman Law anachronism**: claiming Twelve Tables apply directly today without tracing *Corpus Juris Civilis* -> Roman-Dutch law -> 1891 Proclamation. Sixth, **omitting counterarguments**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-003",
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Statute Jurisdiction Contrast"
+        },
+        {
+          "source_hash": "ped_bw_law_jurisprudence_errors_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Top Law Marking Traps"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-MIST-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "common jurisprudence mistakes",
+        "traps in legal positivism essays"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Correct four pervasive Jurisprudence traps before writing your next essay. Trap 1: swapping ***de facto / de jure*** (factual control vs lawful authority) with ***lex lata / lex ferenda*** (law as it is vs law as it ought to be). Trap 2: claiming **legal positivism means codified written statutes**—false; Hart's Rule of Recognition validates uncodified common law and customary law just as readily as statutes so long as officials recognize their social pedigree. Trap 3: mischaracterizing positivism as endorsing immoral laws—Hart separated legal validity from moral obedience precisely so citizens can recognize an unjust law *as law* while still morally criticizing or resisting it. Trap 4: blurring **university disciplinary codes** with **state statutory obligation** instead of separating institutional, legal, and moral spheres cleanly.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_jurisprudence_errors_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Jurisprudence Conceptual Traps"
+        },
+        {
+          "source_hash": "pub_hart_concept_of_law_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Hart — Separation Thesis & Rule of Recognition"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-MIST-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "conflict of laws common mistakes",
+        "mistakes in domicile and wills problems"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Conflict of Laws scripts routinely fail on four specific slips. Slip 1: applying one single law to an entire estate instead of splitting **immovables** (*lex situs*—where the land sits) from **movables** (*lex domicilii*). Slip 2: writing 'domicile governs' without specifying **whose domicile** (testator vs beneficiary vs spouse) and **at what exact date** (execution of the will vs date of death). Slip 3: blurring **jurisdiction** (can this court hear the case?), **formal validity** (signing/witnessing), **testamentary capacity** (age and mental competence), and **substantive distribution**. Slip 4: citing South Africa's Domicile Act 3 of 1992 or Wills Act 7 of 1953 inside a Botswana domestic problem instead of checking whether Botswana's Wills Act (Cap 31:04) or foreign law governs.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Conflict of Laws Pitfalls"
+        },
+        {
+          "source_hash": "pub_za_wills_act_1953_contrast",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Wills Act 7 of 1953 (SA contrast)"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-MIST-04",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "roman law and legal history mistakes",
+        "mistakes on twelve tables and botswana legal history"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "misunderstanding_diagnosis",
+      "student_response": "Two historical fallacies repeatedly pull down Roman Law and Botswana Legal History scripts. First, **jumping across 2,400 years**: claiming that a Twelve Tables rule 'still applies in Botswana' merely because modern law has a similar rule. A surface parallel supports only a **comparison**; proving **reception** demands tracing intervening institutional bridges—Justinian's *Corpus Juris Civilis* -> Dutch Roman-Dutch jurists -> Cape Colony -> the Bechuanaland Protectorate Proclamation of 10 June 1891—and checking whether local statutes modified it. Second, **collapsing courts into Parliament**: writing that *Attorney-General v Dow* [1992] BLR 119 (CA) amended the Citizenship Act directly, instead of distinguishing the Court of Appeal's constitutional invalidation from Parliament's subsequent Citizenship Amendment Act of 1995.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-007",
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_roman_reception_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Comparison vs Reception"
+        },
+        {
+          "source_hash": "pub_bw_ag_v_dow_1992",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-MIST-05",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "citation and authority mistakes in law",
+        "silly mistakes in law assignments"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Avoid three credibility-destroying citation habits that instantly trigger examiner skepticism. First, **inventing statutory section numbers**: if you know the substantive principle of Botswana's Wills Act (Cap 31:04) or Customary Law Act (Cap 16:01) but are unsure of the exact section digit in a closed-book exam, state the Act title and rule accurately without guessing a false section number. Second, **treating unverified secondary notes or unmarked ticks on old scripts as verified holdings**: always verify primary statutory text and actual judicial *ratio decidendi* before relying on a proposition as settled authority. Third, **ignoring missing facts**: when a problem omits a vital fact (like a party's age, jurisdiction, or date), explicitly identify the gap and state how the legal outcome shifts under each alternative.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-001",
+        "FND-BW-LAW-005",
+        "FND-BW-LAW-010"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Statutory Verification Discipline"
+        },
+        {
+          "source_hash": "ped_bw_law_essay_rubric_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Authority & Missing-Fact Hygiene"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "give me a law practice question",
+        "quiz me on jurisprudence",
+        "jurisprudence sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this original Jurisprudence diagnostic testing validity criteria and conceptual traps:\nParliament enacts a deeply discriminatory Act following every constitutional legislative procedure—and simultaneously publishes it secretly so citizens cannot read it before prosecution.\n1. How would **H.L.A. Hart** evaluate the Act's legal validity versus a citizen's moral duty, and which core concept anchors his answer?\n2. How would **Lon Fuller** attack the Act's legal validity using a specific principle from his internal morality of law?\n3. A student writes: 'Because Botswana's customary law is largely uncodified, legal positivism cannot recognize it as law.' Spot the exact conceptual fallacy in two sentences.\nCommit to full reasoning before checking the solution.",
+      "exercise_prompt": "Analyze the secretly published discriminatory statute under (1) Hart, (2) Fuller, and (3) refute the 'uncodified = non-positivist' fallacy.",
+      "exercise_solution": "1: Under Hart's Separation Thesis and Rule of Recognition, if the Act satisfied Parliament's recognized pedigree criteria it is legally valid (*lex lata*), yet legal validity does not settle moral obligation—citizens may still morally condemn or resist it. 2: Fuller's eight principles of inner morality require **publicity** (promulgation); secret laws systematically fail legality itself and forfeit legal validity/fidelity. 3: Fallacy—equating **codification** with **legal positivism**. Positivism tests validity by social sources recognized by officials (Rule of Recognition), so uncodified customary law and common law recognized by Botswana's legal system fully satisfy positivist criteria.",
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Hart & Fuller Validity Tests"
+        },
+        {
+          "source_hash": "ped_bw_law_jurisprudence_errors_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "Codification vs Positivism"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "conflict of laws practice question",
+        "quiz me on domicile and lex situs"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Test your Conflict of Laws discipline on this cross-border hypothetical:\nThabo, born and domiciled in Botswana, moves to Johannesburg in 2022 for a fixed two-year work permit (intending to return home afterward), signs a will in 2023 aged 17 disposing of both a plot of land in Francistown and a Johannesburg savings account, and passes away in 2025.\n1. List the **four analytical steps** you must separate before reaching any conclusion.\n2. Identify the connecting factor governing the **Francistown land** versus the **savings account**, specifying **whose domicile and at what date** matters.\n3. Spot two **missing material facts** and one **statute-verification pitfall** you must avoid when checking testamentary capacity.",
+      "exercise_prompt": "Break down Thabo's cross-border estate across (1) 4 Conflict steps, (2) Francistown land vs savings connecting factors + domicile date, and (3) missing facts + statute trap.",
+      "exercise_solution": "1: Forum jurisdiction -> Characterization (distinguishing formal validity, testamentary capacity, and substantive distribution) -> Connecting factor -> Governing law applied to proved facts. 2: Francistown land (immovable) = *lex situs* (Botswana law); savings account (movable) = Thabo's *lex domicilii* (at execution for capacity; at death for substantive distribution—note a fixed two-year work permit with intent to return normally leaves Botswana domicile intact unless intent to settle indefinitely changed). 3: Missing facts include mental capacity at execution, exact witnessing formalities, and whether Thabo remained domiciled in Botswana at death; statute trap: do NOT apply South Africa's Wills Act 7 of 1953 s 4 or Domicile Act 3 of 1992 directly as domestic Botswana statutes (verify Botswana's Wills Act Cap 31:04 when Botswana law governs).",
+      "finding_ids": [
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "4-Step Conflict Problem"
+        },
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Wills Act Cap 31:04 vs SA contrast"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "roman law practice question",
+        "quiz me on twelve tables"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Check your Roman Law precision with three quick diagnostic prompts:\n1. Pick one rule from **Table IV** (*patria potestas*) and one from **Table VIII** (*iniuria*/*talio*) of the Twelve Tables (451-450 BCE) and state its concrete practical consequence in early Republican Rome.\n2. Critique this student sentence: 'Because Table VII regulated overhanging tree branches between neighbours and modern Botswana neighbour law addresses encroaching branches, Table VII is binding law in Botswana today.'\n3. List the exact **four-link historical reception chain** required to connect Roman legal principles to modern Botswana.\nAnswer all three cleanly before checking the key.",
+      "exercise_prompt": "Answer Roman Law Q1 (Table IV + Table VIII practical consequences), Q2 (critique the direct-binding Table VII claim), and Q3 (4-link reception chain into Botswana).",
+      "exercise_solution": "1: Table IV gave the *paterfamilias* lifelong control over children yet introduced emancipation after three sales of a son, creating a formal exit from household authority; Table VIII shifted delicts from raw retaliation (*talio*) toward fixed monetary penalties for bodily harm/insult (*iniuria*), curbing private blood feuds. 2: Flawed—a functional resemblance supports only a **comparison**, not direct binding authority; Twelve Tables do not operate directly in modern Botswana. 3: Roman law -> Justinian's *Corpus Juris Civilis* (6th c. CE) -> 17th-century Dutch Roman-Dutch common law -> Cape Colony law -> Bechuanaland Protectorate Proclamation of 10 June 1891 (subject to local statute and precedent).",
+      "finding_ids": [
+        "FND-BW-LAW-006",
+        "FND-BW-LAW-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_roman_twelve_tables_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Tables IV, VII, VIII"
+        },
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "1891 Proclamation"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-PRAC-04",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "GENERAL",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "botswana legal system practice question",
+        "quiz me on botswana dual legal system"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Test your Botswana Legal System accuracy across three concise items:\n1. Name the **four primary legal pillars** operating inside Botswana's legal order, identifying which document sits supreme above all others.\n2. Under what general statutory framework is **Customary law** recognized and limited in Botswana, and when does written legislation override it?\n3. Correct this imprecise exam statement: 'In 1992 the Court of Appeal in *Unity Dow* passed the Citizenship Amendment Act granting equal citizenship transmission.'\nWrite crisp institutional answers separating executive/colonial proclamations, courts, and Parliament before reviewing the model solution.",
+      "exercise_prompt": "Answer Q1 (4 Botswana legal pillars + supreme instrument), Q2 (Customary law framework & limits), and Q3 (correct the *Unity Dow* judgment vs legislation error).",
+      "exercise_solution": "1: Constitution of Botswana (supreme law), Statutory Legislation (Acts of Parliament), received Roman-Dutch common law (10 June 1891 Proclamation), and Customary law. 2: Customary Law Act (Cap 16:01) governs application of customary law, which applies where not incompatible with written legislation or contrary to morality, humanity, or natural justice. 3: Courts do not pass Acts—in *Attorney-General v Dow* [1992] BLR 119 (CA) the Court of Appeal judicially declared discriminatory Citizenship Act provisions unconstitutional, and Parliament subsequently enacted the Citizenship Amendment Act in 1995.",
+      "finding_ids": [
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_constitution_1966",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Constitution of Botswana"
+        },
+        {
+          "source_hash": "pub_bw_customary_law_act_cap_16_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Customary Law Act Cap 16:01"
+        },
+        {
+          "source_hash": "pub_bw_ag_v_dow_1992",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Attorney-General v Dow [1992] BLR 119 (CA) vs 1995 Amendment"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-TOP-POS-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "legal_positivism",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "explain legal positivism",
+        "what is legal positivism",
+        "explain hart rule of recognition and austin command theory"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "legal positivism",
+          "positivism",
+          "hart",
+          "austin",
+          "rule of recognition",
+          "command theory"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "**Legal positivism** holds two core claims: (1) a rule's legal validity depends on its **social source/pedigree**, not its moral merit (**Separation Thesis**—*lex lata*, law as it is, is conceptually distinct from *lex ferenda*, law as it ought to be). Early positivist **John Austin** defined law as a sovereign's general command backed by sanction and habitual obedience. **H.L.A. Hart** (*The Concept of Law*) refuted Austin's 'gunman' model by showing law combines **primary duty-imposing rules** with **secondary power-conferring rules** (like wills and contracts, where non-compliance causes nullity, not punishment), unified by a social **Rule of Recognition** accepted by officials to identify valid law. Avoid two classic errors: positivism does NOT require written codification (uncodified common/customary law still fits), and calling an unjust statute legally valid does NOT mean you are morally bound to approve or obey it.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002",
+        "FND-BW-LAW-003"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Austin & Hart — The Concept of Law"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-TOP-POSNAT-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "positivism_vs_natural_law",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "difference between legal positivism and natural law",
+        "positivism vs natural law",
+        "compare hart austin aquinas and fuller"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "positivism",
+          "natural law",
+          "aquinas",
+          "fuller",
+          "hart",
+          "separation thesis",
+          "morality"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "**Legal positivism** and **natural law** clash directly over the **Separation Thesis**—whether moral merit is a necessary condition for legal validity. **Natural law** rejects separation: **Aquinas** holds that human law must conform to moral reason (*lex iniusta non est lex*—an unjust enactment is a perversion of law, not true law), while **Lon Fuller** advances a procedural 'internal morality of law,' arguing a system failing eight legality principles (generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, congruence) fails to make law at all. **Legal positivism** defends separation: **Austin** tests validity by sovereign command plus sanction, while **H.L.A. Hart** tests validity strictly by social pedigree under the **Rule of Recognition** (primary plus power-conferring secondary rules). On an unjust validly enacted statute, Hart says 'legally valid, yet morally open to disobedience,' whereas Aquinas and Fuller challenge its legal validity itself.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_jurisp_canonical_theorists_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Aquinas, Austin, Hart, Fuller"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-TOP-CONF-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "conflict_of_laws_domicile",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "how do i approach conflict of laws domicile problems",
+        "steps to solve conflict of laws questions",
+        "how to solve domicile and lex situs problems"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "conflict of laws",
+          "private international law",
+          "domicile",
+          "lex situs",
+          "lex domicilii",
+          "connecting factor"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Solve every Conflict of Laws problem cleanly across four strict stages without skipping a gate. **Step 1 — Forum Jurisdiction**: identify which court is seized and confirm it has competence to hear the claim. **Step 2 — Characterization**: classify each legal sub-issue separately—keep jurisdiction, formal validity, testamentary/legal capacity, and substantive distribution distinct. **Step 3 — Connecting Factor**: route **immovable property** (land/buildings) to ***lex situs*** (law where the property is situated), and for **movables or status** establish ***lex domicilii*** by pinpointing **whose domicile** matters and **at what exact date** (e.g., execution date vs date of death). **Step 4 — Governing Law (*Lex Causae*)**: check the country before citing any statute—Botswana's Wills Act is **Cap 31:04**, whereas Wills Act 7 of 1953 (s 4) and Domicile Act 3 of 1992 (s 1(2)) apply only when **South African** law governs—then test every statutory element strictly against proved facts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-004",
+        "FND-BW-LAW-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "ped_bw_law_conflict_4step_01",
+          "material_type": "anonymized_pedagogical_pattern",
+          "authority": "anonymized_pedagogical_pattern",
+          "academic_year": "current",
+          "locator": "4-Step Conflict of Laws Method"
+        },
+        {
+          "source_hash": "pub_bw_wills_act_cap_31_04",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Wills Act Cap 31:04 vs SA statutes"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-TOP-ROM-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "twelve_tables_roman_law",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "explain the twelve tables roman law",
+        "what are the twelve tables and how did roman law reach botswana",
+        "twelve tables tables iv to viii"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "twelve tables",
+          "12 tables",
+          "roman law",
+          "patria potestas",
+          "corpus juris civilis",
+          "reception"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Compiled in 451-450 BCE by the Decemvirs to make Roman rules public and curb arbitrary patrician control, the **Twelve Tables** shaped early Republican life through concrete practical rules—especially **Tables IV-VIII**: Table IV (*patria potestas*, giving fathers lifelong household power tempered by three-sale emancipation); Table V (agnatic intestate succession and tutelage); Table VI (formal property transfer via *mancipatio*, *usucapio* prescription, and harsh *nexum* debt bondage); Table VII (land boundaries and neighbour rights over overhanging branches); and Table VIII (delicts—*iniuria*, retaliatory *talio* transitioning toward fixed monetary penalties, and theft). Crucially, the Twelve Tables do **not** apply directly in modern Botswana: a surface similarity proves only **comparison**. To establish **reception**, trace the institutional chain: Roman law -> Justinian's ***Corpus Juris Civilis*** -> 17th-century **Roman-Dutch common law** -> Cape Colony -> Botswana's **10 June 1891 Proclamation**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-006",
+        "FND-BW-LAW-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_roman_twelve_tables_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Twelve Tables IV-VIII"
+        },
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "10 June 1891 Proclamation"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-BW-LAW-TOP-DUAL-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "ANY_BW",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "LLB",
+      "module_code": "LAW_FOUNDATIONS",
+      "topic_scope": "botswana_dual_legal_system",
+      "applicable_period": "General Botswana LLB",
+      "supported_phrases": [
+        "explain botswana dual legal system",
+        "what is botswana legal system",
+        "roman dutch law and customary law in botswana"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "dual legal system",
+          "botswana legal system",
+          "customary law",
+          "roman-dutch",
+          "1891",
+          "bechuanaland",
+          "unity dow"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Botswana operates a **dual (plural) legal system** anchored at the top by the supreme **Constitution of Botswana (1966)** and **Acts of Parliament** (statutory legislation), beneath which two distinct substantive law streams operate side by side. First, **Roman-Dutch common law** entered the Bechuanaland Protectorate via the **General Administration Proclamation of 10 June 1891** (receiving Cape Colony law as at that date) and continues evolving through binding Botswana Court of Appeal and High Court decisions. Second, **Customary law**—rooted in Batswana traditional norms and administered largely through Customary Courts—is formally recognized under the **Customary Law Act (Cap 16:01)** provided it does not conflict with written legislation, morality, humanity, or natural justice. In exams, organize legal development chronologically by period and always separate court holdings (like *Attorney-General v Dow* [1992] BLR 119 (CA)) from later parliamentary enactments (Citizenship Amendment Act, 1995).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-BW-LAW-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "pub_bw_constitution_1966",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Constitution of Botswana (1966)"
+        },
+        {
+          "source_hash": "pub_bw_bechuanaland_proc_1891",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "General Administration Proclamation of 10 June 1891"
+        },
+        {
+          "source_hash": "pub_bw_customary_law_act_cap_16_01",
+          "material_type": "public_authority",
+          "authority": "public_authority",
+          "academic_year": "current",
+          "locator": "Customary Law Act (Cap 16:01)"
+        }
+      ],
+      "student_provenance_label": "Botswana LLB · Foundational legal method & verified principles",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No institutional UB LLB course outline, semester syllabus, assessment percentage breakdown, or past UB LLB exam paper is present in the corpus; this partition provides Botswana LLB foundational legal method and verified public legal principles rather than institution-specific course schedules.",
+    "Specific statutory subsection wording inside Botswana statutes (such as Wills Act Cap 31:04 and Customary Law Act Cap 16:01) and current-semester prescribed case lists must be verified directly against the official Laws of Botswana and the student's faculty course outline.",
+    "Specialized upper-year LLB substantive modules (e.g., Law of Delict, Criminal Law, Company Law, Administrative Law, International Law) require dedicated future partitions."
+  ]
+}

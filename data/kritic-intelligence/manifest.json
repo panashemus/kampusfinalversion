@@ -1,0 +1,221 @@
+{
+  "library_version": "2026-12-05.1",
+  "generated_at": "2026-12-05T02:54:42.633Z",
+  "totals": {
+    "modules": 13,
+    "intents": 10,
+    "findings": 135,
+    "responses": 601,
+    "published_responses": 601,
+    "review_breakdown": {
+      "evidence_verified": 126,
+      "single_model_reviewed": 9,
+      "independently_reviewed": 0
+    }
+  },
+  "modules": {
+    "BIO111": {
+      "file": "modules/BIO111.json",
+      "module_title": "Principles of Biology",
+      "institution_scope": "UB",
+      "discipline": "Biology",
+      "aliases": [
+        "BIO111",
+        "BIOL111",
+        "BIO 111",
+        "PRINCIPLES OF BIOLOGY"
+      ],
+      "finding_count": 14,
+      "response_count": 64,
+      "published_response_count": 64
+    },
+    "BIO112": {
+      "file": "modules/BIO112.json",
+      "module_title": "Diversity of Life",
+      "institution_scope": "UB",
+      "discipline": "Biology",
+      "aliases": [
+        "BIO112",
+        "BIOL112",
+        "BIO 112",
+        "DIVERSITY OF LIFE"
+      ],
+      "finding_count": 8,
+      "response_count": 30,
+      "published_response_count": 30
+    },
+    "CHE101": {
+      "file": "modules/CHE101.json",
+      "module_title": "General Chemistry I",
+      "institution_scope": "UB",
+      "discipline": "Chemistry",
+      "aliases": [
+        "CHE101",
+        "CHEM101",
+        "CHE 101",
+        "CHEM 101",
+        "GENERAL CHEMISTRY I",
+        "CHEM"
+      ],
+      "finding_count": 14,
+      "response_count": 64,
+      "published_response_count": 64
+    },
+    "CHE102": {
+      "file": "modules/CHE102.json",
+      "module_title": "General Chemistry II",
+      "institution_scope": "UB",
+      "discipline": "Chemistry",
+      "aliases": [
+        "CHE102",
+        "CHEM102",
+        "CHE 102",
+        "CHEM 102",
+        "GENERAL CHEMISTRY II"
+      ],
+      "finding_count": 12,
+      "response_count": 45,
+      "published_response_count": 45
+    },
+    "COM141": {
+      "file": "modules/COM141.json",
+      "module_title": "Communication and Academic Literacy for Science",
+      "institution_scope": "UB",
+      "discipline": "Communication & Study Skills",
+      "aliases": [
+        "COM141",
+        "COM 141",
+        "COMMUNICATION AND ACADEMIC LITERACY FOR SCIENCE"
+      ],
+      "finding_count": 8,
+      "response_count": 36,
+      "published_response_count": 36
+    },
+    "ICT121": {
+      "file": "modules/ICT121.json",
+      "module_title": "Computing Skills Fundamentals I",
+      "institution_scope": "UB",
+      "discipline": "Computing & ICT",
+      "aliases": [
+        "ICT121",
+        "ICT 121",
+        "COMPUTING SKILLS FUNDAMENTALS I"
+      ],
+      "finding_count": 9,
+      "response_count": 42,
+      "published_response_count": 42
+    },
+    "ICT122": {
+      "file": "modules/ICT122.json",
+      "module_title": "Computing Skills Fundamentals II",
+      "institution_scope": "UB",
+      "discipline": "Computing & ICT",
+      "aliases": [
+        "ICT122",
+        "ICT 122",
+        "COMPUTING SKILLS FUNDAMENTALS II"
+      ],
+      "finding_count": 7,
+      "response_count": 26,
+      "published_response_count": 26
+    },
+    "ICT141": {
+      "file": "modules/ICT141.json",
+      "module_title": "Computing Skills Fundamentals I (Faculty of Science)",
+      "institution_scope": "UB",
+      "discipline": "Computing & ICT",
+      "aliases": [
+        "ICT141",
+        "ICT 141",
+        "COMPUTING SKILLS SCIENCE"
+      ],
+      "finding_count": 5,
+      "response_count": 15,
+      "published_response_count": 15
+    },
+    "LAW_FOUNDATIONS": {
+      "file": "modules/LAW_FOUNDATIONS.json",
+      "module_title": "Botswana LLB Legal Method & Foundational Principles",
+      "institution_scope": "ANY_BW",
+      "discipline": "Law",
+      "aliases": [
+        "LAW",
+        "LLB",
+        "JURISPRUDENCE",
+        "CONFLICT OF LAWS",
+        "ROMAN LAW",
+        "LEGAL SYSTEM",
+        "LAW101",
+        "LAW131",
+        "LAW132"
+      ],
+      "finding_count": 10,
+      "response_count": 48,
+      "published_response_count": 48
+    },
+    "MAT111": {
+      "file": "modules/MAT111.json",
+      "module_title": "Introductory Mathematics I",
+      "institution_scope": "UB",
+      "discipline": "Mathematics",
+      "aliases": [
+        "MAT111",
+        "MATH111",
+        "MAT 111",
+        "MATH 111",
+        "INTRODUCTORY MATHEMATICS I"
+      ],
+      "finding_count": 14,
+      "response_count": 73,
+      "published_response_count": 73
+    },
+    "MAT122": {
+      "file": "modules/MAT122.json",
+      "module_title": "Introductory Mathematics II",
+      "institution_scope": "UB",
+      "discipline": "Mathematics",
+      "aliases": [
+        "MAT122",
+        "MATH122",
+        "MAT 122",
+        "INTRODUCTORY MATHEMATICS II",
+        "CALCULUS 1"
+      ],
+      "finding_count": 10,
+      "response_count": 40,
+      "published_response_count": 40
+    },
+    "PHY112": {
+      "file": "modules/PHY112.json",
+      "module_title": "Geometrical Optics and Mechanics",
+      "institution_scope": "UB",
+      "discipline": "Physics",
+      "aliases": [
+        "PHY112",
+        "PHYS112",
+        "PHY 112",
+        "PHY111",
+        "GEOMETRICAL OPTICS AND MECHANICS"
+      ],
+      "finding_count": 14,
+      "response_count": 74,
+      "published_response_count": 74
+    },
+    "PHY122": {
+      "file": "modules/PHY122.json",
+      "module_title": "Electricity, Magnetism and Elements of Modern Physics",
+      "institution_scope": "UB",
+      "discipline": "Physics",
+      "aliases": [
+        "PHY122",
+        "PHYS122",
+        "PHY 122",
+        "PHY121",
+        "ELECTRICITY AND MAGNETISM"
+      ],
+      "finding_count": 10,
+      "response_count": 44,
+      "published_response_count": 44
+    }
+  }
+}

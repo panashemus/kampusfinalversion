@@ -1,0 +1,1894 @@
+{
+  "module_code": "ICT122",
+  "module_title": "Computing Skills Fundamentals II",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "ALL",
+  "discipline": "Computing & ICT",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "ICT122",
+    "ICT 122",
+    "COMPUTING SKILLS FUNDAMENTALS II"
+  ],
+  "topic_keywords": {
+    "workbook_vs_worksheet": [
+      "workbook",
+      "worksheet",
+      "sheet tab",
+      "excel file",
+      "xlsx",
+      "spreadsheet grid",
+      "name box",
+      "formula bar",
+      "active cell"
+    ],
+    "excel_cell_references": [
+      "cell reference",
+      "cell referencing",
+      "absolute reference",
+      "relative reference",
+      "mixed reference",
+      "$a$1",
+      "dollar sign",
+      "fill handle",
+      "range",
+      "b3:e8",
+      "formula",
+      "bedmas"
+    ],
+    "access_database_basics": [
+      "access",
+      "microsoft access",
+      "database",
+      "dbms",
+      "table",
+      "primary key",
+      "query",
+      "queries",
+      "form",
+      "report",
+      "record",
+      "field",
+      "relationship",
+      "flat file",
+      "design view",
+      "datasheet view"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-ICT122-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "academic_period": "2015/16-2022",
+      "finding_type": "course_structure",
+      "research_question": "How is UB ICT122 structured across applications and assessments?",
+      "conclusion": "ICT122 is a 2-credit Semester 2 core module (1 hour lecture + 2 hours lab weekly) covering three Microsoft Office applications in sequence: Excel spreadsheets (~5 weeks), Access databases (~4-5 weeks), and PowerPoint presentations (~2 weeks). Summative assessment historically weights CA at 30% (an individual take-home Moodle assignment across Excel/Access/PowerPoint or two tests) and a 70% Final Exam consisting of 100 multiple-choice questions.",
+      "supporting_evidence": "Archived 2015/16, 2019/20, and 2020 UB ICT122 calendars, intro slides, and assignment specifications consistently outline 1h lecture + 2h lab, Excel -> Access -> PowerPoint progression, 30% CA / 70% 100-MCQ final exam, and mandatory lab registration closing in Week 2.",
+      "counterevidence": "Some semesters (e.g., 2019/20) ran two formal mid-semester CA tests (one after Excel, one during Access) alongside or instead of a single assignment.",
+      "uncertainties": "Exact CA composition (tests vs single practical assignment) varies slightly across semesters; students must verify their current Moodle outline.",
+      "alternative_interpretations": "Excel and Access occupy ~80% of lecture and lab weeks, so weighting study time heavily toward those two tools maximizes exam return.",
+      "proposed_student_explanation": "ICT122 runs Excel (5 weeks) -> Access (4-5 weeks) -> PowerPoint (2 weeks), historically weighted 30% CA + 70% 100-MCQ final exam—register your lab slot by Week 2.",
+      "source_refs": [
+        {
+          "source_hash": "86954b5d5667",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 2-6 — Overview & Assessment"
+        },
+        {
+          "source_hash": "8bc0c4c76268",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "page 1 — Weekly Calendar & Synopsis"
+        },
+        {
+          "source_hash": "3c71a7572bb0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019/20",
+          "locator": "page 1 — Calendar & Test Dates"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT122-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "workbook_vs_worksheet",
+      "academic_period": "2007-2022",
+      "finding_type": "concept_relationship",
+      "research_question": "What exact Excel window and file terminology is repeatedly examined in ICT122?",
+      "conclusion": "A Worksheet is the single electronic grid of numbered rows and lettered columns where values and formulas are entered, whereas a Workbook (`.xls`/`.xlsx`) is the complete Excel file storing one or more worksheets accessed via Sheet Tabs. Inside the Excel window, the Active Cell carries a dark wide border, the Name Box displays its address, the Formula Bar displays its contents, and the Fill Handle (small black square at bottom-right) copies series or formulas.",
+      "supporting_evidence": "Archived MCQ sheets (Q54-56), 2013 question bank (Q7, Q9), 2022 revision slides, and Chapter 5 Multiple Worksheets notes all directly test Workbook vs Worksheet, `.xlsx` file extensions, active-cell border, Name Box vs Formula Bar, and Fill Handle.",
+      "counterevidence": "Beginners routinely swap Workbook and Worksheet on MCQs because Excel opens displaying one blank sheet inside the file.",
+      "uncertainties": "Default initial sheet count changed from three sheets (`Sheet1-Sheet3`) in older Office versions to one sheet in modern Excel, though older handouts still cite three.",
+      "alternative_interpretations": "Picturing a Workbook as a whole exercise book saved as one `.xlsx` file and each Worksheet as one gridded page inside it prevents reversal errors.",
+      "proposed_student_explanation": "A Worksheet is one grid of rows and columns; a Workbook (`.xlsx`) is the saved file containing multiple worksheets—also know Name Box (address), Formula Bar (contents), and Fill Handle.",
+      "source_refs": [
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 54-56"
+        },
+        {
+          "source_hash": "b56798081cf8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022",
+          "locator": "slides 4-5 — Excel Window Components"
+        },
+        {
+          "source_hash": "c1ca5a61d644",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "pages 1-2 — Workbooks and Worksheets"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q7 & Q9"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT122-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "excel_cell_references",
+      "academic_period": "2009-2022",
+      "finding_type": "marking_mistake",
+      "research_question": "Which Excel syntax, range, and alignment conventions generate the highest rate of MCQ errors?",
+      "conclusion": "ICT122 exams heavily test exact Excel syntax: rectangular cell ranges require a colon (`B3:E8`, never `B3-E8`, `B3;E8`, or `B3toE8`); cell addresses list column letter first then row number (`F5` = Column F, Row 5); numbers auto-align right while text labels auto-align left; every formula must start with `=`; and syntax/math errors produce specific error codes (e.g., letter `o` instead of `0` yields `#NAME!`, dividing by `(10-10)` yields `#DIV/0!`).",
+      "supporting_evidence": "Archived MCQ sheets (`4a5f548fc6f9` Q51-52, `05a24da0cd79` Q35-41) and the 2013 question bank (`70f10c929ff8` Q5, Q11-12) directly examine every one of these exact rules.",
+      "counterevidence": "Students who only click cells in labs without noticing default alignment or typing ranges manually often pick `B3-E8` or `left` for numbers on paper tests.",
+      "uncertainties": "Entering `o` in place of `0` inside a formula can trigger `#NAME?` (often printed `#NAME!` in archived MCQ options) because Excel tries to interpret an unrecognized text token as a named range.",
+      "alternative_interpretations": "Checking the four visual tells—colon for range, equals sign at start, letter-before-number address, and right-aligned numbers—solves a large cluster of Excel MCQs instantly.",
+      "proposed_student_explanation": "Memorize Excel's four strict rules: ranges use a colon (`B3:E8`), addresses put column before row (`F5`), formulas begin with `=`, and numbers auto-align right (text left).",
+      "source_refs": [
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 50-53"
+        },
+        {
+          "source_hash": "05a24da0cd79",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 35-41"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q5, Q11-12"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT122-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "excel_cell_references",
+      "academic_period": "2013-2022",
+      "finding_type": "worked_example",
+      "research_question": "How do relative, absolute, and mixed cell references, BEDMAS, and core functions work in ICT122 Excel labs and exams?",
+      "conclusion": "Excel defaults to relative references (`A1`), which shift automatically when copied via the Fill Handle; prefixing both column and row with `$` (`$A$1`) locks an absolute reference so it stays fixed during copying, while `$A1` or `A$1` creates a mixed reference. Formulas follow BEDMAS precedence (Brackets, Exponents `^`, Division/Multiplication left-to-right, Addition/Subtraction left-to-right), and labs drill `SUM`, `AVERAGE`, `IF` (most common logical function), `SUMIF`, `ROUNDUP`/`ROUNDDOWN`, `PMT`, and `VLOOKUP`/`HLOOKUP`.",
+      "supporting_evidence": "Lecture 2 Excel notes (`71c9d8687133`) dedicate slides 3-14 to Fill Handle copying, BEDMAS, and relative vs `$E$2` absolute referencing; the 2013 question bank (`70f10c929ff8` Q1-2, Q6, Q10) tests `$A$1`, `IF`, and Statistical functions; Labs 3-4 (`4c36357f361a`, `67f1613a4e1a`) drill `PMT`, `SUMIF`, `ROUNDUP`, `VLOOKUP`, and `HLOOKUP`.",
+      "counterevidence": "Forgetting `$` around a single tax rate or bonus cell is the top cause of broken spreadsheets when dragging formulas down a column.",
+      "uncertainties": "Exact list of advanced functions tested varies slightly by semester, though relative vs `$A$1` absolute, `SUM`, `AVERAGE`, `IF`, and BEDMAS appear universally.",
+      "alternative_interpretations": "Ask one question before dragging any formula: 'Should this cell move down with each row (relative `B2`), or stay anchored on one fixed constant (absolute `$E$2`)?'",
+      "proposed_student_explanation": "Use relative references (`B2`) when a formula should shift row-by-row, lock fixed constants with dollar signs (`$A$1`), obey BEDMAS, and master `SUM`, `AVERAGE`, `IF`, `ROUNDUP`, and `VLOOKUP`.",
+      "source_refs": [
+        {
+          "source_hash": "71c9d8687133",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 3-14 — Copying, BEDMAS & Cell Referencing"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q1, Q2, Q6, Q10"
+        },
+        {
+          "source_hash": "67f1613a4e1a",
+          "material_type": "lab_manual",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "pages 1-2 — ROUNDUP, VLOOKUP, HLOOKUP"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT122-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "academic_period": "2016-2022",
+      "finding_type": "concept_relationship",
+      "research_question": "What Excel chart placement and chart-type distinctions are taught in ICT122?",
+      "conclusion": "Excel charts can be placed either as an Embedded Chart (an object sitting alongside data on the worksheet) or a Chart Sheet (a dedicated tab inside the workbook). Choosing the right chart type is tested conceptually: Bar/Column charts compare values across items, Line charts plot trends over time, and Pie charts show how individual parts contribute as percentages of one whole.",
+      "supporting_evidence": "ICT122 Lecture 4 Excel Charts and Graphs (`ccbf43a89663`) explicitly defines embedded chart vs chart sheet and contrasts Bar, Line, and Pie chart purposes.",
+      "counterevidence": "Students frequently pick a Pie chart for multi-year time trends when a Line chart is the standard answer.",
+      "uncertainties": "Minor ribbon menu placement shifts between Excel versions, while chart selection logic stays constant.",
+      "alternative_interpretations": "Match the question keyword directly to the chart: 'compare categories' -> Bar/Column, 'trend over time' -> Line, 'percentage/share of whole' -> Pie.",
+      "proposed_student_explanation": "Know Embedded Chart (on the data sheet) vs Chart Sheet (own tab), and match purpose to type: Bar/Column = compare items, Line = trend over time, Pie = percentage of a whole.",
+      "source_refs": [
+        {
+          "source_hash": "ccbf43a89663",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 2-6 — Embedded vs Chart Sheet & Chart Types"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT122-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "access_database_basics",
+      "academic_period": "2009-2022",
+      "finding_type": "concept_relationship",
+      "research_question": "What Microsoft Access relational database concepts dominate ICT122 Weeks 8-12 and exams?",
+      "conclusion": "Microsoft Access stores all data in Tables where columns are Fields (smallest data unit, each given a Data Type and Field Properties like Validation Rule/Input Mask) and rows are Records (one complete entity), uniquely identified by a Primary Key. Relational databases split entities across multiple related tables to eliminate flat-file data redundancy and update/delete anomalies. Access uses four main objects—Tables (store data), Forms (enter/view/modify records), Queries (retrieve/filter via Select or Parameter queries), and Reports (formatted printable output)—edited in Design View and viewed in Datasheet/Form/Report View.",
+      "supporting_evidence": "ICT122 Access lectures (`a2f32b9cc500`, `628fb47bea6a`, `8767410a68bc`, `f36084083a03`) and archived MCQs (`381e435ad813` Q60-61) directly define Tables/Forms/Queries/Reports, Fields = columns and Records = rows, Primary Keys, Validation Rules/Text, and relational vs flat-file design.",
+      "counterevidence": "Students routinely confuse Fields with Records on Excel-vs-Access comparison MCQs or confuse Forms (screen input) with Reports (print presentation).",
+      "uncertainties": "Short Text replaced Text and Long Text replaced Memo in newer Access builds, though archived slides still reference Text (255 chars) and Memo.",
+      "alternative_interpretations": "Anchor Access around four verbs: Tables STORE, Forms ENTER, Queries ASK/FILTER, Reports PRINT.",
+      "proposed_student_explanation": "In Access, Tables store data (Fields = columns, Records = rows, Primary Key = unique ID), Forms enter/edit records, Queries filter answers, and Reports format output—split tables to stop flat-file redundancy.",
+      "source_refs": [
+        {
+          "source_hash": "a2f32b9cc500",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 3-7 — Relational Model & Access Objects"
+        },
+        {
+          "source_hash": "8767410a68bc",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 3-7 — Flat File Problems & Relationships"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 2-18 — Views, Data Types, Field Properties & Queries"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 60-61"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-ICT122-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "academic_period": "2015/16-2020",
+      "finding_type": "assessment_insight",
+      "research_question": "What PowerPoint topics and Moodle assignment compliance rules affect ICT122 coursework marks?",
+      "conclusion": "The final two weeks cover Microsoft PowerPoint (presentation basics, slide layout, graphics, and charts), and individual CA assignments integrate all three tools (Excel, Access, PowerPoint). Strict compliance rules apply: files must be uploaded through the Moodle Assignment Tool before the deadline (email submissions and late files are rejected), work must be saved/backed up on OneDrive, personal details must be complete, and copying or collusion earns zero under the UB Academic Honesty policy.",
+      "supporting_evidence": "ICT122 2019/20 Assignment 1 (`87f97c13c01c`, 50 marks) and 2015/16 calendar/slides (`86954b5d5667`, `8bc0c4c76268`) explicitly specify Excel+Access+PowerPoint integration, strict Moodle-only upload, OneDrive backup, and zero-mark penalties for late/copied/incomplete submissions.",
+      "counterevidence": "Students who finish Excel and Access correctly still lose all assignment marks by emailing files past deadline or forgetting to attach one of the required application files.",
+      "uncertainties": "Exact file naming conventions and marks per question change every semester.",
+      "alternative_interpretations": "Submitting clean, individual files 24 hours early on Moodle guarantees full CA safety.",
+      "proposed_student_explanation": "Finish PowerPoint basics cleanly, back up on OneDrive, upload all required Excel/Access/PowerPoint files strictly via Moodle's Assignment Tool before deadline, and never share working files.",
+      "source_refs": [
+        {
+          "source_hash": "87f97c13c01c",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019/20",
+          "locator": "page 1 — Assignment Instructions & Warnings"
+        },
+        {
+          "source_hash": "86954b5d5667",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 3-4 — Submission & PowerPoint"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-ICT122-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "how do i pass ict122",
+        "help me pass ict 122",
+        "struggling with ict122",
+        "ict122 is finishing me"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "UB ICT122 historically weights coursework at 30% (an individual Excel/Access/PowerPoint Moodle assignment or two mid-semester tests) and the Final Exam at 70% (commonly 100 multiple-choice questions). Because Excel and Access take roughly nine of twelve teaching weeks, concentrate your weekly effort there first. Register your two-hour lab slot by Week 2 and treat every lab sheet as exam rehearsal. In Excel, lock down workbook vs worksheet terminology, colon range notation (`B3:E8`), default alignment (numbers right, text left), formulas starting with `=`, BEDMAS, and relative (`A1`) versus absolute (`$A$1`) references. In Access, master Tables (fields = columns, records = rows), Primary Keys, relational links, Forms, Queries, and Reports. Finally, upload your own original CA files strictly through Moodle before the deadline—late or emailed submissions receive zero.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-006",
+        "FND-UB-ICT122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "86954b5d5667",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 3-5"
+        },
+        {
+          "source_hash": "87f97c13c01c",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019/20",
+          "locator": "page 1"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "im failing ict122",
+        "how to survive ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Students drop ICT122 marks when they treat Excel and Access as interchangeable tables. An Excel worksheet is a numerical calculation grid built for formulas (`=SUM`, `=IF`, `=VLOOKUP`), ranges (`B3:E8`), and charts, where copying down relies on relative versus `$A$1` absolute cell references. Microsoft Access is a relational database management system designed to store structured entities across linked tables so data is not repeated endlessly—inside Access, columns are Fields, rows are Records, and every table needs a unique Primary Key. Stop clicking blindly in labs: after each exercise, write down the exact vocabulary name for every feature you touched (Name Box, Fill Handle, Datasheet View, Design View, Validation Rule, Select Query). Naming what you do turns lab hours straight into 100-MCQ accuracy.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — MCQs 60-61"
+        },
+        {
+          "source_hash": "8767410a68bc",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 3-7"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "step by step plan to pass ict122",
+        "how can i pass ict 122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Build a clean pass in ICT122 across four consecutive stages. Stage 1 (Excel Core, Weeks 2-4): drill active-cell anatomy (Name Box, Formula Bar, Fill Handle), workbook vs worksheet, colon ranges (`B3:E8`), `=` formula syntax, and BEDMAS order. Stage 2 (Excel Power, Weeks 5-7): practice relative vs `$A$1` absolute referencing until automatic, then build hands-on sheets using `SUM`, `AVERAGE`, `IF`, `SUMIF`, `ROUNDUP`, `VLOOKUP`, plus embedded Bar, Line, and Pie charts. Stage 3 (Access Relational Model, Weeks 8-12): design two linked tables with Primary Keys, set Data Types and Validation Rules in Design View, build a Form for entry, run Select and Parameter Queries, and export a formatted Report. Stage 4 (PowerPoint & CA): finalize slide visuals, back up on OneDrive, and submit early on Moodle.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-005",
+        "FND-UB-ICT122-006",
+        "FND-UB-ICT122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8bc0c4c76268",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "page 1 — Weeks 1-16 Calendar"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "ict122 exam strategy to pass",
+        "passing ict122 100 mcqs"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Winning ICT122's 100-question final comes down to spotting exact syntactic details at speed. Train your eyes on five recurring question stems: (1) Formula validity—reject any formula missing a leading `=` (like `10+50`) or dividing by zero (`/(10-10)`); (2) Reference symbols—spot `$A$1` immediately as absolute while rejecting fake symbols like `!A!1` or `#a#1`; (3) Error diagnostics—match mistyped letter `o` instead of zero `0` to `#NAME!` (not `#ERROR!`); (4) Chart matching—pair 'trends over time' with Line, 'parts of a whole' with Pie, and 'category comparisons' with Bar/Column; (5) Access objects—assign Tables to storage, Forms to entry, Queries to searching, and Reports to formatted output. Sweep easy items first, then spend saved minutes tracing formula evaluations carefully.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-005",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q1-Q12"
+        },
+        {
+          "source_hash": "ccbf43a89663",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 4-5"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "practical example to pass ict122",
+        "how to practice excel and access for ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Rehearse one compact mini-project covering both core halves of ICT122. In Excel, open a new `.xlsx` workbook, rename `Sheet1` to `Marks`, enter five student rows with CA in `C2:C6`, Exam in `D2:D6`, and a fixed bonus weight in `$G$1`. In `E2`, enter `=ROUNDUP(AVERAGE(C2:D2)+$G$1, 0)` and drag the Fill Handle down to `E6`—watch `C2:D2` shift relatively while `$G$1` stays pinned. Insert a Column chart comparing totals. Next, open Access, create two tables (`Students` with Primary Key `StudentID` and `Advisers` with `AdviserID`) so adviser details are never duplicated per student, link them, build a Form, write a Select Query filtering marks `>=50`, and generate a Report. Building that mini-suite once cements 80% of syllabus concepts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-005",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "67f1613a4e1a",
+          "material_type": "lab_manual",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "pages 1-2 — ROUNDUP & AVERAGE"
+        },
+        {
+          "source_hash": "8767410a68bc",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 5-7 — Students & Advisers Tables"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "am i ready for ict122",
+        "quick test to pass ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Check your ICT122 baseline with four instant self-test items before choosing what to study next. (1) How do you write the rectangular Excel range from cell B3 to E8? (2) When you type `450` into a fresh Excel cell, which side does it align to automatically? (3) Which symbol locks a cell address so dragging with the Fill Handle leaves it unchanged? (4) In Microsoft Access, which object stores raw records, and which view lets you set a field's Data Type and Validation Rule? If you missed #1-#3, start with Excel Lecture 1-2 basics; if you missed #4, go straight to Access Objects and Design View before touching queries or relationships.",
+      "exercise_prompt": "Answer all four ICT122 diagnostic checks: (1) B3-to-E8 range syntax, (2) default numeric alignment, (3) absolute reference symbol, (4) Access data-storage object + structure-editing view.",
+      "exercise_solution": "(1) `B3:E8` (colon separates top-left and bottom-right corners). (2) Right-aligned (text labels default to left). (3) Dollar sign `$` (e.g., `$A$1`). (4) Tables store records; Design View edits Data Types, Primary Keys, and Field Properties.",
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q51-52"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 4, 9, 15"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-07",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "what makes people fail ict122",
+        "avoid failing ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Four avoidable blunders account for most ICT122 failures. Blunder 1: losing part or all of your 30% CA by uploading late, emailing the lecturer instead of using Moodle's Assignment Tool, omitting personal ID details, or copying a classmate's Excel/Access file (which triggers a zero under UB's Academic Honesty policy). Blunder 2: typing fixed numbers instead of dynamic cell-reference formulas in spreadsheets, breaking calculations whenever inputs update. Blunder 3: leaving Access fields as default Text when they hold numbers for calculations, or omitting a Primary Key before trying to join two tables. Blunder 4: ignoring PowerPoint charts and Access Field Properties (Validation Rule vs Validation Text, Input Mask) before the 100-MCQ final. Guard those four points and passing is secure.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-006",
+        "FND-UB-ICT122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "87f97c13c01c",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019/20",
+          "locator": "page 1 — Warnings"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 5, 10-12"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PASS-08",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "weekly routine for ict122",
+        "best study routine to pass ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Use a tight two-hour weekly study rhythm outside your scheduled UB lab to stay permanently ahead in ICT122. First, back up every weekly Excel, Access, and PowerPoint lab file to your UB OneDrive immediately so you never lose work before assignment deadlines. Second, spend thirty minutes after each lab recreating one formula or database object from scratch without reading the handout—for example, writing an `=IF()` formula with `$A$1` locking or building a Parameter Query in Design View. Third, maintain a one-page terminology deck covering Name Box, Formula Bar, Fill Handle, `.xlsx`, Field vs Record, Primary Key, Validation Rule, and chart types. Drill fifteen question-bank MCQs every weekend so exam wording feels familiar months before finals.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-006",
+        "FND-UB-ICT122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "87f97c13c01c",
+          "material_type": "lecture_notes",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019/20",
+          "locator": "page 1 — OneDrive Backup"
+        },
+        {
+          "source_hash": "b56798081cf8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022",
+          "locator": "slide 5"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "where do i start with ict122",
+        "im lost in ict122",
+        "what is ict122 about"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Start ICT122 by registering your weekly two-hour lab slot before Week 2 closes—then attack the module in its exact three-tool order. First, master **Microsoft Excel** (Weeks 2-7): learn the grid layout (rows = numbers, columns = letters, `F5` = Column F row 5), workbook vs worksheet, colon ranges (`B3:E8`), formulas starting with `=`, BEDMAS, relative vs `$A$1` absolute references, core functions (`SUM`, `AVERAGE`, `IF`, `ROUNDUP`, `VLOOKUP`), and charts. Second, tackle **Microsoft Access** (Weeks 8-12): understand why relational tables beat flat files, then build Tables with Primary Keys, Forms, Queries, and Reports. Third, finish **Microsoft PowerPoint** (Weeks 13-15): slide layouts, graphics, and charts. Always save lab work on OneDrive so your CA assignment stays protected.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-006",
+        "FND-UB-ICT122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8bc0c4c76268",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "page 1 — Weekly Schedule"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "overview of ict122",
+        "i dont understand ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "ICT122 shifts from ICT121's Word and general IT literacy into three data-and-presentation packages: **Excel** (calculating and charting numbers), **Access** (organizing and querying structured multi-table records), and **PowerPoint** (communicating insights visually). Every application solves a distinct job: use Excel for budgets, invoices, grade formulas, and graphs; use Access when tracking linked entities like students and advisers without duplicating names across rows; use PowerPoint to present summaries cleanly. Assessment historically pairs 30% continuous assessment (practical Moodle assignment or two tests) with a 70% 100-MCQ final. Begin with Excel Lecture 1 terminology—rows, columns, cells, Name Box, Formula Bar, workbook vs worksheet—because every later formula and Access comparison builds on that vocabulary.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "403d2fc117ef",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2007",
+          "locator": "pages 3-7 — Spreadsheet Functions & Terminology"
+        },
+        {
+          "source_hash": "86954b5d5667",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 3-4"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "catching up on ict122",
+        "starting ict122 from zero"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Catching up on ICT122 from zero takes four targeted desktop sessions—always with Excel and Access open beside your slides. Session 1 (Excel Basics): enter labels and numbers, observe auto-alignment (text left, numbers right), write colon ranges (`B3:E8`), and apply BEDMAS formulas starting with `=`. Session 2 (Excel Referencing & Functions): drag formulas using the Fill Handle to see relative (`A1`) versus absolute (`$A$1`) behavior, then test `SUM`, `AVERAGE`, `IF`, `ROUNDUP`, `VLOOKUP`, and create Bar, Line, and Pie charts. Session 3 (Access Foundations): build two linked tables in Design View with Primary Keys, Data Types, and Validation Rules. Session 4 (Queries, Reports & PowerPoint): build Select/Parameter queries, one Form, one Report, and a clean slide deck.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-005",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "71c9d8687133",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 2-14"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 2-18"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-EXAM-01",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "what should i focus on for ict122 exam",
+        "ict122 exam format",
+        "what comes in ict122 exam"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Archived UB ICT122 syllabi weight the Final Exam at 70%—commonly 100 multiple-choice questions—with Excel and Access dominating the paper and PowerPoint supplying shorter late-unit items. Six exact clusters recur across question banks and revision decks: (1) Excel file and window basics (Workbook vs Worksheet, `.xlsx`, active cell dark border, Name Box, Formula Bar, Fill Handle); (2) Excel syntax rules (`B3:E8` colon ranges, right-aligned numbers vs left-aligned text, `=` formula prefix, `F5` = Column F Row 5); (3) Cell referencing (`A1` relative vs `$A$1` absolute) and BEDMAS; (4) Core functions (`IF` logical, `StDev` statistical, `SUM`, `AVERAGE`, `ROUNDUP`, `VLOOKUP`) and formula errors (`#NAME!`, `#DIV/0!`); (5) Chart types (Bar, Line, Pie; embedded vs chart sheet); and (6) Access Tables (fields = columns, records = rows), Primary Keys, Relationships, Field Properties, Forms, Queries, and Reports.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-005",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "86954b5d5667",
+          "material_type": "past_exam",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2015/16",
+          "locator": "slides 3-4"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q1-12"
+        },
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q50-57"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-EXAM-02",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "ict122 test 1 and test 2 focus",
+        "what to focus on for ict122 test"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "In ICT122 semesters using two tests, Test 1 (around Week 6) concentrates squarely on Microsoft Excel: window components, workbook vs worksheet, data alignment, colon ranges (`B3:E8`), `=` formulas, BEDMAS, relative vs `$A$1` absolute referencing, charts, and core functions (`SUM`, `AVERAGE`, `IF`, `SUMIF`, `ROUNDUP`, `VLOOKUP`). Test 2 (around Week 10-11) shifts heavily onto Microsoft Access: flat-file vs relational databases, Tables (fields vs records), Data Types, Design vs Datasheet View, Field Properties (Validation Rule, Validation Text, Input Mask, Required, Indexed), Primary Keys, Relationships, Forms, and Select/Parameter Queries. Drill timed MCQ sets (e.g., 40 questions in ~35 minutes) because Moodle tests move fast.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-001",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "3c71a7572bb0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2019/20",
+          "locator": "page 1 — Test 1 & Test 2 Calendar"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 4-18"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-EXAM-03",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "high yield ict122 revision checklist",
+        "most important ict122 definitions"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Check every high-yield ICT122 recall point without opening your slides: (1) Excel extension = `.xlsx`/`.xls`; (2) Active cell marker = dark wide border, address in Name Box, contents in Formula Bar, Fill Handle = small black bottom-right square; (3) Range = `B3:E8`, numbers align right, text aligns left, every formula starts with `=`; (4) Absolute reference = `$A$1`, logical function = `IF`, standard deviation category = Statistical; (5) Charts: Embedded (same sheet) vs Chart Sheet (own tab), Line = trends over time, Pie = share of whole, Bar/Column = comparisons; (6) Access: Tables store data (Fields = columns, Records = rows), Primary Key uniquely identifies each record, Validation Rule restricts input while Validation Text displays the error message, Forms enter data, Queries ask/filter, Reports format output.",
+      "exercise_prompt": "From memory: what distinguishes Validation Rule from Validation Text in an Access table's Field Properties?",
+      "exercise_solution": "Validation Rule is the expression restricting which values are accepted in a field (e.g., `>=0`), while Validation Text is the custom error message displayed when user input violates that rule.",
+      "finding_ids": [
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-005",
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 10-12 — Field Properties"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-MIST-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "common mistakes in ict122",
+        "what mistakes should i avoid in ict122",
+        "why do students lose marks in ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Six classic mistakes drain marks in ICT122 exams and practical assignments. First, writing Excel ranges with a dash or semicolon (`B3-E8` or `B3;E8`) instead of a colon (`B3:E8`). Second, omitting `=` at the start of a formula (`10+50` stays plain text instead of calculating `60`). Third, swapping Workbook (the entire `.xlsx` file) and Worksheet (one row-and-column grid). Fourth, dragging a formula referencing a single constant cell without `$A$1` absolute locking, causing wrong totals down the column. Fifth, reversing Access table terms on MCQs—in Access, **Fields replace columns** and **Records replace rows**, not the reverse. Sixth, missing strict Moodle upload deadlines or copying a friend's assignment file, which earns an automatic zero.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-002",
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-006",
+        "FND-UB-ICT122-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q51, Q54-55"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q61"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-MIST-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "excel mistakes in ict122",
+        "ict122 formula traps"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Watch four subtle Excel traps directly tested in ICT122 question banks. Trap 1—Alignment: numbers entered in a fresh cell automatically align **right**, while text labels align **left** (if your number sits on the left, Excel is treating it as text!). Trap 2—Cell addresses: `F5` means **Column F, Row 5**, never Row F Column 5; `F0` or `DD` are invalid single-cell addresses. Trap 3—BEDMAS precedence: `=10+20/2` gives `20`, not `15`, because division runs before addition unless brackets force `=(10+20)/2`. Trap 4—Invalid operations: typing letter `o` instead of zero `0` produces `#NAME!`, and `=SUM(A1:A5)/(10-10)` fails because dividing by zero is undefined. Double-check every symbol before selecting an answer.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "05a24da0cd79",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q36, Q41"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q5, Q12"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-MIST-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "access database mistakes ict122",
+        "where do people mess up in access ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Weak Access design crams student details and adviser office/email details into one flat-file table, forcing you to edit three separate rows if one adviser changes surname, leaves every field as default Text, and confuses Datasheet View with Design View. Strong Access design splits distinct entities into separate related tables (`Students` and `Advisers`), assigns each table a unique Primary Key, sets exact Data Types in Design View BEFORE entering records (preventing data loss if converting later), and applies Field Properties cleanly (`Validation Rule` like `>=0`, paired with `Validation Text` for user errors). On MCQs, never confuse **Forms** (interactive screen data entry) with **Reports** (formatted output ready to print) or **Queries** (asking questions across tables).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8767410a68bc",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 4-7"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 4-12"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "give me an ict122 practice question",
+        "quiz me on ict122",
+        "ict122 excel sample question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this original three-question ICT122 Excel drill without opening a spreadsheet:\n1. How is the contiguous rectangular block from cell C2 to F9 written in Excel?\nA) `C2-F9`  B) `C2;F9`  C) `C2:F9`  D) `C2toF9`\n2. Which formula below will Excel refuse to evaluate cleanly?\nA) `=SUM(A1:A5)*0.5`  B) `=SUM(A1:A5)/(8-8)`  C) `=B4+12`  D) `=AVERAGE(B2:B6)`\n3. Cell `C2` contains `=B2*$E$1`. If you drag the Fill Handle down to `C4`, what exact formula appears in `C4`?\nLock in all three answers first—watching colon notation, division-by-zero traps, and relative vs absolute locking.",
+      "exercise_prompt": "Solve Q1 (range notation), Q2 (broken formula), and Q3 (formula copied from C2 to C4 when C2 holds `=B2*$E$1`).",
+      "exercise_solution": "1: C (`C2:F9` — colon defines a contiguous range). 2: B (`8-8` equals `0`, causing a `#DIV/0!` division-by-zero error). 3: `=B4*$E$1` (`B2` is relative and shifts down two rows to `B4`, while `$E$1` is absolute and remains locked).",
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q51"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q1, Q10, Q12"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "ict122 access practice question",
+        "quiz me on access databases ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Test your Microsoft Access mastery with three ICT122-style questions:\n1. Comparing an Access table to an Excel worksheet, which statement is accurate?\nA) Columns replace fields and rows replace records  B) Fields replace columns and records replace rows  C) Fields replace rows and records replace columns\n2. A clinic database wants to block negative ages from being typed into the `Age` field and show 'Age must be 0 or above' if someone enters `-3`. Which two Field Properties in Design View configure this?\n3. Which Access object do you build when a manager asks for a clean, grouped, printable monthly summary of all patients over age 60?\nAnswer all three before reviewing the key.",
+      "exercise_prompt": "Answer Access Q1 (fields vs records), Q2 (two Field Properties for rule + error message), and Q3 (object for printable formatted output).",
+      "exercise_solution": "1: B (In Access tables, vertical columns are Fields and horizontal rows are Records). 2: `Validation Rule` (`>=0`) and `Validation Text` (`Age must be 0 or above`). 3: A Report (built atop a Query filtering `Age > 60`).",
+      "finding_ids": [
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q60-61"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 10-17"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "ict122 charts and formulas question",
+        "another ict122 practice problem"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Tackle this three-part ICT122 Excel charts, alignment, and BEDMAS diagnostic:\n1. What numerical value does Excel calculate for `=6+12/3*2`? (Apply BEDMAS carefully—division and multiplication have equal precedence left to right.)\n2. You type `ICT122` in cell `A1` and `2026` in cell `B1` without applying any manual formatting. How is each cell aligned by default?\n3. You want to display (i) Botswana monthly rainfall trends across 12 months, and (ii) each faculty's percentage share of total campus enrollment. Name the ideal Excel chart type for each, and explain whether putting a chart on its own workbook tab creates an embedded chart or a chart sheet.",
+      "exercise_prompt": "Evaluate `=6+12/3*2`, state default alignments for `ICT122` vs `2026`, and name the right chart types + separate-tab chart term.",
+      "exercise_solution": "1: `14` (`12/3 = 4`, then `4*2 = 8`, then `6+8 = 14`). 2: `ICT122` (text) auto-aligns left; `2026` (number) auto-aligns right. 3: (i) Line chart for time trends, (ii) Pie chart for percentage shares of a whole; placing it on its own tab creates a Chart Sheet (whereas alongside data is an Embedded Chart).",
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004",
+        "FND-UB-ICT122-005"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "71c9d8687133",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 8-10 — BEDMAS"
+        },
+        {
+          "source_hash": "ccbf43a89663",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 3-5"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-TOP-WBWS-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "workbook_vs_worksheet",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "difference between workbook and worksheet ict122",
+        "workbook vs worksheet excel ict122",
+        "compare workbook and worksheet"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "workbook",
+          "worksheet"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "In Microsoft Excel (ICT122), a **Worksheet** is a single electronic grid of numbered horizontal rows and lettered vertical columns where you type labels, values, and formulas (for example, `Sheet1` or a sheet renamed `North Region`). A **Workbook** is the entire Excel file saved on disk (with extension `.xlsx` or legacy `.xls`) that contains one or multiple worksheets inside it, switched via the **Sheet Tabs** at the bottom-left corner. Think of the Workbook as a physical notebook file and each Worksheet as an individual gridded page inside that book—you can add, rename, rearrange, color-code, or delete worksheets without creating separate files. On MCQs, 'the grid where you enter values' is always **Worksheet**, while 'an Excel file holding multiple sheets' is **Workbook**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "4a5f548fc6f9",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q54-56"
+        },
+        {
+          "source_hash": "c1ca5a61d644",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "pages 1-2"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-TOP-WBWS-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "workbook_vs_worksheet",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "explain excel workbook and worksheet ict122",
+        "what is a workbook in excel ict122",
+        "excel window parts name box formula bar ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "workbook",
+          "worksheet",
+          "name box",
+          "formula bar",
+          "active cell"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "When you open Microsoft Excel, you create a **Workbook**—one `.xlsx` file capable of holding multiple **Worksheets** (individual grids of lettered columns and numbered rows) listed along the bottom-left **Sheet Tabs**. Separating data onto multiple worksheets (such as one tab per department plus a summary tab) keeps large projects organized inside a single saved file. Inside any open worksheet, know four core landmarks tested in ICT122: the **Active Cell** (currently selected cell highlighted by a dark wide border), the **Name Box** (shows the active cell's address like `F5`), the **Formula Bar** (shows the underlying text, number, or `=` formula inside that cell), and the **Fill Handle** (tiny black square at the active cell's bottom-right corner for copying series or formulas).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-002"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "b56798081cf8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022",
+          "locator": "slides 4-5"
+        },
+        {
+          "source_hash": "c1ca5a61d644",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "pages 1-2"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-TOP-REF-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "excel_cell_references",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "explain relative and absolute cell references ict122",
+        "what is $a$1 in excel ict122",
+        "excel cell referencing ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "cell reference",
+          "cell referencing",
+          "absolute reference",
+          "relative reference",
+          "$a$1",
+          "dollar sign"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Excel uses three cell-reference modes that control what happens when you copy or drag a formula with the **Fill Handle**. **Relative reference** (default, e.g., `A1` or `B2`) adjusts automatically relative to the new position: copying `=A1+B1` from `C1` down to `C2` shifts it to `=A2+B2`. **Absolute reference** (e.g., `$A$1` or `$E$2`) places a dollar sign `$` before BOTH the column letter and row number so the reference stays permanently locked to that exact cell—vital when multiplying every row by one fixed VAT rate or exchange rate cell. **Mixed reference** locks only one dimension (`$A1` locks column A; `A$1` locks row 1). Remember: never use `!A!1` or `#A#1`—only `$` anchors references in Excel.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "71c9d8687133",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 11-14 — Relative & Absolute Referencing"
+        },
+        {
+          "source_hash": "70f10c929ff8",
+          "material_type": "tutorial_sheet",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2013",
+          "locator": "pages 1-2 — Q1 & Q10"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-TOP-REF-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "excel_cell_references",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "how do i use absolute cell references in excel ict122",
+        "how to solve excel cell reference questions ict122",
+        "when to put dollar signs in excel formula ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "cell reference",
+          "absolute",
+          "relative",
+          "dollar sign",
+          "formula",
+          "fill handle"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Follow a four-step checklist whenever writing an Excel formula you plan to drag down or across in ICT122. Step 1: Begin with `=` and use colon range notation (`B3:E8`) for any multi-cell function like `=SUM(B3:B10)`. Step 2: Check each cell address in your formula—ask 'As I drag down to the next student/item, should this cell move to the next row?' If YES, keep it relative (`B2`). If NO (it holds one shared tax rate, bonus, or lookup table), lock it with `$` (`$E$2` or `$G$2:$H$6`). Step 3: Check BEDMAS brackets whenever mixing `+`/`-` with `*`/`/`. Step 4: Drag the Fill Handle one row down and inspect the Formula Bar immediately—if a constant cell drifted onto an empty cell below it, add `$` signs and re-drag.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-003",
+        "FND-UB-ICT122-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "71c9d8687133",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 6-14"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-TOP-ACC-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "access_database_basics",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "explain microsoft access basics ict122",
+        "what are tables forms queries reports in access ict122",
+        "what is a primary key in access ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "access",
+          "database",
+          "table",
+          "primary key",
+          "query",
+          "form",
+          "report"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Microsoft Access is a Relational Database Management System (RDBMS) built around four core objects. **Tables** actually store all data in vertical **Fields** (columns, each enforcing a Data Type and Field Properties like Validation Rule or Input Mask) and horizontal **Records** (rows representing one entity). Every well-designed table sets a **Primary Key**—a field whose unique, non-blank value identifies each record (like `StudentID`) so tables can link cleanly without repeating information. **Forms** give users a friendly screen layout to enter, view, or edit records. **Queries** ask questions across one or more tables (Select queries retrieve/group matching records; Parameter queries prompt for criteria at run time). **Reports** format table or query results for clean printing and executive presentation. Build structure in **Design View**; inspect data in **Datasheet View**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "a2f32b9cc500",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 4-7"
+        },
+        {
+          "source_hash": "f36084083a03",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "pages 2-18"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-ICT122-TOP-ACC-02",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "ALL",
+      "module_code": "ICT122",
+      "topic_scope": "access_database_basics",
+      "applicable_period": "Semester 2 (historical 2013-2022)",
+      "supported_phrases": [
+        "flat file vs relational database ict122",
+        "difference between access table and excel worksheet ict122",
+        "forms vs reports vs queries in access ict122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "access",
+          "flat file",
+          "relational",
+          "table",
+          "form",
+          "report",
+          "query"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "ICT122 tests three crisp database contrasts. First, **Flat-File vs Relational Database**: a flat-file database crams everything into one table—repeating an adviser's name, office, and email across dozens of student rows, causing redundancy and update errors—whereas a **Relational Database** splits entities into separate linked tables (`Students` and `Advisers`) joined via keys so you update an adviser's details in one spot. Second, **Excel vs Access Table**: in Access, **Fields** replace Excel columns and **Records** replace rows, with strict Data Types per field. Third, **Forms vs Queries vs Reports**: **Forms** are for interactive data entry/viewing, **Queries** filter and calculate matching records on demand, and **Reports** lay out polished printable summaries.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-ICT122-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8767410a68bc",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2016",
+          "locator": "slides 3-7"
+        },
+        {
+          "source_hash": "381e435ad813",
+          "material_type": "tutorial_sheet",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2009",
+          "locator": "page 1 — Q60-61"
+        }
+      ],
+      "student_provenance_label": "UB ICT122 · Based on archived calendars, question banks & lab guides",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No official 2024-2026 ICT122 course outline or complete 100-MCQ final exam paper is archived in the corpus; assessment weighting and topic pacing are triangulated from 2015/16 and 2019/20 calendars, the 2019/20 Moodle assignment brief, and 2009-2022 revision/question banks.",
+    "PowerPoint lecture slide decks are not present in full text beyond calendar outlines and assignment integration requirements.",
+    "Whether a given semester assesses CA through one take-home practical assignment or two Moodle MCQ tests must be verified against the student's live UB Moodle page."
+  ]
+}

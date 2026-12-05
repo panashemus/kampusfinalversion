@@ -1,0 +1,450 @@
+[
+  {
+    "id": "INT-MOD-PASS-STRATEGY",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "How to pass or survive this module",
+    "description": "Student asks how to pass, survive, recover from failing, or stop struggling in a specific module.",
+    "prompt_patterns": [
+      "how do i pass",
+      "help me pass",
+      "how can i pass",
+      "i am failing",
+      "im failing",
+      "i keep failing",
+      "struggling with",
+      "is finishing me",
+      "is killing me",
+      "im cooked",
+      "i am cooked",
+      "how do i survive",
+      "survive this module",
+      "how tf do i pass",
+      "how on earth do i pass"
+    ],
+    "synonyms": [
+      "pass this course",
+      "pass this subject",
+      "failing this subject",
+      "failing this module",
+      "not doing well in",
+      "getting cooked by",
+      "drowning in"
+    ],
+    "colloquial_patterns": [
+      "e a mpolaya",
+      "ea mpolaya",
+      "ke a feila",
+      "ke palelwa ke",
+      "nthusa go pasa",
+      "e ntshwarisitse bothata",
+      "is finishing me",
+      "is cooking me",
+      "how tf do i pass",
+      "bro how do i pass",
+      "guys how do i pass"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true,
+      "reject_if_numbers": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-MOD-WHERE-START",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "Where to start studying or overview of an unfamiliar module",
+    "description": "Student feels lost in a module or subject and asks where to start or says they do not understand the course.",
+    "prompt_patterns": [
+      "where do i start",
+      "where should i start",
+      "how do i start studying",
+      "how do i even start",
+      "i dont understand this course",
+      "i do not understand",
+      "i dont get",
+      "dont get",
+      "idk where to start",
+      "lost in",
+      "confused by",
+      "what is this module about",
+      "overview of"
+    ],
+    "synonyms": [
+      "no idea where to begin",
+      "blank in",
+      "clueless about",
+      "beginners guide to",
+      "starting from zero"
+    ],
+    "colloquial_patterns": [
+      "ke simolole fa kae",
+      "ga ke tlhaloganye",
+      "ga ke utlwe",
+      "idk where to start",
+      "how do i even start",
+      "i dont get",
+      "ion get",
+      "am lost"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true,
+      "reject_if_numbers": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-MOD-EXAM-FOCUS",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "What to focus on for exams and how the module is assessed",
+    "description": "Student asks what topics carry weight historically, how exams/tests are structured, or what to prioritize before tests/exams.",
+    "prompt_patterns": [
+      "what should i focus on for exams",
+      "what should i focus on",
+      "what comes in the exam",
+      "what comes in",
+      "how is it assessed",
+      "assessed",
+      "exam format",
+      "exam structure",
+      "what to focus on for test",
+      "high yield topics",
+      "important topics for exam",
+      "what usually comes in"
+    ],
+    "synonyms": [
+      "exam tips",
+      "test preparation",
+      "past paper focus",
+      "main topics tested",
+      "assessment breakdown"
+    ],
+    "colloquial_patterns": [
+      "what comes out in",
+      "what do they usually ask",
+      "scope for",
+      "focus on for test",
+      "focus on for exam",
+      "exam prep"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-MOD-COMMON-MISTAKES",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "Common mistakes and mark-losing traps to avoid",
+    "description": "Student asks what errors cost marks in tests, exams, labs, or essays for a module.",
+    "prompt_patterns": [
+      "what mistakes should i avoid",
+      "common mistakes",
+      "common errors",
+      "why do students lose marks",
+      "why do people fail",
+      "traps in",
+      "what costs marks",
+      "silly mistakes in",
+      "misconceptions in"
+    ],
+    "synonyms": [
+      "pitfalls",
+      "marking traps",
+      "where students mess up",
+      "how not to lose marks"
+    ],
+    "colloquial_patterns": [
+      "where do people mess up",
+      "why do ppl fail",
+      "what makes people fail",
+      "diphoso tse di tlwaelesegileng"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-MOD-REVISION-PLAN",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "Best way to revise and study strategy for this module",
+    "description": "Student asks for an effective revision method, study workflow, or weekly routine tailored to the module.",
+    "prompt_patterns": [
+      "best way to revise",
+      "how should i revise",
+      "how to revise",
+      "how should i study",
+      "study strategy for",
+      "revision strategy",
+      "revision plan for",
+      "how do i study for",
+      "help me revise"
+    ],
+    "synonyms": [
+      "study plan",
+      "revision roadmap",
+      "study routine",
+      "effective study method"
+    ],
+    "colloquial_patterns": [
+      "how do u study for",
+      "best way to cram",
+      "how to grind",
+      "ka ithuta jang"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "Original diagnostic or practice question for this module",
+    "description": "Student asks for a practice question, quick quiz, or diagnostic check on a module.",
+    "prompt_patterns": [
+      "give me a practice question",
+      "practice question",
+      "quiz me",
+      "test me",
+      "give me a question",
+      "sample question",
+      "drill me",
+      "give me a problem to try",
+      "practice problem"
+    ],
+    "synonyms": [
+      "diagnostic question",
+      "warm up question",
+      "exercise to try"
+    ],
+    "colloquial_patterns": [
+      "hit me with a question",
+      "drop a question",
+      "mphe potso",
+      "quiz me on"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-MOD-ANSWER-TECHNIQUE",
+    "scope_level": "module",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "How to write a strong answer, essay, or structured solution",
+    "description": "Student asks how to structure answers, show working, write essays/paragraphs, or satisfy academic marking criteria.",
+    "prompt_patterns": [
+      "how do i write a strong answer",
+      "how to write a strong answer",
+      "write a strong",
+      "how do i structure",
+      "improve my essay structure",
+      "how to answer exam questions",
+      "how to write a good essay",
+      "how do i get full marks",
+      "how to structure a paragraph",
+      "how to write a lab report",
+      "how to answer problem questions"
+    ],
+    "synonyms": [
+      "answer structure",
+      "essay structure",
+      "paragraph structure",
+      "exam writing technique",
+      "presentation of working"
+    ],
+    "colloquial_patterns": [
+      "how do i answer",
+      "how to write an essay",
+      "how do i score high in"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_personal_grade": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-TOPIC-EXPLAIN-CONCEPT",
+    "scope_level": "topic",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "Explain a specific core concept simply and accurately",
+    "description": "Student asks for a clear, direct explanation of a well-defined foundational concept within a covered module.",
+    "prompt_patterns": [
+      "explain",
+      "what is",
+      "what are",
+      "how does",
+      "define",
+      "break down",
+      "simplify",
+      "eli5",
+      "teach me"
+    ],
+    "synonyms": [
+      "help me understand",
+      "meaning of",
+      "concept of",
+      "walk me through"
+    ],
+    "colloquial_patterns": [
+      "tlhalosa",
+      "whats",
+      "what even is",
+      "explain simply"
+    ],
+    "required_conditions": {
+      "requires_module_match": true,
+      "requires_topic_keywords": []
+    },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_numbers": true,
+      "reject_if_personal_grade": true,
+      "reject_if_followup_reference": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-TOPIC-COMPARE-CONCEPTS",
+    "scope_level": "topic",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "Compare two frequently confused concepts",
+    "description": "Student asks for the difference or comparison between two specific core academic concepts.",
+    "prompt_patterns": [
+      "difference between",
+      "compare",
+      "versus",
+      " vs ",
+      "distinguish between",
+      "contrast",
+      "how is different from"
+    ],
+    "synonyms": [
+      "differentiate between",
+      "not the same as",
+      "compare and contrast"
+    ],
+    "colloquial_patterns": [
+      "diff between",
+      "whats the difference",
+      "pharologanyo fa gare ga"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_numbers": true,
+      "reject_if_personal_grade": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  },
+  {
+    "id": "INT-TOPIC-PROBLEM-APPROACH",
+    "scope_level": "topic",
+    "institution_scope": "ANY",
+    "discipline": "GENERAL",
+    "module_code": null,
+    "topic_scope": null,
+    "canonical_label": "How to approach a specific class of problem",
+    "description": "Student asks for the general method or step-by-step workflow to tackle a recurring problem type without supplying custom numerical values.",
+    "prompt_patterns": [
+      "how should i approach",
+      "how do i approach",
+      "how do i solve",
+      "how to solve",
+      "steps to solve",
+      "method for solving",
+      "how do i tackle",
+      "how do i find",
+      "how do i set up",
+      "how do i balance",
+      "how do i calculate"
+    ],
+    "synonyms": [
+      "strategy for solving",
+      "steps for",
+      "workflow for"
+    ],
+    "colloquial_patterns": [
+      "how do u solve",
+      "how do u do",
+      "how to tackle"
+    ],
+    "required_conditions": { "requires_module_match": true },
+    "disqualifying_conditions": {
+      "reject_if_attachment": true,
+      "reject_if_numbers": true,
+      "reject_if_personal_grade": true,
+      "reject_if_followup_reference": true
+    },
+    "frequency_source": "predicted_common",
+    "observed_count": 0,
+    "active": true
+  }
+]

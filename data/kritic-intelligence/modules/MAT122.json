@@ -1,0 +1,2787 @@
+{
+  "module_code": "MAT122",
+  "module_title": "Introductory Mathematics II",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "BSc",
+  "discipline": "Mathematics",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "MAT122",
+    "MATH122",
+    "MAT 122",
+    "INTRODUCTORY MATHEMATICS II",
+    "CALCULUS 1"
+  ],
+  "topic_keywords": {
+    "parametric_differentiation": [
+      "parametric",
+      "parametric equation",
+      "parametric equations",
+      "parametric calculus",
+      "eliminate parameter",
+      "eliminating the parameter",
+      "d2y/dx2",
+      "second derivative parametric",
+      "parametric tangent",
+      "plane curves"
+    ],
+    "limits_at_infinity": [
+      "limit at infinity",
+      "limits at infinity",
+      "negative infinity",
+      "x to -infinity",
+      "horizontal asymptote",
+      "sqrt(x^2)",
+      "infinite limit",
+      "end behavior",
+      "slant asymptote"
+    ],
+    "extrema_and_concavity": [
+      "extrema",
+      "absolute extrema",
+      "relative extrema",
+      "closed interval",
+      "critical number",
+      "critical numbers",
+      "critical points",
+      "first derivative test",
+      "second derivative test",
+      "concavity",
+      "concave up",
+      "concave down",
+      "inflection point",
+      "points of inflection",
+      "curve sketching"
+    ],
+    "limits_and_continuity": [
+      "continuity",
+      "removable discontinuity",
+      "nonremovable discontinuity",
+      "squeeze theorem",
+      "intermediate value theorem",
+      "one-sided limit",
+      "piecewise continuity"
+    ],
+    "differentiation_rules": [
+      "limit definition",
+      "product rule",
+      "quotient rule",
+      "chain rule",
+      "implicit differentiation",
+      "higher order derivative"
+    ],
+    "integration_techniques": [
+      "antiderivative",
+      "fundamental theorem of calculus",
+      "second ftc",
+      "u substitution",
+      "integration by substitution",
+      "integration by parts",
+      "partial fractions",
+      "definite integral",
+      "area between curves",
+      "volumes of revolution"
+    ],
+    "trigonometry_preliminaries": [
+      "coterminal",
+      "co-terminal",
+      "reference angle",
+      "radians to degrees",
+      "quadrant",
+      "terminal side"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-MAT122-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "academic_period": "2024-2025 historical UB",
+      "finding_type": "course_structure",
+      "research_question": "What are the CA-to-exam weighting, minimum CA gate, test structure, and institutional support channels in historical UB MAT122 outlines?",
+      "conclusion": "In the 2024-2025 Sem 2 UB MAT122 course scheme, a minimum CA of 40% is strictly required to sit the final exam, and CA carries 50% of the final mark (average of three 1.5-hour tests covering at least 90% of course content) alongside a 50% 2-hour final exam: Final Mark = (CA + EXAM)/2. The scheme also documents daily Maths Clinic hours (Room 233/G5, 09:00-13:00 and 14:00-17:00).",
+      "supporting_evidence": "Source c0fd8b9c98de (2024-2025 Sem 2) Section 1 explicitly states 'A minimum continuous assessment (CA) mark of 40% is required to sit for final examinations.' Section 10.3 lists Maths Clinic (Room 233/G5) hours, and Section 11 specifies Three Tests (1.5 hours each), 2-hour Written Examination, Category Weight CA = 50 / EXAM = 50, Final Mark = (CA + EXAM)/2.",
+      "counterevidence": "Historical UB MAT111 schemes used a 33% CA / 67% Exam ratio (1:2) rather than 50/50, and earlier MAT122 cohorts (e.g., 2017 Test 1, 7e20fd90af9a) used 60-minute tests rather than 90-minute tests—showing that weighting and test lengths can evolve across years.",
+      "uncertainties": "No MAT122 final exam papers are present in the corpus, so final exam section splits (e.g., compulsory vs. choice questions) are not directly verifiable from the dossier and must be checked on current Moodle announcements.",
+      "alternative_interpretations": "With CA worth half the entire course mark AND acting as a hard 40% exam gate, weak Test 1-2 scores inflict double damage compared to 33%-CA modules, making early test preparation decisive.",
+      "proposed_student_explanation": "In the 2024-2025 UB MAT122 scheme, CA counted 50% (average of three 90-minute tests) and the 2-hour exam counted 50%, with a mandatory 40% minimum CA to qualify for the exam plus daily Maths Clinic support in Room 233/G5; verify your active Moodle outline.",
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 1 Section 1 & Page 5 Sections 10.3 & 11"
+        },
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Header (90 minutes, 50 marks)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "academic_period": "2017-2025 historical UB",
+      "finding_type": "course_structure",
+      "research_question": "How has the MAT122 syllabus sequence evolved across historical UB cohorts, and which late-semester topics risk being skipped by CA tests yet examined on the final?",
+      "conclusion": "Older MAT122 cohorts (2017 and 2022-2023) opened with complex numbers and trigonometry preliminaries (angles, co-terminal/reference angles) before limits, whereas the 2024-2025 scheme starts directly at Week 1 Limits & Continuity and progresses through Differentiation, Parametric Calculus, Curve Sketching, Integration (FTC, u-sub, logs/exp, Parts, Partial Fractions), Areas/Volumes, and Week 15 Coordinate Geometry. Late-semester topics (Weeks 14-15) may fall outside CA test coverage yet remain examinable on the final exam.",
+      "supporting_evidence": "Source c0fd8b9c98de (2024-2025) schedules Limits & Continuity in Weeks 1-2, Differentiation + Parametric Calculus in Weeks 3-7, Applications of Differentiation in Weeks 9-10, Integration in Weeks 10-13, Areas/Volumes in Week 14 (Test 3 on May 2), and Coordinate Geometry (lines, point-to-line distance) in Week 15, explicitly noting 'the lectures of the last two weeks of the semester may not be covered [in tests]' while the final exam covers 'All course contents.' By contrast, 2017 Test 1 (7e20fd90af9a) and 2022-2023 Lesson 1 (7916336143d2) and March 2023 Revision Test (a4d70512d37a) began with angles/trig/complex review.",
+      "counterevidence": "Students who rely on older 2017-2023 Test 1 past papers without reading their active Moodle outline can waste Week 1-4 test prep on complex numbers or basic angle conversions if their current cohort starts directly at Limits.",
+      "uncertainties": "Whether a future cohort re-inserts a brief trig review week depends on how much trigonometry the preceding MAT111 semester completed.",
+      "alternative_interpretations": "Regardless of whether trig preliminaries appear on Test 1, fluent trig identities, radian exact values, and unit-circle signs remain mandatory inside MAT122 trig limits, derivatives, parametric curves, and integrals.",
+      "proposed_student_explanation": "Historical UB MAT122 syllabi shifted from opening with trig/complex review (2017-2023) to starting directly with Limits in 2024-2025 and finishing with Integration by Parts, Partial Fractions, Areas/Volumes, and Coordinate Geometry—always check your current Moodle scheme and never skip the final two weeks before exams.",
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-5 Sections 9 & 11"
+        },
+        {
+          "source_hash": "7916336143d2",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Lesson 1 Outline"
+        },
+        {
+          "source_hash": "7e20fd90af9a",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2016/2017",
+          "locator": "Page 1 Q1-Q5"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "parametric_differentiation",
+      "academic_period": "2023-2025 historical UB",
+      "finding_type": "misconception",
+      "research_question": "What are the highest-frequency mathematical traps in UB MAT122 parametric equations and parametric calculus questions?",
+      "conclusion": "UB MAT122 explicitly tests eliminating parameters, finding tangent lines, and computing BOTH dy/dx and d^2y/dx^2 for parametric curves. The signature failure is writing d^2y/dx^2 = y''(t)/x''(t) instead of differentiating dy/dx with respect to t and dividing by dx/dt a SECOND time: d^2y/dx^2 = [d/dt(dy/dx)] / (dx/dt). A secondary trap is losing parameter domain restrictions when eliminating t (e.g., x = sqrt(t), y = t - 5 gives y = x^2 - 5 ONLY for x >= 0).",
+      "supporting_evidence": "Source 811ae536df83 (MAT122 Revision Test 3, Apr 2023) devotes Q1-Q6 to plane curves and parametric calculus: Q1(a) x = sqrt(t), y = t - 5; Q1(b) x = tan^2(theta), y = sec^2(theta); Q5 dy/dx; and Q6 explicitly demands 'Find dy/dx and d^2y/dx^2, then find the slope and the equation of a tangent line' for (a) x = 4t, y = 3t - 2, (b) x = t + 1, y = t^2 + 3t, and (c) x = 4cos(theta), y = 4sin(theta) at theta = pi/4. Parametric equations also occupy Week 7 of 2024-2025 (c0fd8b9c98de) and Sections 1-2 of Test 3 Scope (c9b1c65c0c2b).",
+      "counterevidence": "When x(t) is linear with dx/dt = 1 (such as Q6(b) x = t + 1), dividing by dx/dt = 1 leaves d^2y/dx^2 numerically equal to d/dt(dy/dx), which hides the missing division step—whereas on x = 4cos(theta), y = 4sin(theta), forgetting the extra division by -4sin(theta) yields a completely wrong concavity and second derivative.",
+      "uncertainties": "Official marking schemes for parametric test questions are not in the corpus, so exact mark splits between dy/dx, d^2y/dx^2, and tangent line setup are inferred from standard calculus rubrics.",
+      "alternative_interpretations": "On trigonometric parameter elimination (like x = tan^2(theta), y = sec^2(theta)), substituting into Pythagorean identities (1 + tan^2(theta) = sec^2(theta) => y = x + 1 with x >= 0, y >= 1) is far cleaner than using inverse trig functions.",
+      "proposed_student_explanation": "Never compute a parametric second derivative as y''(t)/x''(t). First find dy/dx = (dy/dt)/(dx/dt), then differentiate THAT result with respect to t and divide by dx/dt AGAIN: d^2y/dx^2 = [d/dt(dy/dx)] / (dx/dt). When eliminating t, always carry over domain bounds like x >= 0.",
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q1-Q6"
+        },
+        {
+          "source_hash": "c9b1c65c0c2b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Sections 1-2"
+        },
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 3 Week 7 Section 2.8"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "limits_at_infinity",
+      "academic_period": "2021-2025 historical UB",
+      "finding_type": "misconception",
+      "research_question": "Why do students get wrong signs on MAT122 limits as x approaches negative infinity, especially when square roots appear?",
+      "conclusion": "When evaluating limits as x -> -infinity involving sqrt(x^2 + ...), students routinely write sqrt(x^2) = x instead of sqrt(x^2) = |x| = -x for x < 0, which flips the sign of the limit or misses a second distinct horizontal asymptote. Dividing top and bottom by the highest denominator power must preserve the negative sign when bringing x inside an even root.",
+      "supporting_evidence": "Source 811ae536df83 (MAT122 Revision Test 3 Q13(d)) directly tests lim_{x -> -infinity} (2x^2 + 1) / sqrt(x^2 - x), alongside Q13(b) lim_{x -> -infinity} 5x^2 / (x + 3). Week 2 Lecture Notes (93573f88af2b, Pages 1-6) establish limits at +-infinity, horizontal asymptotes, degree comparison rules for rational functions, and slant asymptotes via long division. 2021 Test 3 Q2 (dbc261c433c0) and Resit Q2 (f8a0519fd413) also devote 6-10 marks to limits at infinity.",
+      "counterevidence": "Pure rational functions (ratio of two polynomials with no radicals) always have the SAME horizontal asymptote at +infinity and -infinity, which lulls students into assuming limits at -infinity behave identically when radicals like sqrt(x^2 - x) appear.",
+      "uncertainties": "In 93573f88af2b (Week 2 Lecture Note), Example 10(c) and Example 12 have minor OCR/typographical sign glitches in the source PDF, so students must verify signs carefully from first principles (substituting a large negative test number like x = -1000 is an instant sanity check).",
+      "alternative_interpretations": "On lim_{x -> -infinity} (2x^2 + 1)/sqrt(x^2 - x), the numerator is positive (~2x^2) and the denominator is positive (~|x| = -x), so the quotient behaves like 2x^2/(-x) = -2x -> +infinity; checking the sign at x = -1000 immediately confirms +infinity rather than -infinity.",
+      "proposed_student_explanation": "As x -> -infinity, x is NEGATIVE, so sqrt(x^2) = |x| = -x (meaning x = -sqrt(x^2) when pulling x into a square root). Always test x = -1000 mentally to confirm the final sign of any limit at negative infinity.",
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q13(a)-(d)"
+        },
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-6 Limits at Infinity"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q2(a)-(c)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "academic_period": "2021-2025 historical UB",
+      "finding_type": "misconception",
+      "research_question": "Why do students miss critical numbers or pick the wrong absolute extrema on closed intervals in UB MAT122?",
+      "conclusion": "Two specific omissions cause mark loss on UB MAT122 closed-interval extrema questions: (1) solving only f'(x) = 0 while ignoring points in the domain where f'(x) is UNDEFINED (such as x = 0 in f(x) = 3x^(2/3) - 2x or f(x) = x^(1/3)), and (2) forgetting to evaluate f(x) at the closed-interval endpoints a and b alongside interior critical numbers.",
+      "supporting_evidence": "Source 811ae536df83 (MAT122 Revision Test 3 Q8) specifically tests closed-interval absolute extrema on (a) x^2 - 2x on [0, 4], (b) 3x^(2/3) - 2x on [-1, 1] (where f'(x) = 2x^(-1/3) - 2 is undefined at x = 0 AND zero at x = 1, giving abs min at x = 0 and abs max at x = -1!), and (c) cbrt(x) on [-1, 1] (where f'(x) is undefined at x = 0 and extrema occur purely at endpoints -1 and 1). Closed-interval extrema is explicitly listed in Week 9 (c0fd8b9c98de) and Test 3 Scope Section 3 (c9b1c65c0c2b).",
+      "counterevidence": "Polynomial functions like f(x) = x^2 - 2x or -x^3 + 6x^2 - 5 are differentiable everywhere, so students get away with checking only f'(x) = 0 until fractional powers like x^(2/3) appear.",
+      "uncertainties": "If a critical number lies OUTSIDE the given closed interval [a, b], it must be discarded before comparing values—evaluating an out-of-interval critical point is another frequent slip.",
+      "alternative_interpretations": "On a closed interval [a, b] where f is continuous, you do NOT need the First or Second Derivative Test to classify absolute extrema—simply list all interior critical numbers in (a, b), plug them plus a and b into the ORIGINAL f(x), and pick the largest and smallest outputs.",
+      "proposed_student_explanation": "Critical numbers occur wherever f'(x) = 0 OR f'(x) is undefined (while x is in Dom(f))—watch fractional powers like x^(2/3)! For absolute extrema on [a, b], evaluate the original f(x) at interior critical numbers AND both endpoints a and b.",
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q7-Q8"
+        },
+        {
+          "source_hash": "c9b1c65c0c2b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Section 3"
+        },
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 4 Week 9 Section 3.1"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "academic_period": "2021-2025 historical UB",
+      "finding_type": "misconception",
+      "research_question": "How heavily is curve analysis (increasing/decreasing, concavity, inflection points, derivative tests) weighted in MAT122 tests, and what conceptual errors cost marks?",
+      "conclusion": "Full curve-analysis questions carry massive weight in historical UB MAT122 Test 3 papers (17 to 23 out of 50 marks—34% to 46% of the entire test!). The three main errors are: (1) declaring every solution of f''(x) = 0 an inflection point without verifying a sign change in f''(x), (2) calling a vertical asymptote (where concavity changes but f is undefined) an inflection point, and (3) misinterpreting f''(c) = 0 as 'no extremum' instead of 'Second Derivative Test inconclusive—use First Derivative Test.'",
+      "supporting_evidence": "In 2021 Test 3 (dbc261c433c0), Q1 alone carries 17/50 marks (critical points, Second Derivative Test, increasing/decreasing, concavity/inflection for -x^3 + 6x^2 - 5). In 2021 Test 3 Resit (f8a0519fd413), Q1 carries 23/50 marks (intercepts, critical points, inc/dec, First Derivative Test, concavity/inflection, sketch for (1/4)x^3 - 3x). Revision Test 3 Q12(b) (811ae536df83) specifically includes f(x) = x^4 - 4x^3 + 2 where f''(0) = 0 (inconclusive!), and Q9(e)/Q14 include rational functions with vertical asymptotes.",
+      "counterevidence": "For simple cubics like -x^3 + 6x^2 - 5, the unique root of f''(x) = 0 always changes sign and gives a valid inflection point, which encourages students to skip the f'' sign table on quartics like f(x) = x^4 (where f''(0) = 0 is NOT an inflection point).",
+      "uncertainties": "Questions sometimes ask for 'critical numbers' (x-values only) vs. 'critical points' or 'points of inflection' (ordered pairs (x, f(x))); writing full ordered pairs (x, f(x)) after naming x protects marks under both conventions.",
+      "alternative_interpretations": "Always include domain discontinuities (vertical asymptotes) as split points on BOTH your f'(x) and f''(x) sign charts—concavity and monotonicity can jump sign across an asymptote even though the asymptote itself is neither an extremum nor an inflection point.",
+      "proposed_student_explanation": "Curve analysis can be worth 35-45% of a MAT122 test. Verify an actual sign change in f''(x) AND continuity at x before claiming a point of inflection (give both (x, f(x)) coordinates), and if f''(c) = 0, switch to the First Derivative Test—never conclude 'no extremum.'",
+      "source_refs": [
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(a)-(d) [17/50 marks]"
+        },
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(a)-(f) [23/50 marks]"
+        },
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q9-Q12 & Q14"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "trigonometry_preliminaries",
+      "academic_period": "2017-2023 historical UB",
+      "finding_type": "misconception",
+      "research_question": "What trigonometry foundations appear in historical MAT122 materials, and how do students confuse co-terminal and reference angles?",
+      "conclusion": "Several historical UB MAT122 cohorts (2017 and 2022-2023) tested angle conversions, co-terminal angles, reference angles, exact non-calculator values, and basic trig equations early in the semester. Students routinely confuse co-terminal angles (theta +- 360 deg*k or theta +- 2pi*k, sharing the same terminal ray) with reference angles (strictly acute positive angle in (0, pi/2) measured to the horizontal x-axis), or measure reference angles to the vertical y-axis.",
+      "supporting_evidence": "Source 7916336143d2 (MAT122 Lesson 1, Feb 2023, 25 pages) covers Angles and Their Measures, Degree/Radian Measure, and Right Triangle Trigonometry. Source a4d70512d37a (MAT122 Revision Test, Mar 1, 2023) tests quadrants, standard position sketching, and co-terminal angles for angles like -600 deg and -7pi/4. Source 7e20fd90af9a (2017 MAT122 Test 1 Q2-Q4) tests converting 240 deg to radians, evaluating sin(390 deg) without a calculator, amplitude/period, and solving sin(x) - 2sin(x)cos(x) = 0 on [0, 2pi).",
+      "counterevidence": "The 2024-2025 MAT122 outline (c0fd8b9c98de) no longer schedules a dedicated Lesson 1 on angle measures and instead assumes MAT111 trigonometry as a prerequisite from Week 1.",
+      "uncertainties": "Whether standalone angle-conversion questions appear on Test 1 varies by semester; students should check their current Moodle outline while still keeping trig fluency sharp for calculus.",
+      "alternative_interpretations": "Even in calculus-first cohorts, evaluating definite integrals like integral from -pi/2 to pi/2 or finding critical numbers of cos(x) - x on [0, 4pi] (811ae536df83 Q12c) immediately fails if reference angles and quadrant signs are shaky.",
+      "proposed_student_explanation": "Co-terminal angles add/subtract full turns (theta +- 2pi*k or 360 deg*k) and can be huge or negative; a reference angle is ALWAYS positive and acute (0 to pi/2) measured to the horizontal x-axis. Check your Moodle outline to see if trig review is tested directly in your cohort.",
+      "source_refs": [
+        {
+          "source_hash": "7916336143d2",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Lesson 1"
+        },
+        {
+          "source_hash": "a4d70512d37a",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q1-Q3"
+        },
+        {
+          "source_hash": "7e20fd90af9a",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2016/2017",
+          "locator": "Page 1 Q2-Q4"
+        }
+      ],
+      "evidence_strength": "medium",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-008",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "limits_and_continuity",
+      "academic_period": "2021-2025 historical UB",
+      "finding_type": "assessment_insight",
+      "research_question": "What limit and continuity skills are explicitly tested in UB MAT122 Chapter 1 and Test 1?",
+      "conclusion": "UB MAT122 Chapter 1 tests analytical limit evaluation (factoring 0/0 holes, rationalizing square-root numerators/denominators, trigonometric limits using lim_{x->0} (sin x)/x = 1, Squeeze Theorem), piecewise continuity via matching one-sided limits (often solving for unknown constants a, b), distinguishing removable vs. nonremovable discontinuities, and verifying Intermediate Value Theorem hypotheses.",
+      "supporting_evidence": "Week 2 Lecture Note (93573f88af2b, Pages 6-11) explicitly defines the 3-condition continuity test, removable vs. nonremovable discontinuity (Ex 16), Squeeze Theorem on x*sin(1/x) (Ex 22c), finding constants a, b to make a 3-piece function continuous everywhere (Ex 23), and applying IVT to prove a zero exists on [0, 1] (Ex 25). Practice Quiz 2 (39937e3749ec) and Test 1 Scope (28b8f22a0e03) confirm identical 0/0 factoring, conjugate rationalization, sin(2x)/sin(3x), and piecewise continuity tasks.",
+      "counterevidence": "Students who learn L'Hopital's Rule from external videos sometimes apply it on Test 1 before derivatives have been taught—where UB MAT122 Test 1 expects algebraic factoring, conjugates, or sin(x)/x limit proofs.",
+      "uncertainties": "Official Test 1 marking schemes for 2024-2025 are not in the corpus, though lecture note examples show exact 3-step continuity verification structures.",
+      "alternative_interpretations": "Stating all three continuity checks explicitly—(1) f(c) defined, (2) left limit = right limit so lim f(x) exists, and (3) lim f(x) = f(c)—and explicitly declaring 'f is continuous on [a, b]' before invoking IVT secures method marks cleanly.",
+      "proposed_student_explanation": "In MAT122 Chapter 1, solve 0/0 limits by factoring, conjugate rationalization, or rewriting into (sin u)/u -> 1. For continuity at c, always verify all three conditions explicitly, and always state continuity on [a, b] plus opposite endpoint signs before invoking the IVT.",
+      "source_refs": [
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 6-11 Def 14-17, Ex 16-25"
+        },
+        {
+          "source_hash": "28b8f22a0e03",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1 Chapter 1 Scope"
+        },
+        {
+          "source_hash": "39937e3749ec",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1 Q1-Q2"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-009",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "differentiation_rules",
+      "academic_period": "2023-2025 historical UB",
+      "finding_type": "assessment_insight",
+      "research_question": "Which differentiation techniques and proof expectations are emphasized in UB MAT122 Chapter 2 and Test 2?",
+      "conclusion": "UB MAT122 Chapter 2 tests both first-principles limit-definition derivatives (including proving d/dx[sin x] = cos x, d/dx[cos x] = -sin x, and differentiating rational/polynomial expressions via lim_{h->0} (f(x+h)-f(x))/h) and full rule fluency across Product, Quotient, Chain, Log/Exp, Higher-Order, and Implicit Differentiation.",
+      "supporting_evidence": "Week 3 Lecture Note (1169862fff26, Pages 1-3) works out limit-definition derivatives for x^3 + 2x, 2/t, sin x, cos x, and proves Differentiability Implies Continuity. Week 4 Lecture Note (0c670e496e2e, Pages 1-4) details Product/Quotient Rules, rewriting quotients with constant denominators via Constant Multiple Rule, trig derivatives, and Higher-Order Derivatives. Test 2 Scope (c47bbb079c62) and Weeks 3-6 of 2024-2025 (c0fd8b9c98de) explicitly include Limit Definition, Log/Exp Derivatives, Product/Quotient/Chain Rules, Algebraic Simplification, and Implicit Differentiation.",
+      "counterevidence": "Students who memorize power/product shortcuts and ignore the limit definition lose all marks when Test 1 or Test 2 explicitly specifies 'by the limit process.'",
+      "uncertainties": "While Test 2 Scope (c47bbb079c62) confirms topic coverage, no graded Test 2 paper is present in the corpus to confirm exact mark weightings between implicit differentiation and limit-definition proofs.",
+      "alternative_interpretations": "Week 4 Lecture Note Example 9 highlights a major time-saver: rewrite constant-denominator quotients like (x^2 + 3x)/6 as (1/6)(x^2 + 3x) instead of wasting steps on the Quotient Rule.",
+      "proposed_student_explanation": "Know BOTH the limit definition lim_{h->0} (f(x+h)-f(x))/h (especially for polynomials, 1/x, sin x, and cos x) AND clean rule execution for Product, Quotient, Chain, ln/e^x, and Implicit Differentiation—attaching dy/dx to every differentiated y-term.",
+      "source_refs": [
+        {
+          "source_hash": "1169862fff26",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-3 Def 1, Ex 2-5, Thm 6"
+        },
+        {
+          "source_hash": "0c670e496e2e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-4 Thm 1, Thm 5, Ex 7-12"
+        },
+        {
+          "source_hash": "c47bbb079c62",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Scope of Test 2"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-MAT122-010",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "integration_techniques",
+      "academic_period": "2021-2025 historical UB",
+      "finding_type": "marking_mistake",
+      "research_question": "Which integration traps appear repeatedly across UB MAT122 Lesson 18 and Test 3 papers?",
+      "conclusion": "Integration carries 21-23 out of 50 marks on historical UB MAT122 Test 3 papers. Four traps recur consistently: (1) failing to split definite integrals containing |x - a| or piecewise functions at the breakpoint, (2) forgetting the Chain Rule factor g'(x) in the Second FTC d/dx[integral from a to g(x) f(t)dt] = f(g(x))g'(x), (3) plugging original x-limits directly into a u-substituted antiderivative without changing limits or back-substituting, and (4) omitting + C on indefinite integrals or ln|x| on 1/x.",
+      "supporting_evidence": "2021 Test 3 Q3-Q4 (dbc261c433c0, 23/50 marks) tests u-sub on x(x^2-6)^5, trig integrals, integral_{-2}^2 |x-1|dx [6 marks], and integral_1^e (4x^3 - 4/x)dx [6 marks]. 2021 Test 3 Resit Q3-Q4 (f8a0519fd413, 21/50 marks) tests a piecewise definite integral split at x = 2 [6 marks], u-sub with fractional exponent, and 4/(x+1) -> 4ln|x+1|. Lesson 18 (68363e30cdd5, Pages 1-4) explicitly works out integral_0^2 |2x-1|dx (Ex 4), Second FTC with upper limit x^2 (Ex 8), and u-substitution with linear back-substitution x = (u+1)/2 (Ex 12). Revision Test 3 Q16-Q20 (811ae536df83) also tests Second FTC with x^2 and even/odd definite integrals on [-a, a].",
+      "counterevidence": "Basic polynomial antiderivatives and symmetric odd integrals like integral_{-pi/2}^{pi/2} sin(x)cos(x)dx = 0 require minimal algebra, yet Integration by Parts, Partial Fractions, and Areas/Volumes in Weeks 13-14 of 2024-2025 (c0fd8b9c98de) add substantial late-semester depth.",
+      "uncertainties": "No past exam papers covering Integration by Parts, Partial Fractions, or Volumes of Revolution are present in the MAT122 dossier, so exam difficulty on Weeks 13-14 cannot be quantified directly from past papers.",
+      "alternative_interpretations": "Always differentiate your indefinite integral result mentally to verify every constant factor (like the 1/2 from u = x^2 - 6 or the -1/2 from integrating sin(2x)).",
+      "proposed_student_explanation": "On MAT122 integrals: split |x - a| and piecewise integrands at their transition point, multiply by g'(x) whenever the Second FTC upper limit is g(x), always update limits to u-values (or switch back to x) on definite u-substitutions, and never drop + C or ln|x|.",
+      "source_refs": [
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-4 Ex 4, Ex 8, Ex 12-15"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q3-Q4 [23/50 marks]"
+        },
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Pages 1-2 Q3-Q4 [21/50 marks]"
+        },
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 3 Q15-Q20"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-MAT122-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how do i pass mat122",
+        "help me pass mat122",
+        "how can i pass mat 122",
+        "survive mat122",
+        "nthusa go pasa mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Unlike MAT111's historical 33%/67% split, the 2024–2025 UB MAT122 course scheme makes **Continuous Assessment worth 50%** of your entire final grade (confirm weights on your current Moodle outline): $$\\text{Final Mark} = \\frac{\\text{CA} + \\text{EXAM}}{2},$$ where CA averages three 90-minute tests and **scoring below 40% in CA bars you from sitting the final exam**.\n\nThat weighting changes how you win MAT122:\n1. **Treat every CA test like half a final exam**—banking 60%+ across Tests 1–3 removes exam-eligibility stress and cuts the final-exam score you need to pass.\n2. **Use the UB Maths Clinic (historically Room 233/G5)** the same week you get stuck on Limits, Chain Rule, or Integration.\n3. **Never skip Weeks 13–15** (Integration by Parts, Partial Fractions, Areas/Volumes, Coordinate Geometry)—the 2024–2025 scheme explicitly warns the last two weeks may miss CA tests yet appear on the final exam.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-001", "FND-UB-MAT122-002"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1 & 5 Sections 1, 10.3, 11"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical 2024–2025 UB MAT122 course scheme (verify your current Moodle outline).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "i am failing mat122",
+        "mat122 is killing me",
+        "im cooked in mat122",
+        "ke a feila mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Stop losing 20–30 marks to the four calculus traps that recur across historical UB MAT122 tests:\n\n1. **Parametric second-derivative trap:** Never write $\\frac{d^2y}{dx^2} = \\frac{y''(t)}{x''(t)}$. Differentiate $\\frac{dy}{dx}$ with respect to $t$ and divide by $\\frac{dx}{dt}$ a *second* time: $\\frac{d^2y}{dx^2} = \\frac{\\frac{d}{dt}(dy/dx)}{dx/dt}$.\n2. **Negative-infinity radical sign flip:** As $x \\to -\\infty$, $\\sqrt{x^2} = |x| = -x$ (not $+x$); forgetting that minus flips your entire limit.\n3. **Missing critical numbers & endpoints:** On closed intervals $[a, b]$, critical numbers include where $f'(x)$ is **undefined** (like $x=0$ in $3x^{2/3}-2x$), and you must test both endpoints $a$ and $b$.\n4. **Unsplit $|x - a|$ integrals & $u$-sub limits:** Split $\\int_{-2}^2 |x-1|\\,dx$ at $x=1$, and convert definite integral limits to $u$-values before evaluating.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003", "FND-UB-MAT122-004", "FND-UB-MAT122-005", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-3 Q6, Q8, Q13"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q4(a)"
+        }
+      ],
+      "student_provenance_label": "Grounded in recurring calculus error traps from historical UB MAT122 tests.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "recovering from a bad mat122 test",
+        "struggling with mat122",
+        "mat122 is finishing me",
+        "behind in calculus 1 ub"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "practical_scenario",
+      "student_response": "Imagine bombing Test 1 on Limits & Continuity and entering the mid-semester break worried about hitting the historical 40% CA gate (confirm your semester's CA policy on Moodle). You do *not* recover by re-studying Test 1 while Test 2 passes you by—run a targeted comeback:\n\n- **Immediate focus (Test 2 recovery):** Differentiation rules (Product, Quotient, Chain, $\\ln x$, $e^x$, trig, Implicit) are mechanical and highly learnable in 5 focused days of drilling 15 derivatives daily.\n- **High-yield Test 3 lock:** Historical UB MAT122 Test 3 papers put **35–45% of the test on one curve-analysis question** (critical points, inc/dec, concavity, inflection, sketch) and **40%+ on FTC/$u$-sub integration**. Mastering those two templates alone can jump a CA average dramatically.\n- **Weekly backup:** Bring two stuck tutorial problems to the UB Maths Clinic (Room 233/G5 in 2024–2025) rather than stalling alone.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-001", "FND-UB-MAT122-006", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1, 3-5"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1, Q3, Q4"
+        }
+      ],
+      "student_provenance_label": "Recovery strategy grounded in historical UB MAT122 test mark distributions and 2024–2025 course structure.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "step by step how to pass mat122",
+        "how to get through mat122",
+        "how do i pass calculus 1"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Build MAT122 mastery in four cumulative tiers matching the historical 2024–2025 UB syllabus (check Moodle for any cohort-specific trig review week):\n\n1. **Limits & Continuity (Weeks 1–2):** Master $0/0$ factoring/conjugates, $\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1$, limits at $\\pm\\infty$ (especially $\\sqrt{x^2} = -x$ as $x \\to -\\infty$), the 3-condition continuity check, and IVT.\n2. **Differentiation Engine (Weeks 3–7):** Prove basic derivatives via $\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}$, drill Product/Quotient/Chain/Log/Exp/Implicit differentiation, and master parametric $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$.\n3. **Curve Analysis (Weeks 9–10):** Run the full $f'$ and $f''$ sign-table pipeline (critical numbers, closed-interval extrema, concavity, inflection points, sketching).\n4. **Integration & Applications (Weeks 10–15):** Drill FTC, Second FTC with Chain Rule, $u$-substitution, Parts, Partial Fractions, Areas/Volumes, and Coordinate Geometry.\n\nEach tier relies directly on the previous one—never enter Integration with weak Chain Rule reflexes.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-002", "FND-UB-MAT122-008", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-5 Section 9 Scheme of Work"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical 2024–2025 UB MAT122 15-week scheme of work.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how to get full marks in mat122",
+        "why do i lose marks in mat122 tests",
+        "pass mat122 written tests"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "See how calculus justification earns full credit on a classic 6-mark UB MAT122 Test 3 integral: evaluate $\\int_{-2}^{2} |x - 1|\\,dx$.\n\n- **Weak script (scores 0–1/6):** Drops the absolute-value bars and integrates $\\int_{-2}^{2}(x - 1)\\,dx = \\left[\\tfrac{1}{2}x^2 - x\\right]_{-2}^2 = -4$. (Impossible—$|x-1| \\ge 0$ everywhere, so its integral can never be negative!)\n- **Strong script (scores 6/6):** Splits at the zero $x = 1$: $|x - 1| = -(x - 1)$ for $x < 1$, and $(x - 1)$ for $x \\ge 1$. Then: $$\\int_{-2}^{1}(1 - x)\\,dx + \\int_{1}^{2}(x - 1)\\,dx = \\left[x - \\tfrac{x^2}{2}\\right]_{-2}^{1} + \\left[\\tfrac{x^2}{2} - x\\right]_{1}^{2} = \\frac{9}{2} + \\frac{1}{2} = 5.$$\n\nAlways rewrite piecewise/absolute integrands first and sanity-check the sign of every definite integral.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q4(a)"
+        },
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-2 Ex 4"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Lesson 18 and 2021 Test 3 Q4(a).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "check if im ready to pass mat122",
+        "test my mat122 level",
+        "diagnose my mat122 weaknesses"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Run this 5-minute **3-pillar MAT122 readiness check** built from historical UB test items (no notes):\n\n1. **Limit at $-\\infty$:** Evaluate $\\lim_{x \\to -\\infty} \\frac{3x}{\\sqrt{4x^2 + 1}}$.\n2. **Parametric second derivative:** For $x = t^2$, $y = t^3$, find $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$.\n3. **Second FTC:** Find $F'(x)$ if $F(x) = \\int_{1}^{x^3} \\sqrt{t^2 + 4}\\,dt$.\n\n**What your score reveals:**\n- Got $+\\frac{3}{2}$ on #1 instead of $-\\frac{3}{2}$ → review $\\sqrt{x^2} = -x$ for $x < 0$.\n- Got $\\frac{6t}{2} = 3t$ on #2 instead of $\\frac{3}{4t}$ → review the extra division by $\\frac{dx}{dt}$.\n- Dropped the $3x^2$ factor on #3 → review Second FTC + Chain Rule.\n\nPatching the exact pillar that failed immediately boosts your next test.",
+      "exercise_prompt": "(1) Evaluate lim_{x -> -infinity} 3x / sqrt(4x^2 + 1). (2) Given x = t^2, y = t^3, find dy/dx and d^2y/dx^2. (3) Find F'(x) for F(x) = integral_1^(x^3) sqrt(t^2 + 4) dt.",
+      "exercise_solution": "(1) For x < 0, x = -sqrt(x^2). Divide top and bottom by x: 3 / (-sqrt(4 + 1/x^2)) -> -3/2. (2) dx/dt = 2t, dy/dt = 3t^2, so dy/dx = (3t^2)/(2t) = (3/2)t. Then d^2y/dx^2 = [d/dt((3/2)t)] / (dx/dt) = (3/2) / (2t) = 3/(4t). (3) By Second FTC + Chain Rule: F'(x) = sqrt((x^3)^2 + 4) * (3x^2) = 3x^2 * sqrt(x^6 + 4).",
+      "finding_ids": ["FND-UB-MAT122-003", "FND-UB-MAT122-004", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-3 Q6, Q13(d), Q17(d)"
+        },
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Ex 8"
+        }
+      ],
+      "student_provenance_label": "Original 3-pillar diagnostic grounded in historical UB MAT122 tests and Lesson 18.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-07",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how to pass mat122 tests and exam",
+        "mat122 exam strategy",
+        "pass mat 122 final"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Historical UB MAT122 tests run 90 minutes for 50 marks (about 1.8 minutes per mark), and the final exam runs 2 hours covering all chapters (verify exact format on your current Moodle outline). Use four execution habits to protect speed and accuracy:\n\n1. **Verify every integral by differentiating back**—takes 10 seconds and catches missing $\\frac{1}{2}$ or negative factors instantly.\n2. **Keep curve-sketching tables tidy:** Write separate signed rows for $f'(x)$ (arrows $\\nearrow / \\searrow$) and $f''(x)$ (cups $\\smile / \\frown$), and always compute $y$-coordinates for extrema and inflection points.\n3. **State theorem hypotheses in one line:** Before using IVT or FTC, explicitly write \"$f$ is continuous on $[a, b]$\"—that line earns dedicated method credit.\n4. **Simplify before differentiating** when constant denominators appear: write $\\frac{x^2+3x}{6} = \\frac{1}{6}(x^2+3x)$ instead of applying the Quotient Rule.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-001", "FND-UB-MAT122-006", "FND-UB-MAT122-008", "FND-UB-MAT122-009"],
+      "source_refs": [
+        {
+          "source_hash": "0c670e496e2e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-3 Ex 9"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 (90 minutes, 50 marks)"
+        }
+      ],
+      "student_provenance_label": "Exam execution tactics grounded in UB MAT122 lecture notes and historical 90-minute test papers.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-08",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "roadmap to pass mat122",
+        "study plan to pass mat122",
+        "how to revise and pass mat 122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Follow a **5-stage revision roadmap** mapped to the historical 2024–2025 UB MAT122 course scheme (confirm your cohort's active outline on Moodle):\n\n- **Stage 1 — Limits & Continuity:** $0/0$ factoring/conjugates, $\\frac{\\sin x}{x}$, limits at $\\pm\\infty$ with $\\sqrt{x^2} = |x|$, 3-condition continuity, piecewise constants $a, b$, and IVT.\n- **Stage 2 — Differentiation Mastery:** Limit-definition proofs ($\\sin x, \\cos x, \\frac{2}{t}$), Product/Quotient/Chain/Log/Exp rules, Implicit Differentiation, and Parametric $\\frac{dy}{dx}, \\frac{d^2y}{dx^2}$.\n- **Stage 3 — Applications of Differentiation:** Closed-interval extrema (including undefined $f'$), First/Second Derivative Tests, concavity, inflection points, and full curve sketching.\n- **Stage 4 — Integration Core:** FTC, Second FTC Chain Rule, splitting $|x-a|$ integrals, $u$-substitution, even/odd integrals, Integration by Parts, and Partial Fractions.\n- **Stage 5 — Late-Semester Finish:** Areas between intersecting curves, Volumes of Revolution, and Coordinate Geometry (lines and point-to-line distance).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-002", "FND-UB-MAT122-008", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-5 Section 9"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical 2024–2025 UB MAT122 scheme of work (verify current Moodle syllabus).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-09",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "what is the secret to passing mat122",
+        "how to actually understand mat122",
+        "core idea of mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "Students who memorize MAT122 as 40 unrelated formulas collapse by Test 3; students who pass comfortably see **one connected chain**:\n\n1. **Limits** define both *continuity* ($\\lim_{x\\to c} f(x) = f(c)$) and the *derivative* ($f'(x) = \\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}$).\n2. **The Chain Rule** is the backbone of almost everything after Week 4—it drives implicit differentiation (every $y$ gets $\\frac{dy}{dx}$), parametric second derivatives (dividing by $\\frac{dx}{dt}$ again), Second FTC ($f(g(x))g'(x)$), and $u$-substitution (reversing Chain Rule).\n3. **Signs of $f'$ and $f''$** translate calculus directly into geometry: $f'$ controls rising/falling and extrema, while $f''$ controls bending (concavity) and inflection points.\n4. **Integration** reverses differentiation via the Fundamental Theorem of Calculus.\n\nWhenever a new formula appears, trace which link in that chain it comes from—you will remember it permanently.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003", "FND-UB-MAT122-006", "FND-UB-MAT122-008", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "1169862fff26",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-2"
+        },
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-3"
+        }
+      ],
+      "student_provenance_label": "Conceptual synthesis grounded in UB MAT122 lecture notes across Chapters 1–4.",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PASS-10",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "weekly habit to pass mat122",
+        "how to stay ahead in mat122",
+        "study routine to pass mat 122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Historical UB MAT122 timetables combine **3 lectures + 1 tutorial weekly**, with the UB-customized Ron Larson *Introductory Mathematics* book (plus Thomas & Finney) as core references. Execute this low-friction weekly routine:\n\n1. **Same-day 20-minute drill:** After every lecture, solve 4 unworked textbook exercises using ONLY your one-page rule sheet—never wait until test week to attempt Chain Rule or $u$-substitution.\n2. **Tutorial prep:** Attempt the weekly tutorial questions before your TA session so you fix errors live.\n3. **Use Maths Clinic early:** In the 2024–2025 scheme, Room 233/G5 operated 09:00–13:00 and 14:00–17:00 on working days (confirm current hours on Moodle). Visit within 48 hours of feeling lost.\n4. **Protect the 50% CA:** Aim for 60%+ on each of the three 90-minute tests so the 40% CA exam gate is never even a threat.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-001", "FND-UB-MAT122-002"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-2 & 5 Sections 3, 8, 10, 11"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical 2024–2025 UB MAT122 schedule, textbook list, and Maths Clinic support.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "where do i start in mat122",
+        "where should i start mat 122",
+        "idk where to start mat122",
+        "ke simolole fa kae mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "First check your **active Moodle course scheme** to confirm whether your cohort opens straight at **Limits & Continuity** (as in 2024–2025) or includes a short Week 1 **Angles/Trigonometry review** (as in 2022–2023). Then start in this exact order:\n\n1. **Day 1 — Algebra & Trig Warm-up (60 min):** Refresh factoring, conjugate rationalization, radian special angles ($\\frac{\\pi}{6}, \\frac{\\pi}{4}, \\frac{\\pi}{3}$), and $\\sin^2 x + \\cos^2 x = 1$ from MAT111.\n2. **Days 2–3 — Chapter 1 Limits:** Solve $0/0$ limits by factoring and conjugates, $\\lim_{x\\to 0}\\frac{\\sin x}{x} = 1$, one-sided limits, and limits at $\\pm\\infty$.\n3. **Day 4 — Continuity & IVT:** Memorize the 3-part continuity test, removable vs. nonremovable holes, and piecewise parameter matching.\n4. **Day 5 — First Derivatives:** Practice $\\lim_{h\\to 0}\\frac{f(x+h)-f(x)}{h}$ and basic power rules.\n\nThat sequence directly unlocks Test 1.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-002", "FND-UB-MAT122-007", "FND-UB-MAT122-008"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-3 Weeks 1-3"
+        },
+        {
+          "source_hash": "7916336143d2",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Lesson 1"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 Weeks 1–3 schemes (verify your cohort's active Week 1 on Moodle).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "what is mat122 about",
+        "overview of mat122",
+        "i dont understand mat122",
+        "lost in mat 122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "UB MAT122 (*Introductory Mathematics II*) is your **Calculus I continuation of MAT111**. In the historical 2024–2025 UB scheme (verify your current Moodle syllabus), the course spans six clean chapters:\n\n1. **Limits & Continuity:** Finite, one-sided, infinite, and $\\pm\\infty$ limits; Squeeze Theorem; continuity; IVT.\n2. **Differentiation:** Limit definition, Product/Quotient/Chain rules, $\\ln x$ & $e^x$, trig derivatives, Implicit Differentiation, and **Parametric Calculus** ($\\frac{dy}{dx}, \\frac{d^2y}{dx^2}$).\n3. **Applications of Differentiation:** Extrema on closed intervals, First & Second Derivative Tests, concavity, inflection points, and curve sketching.\n4. **Integration:** Antiderivatives, Fundamental Theorem of Calculus (1st & 2nd), $u$-substitution, logs/exponentials, Integration by Parts, and Partial Fractions.\n5. **Applications of Integration:** Areas between intersecting curves and Volumes of Revolution.\n6. **Coordinate Geometry:** Standard line forms and distance from a point to a line.\n\nLocate which chapter your lectures are in right now and lock down its core rules first.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-002"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-5 Sections 4 & 9"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical 2024–2025 UB MAT122 course synopsis and scheme of work.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "starting from zero in mat122",
+        "clueless about mat122",
+        "ga ke tlhaloganye mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Find your exact starting point in MAT122 with three quick checks from UB Chapter 1–2 material:\n\n1. Evaluate $\\lim_{x \\to 4} \\frac{\\sqrt{x + 5} - 3}{x - 4}$ algebraically.\n2. Check whether $f(x) = \\begin{cases} -2x + 3, & x \\le 1 \\\\ x^2, & x > 1 \\end{cases}$ is continuous at $x = 1$.\n3. Differentiate $y = x^2 \\sin(3x)$ cleanly.\n\n**How to start:**\n- Stuck on #1 → begin with **conjugate rationalization and $0/0$ limits** (Week 1).\n- Stuck on #2 → begin with **one-sided limits and the 3-part continuity test** (Week 2).\n- Nailed #1–#2 but stumbled on #3 → start directly with **Product Rule + Chain Rule** (Week 4).\n\nStarting at your actual gap avoids wasting hours re-reading definitions you already know.",
+      "exercise_prompt": "(1) Evaluate lim_{x -> 4} (sqrt(x + 5) - 3)/(x - 4). (2) Determine if f(x) = -2x + 3 (x <= 1) and x^2 (x > 1) is continuous at x = 1. (3) Differentiate y = x^2 * sin(3x).",
+      "exercise_solution": "(1) Multiply top and bottom by sqrt(x+5) + 3: ((x+5) - 9)/((x-4)(sqrt(x+5)+3)) = (x-4)/((x-4)(sqrt(x+5)+3)) = 1/(sqrt(x+5)+3) -> 1/(3+3) = 1/6. (2) f(1) = -2(1) + 3 = 1; lim_{x->1^-} f(x) = 1; lim_{x->1^+} f(x) = 1^2 = 1. Since limit equals f(1), f is continuous at x = 1. (3) Product + Chain Rule: y' = 2x*sin(3x) + x^2 * cos(3x) * 3 = 2x*sin(3x) + 3x^2*cos(3x).",
+      "finding_ids": ["FND-UB-MAT122-008", "FND-UB-MAT122-009"],
+      "source_refs": [
+        {
+          "source_hash": "39937e3749ec",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1 Q1(c) & Q2"
+        },
+        {
+          "source_hash": "0c670e496e2e",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 1 Ex 3"
+        }
+      ],
+      "student_provenance_label": "Placement check grounded in historical UB MAT122 quiz and Week 4 lecture examples.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-START-04",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how do i start studying mat122",
+        "difference between mat111 and mat122",
+        "beginners guide to mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "MAT122 plays differently from MAT111 in three ways you should adjust to on Day 1 (confirm current rules on Moodle):\n\n- **Higher CA stakes:** While historical MAT111 weighted CA at 33%, the 2024–2025 MAT122 scheme weights **CA at 50%** (average of 3 tests) alongside the same **40% minimum CA exam gate**.\n- **Static algebra vs. changing rates:** MAT111 asked where a function equals zero or is defined; MAT122 asks what happens *near* holes and infinity (Limits), how fast functions change (Derivatives), and how area accumulates (Integrals).\n- **Proofs + algebra combined:** You must still factor, rationalize, and apply trig identities from MAT111—now *inside* limit proofs, curve sketching, and $u$-substitutions.\n\nStart by downloading your Moodle outline, noting all three test dates, and putting the UB Maths Clinic (historically Room 233/G5) into your weekly schedule.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-001", "FND-UB-MAT122-002"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-2 & 5"
+        },
+        {
+          "source_hash": "f5a11e217437",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Lesson 3 Preview of Calculus"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 outlines and Lesson 3 calculus introduction.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-EXAM-01",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "what should i focus on for mat122 exam",
+        "high yield topics mat122",
+        "what comes in mat122 exam",
+        "important topics for mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Based on historical UB MAT122 test papers, scopes, and the 2024–2025 course scheme (note: no MAT122 final exam papers are in the historical archive, so always verify your semester's exam rubric on Moodle), six pillars carry the heaviest assessment load:\n\n1. **Limits & Continuity:** $0/0$ factoring/conjugates, $\\frac{\\sin ax}{\\sin bx}$, limits at $\\pm\\infty$ (including $\\sqrt{x^2} = -x$), 3-part continuity, piecewise matching, and IVT.\n2. **Differentiation Core:** Limit-definition derivatives, Product/Quotient/Chain, $\\ln x$ & $e^x$, Implicit Differentiation.\n3. **Parametric Calculus:** Eliminating parameters with domain bounds, $\\frac{dy}{dx}$, $\\frac{d^2y}{dx^2}$, and tangent lines.\n4. **Curve Analysis (35–45% of historical Test 3s):** Closed-interval extrema, First/Second Derivative Tests, concavity, inflection points, sketching.\n5. **Integration (40%+ of historical Test 3s):** FTC, Second FTC with Chain Rule, $|x-a|$/piecewise definite integrals, $u$-sub, Parts, Partial Fractions.\n6. **Final-Weeks Exam Alert:** Areas between curves, Volumes of Revolution, and Coordinate Geometry.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-002", "FND-UB-MAT122-006", "FND-UB-MAT122-008", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-5 Sections 9 & 11"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1-Q4"
+        },
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-3 Q1-Q20"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 course schemes and past tests (confirm current exam format on Moodle).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-EXAM-02",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "what to focus on for mat122 test",
+        "scope for mat122 test 1 test 2 test 3",
+        "mat122 test preparation"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Match your revision strictly to your upcoming CA test window from historical UB MAT122 test scopes (always verify the active test scope posted on Moodle):\n\n- **Test 1 window:** Limits analytically ($0/0$, conjugates, Squeeze Theorem, $\\frac{\\sin x}{x}$), one-sided/infinite limits, limits at $\\pm\\infty$, 3-part continuity, IVT, and limit-definition/basic power derivatives (older 2017–2023 cohorts also included angles/trig/complex review here).\n- **Test 2 window:** Limit-definition proofs ($\\sin x, \\cos x$), Product, Quotient, Chain, Higher-Order, $\\ln x$, $e^x$, trig derivatives, Implicit Differentiation (and sometimes Parametric Calculus).\n- **Test 3 window:** Parametric equations/calculus, closed-interval extrema, First/Second Derivative Tests, concavity/inflection/sketching, limits at $\\infty$, FTC (1st & 2nd), piecewise/$|x-a|$ definite integrals, and $u$-substitution.\n- **Final Exam extras:** Integration by Parts, Partial Fractions, Areas/Volumes, and Coordinate Geometry.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-002", "FND-UB-MAT122-008", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "28b8f22a0e03",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1 Scope of Test 1"
+        },
+        {
+          "source_hash": "c47bbb079c62",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Scope of Test 2"
+        },
+        {
+          "source_hash": "c9b1c65c0c2b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Scope of Test 3"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 Test 1–3 scopes and the 2024–2025 course scheme.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-EXAM-03",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how is mat122 assessed",
+        "mat122 assessment breakdown",
+        "mat122 exam format"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "In the historical 2024–2025 UB MAT122 course scheme (check your current Moodle outline for any changes), assessment works as follows:\n\n- **Continuous Assessment (50%):** Average of **three 90-minute moderated tests**, designed to cover at least 90% of the syllabus (historically 50-mark papers where you answer all questions).\n- **Exam-Eligibility Gate:** You MUST achieve at least **40% CA** to sit the final examination.\n- **Final Examination (50%, 2 hours):** Covers *all* course content, specifically including Weeks 14–15 topics (such as Areas/Volumes and Coordinate Geometry) that may be omitted from Test 3.\n\n**Strategic implication:** Because CA and Exam split 50/50, every mark earned in Tests 1–3 counts identically to a final-exam mark—never treat CA tests as casual warm-ups.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-001", "FND-UB-MAT122-002"],
+      "source_refs": [
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1 & 5 Sections 1 & 11"
+        },
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Header"
+        }
+      ],
+      "student_provenance_label": "Grounded in the historical 2024–2025 UB MAT122 assessment rubric (verify active Moodle outline).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-EXAM-04",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "what questions carry the most marks in mat122",
+        "mat122 past paper focus",
+        "exam tips mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Historical UB MAT122 Test 3 scripts show a stark concentration of marks in **two mega-blocks** (confirm current weighting on Moodle):\n\n1. **Multi-part Curve Analysis (17–23 marks out of 50):** One function (like $f(x) = \\frac{1}{4}x^3 - 3x$ or $-x^3 + 6x^2 - 5$) is walked step by step through intercepts [3], critical points [4], increasing/decreasing intervals [4–5], First or Second Derivative classification [3–4], concavity & inflection points [4], and sketch [5]. One sign mistake in $f'(x)$ cascades through four sub-parts—always double-check $f'(x)$ before moving on!\n2. **Integration Block (21–23 marks out of 50):** Power/trig antiderivatives [3–4], $u$-substitution [4], splitting $|x-1|$ or a piecewise definite integral [6], and $\\int \\frac{a}{x}\\,dx = a\\ln|x|$ [5–6].\n\nNail those two structures and you secure the backbone of late-semester calculus assessments.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-006", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Pages 1-2 Q1, Q3, Q4"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1, Q3, Q4"
+        }
+      ],
+      "student_provenance_label": "Grounded in mark breakdowns from historical 2021 UB MAT122 Test 3 and Resit papers.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-MISTAKES-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "common mistakes in mat122",
+        "what mistakes should i avoid in mat122",
+        "traps in mat122",
+        "why do students lose marks in mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Avoid these five high-cost traps documented across historical UB MAT122 tests and lecture notes:\n\n1. **Wrong parametric second derivative:** Writing $\\frac{d^2y}{dx^2} = \\frac{y''(t)}{x''(t)}$ instead of $\\frac{\\frac{d}{dt}(dy/dx)}{dx/dt}$.\n2. **Sign flip at $x \\to -\\infty$:** Replacing $\\sqrt{x^2}$ with $x$ instead of $|x| = -x$ when $x < 0$.\n3. **Incomplete closed-interval extrema:** Ignoring points where $f'(x)$ is undefined (e.g., $x = 0$ in $3x^{2/3} - 2x$) or skipping endpoints $a, b$.\n4. **False inflection points & $f''(c) = 0$:** Claiming an inflection point without verifying a sign change in $f''(x)$ (or at an asymptote!), or treating $f''(c) = 0$ as \"no extremum\" instead of switching to the First Derivative Test.\n5. **Integration shortcuts:** Forgetting to split $\\int |x-1|\\,dx$, dropping $g'(x)$ in Second FTC, or plugging $x$-limits into a $u$-antiderivative.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003", "FND-UB-MAT122-004", "FND-UB-MAT122-005", "FND-UB-MAT122-006", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-3 Q6, Q8, Q12, Q13, Q17"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1 & Q4"
+        }
+      ],
+      "student_provenance_label": "Grounded in recurring pitfalls across historical UB MAT122 assessments.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-MISTAKES-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "why do people fail mat122",
+        "marking traps mat122",
+        "silly mistakes in mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Even students who know calculus formulas lose steady method marks on UB MAT122 tests through these silent slips:\n\n- **Skipping continuity hypotheses:** Invoking the Intermediate Value Theorem without first stating \"$f$ is continuous on $[a, b]$\" and showing $f(a)$ and $f(b)$ bracket the target value.\n- **Using power rules on limit-definition questions:** When a Test 1 or Test 2 prompt says \"by the limit process,\" power-rule shortcuts earn zero.\n- **Dropping $\\frac{dy}{dx}$ in implicit differentiation:** Differentiating $y^3$ as $3y^2$ instead of $3y^2\\frac{dy}{dx}$.\n- **Dropping $+ C$ or absolute bars:** Writing $\\int \\frac{4}{x}\\,dx = 4\\ln x$ without $|x|$ or omitting $+ C$ on indefinite integrals.\n- **Mixing co-terminal vs. reference angles** (in cohorts that review trig): Measuring reference angles to the $y$-axis instead of the horizontal $x$-axis.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-007", "FND-UB-MAT122-008", "FND-UB-MAT122-009", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 6-11"
+        },
+        {
+          "source_hash": "1169862fff26",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-2"
+        },
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-4"
+        }
+      ],
+      "student_provenance_label": "Grounded in formal definitions and worked steps in UB MAT122 lecture notes.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-MISTAKES-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "where do people mess up in mat122",
+        "weak vs strong mistakes mat122",
+        "pitfalls in calculus 1 ub"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Compare three quick \"wrong reflex vs. right reflex\" pairs taken straight from UB MAT122 problem sets:\n\n1. **Parametric elimination** for $x = \\sqrt{t},\\; y = t - 5$:\n   - Wrong: \"$y = x^2 - 5$ for all $x \\in \\mathbb{R}$.\"\n   - Right: \"$y = x^2 - 5$ with **$x \\ge 0$**\" (since $\\sqrt{t} \\ge 0$ restricts the curve to the right half of the parabola).\n2. **Second FTC** for $F(x) = \\int_0^{x^2} 5t\\,dt$:\n   - Wrong: \"$F'(x) = 5x^2$.\"\n   - Right: \"$F'(x) = 5(x^2) \\cdot \\frac{d}{dx}(x^2) = 10x^3$.\"\n3. **Definite $u$-substitution** for $\\int_1^2 2x^2\\sqrt{x^3+1}\\,dx$ ($u = x^3 + 1$):\n   - Wrong: Evaluate $\\frac{4}{9}u^{3/2}$ from $1$ to $2$.\n   - Right: Update limits ($x=1 \\to u=2$, $x=2 \\to u=9$) and evaluate $\\left[\\frac{4}{9}u^{3/2}\\right]_2^9$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003", "FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1 & 3 Q1(a), Q19(a)"
+        },
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Ex 8"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 Revision Test 3 and Lesson 18 examples.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-MISTAKES-04",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "misconceptions in mat122",
+        "diphoso tse di tlwaelesegileng mat122",
+        "spot mistakes mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Catch the flaw in each of these three UB MAT122 student answers:\n\n1. *Absolute extrema of* $f(x) = 3x^{2/3} - 2x$ on $[-1, 1]$: \"Set $f'(x) = 2x^{-1/3} - 2 = 0 \\implies x = 1$. Comparing $f(-1)=5$ and $f(1)=1$, abs min is $1$.\"\n2. *Inflection point of* $f(x) = x^4$: \"$f''(x) = 12x^2 = 0$ at $x = 0$, so $(0, 0)$ is an inflection point.\"\n3. *Limit* $\\lim_{x \\to 0} \\frac{\\sin 2x}{\\sin 3x}$: \"Cancel $\\sin$ to get $\\frac{2x}{3x} = \\frac{2}{3}$.\"\n\n**Fixes:** (1) $f'(0)$ is undefined, so $x = 0$ is a critical number giving the true abs min $f(0) = 0$! (2) $f''(x) = 12x^2 \\ge 0$ never changes sign—no inflection point! (3) Never cancel $\\sin$; rewrite as $\\frac{2}{3} \\cdot \\frac{\\sin 2x}{2x} \\cdot \\frac{3x}{\\sin 3x} \\to \\frac{2}{3}$.",
+      "exercise_prompt": "Find the bug in: For f(x) = x^4 - 4x^3 + 2, f'(x) = 4x^2(x - 3) gives critical numbers x = 0, 3. Since f''(0) = 0, x = 0 is a relative minimum.",
+      "exercise_solution": "When f''(0) = 0, the Second Derivative Test is INCONCLUSIVE—it proves nothing. Checking f'(x) = 4x^2(x - 3) around x = 0 shows f'(x) < 0 for x < 0 AND f'(x) < 0 for 0 < x < 3 (no sign change). Therefore x = 0 is neither a relative max nor a relative min (it is an inflection point).",
+      "finding_ids": ["FND-UB-MAT122-005", "FND-UB-MAT122-006", "FND-UB-MAT122-008"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q8(b) & Q12(b)"
+        },
+        {
+          "source_hash": "39937e3749ec",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1 Q1(b)"
+        }
+      ],
+      "student_provenance_label": "Error-spotting check modeled on historical UB MAT122 test and quiz problems.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "give me a practice question for mat122",
+        "quiz me on mat122",
+        "test me on mat122",
+        "mphe potso mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this **10-mark Parametric Calculus & Limit-at-Infinity drill** modeled directly on historical UB MAT122 Test 3 items:\n\n**(a) [6 marks]** For the parametric curve $x = 3\\cos\\theta$, $y = 3\\sin\\theta$:\n(i) Find $\\frac{dy}{dx}$ and $\\frac{d^2y}{dx^2}$ in terms of $\\theta$.\n(ii) Find the equation of the tangent line at $\\theta = \\frac{\\pi}{4}$.\n\n**(b) [4 marks]** Evaluate:\n$$\\lim_{x \\to -\\infty} \\frac{4x - 5}{\\sqrt{9x^2 + 2x}}$$\n\n**Before checking:** In (a), did you divide $\\frac{d}{d\\theta}\\!\\left(\\frac{dy}{dx}\\right)$ by $\\frac{dx}{d\\theta}$ a *second* time? In (b), did you use $x = -\\sqrt{x^2}$ because $x \\to -\\infty$? Work both completely on paper first.",
+      "exercise_prompt": "(a) For x = 3*cos(theta), y = 3*sin(theta), find dy/dx, d^2y/dx^2, and the tangent line at theta = pi/4. (b) Evaluate lim_{x -> -infinity} (4x - 5)/sqrt(9x^2 + 2x).",
+      "exercise_solution": "(a) dx/dtheta = -3sin(theta), dy/dtheta = 3cos(theta), so dy/dx = -cot(theta). Differentiating wrt theta gives d/dtheta(-cot(theta)) = csc^2(theta). Dividing by dx/dtheta = -3sin(theta) gives d^2y/dx^2 = -(1/3)csc^3(theta). At theta = pi/4: point is (3*sqrt(2)/2, 3*sqrt(2)/2), slope = -cot(pi/4) = -1, tangent line: y - 3*sqrt(2)/2 = -1(x - 3*sqrt(2)/2) => y = -x + 3*sqrt(2). (b) For x < 0, sqrt(x^2) = -x, so dividing numerator and denominator by x puts -sqrt(x^2) into the denominator: lim_{x->-inf} (4 - 5/x)/(-sqrt(9 + 2/x)) = 4/(-3) = -4/3.",
+      "finding_ids": ["FND-UB-MAT122-003", "FND-UB-MAT122-004"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-2 Q6(c) & Q13(d)"
+        }
+      ],
+      "student_provenance_label": "Original practice drill modeled on historical UB MAT122 Revision Test 3 items.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "curve sketching practice question mat122",
+        "extrema and concavity practice mat122",
+        "drill me on mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "problem_decomposition",
+      "student_response": "Run this **16-mark Curve Analysis & Closed-Interval Extrema drill** matching the heaviest question block on historical UB MAT122 Test 3 papers:\n\n**(a) [10 marks]** For $f(x) = x^3 - 3x^2 - 9x + 5$:\n(i) Find all critical numbers.\n(ii) Determine open intervals where $f$ is increasing or decreasing, and classify relative extrema.\n(iii) Determine open intervals of upward/downward concavity and find the exact point of inflection $(x, f(x))$.\n\n**(b) [6 marks]** Find the absolute maximum and absolute minimum of $g(x) = 3x^{2/3} - 2x$ on $[-1, 8]$.\n\n**Watch-out:** In (b), do NOT overlook the undefined-derivative critical number at $x = 0$, and compare ALL critical numbers inside $(-1, 8)$ against both endpoints $-1$ and $8$.",
+      "exercise_prompt": "(a) For f(x) = x^3 - 3x^2 - 9x + 5, find critical numbers, inc/dec intervals, relative extrema, concavity intervals, and point of inflection. (b) Find absolute extrema of g(x) = 3x^(2/3) - 2x on [-1, 8].",
+      "exercise_solution": "(a) f'(x) = 3x^2 - 6x - 9 = 3(x - 3)(x + 1) => critical numbers x = -1, 3. Increasing on (-inf, -1) and (3, inf); decreasing on (-1, 3). Relative max at (-1, 10); relative min at (3, -22). f''(x) = 6x - 6 = 6(x - 1): concave down on (-inf, 1), concave up on (1, inf); inflection point at (1, -6). (b) g'(x) = 2x^(-1/3) - 2 = 2(1 - x^(1/3))/x^(1/3). Critical numbers in (-1, 8): x = 0 (g' undefined) and x = 1 (g' = 0). Evaluate g at endpoints and critical numbers: g(-1) = 3(1) + 2 = 5; g(0) = 0; g(1) = 3 - 2 = 1; g(8) = 3(4) - 16 = -4. Absolute max is 5 at x = -1; absolute min is -4 at x = 8.",
+      "finding_ids": ["FND-UB-MAT122-005", "FND-UB-MAT122-006"],
+      "source_refs": [
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1"
+        },
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q8(b)"
+        }
+      ],
+      "student_provenance_label": "Original drill modeled on historical UB MAT122 Test 3 curve-analysis and closed-interval questions.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "integration practice question mat122",
+        "sample question mat122",
+        "mat122 practice problem"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Test your **Integration & FTC accuracy** with this 12-mark UB MAT122 drill (no notes):\n\n**(a) [4 marks]** Evaluate the indefinite integral:\n$$\\int x(x^2 + 3)^4\\,dx$$\n\n**(b) [5 marks]** Evaluate the definite integral:\n$$\\int_{0}^{3} |x - 2|\\,dx$$\n\n**(c) [3 marks]** Use the Second Fundamental Theorem of Calculus to find $G'(x)$ where\n$$G(x) = \\int_{2}^{x^2} \\cos(t^2)\\,dt$$\n\n**Self-check before looking:** In (a), differentiate your final answer to verify the $\\frac{1}{10}$ coefficient and $+ C$. In (b), split the integral at $x = 2$ and verify your final area is strictly positive. In (c), make sure you multiplied by the Chain Rule derivative of $x^2$.",
+      "exercise_prompt": "(a) Find integral x(x^2 + 3)^4 dx. (b) Evaluate integral_0^3 |x - 2| dx. (c) Find G'(x) for G(x) = integral_2^(x^2) cos(t^2) dt.",
+      "exercise_solution": "(a) Let u = x^2 + 3, du = 2x dx => x dx = (1/2)du. Integral = (1/2) integral u^4 du = (1/10)u^5 + C = (1/10)(x^2 + 3)^5 + C. (b) Split at x = 2: integral_0^2 (2 - x) dx + integral_2^3 (x - 2) dx = [2x - x^2/2]_0^2 + [x^2/2 - 2x]_2^3 = (4 - 2) + ((9/2 - 6) - (2 - 4)) = 2 + 1/2 = 5/2. (c) By Second FTC + Chain Rule: G'(x) = cos((x^2)^2) * (2x) = 2x*cos(x^4).",
+      "finding_ids": ["FND-UB-MAT122-010"],
+      "source_refs": [
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q3(b) & Q4(a)"
+        },
+        {
+          "source_hash": "68363e30cdd5",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Pages 1-3 Ex 4, Ex 8, Ex 11"
+        }
+      ],
+      "student_provenance_label": "Original integration drill grounded in UB MAT122 Lesson 18 and 2021 Test 3.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-PRAC-04",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "limits and continuity practice question mat122",
+        "differentiation practice mat122",
+        "hit me with a mat122 question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Check your **Chapter 1–2 Test 1/2 skills** with this 10-mark drill modeled directly on UB MAT122 Week 2–3 lecture notes:\n\n**(a) [5 marks]** Find the constants $a$ and $b$ so that $f(x)$ is continuous on $(-\\infty, \\infty)$:\n$$f(x) = \\begin{cases} x^2 + 1, & x < -1 \\\\ ax + b, & -1 \\le x \\le 2 \\\\ 3x - 2, & x > 2 \\end{cases}$$\n\n**(b) [5 marks]** Use the **limit definition of the derivative** ($f'(x) = \\lim_{h \\to 0}\\frac{f(x+h)-f(x)}{h}$) to find $f'(x)$ for $f(x) = \\frac{3}{x}$.\n\n**Method cues:** In (a), equate left and right limits at *both* transition boundaries ($x = -1$ and $x = 2$) to form a $2\\times 2$ system. In (b), combine the numerator fractions over $x(x+h)$ so $h$ cancels cleanly.",
+      "exercise_prompt": "(a) Find a and b so f(x) = x^2 + 1 (x < -1), ax + b (-1 <= x <= 2), 3x - 2 (x > 2) is continuous everywhere. (b) Use the limit definition to differentiate f(x) = 3/x.",
+      "exercise_solution": "(a) Continuity at x = -1: (-1)^2 + 1 = a(-1) + b => -a + b = 2. Continuity at x = 2: 2a + b = 3(2) - 2 => 2a + b = 4. Subtract first equation from second: 3a = 2 => a = 2/3, then b = 2 + a = 8/3. (b) f'(x) = lim_{h->0} [3/(x+h) - 3/x]/h = lim_{h->0} [3x - 3(x+h)] / [x(x+h)h] = lim_{h->0} (-3h)/[x(x+h)h] = lim_{h->0} -3/[x(x+h)] = -3/x^2.",
+      "finding_ids": ["FND-UB-MAT122-008", "FND-UB-MAT122-009"],
+      "source_refs": [
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 10 Ex 23"
+        },
+        {
+          "source_hash": "1169862fff26",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 1 Ex 3"
+        }
+      ],
+      "student_provenance_label": "Original drill modeled on UB MAT122 Week 2 and Week 3 lecture notes.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-PARAM-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "parametric_differentiation",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "explain parametric differentiation mat122",
+        "why is d2y/dx2 not y''/x''",
+        "parametric second derivative explained mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["parametric", "parametric equations", "d2y/dx2", "second derivative parametric"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "When a plane curve is written parametrically as $x = f(t)$ and $y = g(t)$, the Chain Rule gives the slope directly:\n$$\\frac{dy}{dx} = \\frac{dy/dt}{dx/dt}, \\qquad \\frac{dx}{dt} \\neq 0.$$\n\nNow notice that $\\frac{dy}{dx}$ is itself a *new function of $t$*—call it $m(t)$. By definition, the second derivative $\\frac{d^2y}{dx^2}$ means the rate of change of $m$ **with respect to $x$**, NOT with respect to $t$. Applying the exact same Chain Rule formula to $m(t)$ produces:\n$$\\frac{d^2y}{dx^2} = \\frac{d}{dx}\\!\\left(\\frac{dy}{dx}\\right) = \\frac{\\frac{d}{dt}\\!\\left(\\frac{dy}{dx}\\right)}{dx/dt}.$$\n\nThat extra division by $\\frac{dx}{dt}$ is why $\\frac{y''(t)}{x''(t)}$ is mathematically wrong—and why UB MAT122 Revision Test 3 specifically tests $\\frac{d^2y}{dx^2}$ on curves like $x = 4\\cos\\theta, y = 4\\sin\\theta$ where $\\frac{dx}{d\\theta} \\neq 1$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q5-Q6"
+        },
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 3 Week 7 Section 2.8"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Week 7 parametric calculus scope and Revision Test 3.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-PARAM-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "parametric_differentiation",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "what are plane curves and eliminating the parameter mat122",
+        "domain restrictions when eliminating parameter mat122",
+        "explain parametric equations mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["parametric", "eliminate parameter", "eliminating the parameter", "plane curves"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "A parametric curve $(x(t), y(t))$ carries **two pieces of information** a plain rectangular equation $y = F(x)$ can hide: the *orientation* (direction as $t$ increases) and the *restricted domain* of allowed points.\n\nWhen you eliminate $t$ on UB MAT122 questions, watch for silently lost restrictions:\n- For $x = \\sqrt{t},\\; y = t - 5$ (Revision Test 3 Q1a): squaring gives $t = x^2$, so $y = x^2 - 5$. Yet because $t \\ge 0$ and $\\sqrt{t} \\ge 0$, the curve is ONLY the right half **$x \\ge 0$**—sketching the full parabola loses marks.\n- For $x = \\tan^2\\theta,\\; y = \\sec^2\\theta$ (Q1b): do not use $\\arctan$; apply the Pythagorean identity $1 + \\tan^2\\theta = \\sec^2\\theta$ directly to get $y = x + 1$, restricted to $x \\ge 0$ and $y \\ge 1$.\n\nAlways carry the range of $x(t)$ into your final rectangular equation.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q1(a)-(b) & Q2(a)"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Revision Test 3 parameter-elimination problems.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-PARAM-APP-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "parametric_differentiation",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how do i find dy/dx and d2y/dx2 for parametric equations",
+        "steps to find parametric tangent line mat122",
+        "how to solve parametric calculus mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["parametric", "d2y/dx2", "parametric tangent", "second derivative parametric"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Run this 5-step pipeline whenever UB MAT122 asks for $\\frac{dy}{dx}$, $\\frac{d^2y}{dx^2}$, and a tangent line at $t = t_0$:\n\n1. **Differentiate both equations with respect to $t$:** Compute $\\frac{dx}{dt}$ and $\\frac{dy}{dt}$ cleanly first.\n2. **Form and simplify $\\frac{dy}{dx}$:** Divide $\\frac{dy/dt}{dx/dt}$ and cancel common factors before differentiating again.\n3. **Compute $\\frac{d^2y}{dx^2}$ in two lines:** Differentiate your simplified $\\frac{dy}{dx}$ with respect to $t$, then **divide by $\\frac{dx}{dt}$ a second time**.\n4. **Evaluate at $t = t_0$:** Plug $t_0$ into $(x(t_0), y(t_0))$ for the point of tangency and into $\\frac{dy}{dx}$ for slope $m$.\n5. **Write the tangent line:** Use $y - y_0 = m(x - x_0)$ (if $dx/dt = 0$ while $dy/dt \\neq 0$, the tangent is vertical: $x = x_0$).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-003"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q5-Q6"
+        },
+        {
+          "source_hash": "c9b1c65c0c2b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Section 2"
+        }
+      ],
+      "student_provenance_label": "Step-by-step method grounded in UB MAT122 Test 3 parametric calculus requirements.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-PARAM-APP-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "parametric_differentiation",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "worked example parametric second derivative mat122",
+        "how to solve parametric tangent at t mat122",
+        "approach parametric differentiation mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["parametric", "parametric equations", "d2y/dx2", "parametric calculus"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Walk through a complete parametric calculus problem modeled on UB MAT122 Revision Test 3 Q6: given $x = t^2 + 1$ and $y = t^3 - 3t$, find $\\frac{dy}{dx}$, $\\frac{d^2y}{dx^2}$, and the tangent line at $t = 2$.\n\n1. **Parameter derivatives:** $\\frac{dx}{dt} = 2t$ and $\\frac{dy}{dt} = 3t^2 - 3$.\n2. **First derivative:**\n$$\\frac{dy}{dx} = \\frac{3t^2 - 3}{2t} = \\frac{3}{2}t - \\frac{3}{2}t^{-1}.$$\n3. **Second derivative (differentiate wrt $t$, then divide by $\\frac{dx}{dt} = 2t$):**\n$$\\frac{d^2y}{dx^2} = \\frac{\\frac{3}{2} + \\frac{3}{2}t^{-2}}{2t} = \\frac{3(t^2 + 1)}{4t^3}.$$\n4. **Tangent line at $t = 2$:** Point $(x(2), y(2)) = (5, 2)$; slope $m = \\frac{3(4)-3}{4} = \\frac{9}{4}$. Equation:\n$$y - 2 = \\frac{9}{4}(x - 5) \\implies y = \\frac{9}{4}x - \\frac{37}{4}.$$\n\nNotice how rewriting $\\frac{3t^2-3}{2t}$ before differentiating dodged the Quotient Rule completely.",
+      "exercise_prompt": "For x = 4*cos(theta), y = 4*sin(theta), find dy/dx, d^2y/dx^2, and the tangent line at theta = pi/4.",
+      "exercise_solution": "dx/dtheta = -4sin(theta), dy/dtheta = 4cos(theta), so dy/dx = -cot(theta). Differentiate wrt theta: csc^2(theta). Divide by dx/dtheta = -4sin(theta): d^2y/dx^2 = -(1/4)csc^3(theta). At theta = pi/4: point is (2*sqrt(2), 2*sqrt(2)), slope m = -1, tangent line: y - 2*sqrt(2) = -(x - 2*sqrt(2)) => y = -x + 4*sqrt(2).",
+      "finding_ids": ["FND-UB-MAT122-003"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q6(a)-(c)"
+        }
+      ],
+      "student_provenance_label": "Original worked example modeled on UB MAT122 Revision Test 3 Q6.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-LIMINF-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "limits_at_infinity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "explain limits at negative infinity with square roots mat122",
+        "why is sqrt(x^2) = -x as x approaches negative infinity",
+        "limits at infinity explained mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["limit at infinity", "limits at infinity", "negative infinity", "sqrt(x^2)"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "The principal square root $\\sqrt{u}$ is **always non-negative**—it never outputs a negative number. That creates the exact algebraic identity every MAT122 student must use at infinity:\n$$\\sqrt{x^2} = |x| = \\begin{cases} x, & x \\ge 0 \\\\ -x, & x < 0. \\end{cases}$$\nCheck it with $x = -5$: $\\sqrt{(-5)^2} = \\sqrt{25} = +5 = -(-5) = -x$.\n\nConsequently, when $x \\to -\\infty$, $x$ is huge and **negative**, so moving $x$ inside a square root requires writing **$x = -\\sqrt{x^2}$** (or equivalently, dividing by $|x| = -x$). That single minus sign explains why a radical function like $\\frac{3x}{\\sqrt{x^2 + 1}}$ has **two distinct horizontal asymptotes**: $y = +3$ as $x \\to +\\infty$, and $y = -3$ as $x \\to -\\infty$. Pure rational functions never split signs like this—only even roots do.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-004"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q13(d)"
+        },
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 1-5"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Week 2 Limits at Infinity lecture notes and Revision Test 3.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-LIMINF-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "limits_at_infinity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "horizontal asymptote vs infinite limit at infinity mat122",
+        "rational function limits at infinity rules mat122",
+        "end behavior and slant asymptote mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["horizontal asymptote", "infinite limit", "end behavior", "slant asymptote", "limits at infinity"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "UB MAT122 Week 2 Lecture Notes organize limits at $\\pm\\infty$ of rational functions $\\frac{P(x)}{Q(x)}$ using the fundamental building block $\\lim_{x\\to \\pm\\infty}\\frac{c}{x^r} = 0$ ($r > 0$). Compare the three degree cases:\n\n- **$\\deg(P) < \\deg(Q)$:** The denominator dominates, so $\\lim_{x\\to \\pm\\infty} f(x) = 0$ (horizontal asymptote $y = 0$).\n- **$\\deg(P) = \\deg(Q)$:** Highest powers balance, giving the ratio of leading coefficients $y = \\frac{a_n}{b_m}$ as the horizontal asymptote.\n- **$\\deg(P) > \\deg(Q)$:** No finite limit (infinite limit $+\\infty$ or $-\\infty$, determined by the sign of the leading-term ratio). Specifically when $\\deg(P) = \\deg(Q) + 1$, polynomial long division exposes the **slant asymptote** $y = mx + b$.\n\nOn written UB tests, always show dividing numerator and denominator by the highest power of $x$ in the denominator rather than just quoting the degree rule.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-004"],
+      "source_refs": [
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-6 Thm 4, Ex 10, Ex 13"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q2(a)-(c)"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Week 2 Lecture Notes and 2021 Test 3 Q2.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-LIMINF-APP-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "limits_at_infinity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how do i solve limits at negative infinity with square root",
+        "steps to evaluate limits at infinity mat122",
+        "method for limits at infinity mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["limit at infinity", "limits at infinity", "negative infinity", "sqrt(x^2)"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Use this 4-step sign-proof workflow for any MAT122 limit at $+\\infty$ or $-\\infty$ containing an even root:\n\n1. **Factor the highest power out of the radical FIRST using absolute value:**\n$$\\sqrt{ax^2 + bx + c} = \\sqrt{x^2\\!\\left(a + \\frac{b}{x} + \\frac{c}{x^2}\\right)} = |x|\\sqrt{a + \\frac{b}{x} + \\frac{c}{x^2}}.$$\n2. **Resolve $|x|$ using the limit direction:**\n   - If $x \\to +\\infty$, replace $|x| = +x$.\n   - If $x \\to -\\infty$, replace $|x| = -x$.\n3. **Divide every numerator and denominator term by $x$** (or the denominator's dominant power) and apply $\\lim_{x\\to \\pm\\infty}\\frac{c}{x^r} = 0$.\n4. **Run a 5-second sign sanity check:** Plug $x = -1000$ mentally into the original expression. If the original numerator is positive and denominator is positive, your answer MUST be positive—never let an algebra slip invert the sign.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-004"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q13(d)"
+        },
+        {
+          "source_hash": "93573f88af2b",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Pages 2-5"
+        }
+      ],
+      "student_provenance_label": "Sign-safe workflow grounded in UB MAT122 Limits at Infinity assessments.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-LIMINF-APP-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "limits_at_infinity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "worked example limit at negative infinity mat122",
+        "how to solve radical limit at -infinity",
+        "approach limits at infinity mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["limit at infinity", "negative infinity", "x to -infinity", "sqrt(x^2)"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Walk through UB MAT122 Revision Test 3 Q13(d) step by step: evaluate $\\lim_{x \\to -\\infty} \\frac{2x^2 + 1}{\\sqrt{x^2 - x}}$.\n\n1. **Pull $x^2$ out of the square root with absolute value:**\n$$\\sqrt{x^2 - x} = \\sqrt{x^2\\!\\left(1 - \\frac{1}{x}\\right)} = |x|\\sqrt{1 - \\frac{1}{x}}.$$\n2. **Use $x < 0 \\implies |x| = -x$:**\n$$\\lim_{x \\to -\\infty} \\frac{2x^2 + 1}{-x\\sqrt{1 - \\frac{1}{x}}}.$$\n3. **Divide numerator and denominator by $x$:**\n$$= \\lim_{x \\to -\\infty} \\frac{2x + \\frac{1}{x}}{-\\sqrt{1 - \\frac{1}{x}}}.$$\n4. **Track signs carefully as $x \\to -\\infty$:** The numerator $2x + \\frac{1}{x} \\to -\\infty$, while the denominator $-\\sqrt{1 - 0} \\to -1$. Dividing $(-\\infty)/(-1)$ gives **$+\\infty$**!\n\nSanity check at $x = -1000$: numerator $\\approx +2{,}000{,}000 > 0$, denominator $\\approx +1000 > 0$, so ratio $\\approx +2000 \\to +\\infty$. Confirmed!",
+      "exercise_prompt": "Evaluate lim_{x -> -infinity} (5x + 2) / sqrt(4x^2 + 3x).",
+      "exercise_solution": "Factor x^2 from the radical: sqrt(4x^2 + 3x) = |x|sqrt(4 + 3/x) = -x*sqrt(4 + 3/x) since x < 0. Divide top and bottom by x: lim_{x->-inf} (5 + 2/x) / (-sqrt(4 + 3/x)) = 5 / (-2) = -5/2. (Check at x = -1000: negative/positive = negative. Confirmed.)",
+      "finding_ids": ["FND-UB-MAT122-004"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q13(d)"
+        }
+      ],
+      "student_provenance_label": "Worked solution directly grounded in UB MAT122 Revision Test 3 Q13(d).",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-EXTR-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "explain critical numbers and closed interval extrema mat122",
+        "what is a critical number mat122",
+        "absolute extrema on a closed interval explained"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["critical number", "critical numbers", "absolute extrema", "closed interval", "extrema"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "A number $c$ in the **domain of $f$** is a **critical number** if *either* $f'(c) = 0$ (horizontal tangent) *or* $f'(c)$ is **undefined** (sharp corner, cusp, or vertical tangent—like $x = 0$ for $f(x) = 3x^{2/3} - 2x$ or $\\sqrt[3]{x}$ in UB MAT122 Revision Test 3). Note carefully: a vertical asymptote is NOT a critical number because it is outside the domain of $f$.\n\nBy the **Extreme Value Theorem**, any function continuous on a closed interval $[a, b]$ is guaranteed to attain both an **absolute maximum** and an **absolute minimum** on $[a, b]$. Those extreme values can ONLY occur at:\n1. Interior critical numbers $c \\in (a, b)$, OR\n2. The endpoints $x = a$ and $x = b$.\n\nEvaluating the original $f(x)$ at those exact candidates directly settles absolute extrema—no sign chart needed.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-005"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q7-Q8"
+        },
+        {
+          "source_hash": "c0fd8b9c98de",
+          "material_type": "course_outline",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2024/2025",
+          "locator": "Page 4 Week 9 Section 3.1"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Week 9 extrema scope and Revision Test 3 Q7–Q8.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-EXTR-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "explain concavity and points of inflection mat122",
+        "what is a point of inflection mat122",
+        "concave up vs concave down mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["concavity", "concave up", "concave down", "inflection point", "points of inflection"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "**Concavity** measures how the *slope* $f'(x)$ is bending:\n- $f''(x) > 0$ on an open interval → **concave upward** (tangent lines lie below the curve, shaped like $\\smile$).\n- $f''(x) < 0$ on an open interval → **concave downward** (tangent lines lie above the curve, shaped like $\\frown$).\n\nA **point of inflection** $(c, f(c))$ requires **two strict conditions**:\n1. $f$ is continuous at $c$ (so vertical asymptotes like $x = \\pm 3$ in $\\frac{x^2}{x^2-9}$ are NEVER inflection points, even though concavity flips across them!), AND\n2. $f''(x)$ **actually changes sign** across $x = c$ ($+$ to $-$, or $-$ to $+$).\n\nSolving $f''(x) = 0$ or $f''(x)$ undefined only generates *candidates*—for $f(x) = x^4$, $f''(0) = 0$ does not change sign, so $(0,0)$ is NOT an inflection point.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-006"],
+      "source_refs": [
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(d)"
+        },
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q10-Q11"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 Test 3 concavity and inflection-point questions.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-EXTR-APP-01",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "how do i find absolute extrema on a closed interval mat122",
+        "how to do curve sketching in mat122",
+        "steps to find concavity and inflection points mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["absolute extrema", "closed interval", "curve sketching", "concavity", "inflection point"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Use the matching checklist for the two major UB MAT122 Chapter 3 question types:\n\n**A. Absolute Extrema on a Closed Interval $[a, b]$**\n1. Confirm $f$ is continuous on $[a, b]$ and compute $f'(x)$.\n2. Find every $c \\in (a, b)$ where $f'(c) = 0$ **OR** $f'(c)$ is undefined (discard any $c$ outside $(a, b)$).\n3. Evaluate the **original** $f(x)$ at $a$, $b$, and all interior critical numbers—largest value is abs max, smallest is abs min.\n\n**B. Full Curve Analysis (17–23 marks on historical UB Test 3s)**\n1. State domain, intercepts, and any vertical/horizontal asymptotes.\n2. Build an $f'(x)$ sign table (splitting at critical numbers AND asymptotes) for increasing/decreasing intervals and relative extrema $(x, f(x))$.\n3. Build an $f''(x)$ sign table for concave up/down intervals and inflection points $(x, f(x))$ wherever $f$ is continuous and $f''$ flips sign.\n4. Plot all labeled anchor points and connect smoothly matching both sign tables.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-005", "FND-UB-MAT122-006"],
+      "source_refs": [
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(a)-(f)"
+        },
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q8 & Q14"
+        }
+      ],
+      "student_provenance_label": "Dual workflow grounded in historical UB MAT122 Test 3 and Revision Test 3 problems.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-EXTR-APP-02",
+      "intent_id": "INT-TOPIC-PROBLEM-APPROACH",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "worked example closed interval extrema mat122",
+        "worked example concavity and inflection points mat122",
+        "approach extrema and concavity mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["extrema", "concavity", "inflection point", "second derivative test"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Walk through UB 2021 Test 3 Q1 style analysis on $f(x) = -x^3 + 6x^2 - 5$:\n\n1. **Critical numbers:** $f'(x) = -3x^2 + 12x = -3x(x - 4) = 0 \\implies x = 0, 4$. Critical points: $(0, -5)$ and $(4, 27)$.\n2. **Second Derivative Test:** $f''(x) = -6x + 12$.\n   - $f''(0) = +12 > 0$ (concave up) → **relative minimum** at $(0, -5)$.\n   - $f''(4) = -12 < 0$ (concave down) → **relative maximum** at $(4, 27)$.\n3. **Increasing/Decreasing:** Test $f'(x) = -3x(x-4)$ on $(-\\infty, 0)$, $(0, 4)$, $(4, \\infty)$: decreasing on $(-\\infty, 0)$ and $(4, \\infty)$; increasing on $(0, 4)$.\n4. **Concavity & Inflection:** $f''(x) = -6(x - 2) = 0 \\implies x = 2$. For $x < 2$, $f'' > 0$ (concave up on $(-\\infty, 2)$); for $x > 2$, $f'' < 0$ (concave down on $(2, \\infty)$). Sign flips and $f$ is continuous, giving **inflection point** $(2, 11)$.",
+      "exercise_prompt": "For f(x) = (1/4)x^3 - 3x, find all critical points, increasing/decreasing intervals, relative extrema, concavity intervals, and inflection point.",
+      "exercise_solution": "f'(x) = (3/4)x^2 - 3 = (3/4)(x - 2)(x + 2) => critical numbers x = -2, 2; critical points (-2, 4) and (2, -4). Increasing on (-inf, -2) and (2, inf); decreasing on (-2, 2). By First Derivative Test: relative max at (-2, 4), relative min at (2, -4). f''(x) = (3/2)x: concave down on (-inf, 0), concave up on (0, inf); inflection point at (0, 0).",
+      "finding_ids": ["FND-UB-MAT122-006"],
+      "source_refs": [
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(a)-(d)"
+        },
+        {
+          "source_hash": "f8a0519fd413",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(a)-(e)"
+        }
+      ],
+      "student_provenance_label": "Worked analysis directly modeled on UB 2021 MAT122 Test 3 Q1.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-EXTR-CMP-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "extrema_and_concavity",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "difference between first derivative test and second derivative test mat122",
+        "first derivative test vs second derivative test",
+        "compare critical point and inflection point mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["first derivative test", "second derivative test", "critical points", "inflection point"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Choose cleanly between the **First** and **Second Derivative Tests** in UB MAT122:\n\n| Feature | First Derivative Test | Second Derivative Test |\n|---|---|---|\n| **Requires** | Sign of $f'(x)$ left & right of critical number $c$ | $f'(c) = 0$ AND $f''(c)$ exists |\n| **Relative Max** | $f'$ changes $+ \\to -$ | $f''(c) < 0$ (concave down $\\frown$) |\n| **Relative Min** | $f'$ changes $- \\to +$ | $f''(c) > 0$ (concave up $\\smile$) |\n| **Failure / Limit** | Always decides (works even if $f'(c)$ is undefined!) | **Inconclusive if $f''(c) = 0$** (must fall back to First Derivative Test) |\n\nAlso keep **critical points** vs. **inflection points** strictly separate: critical points come from $f'(x)$ (where slope flattens/breaks) and locate possible extrema, whereas inflection points come from sign changes in $f''(x)$ (where bending switches).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-005", "FND-UB-MAT122-006"],
+      "source_refs": [
+        {
+          "source_hash": "811ae536df83",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "2022/2023",
+          "locator": "Page 2 Q9, Q11, Q12"
+        },
+        {
+          "source_hash": "dbc261c433c0",
+          "material_type": "past_test",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2020/2021",
+          "locator": "Page 1 Q1(b)-(d)"
+        }
+      ],
+      "student_provenance_label": "Grounded in UB MAT122 Chapter 3 derivative tests and historical Test 3 items.",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-MAT122-TOP-TRIG-CMP-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "MAT122",
+      "topic_scope": "trigonometry_preliminaries",
+      "applicable_period": "Historical UB MAT122 (verify current Moodle outline)",
+      "supported_phrases": [
+        "difference between coterminal and reference angle mat122",
+        "co-terminal vs reference angle",
+        "compare coterminal angle and reference angle mat122"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_institution": ["UB"],
+        "requires_topic_keywords": ["coterminal", "co-terminal", "reference angle"],
+        "min_token_overlap": 1
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Historical UB MAT122 Lesson 1 (2022–2023) and revision tests distinguish **co-terminal angles** and **reference angles** sharply (check Moodle to confirm if angle review is examined directly in your semester):\n\n- **Co-terminal angles:** Angles in standard position sharing the *exact same terminal ray*, found by adding or subtracting full revolutions: $\\theta \\pm 360^\\circ k$ or $\\theta \\pm 2\\pi k$ ($k \\in \\mathbb{Z}$). They can be positive, negative, or larger than $360^\\circ$. Example: for $-\\frac{7\\pi}{4}$, adding $2\\pi$ gives $+\\frac{\\pi}{4}$ (positive co-terminal) and subtracting $2\\pi$ gives $-\\frac{15\\pi}{4}$ (negative co-terminal).\n- **Reference angle ($\\theta'$):** ALWAYS a **positive acute angle** in $(0^\\circ, 90^\\circ)$ or $(0, \\frac{\\pi}{2})$ measured between the terminal ray and the **horizontal $x$-axis** (never the $y$-axis). Example: for $\\theta = \\frac{7\\pi}{6}$ (QIII), $\\theta' = \\frac{7\\pi}{6} - \\pi = \\frac{\\pi}{6}$.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": ["FND-UB-MAT122-007"],
+      "source_refs": [
+        {
+          "source_hash": "7916336143d2",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Lesson 1"
+        },
+        {
+          "source_hash": "a4d70512d37a",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2022/2023",
+          "locator": "Page 1 Q1-Q3"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB MAT122 Lesson 1 and March 2023 revision test materials.",
+      "evidence_strength": "medium",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No official UB MAT122 Final Examination papers or official marking schemes exist in the reviewed corpus; final exam section layout (e.g., compulsory vs. optional Section A/B splits) and exact mark allocations for Integration by Parts, Partial Fractions, Areas/Volumes, and Coordinate Geometry cannot be verified directly from past finals.",
+    "No graded official UB MAT122 Test 2 paper is present in the corpus—Test 2 coverage (limit definition, Product/Quotient/Chain, logs/exponentials, implicit differentiation) is grounded in the 2023 Test 2 Scope document and Week 3–4 lecture notes.",
+    "Syllabus entry points shifted between cohorts: 2017 and 2022–2023 cohorts opened with complex numbers and trigonometry/angle preliminaries, whereas 2024–2025 began directly at Chapter 1 Limits & Continuity; students must verify Week 1–4 scope on their current Moodle outline.",
+    "Late-semester 2024–2025 units—Integration by Parts, Partial Fractions, Area Between Intersecting Curves, Volumes of Revolution, and Chapter 6 Coordinate Geometry (lines and point-to-line distance)—do not yet have dedicated standalone INT-TOPIC entries beyond module-level guidance.",
+    "Two third-party tutor compilation PDFs in the raw MAT122 corpus (unverified authority) were excluded from official institutional claims to preserve strict provenance integrity."
+  ]
+}

@@ -1,0 +1,2326 @@
+{
+  "module_code": "BIO112",
+  "module_title": "Diversity of Life",
+  "institution_scope": "UB",
+  "jurisdiction_scope": "BW",
+  "programme_scope": "BSc",
+  "discipline": "Biology",
+  "content_version": "2026-12-05.1",
+  "aliases": [
+    "BIO112",
+    "BIOL112",
+    "BIO 112",
+    "DIVERSITY OF LIFE"
+  ],
+  "topic_keywords": {
+    "alternation_of_generations": [
+      "alternation of generations",
+      "gametophyte",
+      "sporophyte",
+      "haploid",
+      "diploid",
+      "sporangia",
+      "antheridia",
+      "archegonia",
+      "spores",
+      "gametes",
+      "life cycle",
+      "heteromorphic",
+      "isomorphic"
+    ],
+    "porifera_vs_cnidaria": [
+      "porifera",
+      "cnidaria",
+      "sponges",
+      "jellyfish",
+      "parazoa",
+      "radiata",
+      "choanocytes",
+      "spicules",
+      "osculum",
+      "ostia",
+      "diploblastic",
+      "mesoglea",
+      "polyp",
+      "medusa",
+      "nematocysts",
+      "radial symmetry",
+      "asymmetry",
+      "gastrovascular"
+    ],
+    "bryophytes_classification": [
+      "bryophyta",
+      "bryophytes",
+      "hepatophyta",
+      "anthocerophyta",
+      "mosses",
+      "liverworts",
+      "hornworts",
+      "marchantia",
+      "riccia",
+      "foot",
+      "seta",
+      "capsule",
+      "elaters",
+      "protonema",
+      "peristome",
+      "caulidia",
+      "phyllidia",
+      "rhizoids",
+      "nonvascular",
+      "non-vascular"
+    ]
+  },
+  "findings": [
+    {
+      "id": "FND-UB-BIO112-001",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "academic_period": "2003-2020 (historical UB Semester 2 tests & exams)",
+      "finding_type": "assessment_insight",
+      "research_question": "How is UB BIO112 structured across Plant Diversity and Animal Diversity assessments in the historical record?",
+      "conclusion": "Historically, UB BIO112 splits assessment sharply across two taxonomic halves—Plant Diversity (algae, bryophytes, seedless vascular plants, and seed plants) and Animal Diversity (invertebrate/metazoan body plans, Porifera, Cnidaria, bilateral protostomes/deuterostomes, and chordates)—examined via separate 1.5–2 hour CA tests combining MCQs, exact fill-in-the-blank terminology, diagram labeling, and passage/essay items, culminating in a multi-section Semester 2 exam.",
+      "supporting_evidence": "The 2018 Plant Diversity CA Test 2 marking scheme ran 2 hours (75 marks: Section A 22 MCQs, Section B 38 fill-in and diagram-labeling marks, Section C passage comprehension on Devonian/Carboniferous forests). The 2009 Animal Diversity Test ran 1.5 hours (70 marks: 20 MCQs, 20 fill-ins, 30 structured/diagram questions), and the 2020 Animal Diversity Test ran 1.5 hours (90 marks: 10 MCQs + 80 short-answer/essay marks). The 2002/2003 Semester 2 exam combined a compulsory Section A across both kingdoms with Plant Diversity Section B and Animal Diversity Section C essays.",
+      "counterevidence": "No official BIO112 course outline is present in the reviewed archive, so current semester credit weighting, lecture order, and exact CA-to-exam splits cannot be assumed unchanged.",
+      "uncertainties": "Microbial/fungal diversity weighting and post-2020 final exam formats are not directly visible in the available historical files.",
+      "alternative_interpretations": "The heavy shift in 2020 Animal Diversity toward 80/90 short-answer and essay marks indicates students cannot rely solely on MCQ guessing.",
+      "proposed_student_explanation": "Historical UB BIO112 assessments test Plant Diversity and Animal Diversity in distinct halves—expect dense diagnostic MCQs alongside exact fill-in terminology, life-cycle/body-plan diagrams, and structured comparative answers.",
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Page 1, Plant Diversity CA Test 2 (2h, 75 marks, Sections A-C)"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Pages 1-8, Animal Diversity Test & Answers (1.5h, 70 marks)"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-11, Animal Diversity Test (1.5h, 90 marks)"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Sections A, B (Plants) & C (Animals)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-002",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "academic_period": "2003-2018 (historical UB marking schemes & exams)",
+      "finding_type": "concept_relationship",
+      "research_question": "What exact evidence links charophytes/green algae to land plants in UB BIO112 marking schemes?",
+      "conclusion": "UB marking schemes test three core shared biochemical traits linking green algae (specifically charophytes) to land plants—chlorophylls a and b, cellulose in cell walls, and starch as the primary storage carbohydrate—while excluding terrestrial innovations such as active stomata, protected multicellular embryos, lignin (in xylem), and sporopollenin (in spores/pollen). Deeper mini-essay rubrics also organize charophyte evidence into biochemical, molecular (rRNA/DNA similarity, peroxisomes, mitosis/cytokinesis), and structural (plasmodesmata, egg retention, apical branching) pillars.",
+      "supporting_evidence": "The 2018 Plant Diversity Marking Scheme Sec A Q1 explicitly credited chlorophylls a & b, starch storage, and cellulose cell walls (excluding active stomata) as linking green algae with land plants, Q2 excluded anaerobic respiration from land-plant traits, Q3 placed land-plant origin at ~400–500 million years ago, Q17 flagged 'all green algae produce large stationary eggs' as false, and Sec B Q1 tested lignin (xylem) and sporopollenin (spores/pollen) alongside endosymbiosis of blue-green algae for chloroplasts (Q14). The 2003 exam Q6 and botany quiz marking key (7160c6650539) reinforce the same biochemical, molecular, and structural categories.",
+      "counterevidence": "None; green algae–land plant ancestry is an anchor item across 2003, 2018, and tutor quiz marking keys.",
+      "uncertainties": "Whether newer cohorts test specific charophyte genera beyond Coleochaete or Chara is not verifiable without post-2018 plant diversity papers.",
+      "alternative_interpretations": "Students often wrongly include 'active stomata' or 'protected embryos' as shared with green algae instead of recognizing them as derived land-plant adaptations.",
+      "proposed_student_explanation": "Memorize the exact triad linking green algae (charophytes) to land plants: chlorophylls a & b, cellulose cell walls, and starch storage (plus molecular rRNA/cytokinesis similarity and plasmodesmata). Do NOT attribute active stomata, protected embryos, or vascular lignin to green algae—those are land-plant adaptations.",
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q1-Q4, Q17; Section B Q1, Q6, Q14"
+        },
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Botany Quiz Week 1 Marking Key (Algae features & Charophyte 10-mark Mini Essay)"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section A Q6"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-003",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "academic_period": "Historical UB Botany Quiz & 2018 Plant Diversity Test",
+      "finding_type": "marking_mistake",
+      "research_question": "What exact criteria do BIO112 markers require when defining algal sexual reproduction modes?",
+      "conclusion": "Historical UB botany marking guidance explicitly states that defining algal sexual reproduction—isogamy, anisogamy, and oogamy—requires specifying BOTH gamete motility AND relative gamete size for full marks: isogamy (equal-sized, both motile), anisogamy (unequal—small male, large female—both motile), and oogamy (small motile male fusing with a large stationary/non-motile female gamete).",
+      "supporting_evidence": "In the botany quiz marking key (7160c6650539 Q2), the marker added an explicit grading note beneath isogamy, anisogamy, and oogamy: 'Here I was looking for motility and gamete sizes in your definitions.' The same key tests core algal traits (no protective gametangia, no embryo stage, undifferentiated thallus with rhizoids), asexual reproduction (fragmentation and spores), and cyanobacterial/algal pigment matching. The official 2018 UB Plant Diversity Marking Scheme (7c0bb4560ac2 Sec B Q12) directly tests listing isogamy, anisogamy, and oogamy.",
+      "counterevidence": "None; the grading criterion is stated verbatim in the reviewed botany quiz key and echoed in the 2018 official test.",
+      "uncertainties": "Because the botany quiz key is tutor-compiled rather than an official senate exam, exact half-mark deductions on university finals may vary, though naming both size and motility is biologically complete everywhere.",
+      "alternative_interpretations": "Writing only 'gametes of different sizes' for anisogamy fails to separate it from oogamy, where the large female egg is non-motile (stationary).",
+      "proposed_student_explanation": "Whenever you define algal sexual reproduction in BIO112, always state BOTH **relative size** AND **motility**: Isogamy = equal size, both motile; Anisogamy = unequal size (small male, large female), BOTH motile; Oogamy = small motile male fuses with a large STATIONARY female egg.",
+      "source_refs": [
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Q1-Q3, Explicit Marker Note on Motility & Gamete Size"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q17; Section B Q12 (Types of sexual reproduction)"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-004",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "alternation_of_generations",
+      "academic_period": "2003-2018 (historical UB marking schemes & exams)",
+      "finding_type": "misconception",
+      "research_question": "Which misconceptions about plant alternation of generations are directly targeted in UB BIO112 marking schemes?",
+      "conclusion": "UB BIO112 papers relentlessly test three non-negotiable rules of land-plant alternation of generations: (1) ALL land plants alternate between a multicellular haploid (n) gametophyte and a multicellular diploid (2n) sporophyte (heteromorphic, NOT isomorphic, and genetically distinct); (2) land plants produce GAMETES by MITOSIS (in antheridia and archegonia on the gametophyte) and SPORES by MEIOSIS (inside sporangia on the sporophyte)—the opposite of animal gamete meiosis; and (3) across plant evolution, the dominant generation shifts from the haploid gametophyte in non-vascular bryophytes (whose sporophyte depends on the gametophyte) to an increasingly large, independent diploid sporophyte in vascular plants.",
+      "supporting_evidence": "The 2018 Plant Diversity Marking Scheme devotes eight separate items to this framework: Sec A Q5 (universal alternation between haploid gametophyte & diploid sporophyte), Q7 (dominant stage: sporophyte in vascular vs gametophyte in non-vascular), Q8 (gametes by mitosis, spores by meiosis), Q12 (moss dominant = haploid gametophyte), Q13 (evolutionary trend toward larger, less dependent sporophyte), Q14 (moss sporophyte depends on gametophyte for nutrients), Q20 (NOT isomorphic; zygote is first cell of sporophyte), Q22 (meiosis occurs in sporophyte), plus Sec B Q3, Q7, Q10–Q11. The 2003 exam Q18a (11-mark liverwort life cycle flow diagram marking n vs 2n) and Q19 (15-mark sporophyte comparison essay) confirm its central exam weight.",
+      "counterevidence": "None; alternation of generations is the single highest-density Plant Diversity theme in the UB archive.",
+      "uncertainties": "Detailed double-fertilization endosperm ploidy in angiosperms appears only briefly (2003 Exam Q18b female gametophyte diagram) and warrants checking current lecture slides.",
+      "alternative_interpretations": "Students carrying animal-biology habits from BIO111 routinely claim plant gametes are produced by meiosis—directly triggering UB's Sec A Q8 trap.",
+      "proposed_student_explanation": "Break the animal-biology habit in BIO112: in land plants, the haploid (n) gametophyte ALREADY has one chromosome set, so it makes gametes by MITOSIS (sperm in antheridia, eggs in archegonia). Fertilization makes the diploid (2n) zygote—first cell of the sporophyte—which then runs MEIOSIS in sporangia to produce haploid spores. In bryophytes the gametophyte dominates; in vascular plants the sporophyte dominates.",
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q5, Q7, Q8, Q12, Q13, Q14, Q20, Q22; Section B Q3, Q7, Q10, Q11"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section B Q18a, Q19"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-005",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "bryophytes_classification",
+      "academic_period": "2018 & Historical UB Test 2 Marking Keys",
+      "finding_type": "concept_relationship",
+      "research_question": "How do UB BIO112 marking keys distinguish Bryophyta, Hepatophyta, and Anthocerophyta?",
+      "conclusion": "Historical UB marking keys require exact Latin-to-common matching and diagnostic anatomy across the three non-vascular phyla (all lacking true vascular xylem/phloem, true roots/stems/leaves, and relying on small size, dense mats, and capillary action): Bryophyta = mosses (leafy caulidia with spirally arranged phyllidia, protonema juvenile stage, hydroids in large mosses, perigonia/perichaetia/paraphyses, operculum and peristome teeth); Hepatophyta (Marchantiophyta) = liverworts (most ancient/primitive land-plant lineage, thalloid or leafy, unicellular rhizoids, dioecious Marchantia vs monoecious Riccia); Anthocerophyta = hornworts (simplest always-thalloid gametophyte, a SINGLE chloroplast per cell, lacks protonema, unique horn-like needle-shaped sporangium).",
+      "supporting_evidence": "The BIO112 Test 2 Marking Key (5edd9a9e1e6a & 3ca3cf15d287) directly matches Bryophyta -> Mosses, Hepatophyta -> Liverworts, Anthocerophyta -> Hornworts, tests three full fill-in paragraphs covering caulidia, phyllidia, hydroids, protonema, perigonia, perichaetia, paraphyses, operculum, peristome teeth, single chloroplast per cell, and horn-like/needle-shaped sporangium, and closes with three differentiating features (body type thalloid vs leafy, phyllidia type, juvenile phase presence). The 2018 Marking Scheme confirms liverworts as most ancient (Q11), hornworts' single chloroplast (Q15), moss hydroids (Q16), protonema (Q18), capillary growth in dense masses (Q6, Q19, Q21), and peristome teeth (Sec B Q8).",
+      "counterevidence": "Notice a subtle phrasing slip inside an explanatory note in 7c0bb4560ac2 Q11 that loosely says 'non-seed vascular' while immediately contrasting true non-vascular mosses/hornworts against vascular ferns; elsewhere (Q6, Q19, Q21) the scheme explicitly confirms bryophytes lack xylem/phloem.",
+      "uncertainties": "Whether newer editions use Marchantiophyta exclusively or still pair Hepatophyta on matching sheets varies, so students should recognize both names for liverworts.",
+      "alternative_interpretations": "Calling moss structures 'true stems and leaves' loses marks—UB keys explicitly require 'caulidia', 'phyllidia', and 'rhizoids'.",
+      "proposed_student_explanation": "Never confuse the three non-vascular phyla or call their parts true roots/stems/leaves: **Bryophyta (mosses)** = leafy caulidia + spirally arranged phyllidia + protonema + hydroids + peristome teeth; **Hepatophyta / Marchantiophyta (liverworts)** = most ancient lineage, thalloid or leafy, unicellular rhizoids, elaters; **Anthocerophyta (hornworts)** = always thalloid, ONE single chloroplast per cell, no protonema, needle-shaped horn-like sporangium.",
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Q1-Q6 (Bryophyta, Hepatophyta, Anthocerophyta Marking Key)"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q6, Q11, Q15, Q16, Q18, Q19, Q21; Section B Q8, Q9"
+        },
+        {
+          "source_hash": "3ca3cf15d287",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Non-vascular plant matching & cloze test"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-006",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "bryophytes_classification",
+      "academic_period": "2003-2018 (historical UB marking schemes & exams)",
+      "finding_type": "marking_mistake",
+      "research_question": "What exact Marchantia structures and spore-dispersal mechanics cause mark loss in BIO112?",
+      "conclusion": "UB marking schemes repeatedly test the exact anatomical parts of Marchantia polymorpha and a classic moisture-requirement trap: Marchantia is dioecious, bearing male antheridia on antheridiophores and female archegonia on archegoniophores (reproducing asexually via gemmae and fragmentation), while its dependent diploid sporophyte comprises three parts—foot (anchors/absorbs from gametophyte), seta (stalk), and capsule (sporangium where meiosis produces haploid spores). Inside the liverwort capsule, hygroscopic elaters twist/contract during DRY conditions to split the capsule (dehiscence) and fling spores—making 'wet conditions required for spore dispersal' FALSE (water is required for sperm swimming/fertilization, NOT spore dispersal).",
+      "supporting_evidence": "The BIO112 Test 2 Marking Key (5edd9a9e1e6a Q3–Q4) fills in Marchantia polymorpha (dioecious), Riccia (monoecious), antheridiophores, archegoniophores, gemmae, fragmentation, foot, seta, capsule, meiosis, elaters, and hygroscopic moisture response under dry conditions. The 2018 Marking Scheme tests elaters (Sec B Q4), foot attachment (Q5), dioecious definition (Q9), True/False Q13 ('Dispersal of spores in liverworts, mosses and ferns require wet conditions' -> FALSE), and identifying female vs male Marchantia gametophytes (Q15). The 2003 Exam also directly asked liverwort spore dispersal (Q5) and Marchantia sex-organ branches (Q8).",
+      "counterevidence": "None; Marchantia terminology and dry-dispersal mechanics recur across 2003, 2018, and Test 2 marking keys.",
+      "uncertainties": "Whether practical exams require live microscopic identification of Marchantia gemmae cups alongside diagrams is not recorded in the written test archive.",
+      "alternative_interpretations": "Because students learn that bryophytes depend on liquid water for motile sperm to reach eggs (via chemotaxis), they erroneously mark 'True' when asked if spore dispersal requires wet conditions.",
+      "proposed_student_explanation": "Separate **fertilization** from **spore dispersal** in *Marchantia* (and mosses): liquid water is required for flagellated sperm to swim to archegonia (chemotaxis), whereas **spore dispersal requires DRY conditions**—in *Marchantia*'s dependent sporophyte (**foot, seta, capsule**), hygroscopic **elaters** dry out and twist to burst the capsule and scatter haploid spores (while mosses use dry-flexing **peristome teeth**).",
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1, Q3-Q4 (Marchantia gametophyte, foot/seta/capsule, elaters)"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section B Q4, Q5, Q8, Q9, Q10, Q13 (Dry dispersal True/False), Q15"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section A Q5, Q8, Q10"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-007",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "porifera_vs_cnidaria",
+      "academic_period": "2003-2020 (historical UB Animal Diversity tests & quizzes)",
+      "finding_type": "concept_relationship",
+      "research_question": "What exact structural, cellular, and functional contrasts separate Porifera from Cnidaria in UB BIO112 assessments?",
+      "conclusion": "Historical UB Animal Diversity tests treat Porifera vs Cnidaria as the foundational evolutionary jump from cellular-grade Parazoa to tissue-grade Radiata: Porifera (sponges) exhibit asymmetry, no true tissues/germ layers/mouth/digestive cavity/muscles/nerves, intracellular digestion, skeletal support via calcareous/siliceous spicules, and specialized cells—flagellated choanocytes (create water currents and filter-feed), porocytes (regulate incurrent ostia—water EXITS, never enters, through the osculum), and totipotent amoebocytes (distribute nutrients). Cnidaria (jellyfish, corals, anemones, Hydra, colonial Hydrozoan Obelia) exhibit radial symmetry, diploblastic tissue organization (ectoderm + endoderm separated by acellular mesoglea), an incomplete gastrovascular cavity, stinging nematocysts (prey capture and defense), a simple nerve net, planula larva, and dimorphic body forms (sessile asexual polyp vs free-swimming sexual medusa with thicker mesoglea).",
+      "supporting_evidence": "The 2009 UB Animal Diversity official answer key (8ef03689d822) directly tests Cnidarian radial symmetry (Q1), false water entry via osculum (Q7), choanocyte current/feeding (Q14), medusa vs polyp differing in mesoglea (Q15), colonial Hydrozoa Obelia (Q16), sponge absence of mouth/gut/muscles/nerves (Q19), true tissue layers linking Cnidarians to other eumetazoans (Q23–24, Q26), acellular mesoglea (Q27), and a 6-mark breakdown of choanocytes, amoebocytes, and porocytes (Q33). Quizzes 3 & 4 (451055f72b3f, f13698c83d6b), the 2020 Test (Q2, Q8, Q11, Q14), and 2003 Exam (Q13, Q15) test these same traits.",
+      "counterevidence": "Notice an imperfect student-quiz distractor in 451055f72b3f Q11 asking about 'two layers' in Porifera; official UB marking guidance (8ef03689d822 Q26 & 2020 Test Q2) explicitly classifies Porifera as Parazoa with NO true germ layers or tissues—always trust the official UB classification.",
+      "uncertainties": "Detailed life-cycle alternation between polyp and medusa in Obelia vs Aurelia appears in MCQs but full diagram rubrics for cnidarian life cycles are not present in the archive.",
+      "alternative_interpretations": "Two traps cost easy marks: reversing water flow in sponges (claiming water enters via the osculum rather than exiting it) and attributing true tissues or nerves to Porifera.",
+      "proposed_student_explanation": "Contrast **Porifera** and **Cnidaria** on five UB exam axes: (1) Symmetry: asymmetrical vs radial; (2) Organization: cellular-grade Parazoa (NO true tissues/germ layers/mouth/nerves) vs tissue-grade diploblastic Radiata (ectoderm + endoderm + acellular mesoglea); (3) Feeding/Digestion: choanocyte filter-feeding + intracellular digestion (water IN through ostia, OUT through osculum) vs nematocyst prey capture + incomplete gastrovascular cavity; (4) Support: spicules (calcareous/siliceous) vs hydrostatic/mesoglea; (5) Body plans: sessile sponge forms vs dimorphic sessile polyp & free-swimming medusa.",
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q1, Q7, Q14-Q16, Q19; Section B Q23-Q24, Q26-Q27; Section C Q33"
+        },
+        {
+          "source_hash": "451055f72b3f",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Quiz 3 Porifera Q1-Q10"
+        },
+        {
+          "source_hash": "f13698c83d6b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Quiz 4 Cnidaria Q1-Q20"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q2, Q8, Q11, Q14"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section A Q13, Q15"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    },
+    {
+      "id": "FND-UB-BIO112-008",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "academic_period": "2003-2020 (historical UB Animal Diversity tests & exams)",
+      "finding_type": "assessment_insight",
+      "research_question": "What metazoan body-plan and embryonic-development principles carry the heaviest structured-question marks in BIO112 Animal Diversity?",
+      "conclusion": "Across 2003, 2009, and 2020 UB Animal Diversity assessments, the highest-mark structured and essay questions synthesize animal classification around five evolutionary axes: (1) organization grades (cellular Porifera -> tissue Cnidaria -> triploblastic organ-level bilaterians); (2) cleavage -> blastula -> gastrula germ layers (ectoderm, mesoderm, endoderm lining the gut); (3) body-cavity types (acoelomate flatworms, pseudocoelomate roundworms/Nematoda derived from blastocoel, eucoelomate earthworms/arthropods/chordates); (4) protostomes (spiral, determinate cleavage; blastopore -> mouth; schizocoely splitting mesoderm) vs deuterostomes (radial, indeterminate cleavage; enterocoely; Echinodermata & Chordata); and (5) bilateral symmetry driving unidirectional mobility and anterior cephalization.",
+      "supporting_evidence": "The 2009 Animal Diversity official answers dedicate 30-mark Section C to schizocoely coelom formation with diagram labels (12 marks, Q31), organ-level organization across triploblasts (4 marks, Q32), Arthropoda traits (4 marks, Q34), and linking bilateral symmetry to unidirectional locomotion and cephalization (4 marks, Q35), plus Section A/B on protostomes vs deuterostomes (Q2, Q5–6, Q12–13, Q21–22, Q28). The 2020 Test repeats these exact themes at high mark weight: tube-within-a-tube body plans (10 marks, Q17), levels of organization (8 marks, Q18), advantages of bilateral symmetry/cephalization, body cavity, and complete gut (15 marks, Q19), and a 16-mark essay on morphological/developmental classification features (Q20).",
+      "counterevidence": "Vertebrate/chordate class specifics (e.g., reptile land adaptations in 2003 Exam Q17) appear less frequently in mid-semester CA tests than early metazoan body plans.",
+      "uncertainties": "Relative exam weighting between invertebrate body plans and later vertebrate phyla in recent Semester 2 finals cannot be verified without post-2018 final exam papers.",
+      "alternative_interpretations": "Students who memorize phyla facts one-by-one without the overarching body-plan tree struggle on 10- to 16-mark synthesis essays.",
+      "proposed_student_explanation": "Organize all of BIO112 Animal Diversity onto one developmental tree: cellular (Porifera) -> diploblastic radial tissue (Cnidaria) -> triploblastic bilateral organ-level animals with cephalization, split by body cavity (acoelomate Platyhelminthes, pseudocoelomate Nematoda, eucoelomate) and embryonic pattern (protostome spiral/determinate/schizocoely vs deuterostome radial/indeterminate/enterocoely).",
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q2-Q6, Q8, Q12-Q13, Q18; Section B Q21-Q22, Q28; Section C Q31-Q32, Q34-Q35"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q1, Q3-Q7, Q17-Q20 (High-mark body-plan synthesis questions)"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section A Q16"
+        }
+      ],
+      "evidence_strength": "high",
+      "review_status": "evidence_verified",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published"
+    }
+  ],
+  "responses": [
+    {
+      "id": "RSP-UB-BIO112-PASS-01",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how do i pass bio112",
+        "help me pass bio112",
+        "bio112 is finishing me",
+        "struggling with bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Historical UB BIO112 papers split sharply into **Plant Diversity** and **Animal Diversity**—and passing comfortably means preparing for far more than MCQs. In past UB CA tests (2009, 2018, 2020), MCQs accounted for only 10–22 marks, while **50 to 80 marks** sat in exact fill-in-the-blanks, life-cycle/embryology diagram labels, and comparative essays. On the plant half, lock down green algae/charophyte ancestry, alternation of generations (n vs 2n), and Bryophyta/Hepatophyta/Anthocerophyta structures (*Marchantia* foot, seta, capsule, elaters). On the animal half, master the evolutionary body-plan tree from Porifera and Cnidaria up through coelom types and protostome vs deuterostome development. Because our archive lacks a current BIO112 syllabus, verify this semester's exact CA-to-exam weighting with your lecturer early.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Pages 1-17, 75-mark Plant Diversity Test"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Pages 1-11, 90-mark Animal Diversity Test"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 marking schemes & tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-02",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how can i pass bio112",
+        "compare topics to pass bio112",
+        "bio112 is killing me",
+        "pass diversity of life"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Stop memorizing organisms one species at a time—historical UB BIO112 tests reward **evolutionary contrast tables**. Build four master comparison sheets and you cover the core of both semester halves:\n1. **Non-vascular plant phyla:** Bryophyta (mosses: caulidia/phyllidia, protonema, peristome teeth) vs Hepatophyta (liverworts: most ancient, *Marchantia* elaters) vs Anthocerophyta (hornworts: single chloroplast per cell, horn-like sporangium).\n2. **Plant life-cycle shift:** Gametophyte-dominant non-vascular plants (dependent sporophyte) vs sporophyte-dominant vascular plants (tracheids/xylem with lignin).\n3. **Porifera vs Cnidaria:** Asymmetrical cellular Parazoa (choanocytes, spicules, no true tissues) vs radially symmetrical diploblastic Radiata (nematocysts, polyp/medusa, mesoglea).\n4. **Protostomes vs Deuterostomes:** Spiral/determinate cleavage, blastopore->mouth, schizocoely vs radial/indeterminate cleavage, enterocoely.\nContrasts turn hundreds of Latin terms into a logical ladder.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Bryophyta/Hepatophyta/Anthocerophyta key"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Sections A-C Animal Diversity key"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 comparative marking keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-03",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "i am failing bio112",
+        "ke a feila bio112",
+        "why do i keep losing marks in bio112",
+        "survive bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Historical UB BIO112 marking keys expose four hyper-specific rubric traps that silently drain marks:\n- **Algal gamete definitions:** Writing only \"unequal gametes\" for anisogamy loses credit—historical UB botany marking guidance explicitly requires BOTH **relative size** AND **motility** (isogamy = equal, both motile; anisogamy = unequal, both motile; oogamy = small motile male + large **stationary** female).\n- **Spore dispersal moisture trap:** Spore dispersal in liverworts, mosses, and ferns requires **DRY** conditions (elaters and peristome teeth flex as they dry)—liquid water is for swimming sperm fertilization, NOT spore dispersal.\n- **Sponge water-flow flip:** Water enters via **ostia** (porocytes) and EXITS via the **osculum**—never vice versa.\n- **Plant gamete division:** Land-plant gametes come from **mitosis**, while spores come from **meiosis**.\nFixing just these four immediately lifts test accuracy.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-003",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Q2 Marker note on motility & gamete size"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q8; Section B Q13"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q7"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 official marking schemes",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-04",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "roadmap to pass bio112",
+        "nthusa go pasa bio112",
+        "study plan to pass bio112",
+        "im cooked in bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "Sequence your BIO112 recovery into four clean taxonomic milestones matching UB's historical test divisions:\n1. **Algae & Land-Plant Origin:** Charophyte biochemical/molecular/structural evidence (chlorophylls a & b, cellulose, starch, plasmodesmata), algal reproduction (isogamy/anisogamy/oogamy), and key terrestrial substances (lignin, sporopollenin).\n2. **Bryophytes & Plant Life Cycles:** Alternation of generations (n gametophyte vs 2n sporophyte), matching Bryophyta/Hepatophyta/Anthocerophyta, *Marchantia* anatomy (antheridiophores, archegoniophores, foot/seta/capsule, elaters), and tracheid/seed plant evolutionary trends.\n3. **Basal Animals (Parazoa & Radiata):** Porifera cell types (choanocytes, amoebocytes, porocytes) and spicules vs Cnidaria diploblastic radial body plan (polyp/medusa, nematocysts, mesoglea, *Obelia*).\n4. **Bilaterian Body Plans:** Cleavage -> blastula -> gastrula, acoelomate/pseudocoelomate/eucoelomate plans, protostome schizocoely vs deuterostome enterocoely, and cephalization.\nConfirm later vertebrate and angiosperm coverage against current semester lectures.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Plant Diversity topic sequence"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Animal Diversity topic sequence"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Plant & Animal tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-05",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "misconceptions making me fail bio112",
+        "bio112 is hard help me pass",
+        "getting cooked by bio112",
+        "not doing well in bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Four deeply ingrained biology assumptions trip students transitioning from BIO111 into BIO112—overturn them immediately:\n1. **\"Active stomata link green algae to land plants\":** False—green algae live in water and lack stomata; the true shared biochemical links are **chlorophylls a & b, cellulose walls, and starch storage**.\n2. **\"Mosses have tiny roots, stems, and leaves\":** False—bryophytes lack vascular tissue and true organs; use **rhizoids, caulidia, and phyllidia**.\n3. **\"Sponges are diploblastic with two germ layers\":** False in UB's taxonomy—Porifera are **Parazoa** operating at the **cellular level** with NO true tissues or germ layers; **Cnidaria** are the true diploblastic tissue-level group.\n4. **\"Gametophytes and sporophytes look alike (isomorphic)\":** False for land plants—alternation of generations is **heteromorphic**, with one generation dominant and genetically distinct (n vs 2n).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q1, Q20, Q21"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section B Q23-Q24, Q26"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 marking schemes",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-06",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how to pass bio112 tests",
+        "bio112 exam survival",
+        "how tf do i pass bio112",
+        "drowning in bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Historical UB BIO112 tests combine rapid terminology fill-ins with high-value diagrams and essays inside 90–120 minutes, so execute with discipline:\n- **Harvest Section A/B terminology fast:** Clear MCQs and fill-in blanks (e.g., *protonema*, *elaters*, *peristome teeth*, *mesoglea*, *schizocoely*, *pseudocoel*) first so you protect at least 45–55 minutes for heavy Section C questions.\n- **Always supplement essays with labeled sketches:** Historical UB BIO112 instructions explicitly advise *\"Use illustrations where necessary to supplement your answers\"*—drawing a clean n/2n liverwort cycle or labeling ectoderm/mesoderm/endoderm/blastopore in schizocoely directly earns dedicated diagram marks (11–12 marks in past papers).\n- **Check spelling on technical terms:** *Antheridia* vs *antheridiophores* and *acoelomate* vs *pseudocoelomate* vs *eucoelomate* are distinct grading keys, not interchangeable.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section C Q31 (12-mark schizocoely diagram)"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam instructions & Q18a"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Page 1 instructions"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 exam instructions & rubrics",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-07",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how to memorize bio112 to pass",
+        "too many latin names in bio112",
+        "ke palelwa ke bio112",
+        "pass bio112 vocabulary"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "BIO112 overwhelms students who reread taxonomic lists passively because UB's tests use **blank-fill paragraphs** (like the liverwort, moss, and hornwort cloze passages in past Test 2 papers). Beat the vocabulary wall with three active-recall drills:\n1. **Blank-flow life cycles:** On plain paper, draw land-plant alternation of generations marking **meiosis**, **mitosis**, **fertilization**, **zygote (2n)**, **spores (n)**, **gametophyte (n)**, and **sporophyte (2n)** from memory.\n2. **Cloze self-testing:** Take a 5-line summary of *Marchantia*, mosses, hornworts, sponges, and cnidarians, blank out key nouns (*foot, seta, capsule, elaters, protonema, choanocytes, amoebocytes, porocytes, mesoglea, nematocysts*), and refill them cold.\n3. **Root-word decoding:** *Hepato-* (liver->liverwort), *Anthocero-* (horn->hornwort), *Pori-fera* (pore-bearing), *Diplo-blastic* (two germ layers), *Schizo-coely* (mesoderm splits).\nDecoding plus blank-fill recall locks names permanently.",
+      "exercise_prompt": "Closed-book blank-fill: Name the three parts of a liverwort sporophyte, the hygroscopic cells aiding capsule dehiscence in dry air, and the three specialized sponge cell types credited in UB Animal Diversity tests.",
+      "exercise_solution": "Liverwort sporophyte parts: foot, seta, capsule. Hygroscopic dispersal cells: elaters. Three sponge cell types: choanocytes (water currents & filter feeding), amoebocytes (nutrient distribution & totipotent), porocytes (regulate incurrent water through ostia).",
+      "finding_ids": [
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Cloze marking key"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section C Q33 (Sponge cells)"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 cloze & short-answer keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-08",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how to write answers to pass bio112",
+        "bio112 structured answers help",
+        "e a mpolaya bio112",
+        "bio112 essay tips to pass"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "BIO112 structured questions (4 to 16 marks in historical UB papers) reward **named phyla + developmental mechanism + adaptive payoff**—not general textbook fluff. Compare:\n- **Weak (why bilateral symmetry links to cephalization):** \"Bilateral animals have heads so they can see better.\" *(1/4)*\n- **Strong:** \"Bilateral symmetry supports controlled unidirectional locomotion; because the anterior end meets food, danger, and stimuli first, sensory and feeding organs concentrate at the front (**cephalization**).\" *(4/4 in 2009 UB key)*\n- **Weak (charophyte link to land plants):** \"Green algae are green like plants.\" *(1/10)*\n- **Strong:** Organize under **Biochemical** (chlorophylls a & b, cellulose walls, starch), **Molecular** (rRNA/DNA, peroxisomes, cytokinesis), and **Structural** (plasmodesmata, egg retention, apical growth) evidence.\nUpgrading phrasing from vague observations to rubric keywords rescues struggling scripts.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section C Q35 (4-mark cephalization answer)"
+        },
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "10-mark Charophyte Mini Essay rubric"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 official answer rubrics",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PASS-09",
+      "intent_id": "INT-MOD-PASS-STRATEGY",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "weekly routine to pass bio112",
+        "action plan to pass bio112",
+        "bro how do i pass bio112",
+        "how to pass bio 112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "actionable_study_strategy",
+      "student_response": "Keep BIO112 manageable all semester with a three-part weekly system designed for UB's taxonomy-heavy CA tests:\n1. **Build a Phylum Profile Card after every lecture:** One card per taxon (e.g., Chlorophyta, Bryophyta, Hepatophyta, Anthocerophyta, Porifera, Cnidaria, Platyhelminthes, Nematoda, Annelida, Arthropoda) recording **symmetry/body form, tissue or vascular status, signature structures, reproduction/dispersal, and one named genus** (like *Marchantia*, *Riccia*, *Obelia*).\n2. **Pair every card with one evolutionary 'why':** Ask what survival barrier that group solved (e.g., tracheids + lignin enabling height and water transport on land; complete gut or coelom enabling organ specialization).\n3. **Run 20-minute Sunday quizzes:** Self-test matching Latin phylum names to common names plus one timed 6-mark explanation (like sponge cell types or schizocoely) so CA test week never feels like cramming.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Non-vascular classification structure"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q14-Q20 adaptive body-plan prompts"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 taxonomic assessments",
+      "evidence_strength": "high",
+      "academic_review_status": "single_model_reviewed",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-START-01",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "where do i start in bio112",
+        "lost in bio112",
+        "ke simolole fa kae bio112",
+        "overview of bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "revision_roadmap",
+      "student_response": "BIO112 (*Diversity of Life*) maps the evolutionary tree across two major blocks in historical UB assessments—**Plant Diversity** and **Animal Diversity**. Start with whichever half your cohort teaches first, using these two anchor entry points:\n- **If starting Plant Diversity:** Begin with **green algae (charophytes)** -> shared biochemical traits with land plants (chlorophylls a & b, cellulose, starch) and algal sexual reproduction (isogamy, anisogamy, oogamy). Next, lock down **alternation of generations** (n gametophyte vs 2n sporophyte) before comparing **mosses, liverworts, and hornworts**.\n- **If starting Animal Diversity:** Begin with the **animal body-plan blueprint**—multicellular heterotrophs without cell walls, embryonic germ layers (blastula -> gastrula), and the first evolutionary jump from **Porifera** (cellular, asymmetrical) to **Cnidaria** (diploblastic, radial).\nCheck your current lecturer's outline to confirm whether animals or plants come in CA Test 1.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Plant Diversity CA Test 2 coverage"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Animal Diversity Test coverage"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Plant & Animal tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-START-02",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "what is bio112 about",
+        "i dont understand bio112",
+        "ga ke tlhaloganye bio112",
+        "clueless about bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "foundational_principle",
+      "student_response": "BIO112 is NOT a random phonebook of species—it is the story of **key evolutionary innovations** that solved survival challenges in water and on land. Once you grasp the two core narratives observed across UB papers, every taxon clicks into place:\n- **Plant narrative (moving onto dry land):** Starting from aquatic green algae (chlorophylls a & b, cellulose, starch), land plants added protected embryos and heteromorphic alternation of generations (bryophytes: mosses, liverworts, hornworts), then evolved vascular tracheids/lignin and sporophyte dominance (ferns), and finally pollen/seeds and flowers.\n- **Animal narrative (building complex mobile bodies):** Starting from asymmetrical cellular sponges (**Porifera**), animals gained true tissues and radial symmetry (**Cnidaria**), then three germ layers, bilateral symmetry + cephalization, body cavities (acoelomate -> pseudocoelomate -> eucoelomate), and protostome vs deuterostome development.\nLearn the **innovations first**, then slot phylum names onto each branch.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q1, Q4, Q9, Q13; Section B Q2"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q18-Q20 evolutionary body-plan progression"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 evolutionary frameworks",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-START-03",
+      "intent_id": "INT-MOD-WHERE-START",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how do i start studying bio112",
+        "starting from zero bio112",
+        "beginners guide to bio112",
+        "idk where to start bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_numbers": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Take this exact 60-minute first-session walkthrough to build immediate footing in BIO112:\n**Step 1 (15 min) — Plant Ancestry & Gametes:** Memorize the three shared green-algae/land-plant traits (chlorophylls a & b, cellulose, starch) and the three algal sexual modes (isogamy, anisogamy, oogamy—including both size and motility).\n**Step 2 (15 min) — Alternation of Generations:** Draw one clean loop showing haploid gametophyte -> mitosis -> gametes -> fertilization -> diploid zygote/sporophyte -> meiosis -> haploid spores.\n**Step 3 (15 min) — Three Bryophyte Phyla:** Match Bryophyta (mosses), Hepatophyta (liverworts, *Marchantia*), and Anthocerophyta (hornworts, single chloroplast per cell) with one unique trait each.\n**Step 4 (15 min) — Porifera vs Cnidaria:** Contrast sponge asymmetry, choanocytes, and spicules against cnidarian radial symmetry, diploblastic tissues, nematocysts, and polyp/medusa forms.\nThese four anchors reappear throughout UB's quizzes and CA tests.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-003",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Sections A & B core topics"
+        },
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1, Non-vascular plant matching"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Porifera & Cnidaria sections"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 foundational test topics",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-EXAM-01",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "what should i focus on for bio112 exams",
+        "what comes in bio112 exam",
+        "bio112 high yield topics",
+        "bio112 exam format"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "historical_assessment_insight",
+      "student_response": "Historical UB BIO112 marking schemes (2009, 2018, 2020) and past exams concentrate marks heavily on six recurring pillars across Plant and Animal Diversity (always confirm any post-2020 syllabus additions with your lecturer):\n- **Algae -> Land plants:** Charophyte links (chlorophylls a & b, cellulose, starch), isogamy/anisogamy/oogamy, lignin and sporopollenin, and chloroplast endosymbiosis.\n- **Alternation of generations:** Gametes by mitosis vs spores by meiosis; gametophyte dominance in bryophytes vs sporophyte dominance in vascular plants.\n- **Bryophyta / Hepatophyta / Anthocerophyta:** Exact Latin-to-common names, *Marchantia* (antheridiophores, archegoniophores, foot/seta/capsule, elaters), moss protonema/hydroids/peristome teeth, and hornwort single chloroplast.\n- **Porifera vs Cnidaria:** Parazoa cellular grade (choanocytes, amoebocytes, porocytes, spicules) vs Radiata diploblastic radial tissues (nematocysts, mesoglea, polyp vs medusa, *Obelia*).\n- **Metazoan body plans:** Acoelomate/pseudocoelomate/eucoelomate plans, protostome schizocoely vs deuterostome enterocoely, and bilateral cephalization.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Full 75-mark Plant Diversity Marking Scheme"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Full 70-mark Animal Diversity Test & Answers"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Full 90-mark Animal Diversity Test"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 marking schemes & tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-EXAM-02",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how is bio112 assessed",
+        "bio112 test preparation",
+        "bio112 exam tips",
+        "scope for bio112 test"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "exam_technique",
+      "student_response": "Notice the exact question formats that carry big point blocks in historical UB BIO112 tests so you train properly:\n1. **Diagram labeling & flowcharts (5–12 marks each):** Practice labeling *Marchantia* male vs female gametophytes, a liverwort n/2n life cycle, chloroplast structure, and protostome schizocoely (ectoderm, mesoderm, endoderm, coelom, mouth, anus).\n2. **Exact fill-in-the-blanks (20–38 marks):** UB papers expect precise single-word answers (*elaters*, *foot*, *protonema*, *peristome teeth*, *hydroids*, *chemotaxis*, *mesoglea*, *blastula*, *pseudocoel*, *Parazoa*).\n3. **Passage & synthesis essays (10–16 marks):** Plant tests have included reading passages (e.g., Carboniferous coal forests and lignin resistance to decay), while Animal tests award up to 16 marks for structured body-plan essays explaining advantages of bilateral cephalization, body cavities, and a complete gut.\nPrepare diagrams and exact terms—not just passive MCQ recognition.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-001",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Sections B (38m) & C (Carboniferous passage)"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section B (20m) & Section C Q31 (12m)"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q17-Q20 (10-16 mark prompts)"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 test formats & mark splits",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-EXAM-03",
+      "intent_id": "INT-MOD-EXAM-FOCUS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "what do they usually ask in bio112",
+        "important topics for bio112",
+        "what comes out in bio112",
+        "bio112 exam prep"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Prioritize the exact high-discrimination checkpoints that historical UB BIO112 markers repeatedly test across years:\n- **Plant Diversity discriminators:** (1) Why green algae link to land plants (chlorophyll a & b, cellulose, starch—NOT stomata); (2) Mitosis makes plant gametes while meiosis makes spores; (3) Liverworts as most ancient lineage, hornworts' single chloroplast per cell, and mosses' caulidia/phyllidia/hydroids; (4) Dry conditions driving spore dispersal via *Marchantia* elaters and moss peristome teeth; (5) Both motility AND relative size in isogamy/anisogamy/oogamy.\n- **Animal Diversity discriminators:** (1) Sponges lack true tissues/germ layers/mouth/nerves and push water IN through ostia and OUT through the osculum; (2) Three sponge cell roles (choanocytes, amoebocytes, porocytes); (3) Cnidarian polyp vs medusa (mesoglea difference), nematocysts, and *Obelia* (colonial Hydrozoa); (4) Schizocoely vs enterocoely and pseudocoel origin from blastocoel.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-003",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-007",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q1, Q8, Q11, Q15-Q16; Section B Q4, Q8, Q13"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q7, Q14-Q16, Q19; Section B Q22, Q26; Section C Q31, Q33"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 exam discriminators",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-MISTAKES-01",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "common mistakes in bio112",
+        "what mistakes should i avoid in bio112",
+        "traps in bio112",
+        "misconceptions in bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Avoid these five signature misconceptions that appear directly in historical UB BIO112 marking schemes:\n1. **Plant meiosis trap:** Do NOT say plants produce gametes by meiosis. Land plants produce **gametes by mitosis** (from the haploid gametophyte) and **spores by meiosis** (from the diploid sporophyte).\n2. **Wet spore-dispersal trap:** Bryophytes need water for *sperm fertilization*, NOT spore dispersal—liverwort **elaters** and moss **peristome teeth** open and scatter spores in **dry** conditions.\n3. **Algae + stomata trap:** Green algae share chlorophylls a & b, cellulose, and starch with land plants, NOT active stomata.\n4. **Sponge water-flow trap:** Water enters sponges through **ostia** (pores), NEVER through the **osculum** (excurrent vent).\n5. **Sponge tissue trap:** Porifera are **Parazoa** with NO true tissues or germ layers—true diploblastic tissues begin in **Cnidaria**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q1, Q8; Section B Q13"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q7; Section B Q26"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 marking-scheme traps",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-MISTAKES-02",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "why do students lose marks in bio112",
+        "marking traps in bio112",
+        "what costs marks in bio112",
+        "bio112 pitfalls"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Historical UB BIO112 marking keys show students losing easy marks on incomplete terminology rather than total blankouts:\n- **Incomplete algal gamete definitions:** Defining anisogamy or oogamy using *only* size while omitting **motility** misses half the grading key—explicitly state both relative size AND whether one or both gametes are motile.\n- **Phylum-to-common swaps:** Mixing **Bryophyta** (mosses), **Hepatophyta** (liverworts), and **Anthocerophyta** (hornworts), or mixing **monoecious** (*Riccia*, both sex organs on one plant) with **dioecious** (*Marchantia*, separate male and female plants).\n- **Calling moss organs 'stems/leaves/roots':** UB cloze keys credit **caulidia, phyllidia, and rhizoids**.\n- **Confusing protostome vs deuterostome cleavage:** Attributing indeterminate cleavage or enterocoely to protostomes (roundworms/earthworms/arthropods)—those belong to deuterostomes (echinoderms and chordates); protostomes show spiral, determinate cleavage and **schizocoely**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-003",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-006",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Q2 Motility & size note"
+        },
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Phylum matching & moss/liverwort cloze"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q5-Q6, Q12-Q13; Section C Q31"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 marking-key deductions",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-MISTAKES-03",
+      "intent_id": "INT-MOD-COMMON-MISTAKES",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "where do people mess up in bio112",
+        "how not to lose marks in bio112",
+        "common errors in bio112",
+        "why do people fail bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "Small omissions in short answers routinely cut BIO112 scores in half. Compare weak vs full-credit UB phrasing:\n- **Oogamy:** *Weak:* \"A small male fuses with a large female.\" *(Misses motility!)* -> *Strong:* \"A small, **motile** male gamete fuses with a large, **stationary (non-motile)** female gamete.\"\n- **Porifera choanocytes:** *Weak:* \"They help sponges eat.\" *(Half credit)* -> *Strong:* \"Flagellated collar cells that beat flagella to draw water currents into the sponge AND capture/ingest food particles for intracellular digestion.\" *(2/2 in 2009 UB key)*\n- **Cnidarian polyp vs medusa:** *Weak:* \"One sits and one swims.\" -> *Strong:* \"Polyp is the sessile, typically asexual form; medusa is the free-swimming sexual form differing prominently in its thicker acellular **mesoglea**.\"\nAlways pair structure + exact mechanism.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-003",
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Q2c Oogamy key"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q15; Section C Q33"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 marking keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PRAC-01",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "give me a practice question for bio112",
+        "quiz me on bio112",
+        "test me on bio112",
+        "sample question bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Try this three-part Plant Diversity diagnostic modeled directly on historical UB BIO112 marking schemes—answer before checking the key:\n1. **Algae -> Land plants:** Name the **three** shared biochemical characteristics linking green algae (charophytes) with land plants, and explain why **active stomata** does NOT belong on that list.\n2. **Life cycle:** In all land plants, gametes are produced by ________ whereas spores are produced by ________.\n3. **True or False:** Spore dispersal in liverworts, mosses, and ferns requires **wet** conditions. Justify in one sentence naming the dispersal structure in *Marchantia*.\n\nGetting all three spotless confirms you have cleared the highest-frequency Plant Diversity traps in UB's archive.",
+      "exercise_prompt": "1) List three biochemical traits linking green algae to land plants (excluding stomata). 2) Fill blanks: land plants make gametes by ___ and spores by ___. 3) True/False: Spore dispersal in liverworts/mosses requires wet conditions? Name Marchantia's dispersal cells.",
+      "exercise_solution": "1) Chlorophylls a and b, cellulose in cell walls, and starch as storage carbohydrate (active stomata evolved later on land, not in aquatic green algae). 2) Gametes by MITOSIS; spores by MEIOSIS. 3) FALSE—spore dispersal requires DRY conditions (water is needed for swimming sperm fertilization). In Marchantia, hygroscopic ELATERS twist/contract as the capsule dries to trigger dehiscence and disperse haploid spores.",
+      "finding_ids": [
+        "FND-UB-BIO112-002",
+        "FND-UB-BIO112-004",
+        "FND-UB-BIO112-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q1, Q8; Section B Q4, Q13"
+        }
+      ],
+      "student_provenance_label": "Original diagnostic modeled on historical UB BIO112 Plant Diversity tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PRAC-02",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "give me an animal diversity question bio112",
+        "drill me on bio112",
+        "bio112 practice problem",
+        "hit me with a bio112 question"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "worked_example",
+      "student_response": "Test your Animal Diversity precision with this original BIO112 Section B/C drill modeled on historical UB answer keys:\n\n**Question:** Compare **Phylum Porifera** and **Phylum Cnidaria** by answering three crisp prompts:\n1. Spot the error: *\"In sponges, water and food particles enter the spongocoel through the osculum and leave via porocytes.\"*\n2. Name **two** specialized sponge cell types and give one exact function for each.\n3. Name the two tissue layers of a cnidarian, the acellular layer between them, and the stinging organelles used to capture prey.\n\nWrite exact terms before checking the worked solution—this exact granularity carried 8–10 marks in historical UB Animal Diversity papers.",
+      "exercise_prompt": "1) Correct the false water-flow statement for sponges. 2) Name two sponge cell types with one function each. 3) Name a cnidarian's two germ/tissue layers, the middle acellular layer, and its stinging structures.",
+      "exercise_solution": "1) Reversed—water and food ENTER through ostia (pores regulated by porocytes) and EXIT through the osculum. 2) Any two: Choanocytes (beat flagella to create water currents & filter-feed/ingest food); Amoebocytes (transport nutrients to other cells & are totipotent); Porocytes (regulate incurrent water flow through ostia). 3) Ectoderm and endoderm; acellular mesoglea; nematocysts.",
+      "finding_ids": [
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q7; Section B Q27; Section C Q33"
+        },
+        {
+          "source_hash": "f13698c83d6b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Quiz 4 Q9-Q10, Q13"
+        }
+      ],
+      "student_provenance_label": "Original drill modeled on historical UB BIO112 Animal Diversity keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-PRAC-03",
+      "intent_id": "INT-MOD-PRACTICE-DIAGNOSTIC",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "GENERAL",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "drop a bio112 question",
+        "mphe potso bio112",
+        "bio112 diagnostic question",
+        "quiz me on bryophytes and algae bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "active_recall",
+      "student_response": "Run this closed-book BIO112 terminology check covering algal gametes, non-vascular phyla, and metazoan coeloms—no notes allowed:\n1. Define **isogamy**, **anisogamy**, and **oogamy** cleanly (remembering BOTH required rubric criteria).\n2. Match each non-vascular phylum to its common name AND one diagnostic feature: **Bryophyta**, **Hepatophyta**, **Anthocerophyta**.\n3. Classify a flatworm (Platyhelminthes), roundworm (Nematoda), and earthworm (Annelida) as **acoelomate**, **pseudocoelomate**, or **eucoelomate**, and state which embryonic process (**schizocoely** vs **enterocoely**) forms the earthworm's coelom.\n\nIf you hesitated on motility in #1, hornwort's single chloroplast in #2, or schizocoely in #3, flag those exact items for 10 minutes of review.",
+      "exercise_prompt": "1) Define isogamy, anisogamy, and oogamy with size AND motility. 2) Match Bryophyta, Hepatophyta, and Anthocerophyta to common names + 1 unique trait. 3) Assign coelom type to flatworm, roundworm, earthworm and name the earthworm's coelom-formation process.",
+      "exercise_solution": "1) Isogamy = equal-sized, both motile; Anisogamy = unequal (small male, large female), both motile; Oogamy = small motile male + large stationary female. 2) Bryophyta = mosses (caulidia/phyllidia, protonema, peristome teeth); Hepatophyta = liverworts (most ancient, elaters, Marchantia); Anthocerophyta = hornworts (single chloroplast per cell, horn-like sporangium, no protonema). 3) Flatworm = acoelomate; Roundworm = pseudocoelomate; Earthworm = eucoelomate formed via schizocoely (protostome).",
+      "finding_ids": [
+        "FND-UB-BIO112-003",
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-008"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7160c6650539",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Q2 Algal gametes"
+        },
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Non-vascular plant matching & traits"
+        },
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q12-Q13; Section B Q22, Q28; Section C Q31"
+        }
+      ],
+      "student_provenance_label": "Original recall drill modeled on historical UB BIO112 keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-ALT-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "alternation_of_generations",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "explain alternation of generations bio112",
+        "what is alternation of generations bio112",
+        "how does alternation of generations work bio112",
+        "break down plant life cycle bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "alternation of generations",
+          "gametophyte",
+          "sporophyte"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "Alternation of generations is the universal life cycle of all land plants, cycling between two **multicellular** generations that differ genetically (n vs 2n) and morphologically (heteromorphic). Trace the loop in four steps tested directly in historical UB BIO112 marking schemes:\n1. **Haploid (n) Gametophyte:** Produces haploid gametes by **MITOSIS**—sperm inside **antheridia** and eggs inside **archegonia**.\n2. **Fertilization:** Sperm reaches the egg (by swimming via chemotaxis in bryophytes), fusing to form the **diploid (2n) zygote**—the first cell of the sporophyte generation.\n3. **Diploid (2n) Sporophyte:** The zygote divides by mitosis into the multicellular sporophyte.\n4. **Meiosis in sporangia:** Specialized cells inside the sporophyte's sporangia undergo **MEIOSIS** to generate **haploid (n) spores**, which germinate by mitosis into the next haploid gametophyte.\nKeep ploidy (n vs 2n) labeled on every arrow in exam diagrams.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q5, Q8, Q20, Q22; Section B Q3, Q7, Q10-Q11"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section B Q18a"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 2018 Plant Diversity marking scheme",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-ALT-EXP-02",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "alternation_of_generations",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "common mistakes in alternation of generations bio112",
+        "why do plants make gametes by mitosis bio112",
+        "help me understand gametophyte and sporophyte bio112",
+        "simplify alternation of generations bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "alternation of generations",
+          "gametophyte",
+          "sporophyte"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "misconception_correction",
+      "student_response": "Three traps in historical UB BIO112 Plant Diversity tests catch students who apply animal-reproduction rules to plants:\n1. **\"Gametes come from meiosis\":** FALSE in land plants! The gametophyte is *already* haploid (n), so halving it again is impossible—land plants produce **gametes by MITOSIS** and **spores by MEIOSIS** (inside the diploid sporophyte's sporangia).\n2. **\"Gametophyte and sporophyte are isomorphic / genetically identical\":** FALSE—land-plant alternation of generations is **heteromorphic** (different body forms) and genetically distinct (n vs 2n).\n3. **\"Moss sporophytes are independent\":** FALSE—in bryophytes (mosses, liverworts, hornworts), the **haploid gametophyte** is the prominent photosynthetic stage and the diploid sporophyte remains physically attached and nutritionally **dependent** on it via a foot.\nRemember: **Gametophyte -> Mitosis -> Gametes**; **Sporophyte -> Meiosis -> Spores**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q5, Q8, Q12, Q14, Q20, Q22"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 alternation-of-generations traps",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-ALT-CMP-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "alternation_of_generations",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "difference between gametophyte and sporophyte bio112",
+        "gametophyte vs sporophyte bio112",
+        "compare gametophyte and sporophyte bio112",
+        "sporophyte in bryophytes vs vascular plants bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "gametophyte",
+          "sporophyte",
+          "alternation of generations"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Contrast the **gametophyte** and **sporophyte** on four exact dimensions tested in historical UB BIO112 exams:\n- **Ploidy & origin:** The **gametophyte** is **haploid (n)**, developing by mitosis from a haploid spore. The **sporophyte** is **diploid (2n)**, beginning with the fertilized **zygote**.\n- **Reproductive output & division:** The gametophyte produces **gametes** (sperm in antheridia, eggs in archegonia) by **mitosis**; the sporophyte produces **haploid spores** inside sporangia by **meiosis**.\n- **Dominance across non-vascular vs vascular plants:** In **non-vascular bryophytes** (mosses, liverworts, hornworts), the prominent, free-living photosynthetic plant is the **gametophyte**, while the small sporophyte (foot, seta, capsule) depends on it for nutrients. In **vascular plants** (ferns, gymnosperms, angiosperms), the evolutionary trend reverses: the **sporophyte** becomes progressively **larger and independent**, while the gametophyte shrinks dramatically.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-004"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q7, Q8, Q12, Q13, Q14; Section B Q3, Q7"
+        },
+        {
+          "source_hash": "014d492b9b65",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "unknown",
+          "locator": "2002/2003 Sem 2 Exam Section B Q19"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Plant Diversity exams",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-POR-CMP-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "porifera_vs_cnidaria",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "difference between porifera and cnidaria bio112",
+        "porifera vs cnidaria bio112",
+        "compare sponges and cnidarians bio112",
+        "distinguish porifera from cnidaria bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "porifera",
+          "cnidaria",
+          "sponges",
+          "jellyfish"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "Historical UB BIO112 Animal Diversity tests highlight **Porifera** vs **Cnidaria** as the leap from cellular to tissue-grade animals:\n- **Symmetry & Grade:** **Porifera (sponges, Subkingdom Parazoa)** are **asymmetrical** loose cell aggregations with **NO true tissues, germ layers, mouth, gut, muscles, or nerves**. **Cnidaria (Radiata)** show **radial symmetry** and **diploblastic** true tissues (**ectoderm** + **endoderm** separated by acellular **mesoglea**) with a simple nerve net.\n- **Feeding & Signature Structures:** Sponges filter-feed via flagellated **choanocytes** (water enters **ostia** regulated by porocytes, exits the **osculum**; digestion is **intracellular**; **amoebocytes** transport food; calcareous/siliceous **spicules** provide skeletal support). Cnidarians capture prey using stinging **nematocysts** and digest inside an **incomplete gastrovascular cavity**.\n- **Body Forms:** Adult sponges are sessile; cnidarians alternate between sessile asexual **polyp** and free-swimming sexual **medusa** (e.g., colonial Hydrozoan *Obelia*).",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q1, Q7, Q14-Q16, Q19; Section B Q23-Q24, Q26-Q27; Section C Q33"
+        },
+        {
+          "source_hash": "451055f72b3f",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Quiz 3 Porifera"
+        },
+        {
+          "source_hash": "f13698c83d6b",
+          "material_type": "past_test",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Quiz 4 Cnidaria"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Animal Diversity answer keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-POR-CMP-02",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "porifera_vs_cnidaria",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how to answer porifera vs cnidaria bio112",
+        "why are sponges parazoa bio112",
+        "polyp vs medusa and sponges bio112",
+        "contrast porifera and cnidaria bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "porifera",
+          "cnidaria",
+          "parazoa",
+          "sponges",
+          "polyp",
+          "medusa"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "weak_vs_strong_answer",
+      "student_response": "When UB BIO112 asks how Cnidaria advance beyond Porifera—or why Cnidarians share a closer common ancestor with other animals than sponges do—vague descriptions lose marks. Compare:\n- **Weak:** \"Sponges are simple and don't move, while jellyfish sting and swim.\"\n- **Strong:** \"Porifera (**Parazoa**) operate at the **cellular level** with no true tissues, no germ layers, no mouth or digestive cavity, and intracellular digestion driven by **choanocytes**, **amoebocytes**, and **porocytes**. Cnidaria (**Eumetazoa / Radiata**) possess **true tissue layers** (diploblastic ectoderm and endoderm with acellular **mesoglea**), radial symmetry, **nematocysts** for prey capture/defense, an incomplete gastrovascular cavity, a planula larva, and dimorphic **polyp** (sessile, asexual) and **medusa** (free-swimming, sexual, thicker mesoglea) body plans.\"\nNotice that naming **possession of true tissue layers** is the exact 1-mark evolutionary criterion credited in UB's 2009 official key.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section B Q23-Q24, Q26-Q27; Section A Q15, Q19"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q2, Q14"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Animal Diversity rubrics",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-POR-CMP-03",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "porifera_vs_cnidaria",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "quiz me on porifera vs cnidaria bio112",
+        "porifera vs cnidaria traps bio112",
+        "diff between porifera and cnidaria bio112",
+        "choanocytes vs nematocysts bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "porifera",
+          "cnidaria",
+          "choanocytes",
+          "nematocysts",
+          "spicules"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "diagnostic_question",
+      "student_response": "Check your mastery of Porifera vs Cnidaria against three classic UB BIO112 MCQ traps:\n1. **Structure swap:** Assign each term to **Porifera** or **Cnidaria**: *choanocytes*, *spicules*, *nematocysts*, *mesoglea*, *ostia/osculum*, *gastrovascular cavity*.\n2. **Body-form contrast:** In cnidarians, which form is the **sexual** stage—polyp or medusa—and which body layer differs most prominently between the two forms?\n3. **Why are sponges still animals?** Despite lacking tissues, nerves, and muscles, give two animal traits sponges share (tested in UB's 2020 test).\n\n**Quick key:** Porifera = choanocytes, spicules, ostia/osculum; Cnidaria = nematocysts, mesoglea, gastrovascular cavity. The sexual form is the **medusa**, differing most in its thick **mesoglea**. Sponges are animals because they are **multicellular heterotrophs** lacking cell walls with embryonic cleavage/development.",
+      "exercise_prompt": "Classify choanocytes, spicules, nematocysts, and mesoglea into Porifera vs Cnidaria; identify the sexual cnidarian body form and its thicker middle layer.",
+      "exercise_solution": "Porifera: choanocytes (filter-feeding collar cells), spicules (skeletal support). Cnidaria: nematocysts (stinging prey-capture/defense structures), mesoglea (acellular layer between ectoderm & endoderm). Sexual body form: free-swimming medusa, differing most from the sessile polyp in its expanded mesoglea.",
+      "finding_ids": [
+        "FND-UB-BIO112-007"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "8ef03689d822",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2009",
+          "locator": "Section A Q4, Q14, Q15; Section B Q27"
+        },
+        {
+          "source_hash": "885ee0fd4949",
+          "material_type": "lecture_notes",
+          "authority": "lecturer_material_candidate",
+          "academic_year": "2020",
+          "locator": "Q11 (Why sponges are animals)"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Porifera & Cnidaria tests",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-BRY-CMP-01",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "bryophytes_classification",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "difference between mosses liverworts and hornworts bio112",
+        "bryophyta vs hepatophyta vs anthocerophyta bio112",
+        "compare nonvascular plants bio112",
+        "classify bryophytes bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "bryophyta",
+          "hepatophyta",
+          "anthocerophyta",
+          "mosses",
+          "liverworts",
+          "hornworts",
+          "bryophytes"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "concept_comparison",
+      "student_response": "All three non-vascular phyla share a dominant haploid gametophyte, lack true xylem/phloem, and rely on dense growth and capillary action—but historical UB BIO112 marking keys separate them cleanly:\n- **Bryophyta (Mosses):** Leafy body with stem-like **caulidia** and spirally arranged **phyllidia** (no true stems/leaves); juvenile filamentous **protonema**; limited internal transport via **hydroids** in larger mosses; capsule topped by an **operculum** and dispersing spores in dry air via **peristome teeth**.\n- **Hepatophyta / Marchantiophyta (Liverworts):** Considered the **most ancient** surviving land-plant lineage; thalloid or leafy with unicellular rhizoids; dioecious *Marchantia* (antheridiophores/archegoniophores, gemmae) vs monoecious *Riccia*; spore dispersal via hygroscopic **elaters**.\n- **Anthocerophyta (Hornworts):** Simplest, always-thalloid gametophyte with a **SINGLE chloroplast per cell**, NO protonema stage, and a unique **horn-like, needle-shaped sporangium**.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Pages 1-2, Q1-Q6 (Three non-vascular phyla key)"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q11, Q15, Q16, Q18, Q21; Section B Q4, Q8"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 non-vascular marking keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-BRY-CMP-02",
+      "intent_id": "INT-TOPIC-COMPARE-CONCEPTS",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "bryophytes_classification",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "how to tell bryophyta hepatophyta and anthocerophyta apart bio112",
+        "bryophytes traps bio112",
+        "mosses vs liverworts vs hornworts bio112",
+        "three features differentiating nonvascular plants bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "bryophyta",
+          "hepatophyta",
+          "anthocerophyta",
+          "mosses",
+          "liverworts",
+          "hornworts"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "marking_mistake",
+      "student_response": "Historical UB BIO112 Test 2 keys pinpoint exact slip-ups on non-vascular plant classification—memorize these four quick separators:\n1. **The 3 official differentiating criteria:** UB's Test 2 marking key credits (a) **plant body type** (thalloid vs leafy with caulidia/phyllidia/rhizoids), (b) **type of phyllidia**, and (c) **presence of a juvenile phase** (protonema present in mosses/some liverworts, absent in hornworts).\n2. **Hornwort single-item fingerprint:** Whenever an MCQ asks how hornworts differ from mosses and liverworts, look straight for **\"a single chloroplast per cell\"** (and needle-shaped horn-like sporangium).\n3. **Hydroids ≠ xylem:** Some large mosses have **hydroids** for limited water conduction, yet still lack true lignified xylem and phloem.\n4. **Dispersal mechanism swap:** **Elaters** belong to **liverworts** (*Marchantia*); **peristome teeth** belong to **mosses**—both operate in **dry** air.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 2, Three differentiating features & hornwort/moss keys"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section A Q15, Q16; Section B Q4, Q8, Q13"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Test 2 marking keys",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    },
+    {
+      "id": "RSP-UB-BIO112-TOP-BRY-EXP-01",
+      "intent_id": "INT-TOPIC-EXPLAIN-CONCEPT",
+      "institution_scope": "UB",
+      "jurisdiction_scope": "BW",
+      "programme_scope": "BSc",
+      "module_code": "BIO112",
+      "topic_scope": "bryophytes_classification",
+      "applicable_period": "Semester 2 (historical UB baseline, 2003-2020)",
+      "supported_phrases": [
+        "explain marchantia bio112",
+        "marchantia sporophyte foot seta capsule elaters bio112",
+        "explain liverworts bio112",
+        "how do liverworts disperse spores bio112"
+      ],
+      "required_conditions": {
+        "requires_module_match": true,
+        "requires_topic_keywords": [
+          "marchantia",
+          "liverworts",
+          "hepatophyta",
+          "elaters",
+          "foot",
+          "seta",
+          "capsule"
+        ]
+      },
+      "disqualifying_conditions": {
+        "reject_if_attachment": true,
+        "reject_if_numbers": true,
+        "reject_if_personal_grade": true,
+        "reject_if_followup_reference": true,
+        "reject_if_other_institution": true
+      },
+      "teaching_approach": "step_by_step_explanation",
+      "student_response": "*Marchantia polymorpha* is UB BIO112's flagship liverwort (Phylum Hepatophyta / Marchantiophyta). Walk through its anatomy and reproduction using the exact terms tested in historical UB marking schemes:\n1. **Dominant haploid gametophyte:** Photosynthetic flat **thallus** anchored by unicellular **rhizoids**. Unlike monoecious *Riccia*, *Marchantia* is **dioecious**—separate male and female thalli raise umbrella-like **antheridiophores** (bearing antheridia) and **archegoniophores** (bearing archegonia). Asexually, it propagates via **gemmae** (in gemmae cups) and **fragmentation**.\n2. **Dependent diploid sporophyte:** After flagellated sperm swim to the egg (via **chemotaxis** in liquid water), the zygote grows into a dependent sporophyte with three elements: **foot** (anchors into gametophyte), **seta** (stalk), and **capsule** (sporangium).\n3. **Dry spore dispersal:** Inside the capsule, **meiosis** forms haploid spores alongside hygroscopic **elaters**—cells that change shape and twist under **dry** conditions to burst the capsule (dehiscence) and scatter spores.",
+      "exercise_prompt": null,
+      "exercise_solution": null,
+      "finding_ids": [
+        "FND-UB-BIO112-005",
+        "FND-UB-BIO112-006"
+      ],
+      "source_refs": [
+        {
+          "source_hash": "5edd9a9e1e6a",
+          "material_type": "marking_scheme",
+          "authority": "unverified",
+          "academic_year": "unknown",
+          "locator": "Page 1, Q3-Q4 (Marchantia cloze key)"
+        },
+        {
+          "source_hash": "7c0bb4560ac2",
+          "material_type": "marking_scheme",
+          "authority": "institutional_official_candidate",
+          "academic_year": "2018",
+          "locator": "Section B Q4, Q5, Q9, Q10, Q13, Q15"
+        }
+      ],
+      "student_provenance_label": "Grounded in historical UB BIO112 Marchantia marking schemes",
+      "evidence_strength": "high",
+      "academic_review_status": "evidence_verified",
+      "independent_review_status": "pending_astra",
+      "content_version": "2026-12-05.1",
+      "last_reviewed_at": "2026-12-05T02:30:00Z",
+      "expires_at": "2027-06-05T00:00:00Z",
+      "publication_status": "published",
+      "rollback_parent_id": null
+    }
+  ],
+  "coverage_gaps": [
+    "No official UB BIO112 course outline is present in the reviewed historical corpus, so current credit load, exact CA-to-exam percentage split, and active lecture sequence must be verified against this semester's handout.",
+    "No post-2018 Plant Diversity marking schemes or post-2003 Semester 2 final examination papers exist in the archive, limiting visibility into recent final exam formatting and section weightings.",
+    "Gymnosperm, angiosperm (floral/double-fertilization), fungal, microbial/protist, and vertebrate/chordate marking schemes are sparsely represented or absent in the archived BIO112 files compared to algae, bryophytes, Porifera, Cnidaria, and early metazoan body plans.",
+    "BIO112 laboratory practical manuals, microscopy dissection checklists, and specimen identification rubrics are not present in the historical corpus."
+  ]
+}

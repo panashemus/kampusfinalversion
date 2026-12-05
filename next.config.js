@@ -4,6 +4,9 @@ const nextConfig = {
     ignoreDuringBuilds: false,
   },
   images: { unoptimized: true },
+  outputFileTracingIncludes: {
+    '/api/kritic-audit': ['./data/kritic-intelligence/**/*'],
+  },
 };
 
 module.exports = nextConfig;
