@@ -227,12 +227,12 @@
       "academic_period": "2013-2023",
       "finding_type": "worked_example",
       "research_question": "What exact body-paragraph blueprint is taught in COM141 for synthesizing academic sources?",
-      "conclusion": "COM141's Development Paragraph Structure worksheet mandates synthesizing at least two cited sources inside a single coherent body paragraph through a strict sequence: (1) Topic Sentence stating the paragraph claim; (2) writer's own words explaining/developing the argument; (3) signalling phrase introducing Evidence 1 (quote or paraphrase with APA citation); (4) writer's own analysis/interpretation of Evidence 1; (5) transition/signposting word introducing Evidence 2 (with citation) + writer's interpretation linking both sources; and (6) Concluding sentence tying the synthesis back to the essay's main thesis.",
+      "conclusion": "An archived development-paragraph worksheet asks the writer to synthesize at least two sources in one paragraph. Its model uses a topic sentence, introduced evidence, interpretation, a transition to the second source, further interpretation and a closing link. Apply the model to that exercise and check the instructions for other assignments.",
       "supporting_evidence": "Development Paragraph Structure worksheet (`c8cd1cb413a8`) lays out this exact 8-slot blueprint requiring 2+ synthesized sources, signalling phrases, citations, reader interpretation, and transitions; Guide to Signposts (`379c0df55179`) reinforces inter- and intra-paragraph signposting.",
       "counterevidence": "Students frequently drop standalone quotes without signalling phrases or stop immediately after a citation without analyzing what the source proves—known as 'quote dumping.'",
-      "uncertainties": "Short timed exam paragraphs may allow one strong piece of evidence when sources are closed-book, whereas researched essays explicitly require multi-source synthesis.",
-      "alternative_interpretations": "Your own voice must bookend and interpret every source—the sources support your topic sentence rather than replacing your argument.",
-      "proposed_student_explanation": "Follow COM141's Development Paragraph blueprint: Topic Sentence -> your explanation -> Signalling phrase + Source 1 + your analysis -> Transition + Source 2 + your analysis -> Concluding tie-back.",
+      "uncertainties": "The cited files lack an independently verified UB header. They support the description of this worksheet, while current COM141 marking requirements remain unconfirmed.",
+      "alternative_interpretations": "Other paragraph structures can support synthesis.",
+      "proposed_student_explanation": "Build a paragraph around one claim. Introduce and cite two pieces of evidence, explain how they relate, and link the result to your thesis. This is the sequence in the archived worksheet.",
       "source_refs": [
         {
           "source_hash": "c8cd1cb413a8",
@@ -249,12 +249,13 @@
           "locator": "pages 2-3 — Signposting in Essays"
         }
       ],
-      "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "evidence_strength": "medium",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     },
     {
       "id": "FND-UB-COM141-006",
@@ -312,7 +313,7 @@
       "academic_period": "2017-2023",
       "finding_type": "marking_mistake",
       "research_question": "What APA referencing rules and plagiarism traps are tested most strictly in COM141?",
-      "conclusion": "COM141 enforces two-part APA referencing: brief In-Text Citations (narrative `Surname (Year)` or parenthetical `(Surname, Year)`, `et al.` for multi-author sources, page numbers for direct quotes, and `A (Year) cited in B (Year)` for secondary citations) strictly paired with a complete alphabetical **Reference List** containing ONLY sources actually cited in the text (distinct from a **Bibliography** of broader background reading). Plagiarism encompasses six distinct offenses: Complete/Direct verbatim copying, **Inappropriate Paraphrasing / Patchwriting** (swapping a few words while retaining original structure without credit), **Mosaic/Patchwork plagiarism** (stitching multiple uncited sources), **Source-based plagiarism** (fabricated sources or hiding a secondary source), **Collusion**, and **Self-plagiarism** (reusing your own previous work without citing).",
+      "conclusion": "COM141 enforces two-part APA referencing: brief In-Text Citations (narrative `Surname (Year)` or parenthetical `(Surname, Year)`, under APA 7, both names for two authors and the first author plus `et al.` for three or more unless ambiguous, page numbers for direct quotes, and `A (Year) cited in B (Year)` for secondary citations) strictly paired with a complete alphabetical **Reference List** containing ONLY sources actually cited in the text (distinct from a **Bibliography** of broader background reading). Plagiarism encompasses six distinct offenses: Complete/Direct verbatim copying, **Inappropriate Paraphrasing / Patchwriting** (swapping a few words while retaining original structure without credit), **Mosaic/Patchwork plagiarism** (stitching multiple uncited sources), **Source-based plagiarism** (fabricated sources or hiding a secondary source), **Collusion**, and **Self-plagiarism** (reusing your own previous work without citing).",
       "supporting_evidence": "Referencing and Plagiarism slides (`f8151d4a3677` slides 4-22), Examples of Plagiarism (`f45d4fc46e42`), and APA Style Guides (`c2895ba015f1`, `41fff39752cf`, `24df29421d75`) explicitly codify Reference List vs Bibliography, narrative/parenthetical/secondary APA citations, and all six plagiarism forms.",
       "counterevidence": "Archived COM141 handouts reference APA 6th edition (including place of publication before publisher and `et al.` differences), whereas APA 7th dropped publisher city—students should confirm whether their lecturer grades strictly on APA 6th or 7th.",
       "uncertainties": "Minor punctuation conventions between APA 6th (e.g., publisher location, `et al.` threshold) and APA 7th should be checked against the current semester rubric, though the core Author-Year pairing and anti-plagiarism rules are identical.",
@@ -358,12 +359,12 @@
       "academic_period": "2023",
       "finding_type": "course_structure",
       "research_question": "What scientific information-literacy skills are taught through UB Library Module 4 in COM141?",
-      "conclusion": "COM141 Module 4 trains science students to navigate UB Library resources (print, electronic databases, reference works, UB Library Catalogue, EBSCOhost, and Google Scholar versus general Google) using structured keyword/synonym search strategies, distinguish primary from secondary scientific sources, and critically evaluate every source by authority, publication date/timeliness, domain type (educational/institutional vs commercial), accuracy, validity, and bias before citing it ethically.",
+      "conclusion": "The archived UB Library module trains students to search the catalogue and databases, including EBSCOhost, compare Google Scholar with a general search, distinguish primary from secondary sources and evaluate sources by authority, timeliness, accuracy, validity and viewpoint.",
       "supporting_evidence": "COM141 Library Module outline (`6470791a9f53`) and UB Library Brochure (`f5e2de0d7b52`) specify the three library sessions (orientation + keyword/synonym search -> UB Catalogue & EBSCOhost -> Google Scholar) and six source-evaluation criteria.",
       "counterevidence": "Relying solely on top general Google blog results undermines scientific credibility and triggers evaluation penalties on COM141 research tasks.",
       "uncertainties": "Specific database interfaces update over time, though keyword/synonym searching and credibility criteria stay unchanged.",
       "alternative_interpretations": "Using UB Library's EBSCOhost and Google Scholar directly supplies clean citation metadata that cuts APA referencing errors in half.",
-      "proposed_student_explanation": "Search UB Library Catalogue, EBSCOhost, and Google Scholar with keyword synonyms, separate primary from secondary science sources, and vet authority, date, domain, and bias before citing.",
+      "proposed_student_explanation": "Use synonyms to locate a study in the catalogue or a research database. Check what the authors measured, when it was published and what evidence supports their conclusion.",
       "source_refs": [
         {
           "source_hash": "6470791a9f53",
@@ -381,11 +382,12 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
+      "review_status": "independently_reviewed",
       "content_version": "2026-12-05.1",
       "last_reviewed_at": "2026-12-05T02:30:00Z",
       "expires_at": "2027-06-05T00:00:00Z",
-      "publication_status": "published"
+      "publication_status": "published",
+      "independent_review_status": "independently_reviewed"
     }
   ],
   "responses": [

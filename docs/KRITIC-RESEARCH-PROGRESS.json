@@ -1,6 +1,6 @@
 {
   "version": "2026-12-05.1",
-  "updated_at": "2026-12-05T12:10:24.004Z",
+  "updated_at": "2026-12-05T19:12:29.499Z",
   "phase_status": {
     "phase_1_baseline": "completed",
     "phase_2_corpus_ingestion": "completed",
@@ -42,10 +42,10 @@
     "responses": 601,
     "published_responses": 601,
     "review_breakdown": {
-      "evidence_verified": 117,
+      "evidence_verified": 108,
       "single_model_reviewed": 9,
-      "independently_reviewed": 5,
-      "disputed": 4,
+      "independently_reviewed": 15,
+      "disputed": 3,
       "rejected": 0
     }
   }

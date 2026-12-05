@@ -296,7 +296,7 @@
       "academic_period": "2019-2024",
       "finding_type": "marking_mistake",
       "research_question": "Where do students lose marks in UB PHY112 impulse and average impact force questions?",
-      "conclusion": "UB impulse questions consistently feature a ball given in grams that rebounds opposite to its approach direction; omitting the negative velocity sign on rebound and failing to convert grams to kilograms are the primary calculation failures.",
+      "conclusion": "UB impulse questions consistently feature a ball given in grams that rebounds opposite to its approach direction; omitting the negative velocity sign on rebound and failing to convert grams to kilograms both give incorrect impulses.",
       "supporting_evidence": "2019/20 Test 2 A2 uses a 360 g ball approaching at 4 m/s and turning back at 8 m/s over 0.3 s; 2023/24 Test 2 Q2(b) uses a 530 g ball approaching at 3.5 m/s and kicked back at 5.0 m/s over 0.3 s; 2022 Daily Quiz uses a 150 g baseball moving at 25 m/s hit back at 40 m/s over 0.015 s.",
       "counterevidence": "One-way acceleration impulses without direction reversal do not flip signs, though unit conversion to SI kilograms remains mandatory.",
       "uncertainties": "Whether examiners award partial credit if sign is flipped only in impulse magnitude while direction is stated verbally is undocumented.",
@@ -342,7 +342,7 @@
       "academic_period": "2007-2020",
       "finding_type": "concept_relationship",
       "research_question": "How does UB PHY112 assess horizontal circular motion, flat curves, and banked curves?",
-      "conclusion": "UB assessments directly pair flat-road cornering (static friction supplies centripetal force, yielding mu_s = v^2/(rg)) with frictionless banked curves (horizontal normal component supplies centripetal force, yielding tan(theta) = v^2/(rg)), alongside rpm-to-rad/s conversions and conical pendulums.",
+      "conclusion": "UB assessments directly pair flat-road cornering (static friction supplies centripetal force, requiring mu_s ≥ v²/(rg), with equality at impending slip) with frictionless banked curves (horizontal normal component supplies centripetal force, yielding tan(theta) = v^2/(rg)), alongside rpm-to-rad/s conversions and conical pendulums.",
       "supporting_evidence": "2019/20 Test 2 A4 asks for both the flat-road friction coefficient and the frictionless banking angle for a 24 m/s car on a 65 m radius curve; 2007 Final A3, 2014/15 Test 2 A1/B5, 2019/20 Test 2 B4a, and Tutorial MC9 test rpm-to-rad/s conversions, ultracentrifuge accelerations in multiples of g, and conical pendulums.",
       "counterevidence": "Banked curves with friction included did not appear in the sampled past papers, though standard Giancoli mechanics treatments cover them; students should verify if current tutorials include friction on banked curves.",
       "uncertainties": "Recent 2023-2024 sampled papers weighted circular motion less heavily than 2014-2019 papers, though the topic remains part of standard mechanics.",
@@ -6008,7 +6008,7 @@
         "reject_if_followup_reference": true
       },
       "teaching_approach": "step_by_step_explanation",
-      "student_response": "In UB PHY112 circular-motion questions (e.g., 2019/20 Test 2 A4), keep the coordinate axes **horizontal and vertical**—do *not* tilt axes along the slope, because centripetal acceleration points strictly horizontally toward the centre of the circular track!\n\n- **Case 1 — Flat horizontal curve (friction holds the car):**\n  - Vertical: $N = mg$.\n  - Horizontal radial: static friction supplies centripetal force, $f_s = \\mu_s N = \\frac{mv^2}{r} \\implies \\mu_s = \\frac{v^2}{rg}$.\n- **Case 2 — Frictionless banked curve at angle $\\theta$:**\n  - Resolve normal force $N$: vertical component balances weight ($N\\cos\\theta = mg$), horizontal component supplies centripetal force ($N\\sin\\theta = \\frac{mv^2}{r}$).\n  - Divide the two equations ($N$ and $m$ cancel):\n    $$\\tan\\theta = \\frac{v^2}{rg} \\implies \\theta = \\arctan\\!\\left(\\frac{v^2}{rg}\\right).$$",
+      "student_response": "In UB PHY112 circular-motion questions (e.g., 2019/20 Test 2 A4), keep the coordinate axes **horizontal and vertical**—do *not* tilt axes along the slope, because centripetal acceleration points strictly horizontally toward the centre of the circular track!\n\n- **Case 1 — Flat horizontal curve (friction holds the car):**\n  - Vertical: $N = mg$.\n  - Horizontal radial: at the limiting speed, static friction supplies centripetal force, $f_s = \\mu_s N = \\frac{mv^2}{r} \\implies \\mu_s = \\frac{v^2}{rg}$.\n- **Case 2 — Frictionless banked curve at angle $\\theta$:**\n  - Resolve normal force $N$: vertical component balances weight ($N\\cos\\theta = mg$), horizontal component supplies centripetal force ($N\\sin\\theta = \\frac{mv^2}{r}$).\n  - Divide the two equations ($N$ and $m$ cancel):\n    $$\\tan\\theta = \\frac{v^2}{rg} \\implies \\theta = \\arctan\\!\\left(\\frac{v^2}{rg}\\right).$$",
       "exercise_prompt": null,
       "exercise_solution": null,
       "finding_ids": [

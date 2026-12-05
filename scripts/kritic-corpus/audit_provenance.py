@@ -4,6 +4,7 @@ import csv
 import hashlib
 import io
 import json
+import itertools
 import re
 import zipfile
 from collections import Counter
@@ -41,6 +42,17 @@ def phrases(text):
 
 for part in parts:
     findings = {f["id"]: f for f in part["findings"]}
+    peers = {}
+    groups = {}
+    for response in part["responses"]:
+        groups.setdefault((response["intent_id"], response["topic_scope"]), []).append(response)
+    for group in groups.values():
+        for first, second in itertools.combinations(group, 2):
+            a, b = (set(re.findall(r"[a-z0-9]{3,}", r["student_response"].lower())) for r in (first, second))
+            score = len(a & b) / len(a | b) if a or b else 0.0
+            for record, other in ((first, second), (second, first)):
+                if record["id"] not in peers or score > peers[record["id"]][0]:
+                    peers[record["id"]] = (score, other["id"])
     for record in [*part["findings"], *part["responses"]]:
         issues = set()
         matched = 0
@@ -75,13 +87,24 @@ for part in parts:
         status = record.get("independent_review_status", "pending_astra")
         if any(findings[f].get("review_status") == "disputed" for f in record.get("finding_ids", [])):
             issues.add("disputed supporting finding")
-        rows.append([record["id"], part["module_code"], status, len(record["source_refs"]), matched, " | ".join(sorted(issues))])
+        score, peer = peers.get(record["id"], (None, ""))
+        materials = sorted({ref["material_type"] for ref in record["source_refs"]})
+        exercise = bool(record.get("exercise_prompt"))
+        rows.append([
+            record["id"], part["module_code"], status, len(record["source_refs"]), matched,
+            " | ".join(sorted(issues)), " | ".join(materials),
+            record.get("research_question", ""), record.get("teaching_approach", ""),
+            "yes" if exercise else "no" if "student_response" in record else "",
+            " | ".join(record.get("finding_ids", [])), peer, "" if score is None else round(score, 4),
+        ])
 
 for archive in archives.values():
     archive.close()
 with args.ledger.open("w", encoding="utf8", newline="") as output:
     writer = csv.writer(output, lineterminator="\n")
-    writer.writerow(["record", "module", "independent_status", "references", "matching_original_digests", "review_flags"])
+    writer.writerow(["record", "module", "independent_status", "references", "matching_original_digests",
+                     "review_flags", "source_types", "question_under_review", "declared_teaching_approach",
+                     "has_separate_exercise", "supporting_findings", "closest_same_topic_peer", "token_jaccard"])
     writer.writerows(rows)
 print(f"{len(rows)} records, {sum(checked.values())}/{len(checked)} distinct original digests matched.")
-print(Counter(flag for row in rows for flag in row[-1].split(" | ") if flag))
+print(Counter(flag for row in rows for flag in row[5].split(" | ") if flag))
