@@ -1,4 +1,5 @@
 import { lawTeachingContext } from '@/lib/kritic-law';
+import { createHash, randomUUID } from 'node:crypto';
 import { NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 import { requireUser, boundedJson, HttpError, errorResponse } from '@/lib/server/auth';
@@ -63,6 +64,7 @@ async function releaseUnsuccessfulReservation(ticket: string) {
 export async function POST(req: Request) {
   const startedAt = Date.now();
   let cleanupUploads: (() => Promise<void>) | undefined;
+  let releaseDelivery: (() => PromiseLike<unknown>) | undefined;
   try {
     const raw = await boundedJson(req, 1_000_000);
     if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
@@ -86,9 +88,25 @@ export async function POST(req: Request) {
 
     // Idempotent replay: retries, refreshes or double-clicks return the exact
     // delivered message without deducting a second quota or rotating variants.
+    const switchState = await resolveKriticRuntimeSwitch(() => fetchRuntimeConfigFromDb(admin));
+    const userEligibility = isUserEligibleForCuratedMode(switchState, user.id);
+    if (userEligibility.deliverDirect) {
+      const lease = { p_user_id: user.id, p_token: randomUUID() };
+      const claim = await admin?.rpc('claim_kritic_delivery', lease);
+      if (!claim || claim.error) throw new HttpError(503, 'Study service unavailable. Please retry shortly.');
+      if (claim.data !== true) throw new HttpError(409, 'Your previous study request is still processing. Please retry shortly.');
+      releaseDelivery = () => admin!.rpc('release_kritic_delivery', lease);
+    }
+    // Keep cached answers scoped to the prompt, programme, institution and rollout.
+    // The revision prefix also invalidates previously cached, disputed content.
     if (input.idempotencyKey) {
+      input.idempotencyKey = createHash('sha256').update(JSON.stringify([
+        'astra-1', profile.university, profile.course_code, userEligibility.deliverDirect,
+        input.idempotencyKey, input.mode, input.promptText, input.chatId, input.sourcePostId,
+        input.history, input.examTopic, input.examDate, input.fileKinds, input.filePaths, input.images,
+      ])).digest('hex');
       const replayed = await lookupIdempotentResponse(admin, user.id, input.idempotencyKey);
-      if (replayed) {
+      if (replayed && (userEligibility.deliverDirect || !String(replayed.routing_path).includes('curated'))) {
         return NextResponse.json(
           { ...replayed, idempotent_replay: true },
           { headers: { 'Cache-Control': 'no-store' } },
@@ -113,10 +131,8 @@ export async function POST(req: Request) {
     }
 
     // --- ZERO-INFERENCE CURATED INTELLIGENCE RESOLVER (runs BEFORE Gemini quota reservation) ---
-    const switchState = await resolveKriticRuntimeSwitch(() => fetchRuntimeConfigFromDb(admin));
-    const userEligibility = isUserEligibleForCuratedMode(switchState, user.id);
     const seenVariants =
-      switchState.mode !== 'off' && !input.filePaths.length && !input.images.length && !input.sourcePostId
+      userEligibility.deliverDirect && !input.filePaths.length && !input.images.length && !input.sourcePostId
         ? await fetchUserSeenVariants(admin, user.id)
         : [];
 
@@ -139,6 +155,9 @@ export async function POST(req: Request) {
       if (userEligibility.deliverDirect) {
         const rateCheck = await reserveCuratedInteractionRateLimit(db as any);
         if (!rateCheck.allowed) {
+          if (rateCheck.reason === 'unavailable') {
+            throw new HttpError(503, 'The study service is temporarily unavailable. Please try again.');
+          }
           throw new HttpError(
             429,
             rateCheck.reason === 'rate_limited_minute'
@@ -148,6 +167,7 @@ export async function POST(req: Request) {
         }
 
         const payload = {
+          delivery_id: randomUUID(),
           reply: routeDecision.rendered_reply,
           benchmark_used: matched.student_provenance_label,
           is_preview: false,
@@ -160,6 +180,7 @@ export async function POST(req: Request) {
 
         await Promise.all([
           recordVariantDelivery(admin, user.id, {
+            id: payload.delivery_id,
             response_id: matched.id,
             intent_id: matched.intent_id,
             module_code: matched.module_code,
@@ -254,7 +275,7 @@ export async function POST(req: Request) {
     if (!apiKey || !permittedModels.length) {
       // Section 16: If the live AI provider is unavailable, deliver an eligible
       // curated response ONLY if it genuinely answered the exact question.
-      if (routeDecision.path === 'A_CURATED_DIRECT' && routeDecision.matched_response && routeDecision.rendered_reply && switchState.mode !== 'off') {
+      if (routeDecision.path === 'A_CURATED_DIRECT' && routeDecision.matched_response && routeDecision.rendered_reply && userEligibility.deliverDirect) {
         const matched = routeDecision.matched_response;
         const rescuePayload = {
           reply: routeDecision.rendered_reply,
@@ -403,7 +424,7 @@ export async function POST(req: Request) {
           ? seenVariants[0].teaching_approach
           : undefined;
       const curatedFindingsContext =
-        switchState.mode !== 'off'
+        userEligibility.deliverDirect
           ? formatFindingsForLiveContext(routeDecision.supporting_findings, prevUnsuccessfulApproach)
           : '';
 
@@ -443,10 +464,11 @@ export async function POST(req: Request) {
         },
       });
 
+      const findingsUsed = userEligibility.deliverDirect ? routeDecision.supporting_findings.length : 0;
       const resolvedPath =
         routeDecision.path === 'C_LIVE_SUBSTANTIAL' || !quickAnswer || reserved.remaining === 0
           ? 'live_substantial'
-          : routeDecision.supporting_findings.length > 0
+          : findingsUsed > 0
             ? 'curated_live_personalized'
             : 'live_fallback';
 
@@ -457,7 +479,7 @@ export async function POST(req: Request) {
           ? 'Academic feedback · Lecturer rubric takes priority'
           : learning.institutional
             ? 'Historical UB MAT111 outlines · Original practice'
-            : routeDecision.supporting_findings.length > 0 && routeDecision.module_code
+            : findingsUsed > 0 && routeDecision.module_code
               ? `${routeDecision.module_code} · Validated research + personalised tutoring`
               : undefined,
         is_preview: false,
@@ -465,7 +487,7 @@ export async function POST(req: Request) {
         quota_used: true,
       };
 
-      void saveIdempotentResponse(admin, user.id, input.idempotencyKey, resolvedPath, undefined, responsePayload);
+      await saveIdempotentResponse(admin, user.id, input.idempotencyKey, resolvedPath, undefined, responsePayload);
       void recordKriticTelemetry(admin, {
         routing_path: resolvedPath,
         decision_reason: routeDecision.reason,
@@ -479,7 +501,7 @@ export async function POST(req: Request) {
         fallback_triggered: fallbackUsed,
       });
 
-      console.info('[Kritic delivery]',{routingPath:resolvedPath,intent:learning.intent,module:routeDecision.module_code||(learning.hasPack?learning.code:undefined),pack:learning.packVersion,model,trial,eligible:reserved.final,institutional:learning.institutional,hasPack:learning.hasPack,findingsUsed:routeDecision.supporting_findings.length,final:reserved.remaining===0,fallbackUsed,elapsedMs:Date.now()-startedAt});
+      console.info('[Kritic delivery]',{routingPath:resolvedPath,intent:learning.intent,module:routeDecision.module_code||(learning.hasPack?learning.code:undefined),pack:learning.packVersion,model,trial,eligible:reserved.final,institutional:learning.institutional,hasPack:learning.hasPack,findingsUsed,final:reserved.remaining===0,fallbackUsed,elapsedMs:Date.now()-startedAt});
       if (fallbackUsed) console.info('[Kritic provider] Recovery model succeeded.');
       return NextResponse.json(responsePayload, { headers: { 'Cache-Control': 'no-store' } });
     } catch {
@@ -489,7 +511,7 @@ export async function POST(req: Request) {
         routeDecision.path === 'A_CURATED_DIRECT' &&
         routeDecision.matched_response &&
         routeDecision.rendered_reply &&
-        switchState.mode !== 'off' &&
+        userEligibility.deliverDirect &&
         !input.filePaths.length &&
         !input.images.length &&
         !input.sourcePostId &&
@@ -542,6 +564,10 @@ export async function POST(req: Request) {
   } catch (error) {
     return errorResponse(error);
   } finally {
+    if (releaseDelivery) {
+      try { await releaseDelivery(); }
+      catch { console.error('[Kritic delivery] Lease will expire automatically.'); }
+    }
     if (cleanupUploads) {
       try { await cleanupUploads(); }
       catch { console.error('[Kritic attachment] Cleanup failed.'); }

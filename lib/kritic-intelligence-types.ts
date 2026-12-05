@@ -84,6 +84,7 @@ export type KriticResearchFinding = {
   source_refs: KriticSourceRef[];
   evidence_strength: KriticEvidenceStrength;
   review_status: KriticReviewStatus;
+  independent_review_status?: KriticIndependentReviewStatus;
   content_version: string;
   last_reviewed_at: string;
   expires_at: string;

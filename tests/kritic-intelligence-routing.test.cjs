@@ -515,15 +515,15 @@ test('End-to-end /api/kritic-audit route: zero external calls, zero AI quota ded
   assert.notEqual(bodyOff.routing_path, 'curated_direct');
   assert.equal(providerCalls, 2);
 
-  // 5. Provider outage: shadow mode rescues eligible curated prompt cleanly, while non-matching prompt returns 502 (NEVER unrelated cached answer!)
+  // A provider outage must respect a shadow-only rollout.
   process.env.KRITIC_CURATED_MODE = 'shadow';
   runtimeMode = 'shadow';
   providerFail = true;
   resetKriticStoreCache();
   const resRescue = await post({ promptText: 'phy112 is finishing me', idempotencyKey: 'idem-key-0004' });
-  assert.equal(resRescue.status, 200);
+  assert.equal(resRescue.status, 502);
   const bodyRescue = await resRescue.json();
-  assert.equal(bodyRescue.routing_path, 'outage_curated_rescue');
+  assert.equal(bodyRescue.curated_response_id, undefined);
 
   const resUnmatchedOutage = await post({ promptText: 'Why did I get 11/20 in my law assignment?', idempotencyKey: 'idem-key-0005' });
   assert.equal(resUnmatchedOutage.status, 502, 'Outage must NEVER substitute an unrelated curated response');
@@ -574,4 +574,60 @@ test('1,000 simulated concurrent users: sub-200ms p95 retrieval latency and zero
 
   assert.ok(p95 < 200, `1,000-user p95 (${p95}ms) exceeded 200ms target`);
   console.log(`LOAD BENCHMARK (1,000 concurrent users): wall=${wallMs.toFixed(1)}ms, p50=${p50.toFixed(2)}ms, p95=${p95.toFixed(2)}ms, p99=${p99.toFixed(2)}ms`);
+});
+test('1,200 out-of-scope prompts across institutions, modules and student tasks', () => {
+  const institutions = ['BIUST','BAC','Botho','BUAN','Boitekanelo'];
+  const modules = ['MAT111','MAT122','PHY112','PHY122','CHE101','CHE102','BIO111','BIO112','ICT121','ICT122','ICT141','COM141'];
+  const requests = ['how do I pass','how do I start','help me revise','what should I practise for','what is the exam strategy for','what are the common mistakes in','give me a study plan for','how should I prepare for','what should I focus on for','which topics matter for'];
+  const unique = new Set();
+  for (const institution of institutions) for (const module of modules) for (const request of requests) {
+    for (const context of [`I attend ${institution} and saw a UB guide.`, `My institution is ${institution}. The module code also appears elsewhere.`]) {
+      const promptText = `${context} ${request} ${module}?`;
+      unique.add(promptText);
+      const d = resolveKriticRoute({...UB_USER,institution,promptText});
+      assert.notEqual(d.path,'A_CURATED_DIRECT',promptText);
+      assert.equal(d.supporting_findings.some(f=>f.institution_scope==='UB'),false,promptText);
+    }
+  }
+  assert.equal(unique.size,1200);
+});
+
+test('1,008 in-scope module prompts needing the student’s facts, a second task, or live reasoning', () => {
+  const modules = ['MAT111', 'MAT122', 'PHY112', 'PHY122', 'CHE101', 'CHE102', 'BIO111', 'BIO112', 'ICT121', 'ICT122', 'ICT141', 'COM141'];
+  const leads = ['help me pass', 'what should I study for', 'give me practice for', 'how do I start', 'explain', 'common mistakes in', 'help me revise'];
+  const qualifications = [
+    'using my assignment', 'review my draft', 'I got 7/20', 'look at question three',
+    'use the following data', 'in your last answer explain that step', 'why did you use my score',
+    'and also explain the marking of my project', 'derive from first principles',
+    'on page 7 of our handout', 'does the test use a 4 kg load', 'compare methods for the given case',
+  ];
+  const prompts = new Set();
+  for (const module of modules) {
+    for (const lead of leads) {
+      for (const qualification of qualifications) {
+        const promptText = `${lead} ${module}, ${qualification}`;
+        prompts.add(promptText);
+        const decision = resolveKriticRoute({
+          ...UB_USER, promptText, history: [{role: 'assistant', content: 'Here is an earlier example.'}],
+        });
+        assert.notEqual(decision.path, 'A_CURATED_DIRECT', promptText);
+      }
+    }
+  }
+  assert.equal(prompts.size, 1008);
+});
+
+test('uncovered module codes and unrecognised school profiles cannot borrow a covered module', () => {
+  for (const code of ['PHY111', 'PHY121', 'PHYS111', 'PHYS121']) {
+    const decision = resolveKriticRoute({
+      ...UB_USER, promptText: `how do I pass ${code}`, history: [{role: 'user', content: 'I studied MAT111'}],
+    });
+    assert.notEqual(decision.path, 'A_CURATED_DIRECT');
+    assert.equal(decision.supporting_findings.length, 0);
+  }
+  for (const institution of ['', 'University of Toronto', 'UCT']) {
+    const decision = resolveKriticRoute({...UB_USER, institution, promptText: 'i dont get law'});
+    assert.notEqual(decision.path, 'A_CURATED_DIRECT');
+    assert.equal(decision.supporting_findings.length, 0);
+  }
 });

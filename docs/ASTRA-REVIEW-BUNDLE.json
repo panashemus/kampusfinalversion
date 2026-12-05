@@ -1,8 +1,8 @@
 {
   "bundle_version": "2026-12-05.1",
-  "generated_at": "2026-12-05T02:55:25.185Z",
+  "generated_at": "2026-12-05T12:10:24.002Z",
   "privacy_guarantee": "Contains zero student PII, zero Google Drive URLs, zero credentials, and zero verbatim copyrighted excerpts.",
-  "independent_review_note": "All findings and variants in v1 are honestly marked pending_astra until independently audited by Astra/ChatGPT against authoritative evidence.",
+  "independent_review_note": "See individual review statuses and ASTRA-INDEPENDENT-AUDIT.md for the scope of verification.",
   "corpus_summary": {
     "total_file_occurrences": 2162,
     "unique_sha256_documents": 1492,
@@ -20,9 +20,11 @@
     "responses": 601,
     "published_responses": 601,
     "review_breakdown": {
-      "evidence_verified": 126,
+      "evidence_verified": 117,
       "single_model_reviewed": 9,
-      "independently_reviewed": 0
+      "independently_reviewed": 5,
+      "disputed": 4,
+      "rejected": 0
     }
   },
   "module_summaries": [
@@ -755,7 +757,7 @@
       "conclusion": "UB marking schemes reward structural precision: eukaryotes (Domain Eukarya, 10–100 µm) partition functions with a double-membrane nucleus, linear histone-bound DNA, larger ribosomes, and membrane-bound organelles, whereas prokaryotes (0.2–2.0 µm) have circular naked DNA, smaller ribosomes, and no membrane-bound organelles (note: both prokaryotes and plant cells possess cell walls and ribosomes). Cells remain microscopic to preserve a high surface-area-to-volume ratio for exchange, and viruses are classified outside cellular life because they are acellular and lack autonomous metabolic machinery.",
       "supporting_evidence": "Test 1 2009 included an official marking guide comparing prokaryotes vs eukaryotes (nucleus, DNA geometry/histones, ribosome size, compartmentalization, diameter), tested shared cell walls (Q12) and internal membrane partitioning (Q20), and credited high SA:V ratio for efficient red blood cell gas exchange. Final Exam 2012 Q51 listed accepted animal vs plant cell similarities (plasma membrane, cytoskeleton, peroxisomes) and differences (cell wall, large central vacuole, chloroplasts/plastids, centrioles). Final Exam 2019 Q41–Q43 tested lysosome hydrolytic enzymes, organelle efficiency, and viruses lacking metabolic machinery; Test 2 2016 Q13, Q26, Q29 tested rough ER, large SA:V ratio, and Eukarya.",
       "counterevidence": "None; cell comparison tables and organelle-function MCQs recur steadily across the historical archive.",
-      "uncertainties": "Detailed HIV replication cycle steps (listed in the 2023 CLO4 syllabus) were not visible in the available exam pages, so lecture notes remain essential for HIV/AIDS specifics.",
+      "uncertainties": "Archaeal histone–DNA complexes contradict the claim that prokaryotes universally have naked DNA. Cell wall presence and size ranges also need qualification. See Mattiroli et al., Science (2017), DOI 10.1126/science.aaj1849.",
       "alternative_interpretations": "Students lose marks by claiming prokaryotes lack DNA or ribosomes, or by forgetting that both plant and animal cells have plasma membranes and mitochondria.",
       "proposed_student_explanation": "Both prokaryotes and eukaryotes have DNA, plasma membranes, and ribosomes—the true dividing line is internal membrane compartmentalization (eukaryotes have a double-membrane nucleus, linear histone-bound DNA, and membrane-bound organelles). Keep plant vs animal differences exact (cellulose cell wall, chloroplasts, large central vacuole) and remember cells stay small to maximize surface-area-to-volume ratio for diffusion.",
       "source_refs": [
@@ -796,8 +798,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "disputed",
+      "independent_review_status": "disputed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -916,10 +918,10 @@
       "topic_scope": "mitosis_vs_meiosis",
       "finding_type": "concept_relationship",
       "research_question": "What stage mechanics and outcomes of mitosis versus meiosis are tested in historical UB BIO111 exams?",
-      "conclusion": "Historical UB exams emphasize WHAT separates and WHEN rather than rote stage lists: DNA replicates during S phase of interphase (never during mitosis/meiosis); chromatin condenses in prophase; mitosis separates sister chromatids in one division to produce 2 genetically identical diploid cells (growth/repair), with plant cells dividing via a cell plate; meiosis uses two divisions—crossing over in Prophase I, homologous pairs lining up at Metaphase I and separating at Anaphase I (halving ploidy to haploid n), then sister chromatids separating in Meiosis II—to yield 4 genetically distinct haploid gametes.",
+      "conclusion": "Historical UB exams emphasize WHAT separates and WHEN rather than rote stage lists: DNA replicates during S phase of interphase (never during mitosis/meiosis); chromatin condenses in prophase; in a standard diploid animal-cell example, mitosis separates sister chromatids in one division to produce 2 genetically identical diploid cells (growth/repair), with plant cells dividing via a cell plate; meiosis uses two divisions—crossing over in Prophase I, homologous pairs lining up at Metaphase I and separating at Anaphase I (halving ploidy to haploid n), then sister chromatids separating in Meiosis II—to yield 4 genetically distinct haploid gametes.",
       "supporting_evidence": "Final Exam 2012 tested non-dividing nerve cells in G1/G0 (Q17), chromatin condensation in prophase (Q18), plant cell plate cytokinesis (Q19), asexual low-variation drawback (Q20), haploid definition (Q21), crossing over in Prophase I (Q22), DNA replication in S phase (Q44), how meiosis creates parent–offspring and sibling genetic diversity (Q57), and telophase events (Q58). Final Exam 2003 Q2a–b tested S-phase timing plus mitosis vs meiosis functions and end-products; Final Exam 2002 Q5a–b required drawing a 2n=4 cell at Metaphase I (homologous pairs at equator) vs Metaphase II (single-file chromosomes in haploid cells).",
       "counterevidence": "None; mitosis/meiosis mechanics appear across both older and newer UB finals.",
-      "uncertainties": "Cell-cycle checkpoint protein regulation (cyclins/Cdks) is not observed in the archived exam items.",
+      "uncertainties": "Cell-cycle checkpoint protein regulation (cyclins/Cdks) is not observed in the archived exam items. Mitosis generally preserves ploidy. Plant meiosis produces spores, and animal oogenesis does not yield four functional eggs.",
       "alternative_interpretations": "The most common error is stating that sister chromatids separate in Anaphase I (homologous chromosomes separate in Anaphase I; sister chromatids separate in Anaphase II and mitotic Anaphase).",
       "proposed_student_explanation": "Compare mitosis and meiosis by tracking what separates: DNA replicates once in S phase before either division. Mitosis performs 1 division separating sister chromatids into 2 identical diploid (2n) cells. Meiosis performs 2 divisions—Prophase I crossing over and Metaphase I/Anaphase I separation of HOMOLOGOUS CHROMOSOMES cut chromosome number in half, then Meiosis II separates sister chromatids to yield 4 genetically unique haploid (n) cells.",
       "source_refs": [
@@ -1266,12 +1268,12 @@
       "topic_scope": "alternation_of_generations",
       "finding_type": "misconception",
       "research_question": "Which misconceptions about plant alternation of generations are directly targeted in UB BIO112 marking schemes?",
-      "conclusion": "UB BIO112 papers relentlessly test three non-negotiable rules of land-plant alternation of generations: (1) ALL land plants alternate between a multicellular haploid (n) gametophyte and a multicellular diploid (2n) sporophyte (heteromorphic, NOT isomorphic, and genetically distinct); (2) land plants produce GAMETES by MITOSIS (in antheridia and archegonia on the gametophyte) and SPORES by MEIOSIS (inside sporangia on the sporophyte)—the opposite of animal gamete meiosis; and (3) across plant evolution, the dominant generation shifts from the haploid gametophyte in non-vascular bryophytes (whose sporophyte depends on the gametophyte) to an increasingly large, independent diploid sporophyte in vascular plants.",
+      "conclusion": "UB BIO112 papers relentlessly test three non-negotiable rules of land-plant alternation of generations: (1) ALL land plants alternate between a multicellular haploid (n) gametophyte and a multicellular diploid (2n) sporophyte (heteromorphic, NOT isomorphic, and genetically distinct); (2) land plants produce GAMETES by MITOSIS (in gametophytes; antheridia and archegonia occur in groups such as bryophytes) and SPORES by MEIOSIS (inside sporangia on the sporophyte)—the opposite of animal gamete meiosis; and (3) across plant evolution, the dominant generation shifts from the haploid gametophyte in non-vascular bryophytes (whose sporophyte depends on the gametophyte) to an increasingly large, independent diploid sporophyte in vascular plants.",
       "supporting_evidence": "The 2018 Plant Diversity Marking Scheme devotes eight separate items to this framework: Sec A Q5 (universal alternation between haploid gametophyte & diploid sporophyte), Q7 (dominant stage: sporophyte in vascular vs gametophyte in non-vascular), Q8 (gametes by mitosis, spores by meiosis), Q12 (moss dominant = haploid gametophyte), Q13 (evolutionary trend toward larger, less dependent sporophyte), Q14 (moss sporophyte depends on gametophyte for nutrients), Q20 (NOT isomorphic; zygote is first cell of sporophyte), Q22 (meiosis occurs in sporophyte), plus Sec B Q3, Q7, Q10–Q11. The 2003 exam Q18a (11-mark liverwort life cycle flow diagram marking n vs 2n) and Q19 (15-mark sporophyte comparison essay) confirm its central exam weight.",
       "counterevidence": "None; alternation of generations is the single highest-density Plant Diversity theme in the UB archive.",
       "uncertainties": "Detailed double-fertilization endosperm ploidy in angiosperms appears only briefly (2003 Exam Q18b female gametophyte diagram) and warrants checking current lecture slides.",
       "alternative_interpretations": "Students carrying animal-biology habits from BIO111 routinely claim plant gametes are produced by meiosis—directly triggering UB's Sec A Q8 trap.",
-      "proposed_student_explanation": "Break the animal-biology habit in BIO112: in land plants, the haploid (n) gametophyte ALREADY has one chromosome set, so it makes gametes by MITOSIS (sperm in antheridia, eggs in archegonia). Fertilization makes the diploid (2n) zygote—first cell of the sporophyte—which then runs MEIOSIS in sporangia to produce haploid spores. In bryophytes the gametophyte dominates; in vascular plants the sporophyte dominates.",
+      "proposed_student_explanation": "Break the animal-biology habit in BIO112: in land plants, the haploid (n) gametophyte ALREADY has one chromosome set, so it makes gametes by MITOSIS (sperm in antheridia, eggs in archegonia). Fertilization makes the diploid (2n) zygote—first cell of the sporophyte—which then runs MEIOSIS in sporangia to produce haploid spores. In bryophytes the gametophyte dominates; in vascular plants the sporophyte dominates. Flowering plants have reduced gametophytes within pollen and ovules.",
       "source_refs": [
         {
           "source_hash": "7c0bb4560ac2",
@@ -1305,7 +1307,7 @@
       "conclusion": "Historical UB marking keys require exact Latin-to-common matching and diagnostic anatomy across the three non-vascular phyla (all lacking true vascular xylem/phloem, true roots/stems/leaves, and relying on small size, dense mats, and capillary action): Bryophyta = mosses (leafy caulidia with spirally arranged phyllidia, protonema juvenile stage, hydroids in large mosses, perigonia/perichaetia/paraphyses, operculum and peristome teeth); Hepatophyta (Marchantiophyta) = liverworts (most ancient/primitive land-plant lineage, thalloid or leafy, unicellular rhizoids, dioecious Marchantia vs monoecious Riccia); Anthocerophyta = hornworts (simplest always-thalloid gametophyte, a SINGLE chloroplast per cell, lacks protonema, unique horn-like needle-shaped sporangium).",
       "supporting_evidence": "The BIO112 Test 2 Marking Key (5edd9a9e1e6a & 3ca3cf15d287) directly matches Bryophyta -> Mosses, Hepatophyta -> Liverworts, Anthocerophyta -> Hornworts, tests three full fill-in paragraphs covering caulidia, phyllidia, hydroids, protonema, perigonia, perichaetia, paraphyses, operculum, peristome teeth, single chloroplast per cell, and horn-like/needle-shaped sporangium, and closes with three differentiating features (body type thalloid vs leafy, phyllidia type, juvenile phase presence). The 2018 Marking Scheme confirms liverworts as most ancient (Q11), hornworts' single chloroplast (Q15), moss hydroids (Q16), protonema (Q18), capillary growth in dense masses (Q6, Q19, Q21), and peristome teeth (Sec B Q8).",
       "counterevidence": "Notice a subtle phrasing slip inside an explanatory note in 7c0bb4560ac2 Q11 that loosely says 'non-seed vascular' while immediately contrasting true non-vascular mosses/hornworts against vascular ferns; elsewhere (Q6, Q19, Q21) the scheme explicitly confirms bryophytes lack xylem/phloem.",
-      "uncertainties": "Whether newer editions use Marchantiophyta exclusively or still pair Hepatophyta on matching sheets varies, so students should recognize both names for liverworts.",
+      "uncertainties": "The universal single-chloroplast claim and the designation of living liverworts as the most primitive land plants conflict with modern evidence. See Li et al., Nature Plants (2020), DOI 10.1038/s41477-020-0618-2.",
       "alternative_interpretations": "Calling moss structures 'true stems and leaves' loses marks—UB keys explicitly require 'caulidia', 'phyllidia', and 'rhizoids'.",
       "proposed_student_explanation": "Never confuse the three non-vascular phyla or call their parts true roots/stems/leaves: **Bryophyta (mosses)** = leafy caulidia + spirally arranged phyllidia + protonema + hydroids + peristome teeth; **Hepatophyta / Marchantiophyta (liverworts)** = most ancient lineage, thalloid or leafy, unicellular rhizoids, elaters; **Anthocerophyta (hornworts)** = always thalloid, ONE single chloroplast per cell, no protonema, needle-shaped horn-like sporangium.",
       "source_refs": [
@@ -1332,8 +1334,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "disputed",
+      "independent_review_status": "disputed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -1617,12 +1619,12 @@
       "topic_scope": "GENERAL",
       "finding_type": "unresolved_uncertainty",
       "research_question": "Why does an erroneous value for Avogadro's number appear in historical UB CHE 101 course outlines?",
-      "conclusion": "Both the 2019-2020 and 2023-2024 CHE 101 course outlines contain a carried-over typographical error printing Avogadro's number as 1.622 x 10^23, whereas all official UB test cover sheets and worked marking keys correctly state Avogadro's constant as 6.022 x 10^23 mol^-1.",
-      "supporting_evidence": "Source dab9b8b6467d (L7) and source 941beaac7fd8 (L8) both print '1.622 x 1023' verbatim, indicating template reuse across years. By contrast, official UB exam front pages from 2012 (b8816a9f0268), 2017 (c43a8c6bba96), 2018 (f03fbe680131, 4f8aa8d1305d), and 2019 (fa71df24e3a4) uniformly provide NA = 6.022 x 10^23 mol^-1.",
-      "counterevidence": "No UB exam, test, or marking key ever uses 1.622 x 10^23; every graded calculation uses 6.022 x 10^23 mol^-1.",
+      "conclusion": "Two archived CHE101 outline texts give 1.622 × 10^23 for the count per mole. The archived 2017 test gives the rounded value 6.022 × 10^23 mol⁻¹. The SI definition fixes the exact value at 6.02214076 × 10^23 mol⁻¹.",
+      "supporting_evidence": "Outline texts dab9b8b6467d and 941beaac7fd8 contain the discrepant digits. Compare the useful-data header of c43a8c6bba96 and NIST SP 330 section 2.",
+      "counterevidence": "The sampled test contradicts the two outlines. The sample cannot establish the contents of every exam or marking key.",
       "uncertainties": "It is unknown whether subsequent post-2023 outline revisions corrected the template typo, so students revising from older PDF outlines should be warned directly.",
-      "alternative_interpretations": "Likely a keystroke transposition ('6.022' mistyped as '1.622') preserved when rolling over the syllabus document across semesters.",
-      "proposed_student_explanation": "Always use Avogadro's true constant, $N_A = 6.022 \\times 10^{23}\\text{ mol}^{-1}$, as printed on UB test front pages—ignore the known '1.622' typo found in older CHE 101 syllabus PDFs.",
+      "alternative_interpretations": "The cause of the numerical discrepancy is unknown.",
+      "proposed_student_explanation": "One mole contains exactly 6.02214076 × 10^23 entities. Use the precision supplied in your question. Two archived outlines give an incorrect leading digit.",
       "source_refs": [
         {
           "source_hash": "dab9b8b6467d",
@@ -1647,8 +1649,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -1795,13 +1797,13 @@
       "jurisdiction_scope": "BW",
       "topic_scope": "redox_half_reactions",
       "finding_type": "teaching_strategy",
-      "research_question": "How are oxidation-reduction reactions and half-reaction balancing assessed in UB CHE 101?",
-      "conclusion": "UB CHE 101 dedicates two full lectures to balancing redox reactions via the half-reaction method in both acidic and basic media, alongside MCQ testing of oxidation states, oxidizing/reducing agent identification, and disproportionation reactions.",
-      "supporting_evidence": "Lectures 15-16 (7187ad9bb0c4, 872ea9ad542c) teach the canonical half-reaction workflow: split oxidation/reduction -> balance non-H/O atoms -> balance O with H2O -> balance H with H+ -> balance charge with e- -> equalize electrons and add -> cancel common species (and neutralize H+ with OH- in basic solution). Tutorial 5 Q2 (50e3a99ca57d) assesses basic-medium balancing and acidic disproportionation of Ru2+. Test 2 2017 (c43a8c6bba96 Q1-Q3) and Test 2 2018 (4f8aa8d1305d Q2-Q3) test oxidation numbers (e.g., Cr in K2Cr2O7, P in H3PO4), oxidizing vs. reducing agents, and disproportionation.",
+      "research_question": "Which redox labels in the archived lecture need correction?",
+      "conclusion": "An archived CHE101 redox lecture reverses the words describing two oxidation-state changes. Sulfur going from −2 to 0 is oxidized. Nitrogen going from +5 to +2 is reduced.",
+      "supporting_evidence": "Lecture 16 (872ea9ad542c) shows both changes and reverses the direction words. The final oxidation state minus the initial state is +2 for sulfur and −3 for nitrogen.",
       "counterevidence": "Lecture 16 (872ea9ad542c, p.1) contains a brief wording inversion stating 'OXS decreases from -2 to 0' for oxidation and 'OXN increases from +5 to +2' for reduction; chemically, oxidation always increases oxidation state (-2 -> 0) and reduction always decreases oxidation state (+5 -> +2).",
-      "uncertainties": "Students reviewing raw Lecture 16 notes without noticing that typographical inversion risk swapping oxidation and reduction labels.",
-      "alternative_interpretations": "Balancing in acidic medium first and then adding equal OH- to both sides to convert every H+ into H2O is more error-resistant for basic-medium questions than guessing OH-/H2O ratios directly.",
-      "proposed_student_explanation": "Split into oxidation (oxidation state rises, loses $e^-$) and reduction (oxidation state drops, gains $e^-$) half-reactions; balance non-O/H atoms, then O with $\\text{H}_2\\text{O}$, H with $\\text{H}^+$, and charge with $e^-$; equalize electrons and add—for basic media, add $\\text{OH}^-$ to both sides to neutralize every $\\text{H}^+$ into $\\text{H}_2\\text{O}$ and cancel excess water.",
+      "uncertainties": "This identifies the error in the archived lecture only.",
+      "alternative_interpretations": "The numerical changes and labels identify a wording error.",
+      "proposed_student_explanation": "Track the change in oxidation number. An increase indicates oxidation and a decrease indicates reduction.",
       "source_refs": [
         {
           "source_hash": "872ea9ad542c",
@@ -1833,8 +1835,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -2304,10 +2306,10 @@
       "topic_scope": "chemical_kinetics_half_life",
       "finding_type": "misconception",
       "research_question": "What first-order kinetics, half-life, and rate-law unit traps recur in UB CHE 102 tests?",
-      "conclusion": "UB CHE 102 repeatedly tests that first-order half-life ($t_{1/2} = \\frac{\\ln 2}{k}$) is strictly independent of initial concentration $[A]_0$, that '% decayed' must be converted to '% remaining' ($100\\% - \\%\\text{ decayed}$) before applying $\\ln([A]_0/[A]_t) = kt$, and that units of $k$ diagnose overall reaction order ($\\text{M}^{1-n}\\text{s}^{-1}$).",
-      "supporting_evidence": "Test 1 2014 (5f1aa182ce31) tests first-order half-life independence of $[A]_0$, zero-order constant-rate graphs (also in 93df2c38cf5a), and computing $k$ from rate laws. Test 2 2011 Key (ca7b9c8f934f, Section B Q3) awards 2 marks for $t_{1/2} = \\ln 2 / k$, 1 standalone mark for converting '90% decays' into '10% remains', and 3 marks for $t = \\frac{1}{k}\\ln(100/10)$, plus MCQ 6/13 on $k$ units ($\\text{L}\\cdot\\text{mol}^{-1}\\cdot\\text{s}^{-1}$ for 2nd order, echoed in 4235881a5fb9).",
+      "conclusion": "For a first-order decay with constant k, the half-life is ln(2)/k. The 2011 archived answer key converts 90% decayed to 10% remaining before using the logarithm.",
+      "supporting_evidence": "The conversion appears explicitly in ca7b9c8f934f. Integrating d[A]/dt = −k[A] gives t = ln([A]₀/[A])/k.",
       "counterevidence": "Unlike first-order reactions, zero-order ($t_{1/2} = [A]_0/(2k)$) and second-order ($t_{1/2} = 1/(k[A]_0)$) half-lives DO depend on $[A]_0$—students must confirm order before claiming independence.",
-      "uncertainties": "None—integrated rate laws and half-life dependencies are fixed analytical identities.",
+      "uncertainties": "The mark allocation in an individual key does not establish current marking practice.",
       "alternative_interpretations": "Plugging '90' directly into $[A]_t$ when a question says '90% has reacted/decayed' yields the time for 10% decay instead of 90% decay—a huge factor-of-22 error.",
       "proposed_student_explanation": "For any first-order reaction, $t_{1/2} = \\frac{\\ln 2}{k}$ never changes with $[A]_0$; when asked how long it takes for $X\\%$ to decay, ALWAYS plug the **remaining** fraction $(100 - X)\\%$ into $\\ln\\!\\left(\\frac{[A]_0}{[A]_t}\\right) = kt$, and verify overall order from the units of $k$ ($\\text{M}^{1-n}\\text{s}^{-1}$).",
       "source_refs": [
@@ -2334,8 +2336,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -2533,12 +2535,12 @@
       "topic_scope": "organic_isomerism",
       "finding_type": "course_structure",
       "research_question": "Which Organic Chemistry fundamentals dominate UB CHE 102 Test 1 and Final Exam Section A/B?",
-      "conclusion": "As the largest unit in UB CHE 102 (12 lectures), Introduction to Organic Chemistry consistently opens final exams and Test 1 with carbon hybridization ($sp^3/sp^2/sp$) and bond angles ($109.5^\\circ/120^\\circ/180^\\circ$), $\\sigma$/$\\pi$ bond counting, functional-group recognition, IUPAC nomenclature of branched/cyclic hydrocarbons, and degree of unsaturation (DBE).",
-      "supporting_evidence": "Course Outline (ea61b7e87653) dedicates 12 lectures to Organic Chemistry (catenation, hybridization, alkanes, alkenes, alkynes, functional groups). May 2006 Final (de61e796ec16, Q1-Q8), Test 1 (023b0cd0bc7c, Q1-Q10), May 2022 Final (c1048ed997bf, Q1-Q5 & Section B Q1 [10 marks]), and Tutorial 1 (492baa45b1b4) repeatedly test counting $sp^3/sp^2/sp$ carbons, naming cycloalkenes/cycloalkanes, distinguishing aldehyde ($\\text{R-CHO}$), ketone ($\\text{R-CO-R}'$), ester ($\\text{R-COOR}'$), and carboxylic acid ($\\text{R-COOH}$), classifying $1^\\circ/2^\\circ/3^\\circ/4^\\circ$ carbons, and applying $\\text{DBE} = C - \\frac{H}{2} + 1$.",
-      "counterevidence": "Students who memorize alkane prefixes without practicing bond-line skeletal structures miscount implicit hydrogens and carbon hybridizations on exam diagrams.",
-      "uncertainties": "Organic questions frequently use drawn skeletal/ChemDraw structures whose exact bond connectivity must be read carefully (including implicit H atoms to satisfy carbon's valency of 4).",
+      "conclusion": "An archived CHE102 outline assigns 12 lectures to introductory organic chemistry. The archived 2006 final and a Test 1 ask students to identify carbon hybridization.",
+      "supporting_evidence": "The 12-lecture heading appears in ea61b7e87653. Carbon hybridization questions appear in de61e796ec16 and 023b0cd0bc7c.",
+      "counterevidence": "A sampled outline and two papers cannot establish a permanent unit weighting or exam opening sequence.",
+      "uncertainties": "Current lecture allocation, topic order and assessment weights require the current course outline.",
       "alternative_interpretations": "Counting domains around each carbon instantly gives hybridization: 4 single bonds $\\to sp^3$ ($109.5^\\circ$), 1 double + 2 single $\\to sp^2$ ($120^\\circ$), 1 triple + 1 single (or two double) $\\to sp$ ($180^\\circ$).",
-      "proposed_student_explanation": "Because Organic Chemistry carries 12 lectures in UB CHE 102, drill five visual skills early: carbon hybridization ($sp^3/sp^2/sp$) from bond multiplicity, functional-group templates (especially aldehyde vs. ketone vs. ester vs. acid), IUPAC longest-chain/lowest-locant numbering, $1^\\circ/2^\\circ/3^\\circ/4^\\circ$ carbons, and degree of unsaturation ($\\text{DBE} = C - H/2 + 1$).",
+      "proposed_student_explanation": "Practise identifying carbon hybridization from bond patterns. This skill appears in two archived assessments. Check current course guidance for weighting.",
       "source_refs": [
         {
           "source_hash": "ea61b7e87653",
@@ -2570,8 +2572,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -3833,10 +3835,10 @@
       "topic_scope": "positivism_vs_natural_law",
       "finding_type": "concept_relationship",
       "research_question": "What exact validity tests separate Aquinas, Austin, Hart, and Fuller in foundational jurisprudence?",
-      "conclusion": "Core jurisprudence contrasts four distinct tests of legal validity around the Separation Thesis: Aquinas (classical natural law: human law derives validity from moral conformity with natural reason—*lex iniusta non est lex*); Austin (command theory: law is the general command of a sovereign backed by sanction and habitual obedience); H.L.A. Hart (*The Concept of Law*: separation thesis separating legal validity from moral merit, primary duty-imposing plus secondary power-conferring rules refuting Austin's gunman model, identified by the **Rule of Recognition**); and Lon Fuller (procedural/internal morality of law requiring eight principles of legality: generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, and congruence).",
+      "conclusion": "Core jurisprudence contrasts four distinct tests of legal validity around the Separation Thesis: Aquinas (classical natural law: unjust human laws can lack binding force in conscience, with qualifications for avoiding scandal or disturbance—*lex iniusta non est lex*); Austin (command theory: law is the general command of a sovereign backed by sanction and habitual obedience); H.L.A. Hart (*The Concept of Law*: separation thesis separating legal validity from moral merit, primary rules of obligation and secondary rules of recognition, change and adjudication; officials use recognised criteria to identify valid law); and Lon Fuller (procedural/internal morality of law requiring eight principles of legality: generality, publicity, non-retroactivity, clarity, non-contradiction, possibility, constancy, and congruence).",
       "supporting_evidence": "Primary canonical jurisprudence texts—Aquinas (*Summa Theologiae*), Austin (*The Province of Jurisprudence Determined*), Hart (*The Concept of Law*), and Fuller (*The Morality of Law*)—establish these exact rival criteria for legal validity.",
       "counterevidence": "Caricaturing legal positivism as 'immoral' or 'obeying every unjust law' misstates Hart, who explicitly argued that recognizing an unjust statute as legally valid still leaves citizens morally free to criticize or disobey it.",
-      "uncertainties": "Different LLB Jurisprudence courses add later theorists (Dworkin, Raz, Kelsen, African jurisprudence/Ubuntu); students should check their course reading list before limiting essay scope.",
+      "uncertainties": "Different LLB Jurisprudence courses add later theorists (Dworkin, Raz, Kelsen, African jurisprudence/Ubuntu); students should check their course reading list before limiting essay scope. See Summa Theologiae I–II, q. 96, art. 4 for the qualification.",
       "alternative_interpretations": "Testing Aquinas, Austin, Hart, and Fuller against the exact same concrete scenario (such as an unjust validly enacted statute or a marriage/wills formality rule) reveals each theory's real explanatory bite.",
       "proposed_student_explanation": "State each theorist's validity test sharply—Aquinas (moral conformity), Austin (sovereign command + sanction), Hart (Rule of Recognition + primary/secondary rules), Fuller (8 procedural legality standards)—and apply them to one shared example.",
       "source_refs": [
@@ -3892,8 +3894,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "disputed",
+      "independent_review_status": "disputed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -3933,12 +3935,12 @@
       "jurisdiction_scope": "BW",
       "topic_scope": "conflict_of_laws_domicile",
       "finding_type": "marking_mistake",
-      "research_question": "Why must Botswana LLB students verify country jurisdiction before citing statutes in Roman-Dutch and Conflict of Laws answers?",
-      "conclusion": "Because Botswana and South Africa share a Roman-Dutch common-law heritage, students frequently misapply South African statutes directly to Botswana disputes or fabricate section numbers from memory. For example, Botswana's Wills Act is **Cap 31:04**, whereas the **Wills Act 7 of 1953** (s 4 setting testamentary capacity at age 16+ subject to mental capacity at execution) and the **Domicile Act 3 of 1992** (s 1(2) requiring lawful presence and intention to settle indefinitely) are **South African** Acts—applicable only when South African law is the governing law or cited explicitly for comparative contrast. Never invent a statutory section number; verify the country and exact text first.",
+      "research_question": "Which jurisdiction enacted each of these provisions?",
+      "conclusion": "Botswana’s Wills Act is Cap 31:04. South Africa’s Wills Act 7 of 1953 s 4 allows a person aged 16 or older to make a will if capable of appreciating the act at execution. A challenger bears the burden of proving incapacity. Under South Africa’s Domicile Act 3 of 1992 s 1(2), domicile of choice requires lawful presence and an intention to settle for an indefinite period. Identify the forum and governing law before applying either South African provision.",
       "supporting_evidence": "Verified statutory authorities confirm Botswana Laws Cap 31:04 (Wills Act) versus South Africa's Domicile Act 3 of 1992 s 1(2) and Wills Act 7 of 1953 s 4.",
-      "counterevidence": "South African common-law judgments carry strong persuasive weight in Botswana courts on uncodified Roman-Dutch principles, which is precisely why students must separate persuasive common-law reasoning from binding domestic statutes.",
+      "counterevidence": "Related legal traditions do not establish that one country enacted the other’s legislation.",
       "uncertainties": "Detailed statutory subsections inside Botswana's Cap 31:04 should always be verified directly from the official Laws of Botswana text rather than recalled loosely.",
-      "alternative_interpretations": "Checking the country label on every statute before writing it into an answer prevents one of the single costliest errors in Southern African LLB exams.",
+      "alternative_interpretations": "Distinguish a comparative illustration from an applicable statutory rule.",
       "proposed_student_explanation": "Check the country before citing any statute: Botswana's Wills Act is Cap 31:04, while Wills Act 7 of 1953 and Domicile Act 3 of 1992 are South African—never cross-cite them as domestic Botswana statutes or guess section numbers.",
       "source_refs": [
         {
@@ -3964,8 +3966,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "independently_reviewed",
+      "independent_review_status": "independently_reviewed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -4029,8 +4031,8 @@
         }
       ],
       "evidence_strength": "high",
-      "review_status": "evidence_verified",
-      "independent_review_status": "pending_astra",
+      "review_status": "disputed",
+      "independent_review_status": "disputed",
       "publication_status": "published",
       "content_version": "2026-12-05.1"
     },
@@ -6627,7 +6629,7 @@
         "FND-UB-CHE101-006",
         "FND-UB-CHE101-013"
       ],
-      "student_response": "Most students stumble in CHE 101 not because chemistry is impossible, but because four persistent myths wreck their calculations. First, balanced equations relate *moles*, never grams—comparing starting masses directly breaks every limiting-reactant question. Second, boiling a covalent liquid breaks intermolecular attractions, not internal covalent bonds. Third, ionic salts like $\\text{NaCl}$ form giant crystal lattices rather than discrete molecules. Fourth, ignore the '1.622' Avogadro typo printed in some older UB syllabus PDFs; the true constant on exam front pages is always $6.022 \\times 10^{23}\\text{ mol}^{-1}$. Fix those four habits first, and your accuracy across Stoichiometry, Bonding, and Aqueous Reactions climbs immediately.",
+      "student_response": "Most students stumble in CHE 101 not because chemistry is impossible, but because four persistent myths wreck their calculations. First, balanced equations relate *moles*, never grams—comparing starting masses directly breaks every limiting-reactant question. Second, boiling a covalent liquid breaks intermolecular attractions, not internal covalent bonds. Third, ionic salts like $\\text{NaCl}$ form giant crystal lattices rather than discrete molecules. Fourth, ignore the '1.622' Avogadro typo printed in some older UB syllabus PDFs; the sampled test uses the rounded value $6.022 \\times 10^{23}\\text{ mol}^{-1}$. Fix those four habits first, and your accuracy across Stoichiometry, Bonding, and Aqueous Reactions climbs immediately.",
       "exercise_prompt": null,
       "exercise_solution": null,
       "academic_review_status": "evidence_verified",

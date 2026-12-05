@@ -123,6 +123,7 @@ export async function recordVariantDelivery(
   admin: GenericSupabase | null,
   userId: string,
   entry: {
+    id: string;
     response_id: string;
     intent_id: string;
     module_code: string;
@@ -133,6 +134,7 @@ export async function recordVariantDelivery(
   if (!admin || typeof admin.from !== 'function') return;
   try {
     await admin.from('kritic_variant_history').insert({
+      id: entry.id,
       user_id: userId,
       response_id: entry.response_id,
       intent_id: entry.intent_id,
@@ -148,22 +150,14 @@ export async function recordVariantDelivery(
 export async function reserveCuratedInteractionRateLimit(
   db: GenericSupabase,
 ): Promise<{ allowed: boolean; reason?: string }> {
-  if (typeof db.rpc !== 'function') return { allowed: true };
+  const unavailable = { allowed: false, reason: 'unavailable' };
+  if (typeof db.rpc !== 'function') return unavailable;
   try {
     const { data, error } = await db.rpc('reserve_kritic_curated_interaction');
-    // Graceful fallback if the new RPC isn't mocked in legacy unit tests or migration is rolling out
-    if (error) {
-      if (String(error?.code || '') === '42883' || /does not exist/i.test(String(error?.message || ''))) {
-        return { allowed: true };
-      }
-      return { allowed: true };
-    }
-    if (data && typeof data === 'object' && 'allowed' in data) {
-      return { allowed: Boolean(data.allowed), reason: typeof data.reason === 'string' ? data.reason : undefined };
-    }
-    return { allowed: true };
+    if (error || typeof data?.allowed !== 'boolean') return unavailable;
+    return { allowed: data.allowed, reason: data.reason };
   } catch {
-    return { allowed: true };
+    return unavailable;
   }
 }
 

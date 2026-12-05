@@ -174,7 +174,14 @@ export function getPublishedModuleResponses(
 ): KriticCuratedResponse[] {
   const part = loadKriticModulePartition(moduleCode);
   if (!part) return [];
-  return part.responses.filter((r) => isRecordPublishable(r, currentMs));
+  const eligibleFindings = new Set(
+    part.findings.filter((finding) => isRecordPublishable(finding, currentMs)).map((finding) => finding.id),
+  );
+  return part.responses.filter((response) =>
+    isRecordPublishable(response, currentMs) &&
+    response.finding_ids?.length > 0 &&
+    response.finding_ids.every((id) => eligibleFindings.has(id)),
+  );
 }
 
 export function getPublishedModuleFindings(

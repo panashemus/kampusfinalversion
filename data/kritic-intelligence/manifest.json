@@ -1,6 +1,6 @@
 {
   "library_version": "2026-12-05.1",
-  "generated_at": "2026-12-05T02:54:42.633Z",
+  "generated_at": "2026-12-05T12:10:23.778Z",
   "totals": {
     "modules": 13,
     "intents": 10,
@@ -8,9 +8,11 @@
     "responses": 601,
     "published_responses": 601,
     "review_breakdown": {
-      "evidence_verified": 126,
+      "evidence_verified": 117,
       "single_model_reviewed": 9,
-      "independently_reviewed": 0
+      "independently_reviewed": 5,
+      "disputed": 4,
+      "rejected": 0
     }
   },
   "modules": {

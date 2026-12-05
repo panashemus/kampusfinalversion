@@ -50,12 +50,8 @@ const MODULE_ALIASES: Record<string, string> = {
   CHEM102: 'CHE102',
   MATH111: 'MAT111',
   MATH122: 'MAT122',
-  PHYS111: 'PHY112',
   PHYS112: 'PHY112',
-  PHY111: 'PHY112',
-  PHYS121: 'PHY122',
   PHYS122: 'PHY122',
-  PHY121: 'PHY122',
   BIOL111: 'BIO111',
   BIOL112: 'BIO112',
 };
@@ -166,10 +162,10 @@ function hasSpecificNumericValues(prompt: string): boolean {
 }
 
 function detectPromptUniversityMention(prompt: string): string | null {
-  if (/\b(?:ub|university\s+of\s+botswana)\b/i.test(prompt)) return 'UB';
   for (const [re, code] of OTHER_UNIVERSITIES) {
     if (re.test(prompt)) return code;
   }
+  if (/\b(?:ub|university\s+of\s+botswana)\b/i.test(prompt)) return 'UB';
   return null;
 }
 
@@ -327,7 +323,9 @@ function checkInstitutionCompatibility(
   profileInstitution: string,
   promptInstitution: string | null,
 ): { ok: boolean; reason?: string } {
-  const targetUni = promptInstitution ?? profileInstitution;
+  if (responseScope === 'ANY_BW' && ['OTHER', 'UNKNOWN', 'NON_BW_UNI'].includes(profileInstitution)) {
+    return { ok: false, reason: 'DISQ_INSTITUTION_CONFLICT' };
+  }
   if (responseScope === 'ANY' || responseScope === 'ANY_BW') {
     if (promptInstitution === 'NON_BW_UNI') {
       return { ok: false, reason: 'DISQ_INSTITUTION_CONFLICT' };
@@ -338,7 +336,7 @@ function checkInstitutionCompatibility(
   if (promptInstitution && promptInstitution !== responseScope) {
     return { ok: false, reason: 'DISQ_INSTITUTION_CONFLICT' };
   }
-  if (targetUni !== responseScope) {
+  if (profileInstitution !== responseScope) {
     return { ok: false, reason: 'DISQ_INSTITUTION_CONFLICT' };
   }
   return { ok: true };
@@ -492,10 +490,9 @@ export function selectSupportingFindings(
   if (!findings.length) return [];
 
   // Filter institution compatibility strictly
-  const compatible = findings.filter((f) => {
-    if (f.institution_scope === 'ANY' || f.institution_scope === 'ANY_BW') return true;
-    return f.institution_scope === institutionNormalized;
-  });
+  const compatible = findings.filter((f) =>
+    checkInstitutionCompatibility(f.institution_scope, institutionNormalized, null).ok,
+  );
   if (!compatible.length) return [];
 
   const promptTokens = tokenize(normPrompt);
@@ -566,9 +563,14 @@ export function resolveKriticRoute(req: KriticRouteRequest): KriticRoutingDecisi
   );
   const enrichmentModule =
     modResolution.moduleCode ??
-    (historyCodes.length > 0 && loadKriticManifest()?.modules[historyCodes[0]] ? historyCodes[0] : undefined);
+    (!explicitCodes.length && historyCodes.length > 0 && loadKriticManifest()?.modules[historyCodes[0]] ? historyCodes[0] : undefined);
 
-  const supportingFindings = enrichmentModule
+  const scope = enrichmentModule && loadKriticModulePartition(enrichmentModule)?.institution_scope;
+  const canEnrich = scope && checkInstitutionCompatibility(scope, institutionNormalized, promptInstitution).ok
+    && !FOREIGN_JURISDICTION_RE.test(req.promptText) && !modResolution.ambiguous
+    && !req.hasAttachments && !req.hasSourcePost && req.mode !== 'exam_rescue'
+    && !SUBSTANTIAL_LIVE_CUE_RE.test(req.promptText) && req.promptText.length <= 260;
+  const supportingFindings = enrichmentModule && canEnrich
     ? selectSupportingFindings(enrichmentModule, normPrompt, institutionNormalized, req.nowMs, 3)
     : [];
 

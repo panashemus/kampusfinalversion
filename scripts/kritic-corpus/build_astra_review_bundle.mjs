@@ -65,7 +65,7 @@ for (const file of modFiles) {
       source_refs: f.source_refs,
       evidence_strength: f.evidence_strength,
       review_status: f.review_status,
-      independent_review_status: 'pending_astra',
+      independent_review_status: f.independent_review_status ?? 'pending_astra',
       publication_status: f.publication_status,
       content_version: f.content_version,
     });
@@ -93,7 +93,7 @@ const bundle = {
   bundle_version: manifest.library_version,
   generated_at: new Date().toISOString(),
   privacy_guarantee: 'Contains zero student PII, zero Google Drive URLs, zero credentials, and zero verbatim copyrighted excerpts.',
-  independent_review_note: 'All findings and variants in v1 are honestly marked pending_astra until independently audited by Astra/ChatGPT against authoritative evidence.',
+  independent_review_note: 'See individual review statuses and ASTRA-INDEPENDENT-AUDIT.md for the scope of verification.',
   corpus_summary: coverage
     ? {
         total_file_occurrences: coverage.total_file_occurrences,
